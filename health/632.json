@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-28T16:19:47.770Z",
+  "at": "2026-11-28T18:13:36.247Z",
   "step": null,
   "reasons": [
     "rp-632-s-pay-outside"
@@ -435,20 +435,20 @@
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
-      "lastObservedAt": "2026-11-28T12:06:42.943Z",
+      "lastObservedAt": "2026-11-28T18:12:26.077Z",
       "counters": {
-        "observations": 17,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 27,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -456,8 +456,8 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-11-28T12:06:42.943Z",
+      "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:06:42.943Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T120634Z]\n- 2026-11-28T18:12:26.077Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T181220Z]",
+      "lastTryAt": "2026-11-28T18:12:26.077Z",
       "receiver": null,
       "suspended": null
     },
@@ -537,7 +537,15 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: The step came to nothing, and no reason was recorded.",
+      "since": "2026-11-28T18:12:26.077Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-11-29T18:12:26.077Z)"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -547,5 +555,5 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-28T11:58:50.322Z"
+  "computersAt": "2026-11-28T18:11:28.335Z"
 }
