@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-28T19:18:52.000Z",
+  "at": "2026-11-28T19:34:03.993Z",
   "step": null,
   "reasons": [
     "rp-632-s-pay-outside"
@@ -402,6 +402,36 @@
       "suspended": null
     },
     {
+      "id": "rp-632-s-publish-dataset",
+      "artifact": "publish-dataset",
+      "kind": "step:publish-dataset",
+      "state": "RELEASED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "The host's check refused the answer's format.",
+      "firstFailureAt": "2026-11-27T23:58:23.885Z",
+      "lastObservedAt": "2026-11-28T09:39:00.891Z",
+      "counters": {
+        "observations": 264,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 4,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "step: a publish-dataset step ended done (dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:665:1795858692990:b88691bb-261a-444c-9a0e-264200bccf72)",
+      "escalation": null,
+      "lastTryAt": "2026-11-28T09:39:00.891Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -412,7 +442,7 @@
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
       "lastObservedAt": "2026-11-28T18:12:26.077Z",
       "counters": {
-        "observations": 37,
+        "observations": 39,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -460,48 +490,8 @@
       "lastTryAt": "2026-11-28T15:48:30.000Z",
       "receiver": null,
       "suspended": null
-    },
-    {
-      "id": "rp-632-s-publish-dataset",
-      "artifact": "publish-dataset",
-      "kind": "step:publish-dataset",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "firstFailureAt": "2026-11-28T19:17:39.038Z",
-      "lastObservedAt": "2026-11-28T19:17:39.038Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-11-28T19:17:39.038Z",
-      "hb062": "visible, not blocking until 2026-11-30T19:17:39.038Z"
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-632-s-publish-dataset",
-      "play": "publish-dataset",
-      "at": "2026-11-28T19:17:39.038Z",
-      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "filter": "hb043:topic"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-11-28T00:15:00.417Z",
     "version": "watchdog-v1",
