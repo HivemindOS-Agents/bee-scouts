@@ -1,11 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-28T22:31:57.044Z",
+  "at": "2026-11-28T22:48:03.919Z",
   "step": null,
   "reasons": [
-    "rp-632-s-pay-outside",
-    "rp-632-s-publish-dataset"
+    "rp-632-s-pay-outside"
   ],
   "failures": 0,
   "ignored": 0,
@@ -413,7 +412,7 @@
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
       "lastObservedAt": "2026-11-28T18:12:26.077Z",
       "counters": {
-        "observations": 69,
+        "observations": 71,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -466,16 +465,16 @@
       "id": "rp-632-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-11-28T22:30:44.155Z",
+      "lastObservedAt": "2026-11-28T22:32:29.442Z",
       "counters": {
-        "observations": 1,
+        "observations": 9,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -486,9 +485,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a publish-dataset step ended done (dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359)",
       "escalation": null,
-      "lastTryAt": "2026-11-28T22:30:44.155Z",
+      "lastTryAt": "2026-11-28T22:32:29.442Z",
       "receiver": null,
       "suspended": null
     }
