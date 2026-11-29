@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-11-28T22:37:36.080Z",
+  "at": "2026-11-29T03:36:39.167Z",
   "step": null,
   "reasons": [
     "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
@@ -593,7 +593,7 @@
       "firstFailureAt": "2026-11-28T12:19:32.194Z",
       "lastObservedAt": "2026-11-28T18:23:23.194Z",
       "counters": {
-        "observations": 66,
+        "observations": 106,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -609,6 +609,36 @@
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:19:32.194Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T121924Z]\n- 2026-11-28T18:23:23.194Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T182318Z]",
       "lastTryAt": "2026-11-28T18:23:23.194Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-547-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "The step came to nothing, and no reason was recorded.",
+      "firstFailureAt": "2026-11-29T03:21:14.214Z",
+      "lastObservedAt": "2026-11-29T03:21:14.214Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "step: a build-tool step ended done (its note of 2026-11-29T03:21:14.214Z) at 2026-11-29T03:21:14.214Z",
+      "escalation": null,
+      "lastTryAt": "2026-11-29T03:21:14.214Z",
       "receiver": null,
       "suspended": null
     },
@@ -654,23 +684,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-11-28T00:10:09.234Z",
+    "at": "2026-11-29T00:10:32.541Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 9,
+    "findingsOpen": 8,
     "top": {
       "check": "D22",
-      "subject": "tools/opp-547-38-gfx950-mi355x-summary/summary_lint.py",
-      "detail": "A step said it built tools/opp-547-38-gfx950-mi355x-summary/summary_lint.py; it is not in the commit."
+      "subject": "tools/opp-547-38-gfx950-mi355x-summary/SUMMARY.md",
+      "detail": "A step said it built tools/opp-547-38-gfx950-mi355x-summary/SUMMARY.md; it is not in the commit."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 2350,
+    "elapsedMs": 2720,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-547-D22-tools/opp-547-38-gfx950-mi355x-summary/summary_lint.py",
-        "wd-547-D22-tools/opp-547-38-gfx950-mi355x-summary/SUMMARY.md"
+        "wd-547-D22-tools/opp-547-38-gfx950-mi355x-summary/SUMMARY.md",
+        "wd-547-D22-tools/opp-547-38-gfx950-mi355x-summary/SELFTEST_OUTPUT.md"
       ],
       "contradictions": []
     }
@@ -717,7 +747,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-28T18:05:05.468Z",
+  "computersAt": "2026-11-29T00:10:38.897Z",
   "focus": {
     "line": "Focus 2026-11-27: red · build + verified ship 12%, under 50% · 59 commits",
     "flagged": true,
