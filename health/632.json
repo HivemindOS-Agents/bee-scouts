@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-28T22:48:03.919Z",
+  "at": "2026-11-29T04:50:26.264Z",
   "step": null,
   "reasons": [
     "rp-632-s-pay-outside"
@@ -412,7 +412,7 @@
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
       "lastObservedAt": "2026-11-28T18:12:26.077Z",
       "counters": {
-        "observations": 71,
+        "observations": 123,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -465,50 +465,61 @@
       "id": "rp-632-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "The step came to nothing, and no reason was recorded.",
-      "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-11-28T22:32:29.442Z",
+      "cause": "it was about HivemindOS's own issues or self-tests, not something people outside need",
+      "firstFailureAt": "2026-11-29T04:49:13.902Z",
+      "lastObservedAt": "2026-11-29T04:49:13.902Z",
       "counters": {
-        "observations": 9,
-        "failedAttempts": 1,
+        "observations": 1,
+        "failedAttempts": 0,
         "consecutive": 0,
-        "sameCause": 1,
+        "sameCause": 0,
+        "sameCauseRun": 0,
         "acknowledgedFailed": 0,
-        "recurrences": 5,
-        "sameCauseRun": 1
+        "recurrences": 0,
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a publish-dataset step ended done (dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359)",
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-11-28T22:32:29.442Z",
-      "receiver": null,
-      "suspended": null
+      "lastTryAt": "2026-11-29T04:49:13.902Z",
+      "hb062": "visible, not blocking until 2026-12-01T04:49:13.902Z"
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-632-s-publish-dataset",
+      "play": "publish-dataset",
+      "at": "2026-11-29T04:49:13.902Z",
+      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
+      "filter": "hb043:topic"
+    }
+  ],
+  "notices": [],
   "watchdog": {
-    "at": "2026-11-28T00:15:00.417Z",
+    "at": "2026-11-29T00:04:58.596Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 7,
     "top": {
-      "check": "D22",
-      "subject": "tools/uniswap-v4-figures-2026-11-04-watch/data.csv",
-      "detail": "A step said it built tools/uniswap-v4-figures-2026-11-04-watch/data.csv; it is not in the commit."
+      "check": "D17",
+      "subject": "ARTIFACTS.md",
+      "detail": "\"- Stuck after 2 drafts, it chose to publish it as it is (2026-11-27): It decided on: \"learned: A reproduction checklist only counts once it is posted where the…\""
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 2445,
+    "elapsedMs": 2223,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-632-D22-tools/uniswap-v4-figures-2026-11-04-watch/data.csv"
+        "wd-632-D17---Stuck-after-2-drafts-it-chose-to-publish-it-as-it-is-2026-11-27-:-It-decide-",
+        "wd-632-D22-tools/opp-632-341-repro-checklist-9552/checklist.md"
       ],
       "contradictions": []
     }
@@ -555,7 +566,18 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-28T18:11:28.335Z",
+  "computersAt": "2026-11-29T00:22:28.058Z",
+  "rateLimits": {
+    "day": "2026-11-29",
+    "hosts": [
+      {
+        "host": "huggingface.co",
+        "today": 3,
+        "week": 3,
+        "rising": true
+      }
+    ]
+  },
   "focus": {
     "line": "Focus 2026-11-27: red · build + verified ship 0%, under 50% · 89 commits",
     "flagged": true,
