@@ -1,12 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T07:07:17.579Z",
+  "at": "2026-11-29T07:22:57.786Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
-    "rp-1071-s-pay-outside",
-    "rp-1071-t-kubernetes-sandbox-profile"
+    "rp-1071-s-pay-outside"
   ],
   "failures": 0,
   "ignored": 0,
@@ -264,7 +263,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-11-28T14:14:24.388Z",
       "counters": {
-        "observations": 319,
+        "observations": 324,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -294,7 +293,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-28T15:50:24.848Z",
       "counters": {
-        "observations": 111,
+        "observations": 113,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -347,16 +346,16 @@
       "id": "rp-1071-t-kubernetes-sandbox-profile",
       "artifact": "kubernetes-sandbox-profile",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: good profile yields 11 checks",
       "firstFailureAt": "2026-11-29T06:20:31.000Z",
-      "lastObservedAt": "2026-11-29T06:20:31.000Z",
+      "lastObservedAt": "2026-11-29T06:52:16.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -367,9 +366,9 @@
         "at": "2026-11-29T06:51:49.963Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46235398812)",
       "escalation": null,
-      "lastTryAt": "2026-11-29T06:51:49.963Z",
+      "lastTryAt": "2026-11-29T06:52:16.000Z",
       "receiver": null,
       "suspended": null
     }
