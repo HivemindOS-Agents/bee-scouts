@@ -1,10 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T20:42:41.793Z",
-  "step": null,
+  "at": "2026-11-29T21:48:15.001Z",
+  "step": {
+    "id": "hl-1071-t-69365f75",
+    "kind": "selfTest",
+    "tool": "avalanche-v4-hook-source-fetch",
+    "play": "build",
+    "action": "Make the self-test of tools/avalanche-v4-hook-source-fetch/ pass with the smallest change to that folder.",
+    "openedAt": "2026-11-29T21:48:15.001Z"
+  },
   "reasons": [
-    "rp-1071-s-pay-outside"
+    "rp-1071-s-pay-outside",
+    "rp-1071-t-avalanche-v4-hook-source-fetch"
   ],
   "failures": 0,
   "ignored": 0,
@@ -292,7 +300,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-29T16:01:31.874Z",
       "counters": {
-        "observations": 246,
+        "observations": 264,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 3,
@@ -368,6 +376,36 @@
       "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586)",
       "escalation": null,
       "lastTryAt": "2026-11-29T18:08:36.451Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
+      "artifact": "avalanche-v4-hook-source-fetch",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: address extracted from URL",
+      "firstFailureAt": "2026-11-29T21:17:45.000Z",
+      "lastObservedAt": "2026-11-29T21:17:45.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-11-29T21:17:45.000Z",
       "receiver": null,
       "suspended": null
     }
