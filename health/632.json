@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-29T11:06:51.448Z",
+  "at": "2026-11-29T17:38:55.247Z",
   "step": null,
   "reasons": [
     "rp-632-s-pay-outside"
@@ -412,7 +412,7 @@
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
       "lastObservedAt": "2026-11-28T18:12:26.077Z",
       "counters": {
-        "observations": 177,
+        "observations": 229,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -465,50 +465,33 @@
       "id": "rp-632-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "firstFailureAt": "2026-11-29T04:49:13.902Z",
-      "lastObservedAt": "2026-11-29T11:05:40.742Z",
+      "cause": "The step came to nothing, and no reason was recorded.",
+      "firstFailureAt": "2026-11-28T22:30:44.155Z",
+      "lastObservedAt": "2026-11-28T22:32:29.442Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 0,
+        "observations": 9,
+        "failedAttempts": 1,
         "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 2
+        "recurrences": 5,
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "step: a publish-dataset step ended done (dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359)",
       "escalation": null,
-      "lastTryAt": "2026-11-29T11:05:40.742Z",
-      "hb062": "visible, not blocking until 2026-12-01T04:49:13.902Z"
+      "lastTryAt": "2026-11-28T22:32:29.442Z",
+      "receiver": null,
+      "suspended": null
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-632-s-publish-dataset",
-      "play": "publish-dataset",
-      "at": "2026-11-29T04:49:13.902Z",
-      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "filter": "hb043:topic"
-    },
-    {
-      "repair": "rp-632-s-publish-dataset",
-      "play": "publish-dataset",
-      "at": "2026-11-29T11:05:40.742Z",
-      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "filter": "hb043:topic"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-11-29T00:04:58.596Z",
     "version": "watchdog-v1",
@@ -573,7 +556,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-29T06:23:35.007Z",
+  "computersAt": "2026-11-29T12:24:18.145Z",
   "rateLimits": {
     "day": "2026-11-29",
     "hosts": [
