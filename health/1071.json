@@ -1,11 +1,19 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T06:00:19.754Z",
-  "step": null,
+  "at": "2026-11-29T06:51:07.500Z",
+  "step": {
+    "id": "hl-1071-t-02f6ac0f",
+    "kind": "selfTest",
+    "tool": "kubernetes-sandbox-profile",
+    "play": "build",
+    "action": "Make the self-test of tools/kubernetes-sandbox-profile/ pass with the smallest change to that folder.",
+    "openedAt": "2026-11-29T06:51:07.500Z"
+  },
   "reasons": [
     "rp-1071-s-publish-dataset",
-    "rp-1071-s-pay-outside"
+    "rp-1071-s-pay-outside",
+    "rp-1071-t-kubernetes-sandbox-profile"
   ],
   "failures": 0,
   "ignored": 0,
@@ -263,7 +271,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-11-28T14:14:24.388Z",
       "counters": {
-        "observations": 294,
+        "observations": 314,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -293,7 +301,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-28T15:50:24.848Z",
       "counters": {
-        "observations": 101,
+        "observations": 109,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -339,6 +347,36 @@
       "closedBy": "step: a build-tool step ended done (its note of 2026-11-29T00:05:23.070Z) at 2026-11-29T00:05:23.070Z",
       "escalation": null,
       "lastTryAt": "2026-11-29T00:05:23.070Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-1071-t-kubernetes-sandbox-profile",
+      "artifact": "kubernetes-sandbox-profile",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: good profile yields 11 checks",
+      "firstFailureAt": "2026-11-29T06:20:31.000Z",
+      "lastObservedAt": "2026-11-29T06:20:31.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-11-29T06:20:31.000Z",
       "receiver": null,
       "suspended": null
     }
@@ -431,7 +469,26 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-11-29T00:01:34.714Z",
+  "computersAt": "2026-11-29T06:03:35.968Z",
+  "repo": {
+    "at": "2026-11-29T06:00:21.097Z",
+    "files": 1209,
+    "bytes": 6747060,
+    "code_files": 59,
+    "code_test_files": 28,
+    "code_bytes": 278073,
+    "docs_files": 755,
+    "logs_data_files": 368,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 2,
+    "code_file_share": 0.0488,
+    "code_nonmedia_byte_share": 0.0735,
+    "tools": 28,
+    "problems": [
+      "tools/self-launch/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-11-28: red · build + verified ship 8%, under 50% · 95 commits",
     "flagged": true,
@@ -460,26 +517,6 @@
         "commits": 95,
         "buildShip": 0.08421052631578947
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-11-29T06:00:21.097Z",
-    "files": 1209,
-    "bytes": 6747060,
-    "code_files": 59,
-    "code_test_files": 28,
-    "code_bytes": 278073,
-    "docs_files": 755,
-    "logs_data_files": 368,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 2,
-    "code_file_share": 0.0488,
-    "code_nonmedia_byte_share": 0.0735,
-    "tools": 28,
-    "problems": [
-      "tools/self-launch/ has no self_test.py and no recorded waiver"
     ]
   }
 }
