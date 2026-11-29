@@ -1,11 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T07:22:57.786Z",
+  "at": "2026-11-29T12:18:51.439Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
-    "rp-1071-s-pay-outside"
+    "rp-1071-s-pay-outside",
+    "rp-1071-s-build-tool"
   ],
   "failures": 0,
   "ignored": 0,
@@ -263,7 +264,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-11-28T14:14:24.388Z",
       "counters": {
-        "observations": 324,
+        "observations": 419,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -293,7 +294,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-28T15:50:24.848Z",
       "counters": {
-        "observations": 113,
+        "observations": 151,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -309,36 +310,6 @@
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:07:17.436Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T120710Z]\n- 2026-11-28T15:50:24.848Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T155019Z]",
       "lastTryAt": "2026-11-28T15:50:24.848Z",
-      "receiver": null,
-      "suspended": null
-    },
-    {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "The step came to nothing, and no reason was recorded.",
-      "firstFailureAt": "2026-11-29T00:05:23.070Z",
-      "lastObservedAt": "2026-11-29T00:05:23.070Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (its note of 2026-11-29T00:05:23.070Z) at 2026-11-29T00:05:23.070Z",
-      "escalation": null,
-      "lastTryAt": "2026-11-29T00:05:23.070Z",
       "receiver": null,
       "suspended": null
     },
@@ -369,6 +340,36 @@
       "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46235398812)",
       "escalation": null,
       "lastTryAt": "2026-11-29T06:52:16.000Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "The step came to nothing, and no reason was recorded.",
+      "firstFailureAt": "2026-11-29T12:03:21.744Z",
+      "lastObservedAt": "2026-11-29T12:03:21.744Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-11-29T12:03:21.744Z",
       "receiver": null,
       "suspended": null
     }
@@ -461,7 +462,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-11-29T06:03:35.968Z",
+  "computersAt": "2026-11-29T12:18:48.793Z",
   "repo": {
     "at": "2026-11-29T06:00:21.097Z",
     "files": 1209,
