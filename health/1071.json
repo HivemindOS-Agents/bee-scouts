@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-28T15:51:34.556Z",
+  "at": "2026-11-29T00:01:40.984Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
@@ -293,7 +293,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-11-28T14:14:24.388Z",
       "counters": {
-        "observations": 89,
+        "observations": 179,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -323,7 +323,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-28T15:50:24.848Z",
       "counters": {
-        "observations": 19,
+        "observations": 55,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -344,27 +344,22 @@
     }
   ],
   "watchdog": {
-    "at": "2026-11-28T00:00:50.307Z",
+    "at": "2026-11-29T00:01:27.927Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 4,
     "top": {
-      "check": "D22",
-      "subject": "tools/agent-dispatch/matcher_examples.json",
-      "detail": "A step said it built tools/agent-dispatch/matcher_examples.json; it is not in the commit."
+      "check": "D2",
+      "subject": "publish-dataset",
+      "detail": "Its repair of publish-dataset has 2 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 3934,
+    "elapsedMs": 2211,
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-1071-D22-tools/agent-dispatch/matcher_examples.json",
-          "released": "rp-1071-t-agent-dispatch"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -423,7 +418,7 @@
       "size": "standard-4",
       "region": "hel1",
       "since": "2026-11-12T01:45:14.822Z",
-      "errorSince": null,
+      "errorSince": "2026-11-12T01:48:02.820Z",
       "reason": "capacity"
     },
     {
@@ -436,5 +431,29 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-11-28T11:37:17.597Z"
+  "computersAt": "2026-11-29T00:01:34.714Z",
+  "focus": {
+    "line": "Focus 2026-11-27: red · build + verified ship 30%, under 50% · 97 commits",
+    "flagged": true,
+    "days": [
+      {
+        "day": "2026-11-25",
+        "verdict": "RED",
+        "commits": 77,
+        "buildShip": 0.3116883116883117
+      },
+      {
+        "day": "2026-11-26",
+        "verdict": "RED",
+        "commits": 117,
+        "buildShip": 0.41025641025641024
+      },
+      {
+        "day": "2026-11-27",
+        "verdict": "RED",
+        "commits": 97,
+        "buildShip": 0.29896907216494845
+      }
+    ]
+  }
 }
