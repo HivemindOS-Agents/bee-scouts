@@ -111,23 +111,30 @@ Stopped in settings: #<n>, #<n>
 ### Step repairs (daily sweep)
 
 ```
-Sweep 2026-11-28 06:00 UTC
+Sweep 2026-11-29 06:00 UTC
 #21: pass
 #65: pass
+#86: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
 #86: step:research parked while its play cannot run (play precondition unmet: no_funds: balance 6270 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
 #91: pass
 #104: pass
 #106: pass
+#115: pass
 #134: pass
 #228: pass
 #425: pass
 #544: pass
-#547: step:publish-dataset repairing, 2 failed attempts: it described a dataset instead of holding its rows, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:pay-outside parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:publish-dataset repairing, 0 failed attempts: it was about HivemindOS's own issues or self-tests, not something people outside need, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
 #576: pass
-#632: step:publish-dataset repairing, 1 failed attempt: Your agent could not finish writing the dataset: the thinking call failed., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:pay-outside parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:publish-dataset repairing, 0 failed attempts: it was about HivemindOS's own issues or self-tests, not something people outside need, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#667: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #667: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 1854 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #667: step:agents parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 1854 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#1071: step:publish-dataset repairing, 2 failed attempts: It could read too few of the pages it found to build a dataset from them., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+#1071: step:publish-dataset parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+#1071: step:pay-outside parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+Platform cause in 3 agents (#547, #632, #1071), pay-outside: the step came to nothing, and no reason was recorded.
 ```
 
 ## Changes to the checks
