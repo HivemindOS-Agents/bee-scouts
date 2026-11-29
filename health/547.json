@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-11-29T03:36:39.167Z",
+  "at": "2026-11-29T06:00:19.754Z",
   "step": null,
   "reasons": [
     "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
@@ -593,7 +593,7 @@
       "firstFailureAt": "2026-11-28T12:19:32.194Z",
       "lastObservedAt": "2026-11-28T18:23:23.194Z",
       "counters": {
-        "observations": 106,
+        "observations": 126,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -748,8 +748,19 @@
   },
   "computers": [],
   "computersAt": "2026-11-29T00:10:38.897Z",
+  "rateLimits": {
+    "day": "2026-11-29",
+    "hosts": [
+      {
+        "host": "github.com",
+        "today": 2,
+        "week": 2,
+        "rising": false
+      }
+    ]
+  },
   "focus": {
-    "line": "Focus 2026-11-27: red · build + verified ship 12%, under 50% · 59 commits",
+    "line": "Focus 2026-11-28: red · build + verified ship 16%, under 50% · 99 commits",
     "flagged": true,
     "days": [
       {
@@ -769,7 +780,39 @@
         "verdict": "RED",
         "commits": 59,
         "buildShip": 0.11864406779661017
+      },
+      {
+        "day": "2026-11-28",
+        "verdict": "RED",
+        "commits": 99,
+        "buildShip": 0.16161616161616163
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-11-29T06:00:21.365Z",
+    "files": 1631,
+    "bytes": 9049714,
+    "code_files": 109,
+    "code_test_files": 46,
+    "code_bytes": 561053,
+    "docs_files": 1018,
+    "logs_data_files": 468,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 2,
+    "code_file_share": 0.0668,
+    "code_nonmedia_byte_share": 0.1026,
+    "tools": 53,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver",
+      "tools/self-launch/ has no self_test.py and no recorded waiver"
     ]
   }
 }
