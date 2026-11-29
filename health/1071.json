@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T22:04:24.853Z",
+  "at": "2026-11-29T22:20:32.671Z",
   "step": null,
   "reasons": [
     "rp-1071-s-pay-outside",
@@ -293,7 +293,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-29T16:01:31.874Z",
       "counters": {
-        "observations": 267,
+        "observations": 270,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 3,
@@ -376,20 +376,20 @@
       "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
       "artifact": "avalanche-v4-hook-source-fetch",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: address extracted from URL",
       "firstFailureAt": "2026-11-29T21:17:45.000Z",
-      "lastObservedAt": "2026-11-29T21:17:45.000Z",
+      "lastObservedAt": "2026-11-29T21:49:19.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -397,8 +397,8 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-11-29T21:48:57.079Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/avalanche-v4-hook-source-fetch/. It stays parked until its files change. Latest cause: FAIL: address extracted from URL\n- 2026-11-29T21:17:45.000Z failed (not yet delivered): FAIL: address extracted from URL [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46311308328]\n- 2026-11-29T21:49:19.000Z failed: FAIL: address extracted from URL [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46314251496]",
+      "lastTryAt": "2026-11-29T21:49:19.000Z",
       "receiver": null,
       "suspended": null
     }
