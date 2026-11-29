@@ -1,10 +1,9 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T18:24:13.318Z",
+  "at": "2026-11-29T20:42:41.793Z",
   "step": null,
   "reasons": [
-    "rp-1071-s-publish-dataset",
     "rp-1071-s-pay-outside"
   ],
   "failures": 0,
@@ -256,16 +255,16 @@
       "id": "rp-1071-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "ESCALATED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "The host's check refused the answer's format.",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
-      "lastObservedAt": "2026-11-29T14:23:17.678Z",
+      "lastObservedAt": "2026-11-29T20:28:37.190Z",
       "counters": {
-        "observations": 585,
+        "observations": 639,
         "failedAttempts": 3,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -276,9 +275,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a publish-dataset step ended done (dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:587:1795983998173:8ead413e-3a18-4df7-a056-88a79d94c6c7)",
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: It cited a source it had not read.\n- 2026-11-28T10:41:16.224Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:574:1795862397041:a0a0dbac-1732-4814-ae88-ec439a3bca29]\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\nEscalated 2026-11-29T14:22:25.465Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-11-29T14:23:17.678Z",
+      "lastTryAt": "2026-11-29T20:28:37.190Z",
       "receiver": null,
       "suspended": null
     },
@@ -293,7 +292,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-29T16:01:31.874Z",
       "counters": {
-        "observations": 219,
+        "observations": 246,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 3,
@@ -388,7 +387,9 @@
     "elapsedMs": 2211,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-1071-D2-undelivered:publish-dataset"
+      ],
       "contradictions": []
     }
   },
@@ -449,6 +450,12 @@
   "rateLimits": {
     "day": "2026-11-29",
     "hosts": [
+      {
+        "host": "github.com",
+        "today": 2,
+        "week": 2,
+        "rising": false
+      },
       {
         "host": "api.cdp.coinbase.com",
         "today": 1,
