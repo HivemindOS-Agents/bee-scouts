@@ -1,12 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T16:00:00.742Z",
+  "at": "2026-11-29T18:24:13.318Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
-    "rp-1071-s-pay-outside",
-    "rp-1071-s-build-tool"
+    "rp-1071-s-pay-outside"
   ],
   "failures": 0,
   "ignored": 0,
@@ -264,7 +263,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-11-29T14:23:17.678Z",
       "counters": {
-        "observations": 519,
+        "observations": 585,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -292,15 +291,15 @@
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
-      "lastObservedAt": "2026-11-28T15:50:24.848Z",
+      "lastObservedAt": "2026-11-29T16:01:31.874Z",
       "counters": {
-        "observations": 187,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
+        "observations": 219,
+        "failedAttempts": 3,
+        "consecutive": 3,
+        "sameCause": 3,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 3
       },
       "delivery": {
         "state": "unknown",
@@ -309,7 +308,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:07:17.436Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T120710Z]\n- 2026-11-28T15:50:24.848Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T155019Z]\nEscalated 2026-11-29T16:00:00.742Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-11-28T15:50:24.848Z",
+      "lastTryAt": "2026-11-29T16:01:31.874Z",
       "receiver": null,
       "suspended": null
     },
@@ -347,16 +346,16 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-29T12:03:21.744Z",
-      "lastObservedAt": "2026-11-29T12:03:21.744Z",
+      "lastObservedAt": "2026-11-29T18:08:36.451Z",
       "counters": {
-        "observations": 55,
+        "observations": 88,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -367,9 +366,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586)",
       "escalation": null,
-      "lastTryAt": "2026-11-29T12:03:21.744Z",
+      "lastTryAt": "2026-11-29T18:08:36.451Z",
       "receiver": null,
       "suspended": null
     }
@@ -446,7 +445,18 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-11-29T12:18:48.793Z",
+  "computersAt": "2026-11-29T18:24:08.203Z",
+  "rateLimits": {
+    "day": "2026-11-29",
+    "hosts": [
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      }
+    ]
+  },
   "repo": {
     "at": "2026-11-29T06:00:21.097Z",
     "files": 1209,
