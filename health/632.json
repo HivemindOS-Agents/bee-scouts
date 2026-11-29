@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-29T04:50:26.264Z",
+  "at": "2026-11-29T06:00:19.754Z",
   "step": null,
   "reasons": [
     "rp-632-s-pay-outside"
@@ -412,7 +412,7 @@
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
       "lastObservedAt": "2026-11-28T18:12:26.077Z",
       "counters": {
-        "observations": 123,
+        "observations": 131,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -579,7 +579,7 @@
     ]
   },
   "focus": {
-    "line": "Focus 2026-11-27: red · build + verified ship 0%, under 50% · 89 commits",
+    "line": "Focus 2026-11-28: red · build + verified ship 19%, under 50% · 165 commits",
     "flagged": true,
     "days": [
       {
@@ -599,7 +599,36 @@
         "verdict": "RED",
         "commits": 89,
         "buildShip": 0
+      },
+      {
+        "day": "2026-11-28",
+        "verdict": "RED",
+        "commits": 165,
+        "buildShip": 0.18787878787878787
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-11-29T06:00:21.126Z",
+    "files": 1493,
+    "bytes": 11128907,
+    "code_files": 79,
+    "code_test_files": 32,
+    "code_bytes": 402254,
+    "docs_files": 911,
+    "logs_data_files": 446,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 3,
+    "code_file_share": 0.0529,
+    "code_nonmedia_byte_share": 0.0848,
+    "tools": 36,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver",
+      "tools/self-launch/ has no self_test.py and no recorded waiver"
     ]
   }
 }
