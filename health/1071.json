@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T14:22:25.465Z",
+  "at": "2026-11-29T16:00:00.742Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
@@ -258,19 +258,19 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
-      "cause": "The step came to nothing, and no reason was recorded.",
+      "cause": "The host's check refused the answer's format.",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
-      "lastObservedAt": "2026-11-28T14:14:24.388Z",
+      "lastObservedAt": "2026-11-29T14:23:17.678Z",
       "counters": {
-        "observations": 459,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
+        "observations": 519,
+        "failedAttempts": 3,
+        "consecutive": 3,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -279,7 +279,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: It cited a source it had not read.\n- 2026-11-28T10:41:16.224Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:574:1795862397041:a0a0dbac-1732-4814-ae88-ec439a3bca29]\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\nEscalated 2026-11-29T14:22:25.465Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-11-28T14:14:24.388Z",
+      "lastTryAt": "2026-11-29T14:23:17.678Z",
       "receiver": null,
       "suspended": null
     },
@@ -287,14 +287,14 @@
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-28T15:50:24.848Z",
       "counters": {
-        "observations": 167,
+        "observations": 187,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -308,7 +308,7 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:07:17.436Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T120710Z]\n- 2026-11-28T15:50:24.848Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T155019Z]",
+      "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:07:17.436Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T120710Z]\n- 2026-11-28T15:50:24.848Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T155019Z]\nEscalated 2026-11-29T16:00:00.742Z: parked 24 h with no new input.",
       "lastTryAt": "2026-11-28T15:50:24.848Z",
       "receiver": null,
       "suspended": null
@@ -354,7 +354,7 @@
       "firstFailureAt": "2026-11-29T12:03:21.744Z",
       "lastObservedAt": "2026-11-29T12:03:21.744Z",
       "counters": {
-        "observations": 25,
+        "observations": 55,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -417,15 +417,7 @@
       ]
     },
     "pay-outside": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: The step came to nothing, and no reason was recorded.",
-      "since": "2026-11-28T15:50:24.848Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-11-29T15:50:24.848Z)"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
