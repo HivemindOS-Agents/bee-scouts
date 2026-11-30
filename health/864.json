@@ -1,12 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-11-30T20:39:12.470Z",
+  "at": "2026-11-30T21:10:33.579Z",
   "step": null,
   "reasons": [
-    "rp-864-t-card-claim-check"
+    "rp-864-t-card-claim-check",
+    "failing: card-claim-check x2"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -15,21 +16,21 @@
       "id": "rp-864-t-card-claim-check",
       "artifact": "card-claim-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "socket.gaierror: [Errno -2] Name or service not known",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-30T19:35:29.000Z",
-      "lastObservedAt": "2026-11-30T19:35:29.000Z",
+      "lastObservedAt": "2026-11-30T20:09:01.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -37,15 +38,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-11-30T20:08:25.263Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/card-claim-check/. It stays parked until its files change. Latest cause: socket.gaierror: [Errno -2] Name or service not known\n- 2026-11-30T19:35:29.000Z failed (not yet delivered): socket.gaierror: [Errno -2] Name or service not known [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46496845251]\n- 2026-11-30T20:09:01.000Z failed: socket.gaierror: [Errno -2] Name or service not known [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46502871642]",
+      "lastTryAt": "2026-11-30T20:09:01.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f77e0a639",
         "check": "socket.gaierror",
         "field": null,
-        "seen": 1
+        "seen": 2
       }
     }
   ],
