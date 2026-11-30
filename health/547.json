@@ -1,12 +1,20 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-11-30T06:00:19.983Z",
-  "step": null,
+  "at": "2026-11-30T08:03:25.516Z",
+  "step": {
+    "id": "hl-547-t-5d9210a0",
+    "kind": "selfTest",
+    "tool": "gfx950-step-headings-check",
+    "play": "build",
+    "action": "Make the self-test of tools/gfx950-step-headings-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-11-30T08:03:25.516Z"
+  },
   "reasons": [
     "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
     "rp-547-s-pay-outside",
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "rp-547-t-gfx950-step-headings-check"
   ],
   "failures": 0,
   "ignored": 0,
@@ -594,7 +602,7 @@
       "firstFailureAt": "2026-11-28T12:19:32.194Z",
       "lastObservedAt": "2026-11-30T04:04:09.487Z",
       "counters": {
-        "observations": 432,
+        "observations": 477,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 5,
@@ -654,7 +662,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-11-29T20:58:29.115Z",
       "counters": {
-        "observations": 271,
+        "observations": 298,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -671,6 +679,36 @@
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The host's check refused the answer's format.\n- 2026-11-29T10:59:32.905Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:764:1795949702758:60c57783-030b-4ee2-a85f-c07bc629f275]\n- 2026-11-29T20:58:29.115Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:767:1795985834331:60c57783-030b-4ee2-a85f-c07bc629f275]",
       "lastTryAt": "2026-11-29T20:58:29.115Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-547-t-gfx950-step-headings-check",
+      "artifact": "gfx950-step-headings-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: out-of-order sample still parses all headings",
+      "firstFailureAt": "2026-11-30T07:32:47.000Z",
+      "lastObservedAt": "2026-11-30T07:32:47.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-11-30T07:32:47.000Z",
       "receiver": null,
       "suspended": null
     }
@@ -755,7 +793,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-30T00:26:57.132Z",
+  "computersAt": "2026-11-30T06:28:42.468Z",
   "rateLimits": {
     "day": "2026-11-30",
     "hosts": [
@@ -765,6 +803,31 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-11-30T06:00:22.035Z",
+    "files": 1667,
+    "bytes": 9175928,
+    "code_files": 112,
+    "code_test_files": 46,
+    "code_bytes": 582011,
+    "docs_files": 1030,
+    "logs_data_files": 489,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 2,
+    "code_file_share": 0.0672,
+    "code_nonmedia_byte_share": 0.104,
+    "tools": 53,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver",
+      "tools/self-launch/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -801,32 +864,6 @@
         "commits": 96,
         "buildShip": 0.3854166666666667
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-11-30T06:00:22.035Z",
-    "files": 1667,
-    "bytes": 9175928,
-    "code_files": 112,
-    "code_test_files": 46,
-    "code_bytes": 582011,
-    "docs_files": 1030,
-    "logs_data_files": 489,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 2,
-    "code_file_share": 0.0672,
-    "code_nonmedia_byte_share": 0.104,
-    "tools": 53,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver",
-      "tools/self-launch/ has no self_test.py and no recorded waiver"
     ]
   }
 }
