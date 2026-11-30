@@ -111,7 +111,7 @@ Stopped in settings: #<n>, #<n>
 ### Step repairs (daily sweep)
 
 ```
-Sweep 2026-11-29 06:00 UTC
+Sweep 2026-11-30 06:00 UTC
 #21: pass
 #65: pass
 #86: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
@@ -124,16 +124,14 @@ Sweep 2026-11-29 06:00 UTC
 #228: pass
 #425: pass
 #544: pass
-#547: step:pay-outside parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
-#547: step:publish-dataset repairing, 0 failed attempts: it was about HivemindOS's own issues or self-tests, not something people outside need, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:pay-outside escalated after 5 same-cause failures (5 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:publish-dataset parked after 2 same-cause failures (2 in all): The host's check refused the answer's format., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
 #576: pass
-#632: step:pay-outside parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
-#632: step:publish-dataset repairing, 0 failed attempts: it was about HivemindOS's own issues or self-tests, not something people outside need, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:pay-outside escalated after 4 same-cause failures (4 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
 #667: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #667: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 1854 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #667: step:agents parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 1854 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#1071: step:publish-dataset parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
-#1071: step:pay-outside parked after 2 same-cause failures (2 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+#1071: step:pay-outside escalated after 4 same-cause failures (4 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
 Platform cause in 3 agents (#547, #632, #1071), pay-outside: the step came to nothing, and no reason was recorded.
 ```
 
