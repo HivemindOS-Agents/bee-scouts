@@ -1,12 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-11-30T08:37:32.996Z",
+  "at": "2026-11-30T17:01:15.675Z",
   "step": null,
   "reasons": [
     "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
     "rp-547-s-pay-outside",
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "rp-547-t-gfx950-step-headings-check"
   ],
   "failures": 0,
   "ignored": 0,
@@ -587,20 +588,21 @@
       "id": "rp-547-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-28T12:19:32.194Z",
-      "lastObservedAt": "2026-11-30T04:04:09.487Z",
+      "lastObservedAt": "2026-11-28T12:19:32.194Z",
       "counters": {
-        "observations": 487,
-        "failedAttempts": 5,
-        "consecutive": 5,
-        "sameCause": 5,
+        "observations": 2,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 5
+        "sameCauseRun": 1,
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -608,8 +610,8 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:19:32.194Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T121924Z]\n- 2026-11-28T18:23:23.194Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T182318Z]\nEscalated 2026-11-29T18:34:14.938Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-11-30T04:04:09.487Z",
+      "escalation": null,
+      "lastTryAt": "2026-11-28T12:19:32.194Z",
       "receiver": null,
       "suspended": null
     },
@@ -654,7 +656,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-11-29T20:58:29.115Z",
       "counters": {
-        "observations": 304,
+        "observations": 406,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -678,12 +680,12 @@
       "id": "rp-547-t-gfx950-step-headings-check",
       "artifact": "gfx950-step-headings-check",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: out-of-order sample still parses all headings",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "firstFailureAt": "2026-11-30T07:32:47.000Z",
-      "lastObservedAt": "2026-11-30T08:06:52.000Z",
+      "lastObservedAt": "2026-11-30T17:01:15.675Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -694,11 +696,11 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-30T08:06:15.103Z"
+        "state": "unknown",
+        "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46378861880)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-11-30T08:06:52.000Z",
       "receiver": null,
@@ -706,6 +708,34 @@
     }
   ],
   "policySkips": [
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-11-28T18:23:23.194Z",
+      "reason": "No vetted outside service under $1 fits this step.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-11-29T18:34:39.773Z",
+      "reason": "No vetted outside service under $1 fits this step.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-11-29T22:02:07.288Z",
+      "reason": "No vetted outside service under $1 fits this step.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-11-30T04:04:09.487Z",
+      "reason": "No vetted outside service under $1 fits this step.",
+      "filter": "hb141:no-fit"
+    },
     {
       "repair": "rp-547-s-publish-dataset",
       "play": "publish-dataset",
@@ -745,15 +775,7 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: The host's check refused the answer's format.",
-      "since": "2026-11-29T20:58:29.115Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-11-30T20:58:29.115Z)"
-      ]
+      "state": "offered"
     },
     "propose": {
       "state": "offered"
@@ -785,7 +807,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-30T06:28:42.468Z",
+  "computersAt": "2026-11-30T12:34:05.953Z",
   "rateLimits": {
     "day": "2026-11-30",
     "hosts": [
