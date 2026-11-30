@@ -1,12 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-11-30T17:53:11.692Z",
+  "at": "2026-11-30T18:08:56.905Z",
   "step": null,
   "reasons": [
     "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
     "rp-547-s-pay-outside",
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "rp-547-t-gfx950-step-headings-check"
   ],
   "failures": 0,
   "ignored": 0,
@@ -594,7 +595,7 @@
       "firstFailureAt": "2026-11-28T12:19:32.194Z",
       "lastObservedAt": "2026-11-28T12:19:32.194Z",
       "counters": {
-        "observations": 7,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -655,7 +656,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-11-30T17:02:22.979Z",
       "counters": {
-        "observations": 422,
+        "observations": 425,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -679,12 +680,12 @@
       "id": "rp-547-t-gfx950-step-headings-check",
       "artifact": "gfx950-step-headings-check",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e2). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e3). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "firstFailureAt": "2026-11-30T07:32:47.000Z",
-      "lastObservedAt": "2026-11-30T17:36:32.000Z",
+      "lastObservedAt": "2026-11-30T17:53:16.417Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -695,16 +696,15 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-30T17:36:01.975Z"
+        "state": "unknown",
+        "at": null
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46475139360)",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-11-30T17:36:32.000Z",
       "receiver": null,
-      "suspended": null,
-      "resolvedIn": "be57abdb7e39e91c08c4fe78630fc009ba344a08"
+      "suspended": null
     }
   ],
   "policySkips": [
