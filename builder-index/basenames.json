@@ -1,0 +1,158 @@
+{
+  "v": 1,
+  "id": "basenames",
+  "name": "Basenames",
+  "category": "identity",
+  "chainId": 8453,
+  "links": {
+    "site": "https://www.base.org/names",
+    "github": "https://github.com/base"
+  },
+  "contracts": [
+    {
+      "address": "0xa7d2607c6bd39ae9521e514026cbb078405ab322",
+      "role": "factory",
+      "label": "UpgradeableRegistrarController"
+    },
+    {
+      "address": "0x03c4738ee98ae44591e1a4a4f3cab6641d95dd9a",
+      "role": "registry",
+      "label": "BaseRegistrar"
+    },
+    {
+      "address": "0xb94704422c2a1e396835a571837aa5ae53285a95",
+      "role": "registry",
+      "label": "Registry"
+    }
+  ],
+  "status": "Dormant",
+  "shipped30d": 0,
+  "rawCommits30d": 0,
+  "lastShip": null,
+  "ships": [],
+  "contractVerified": true,
+  "deployer": null,
+  "security": {
+    "holders": null,
+    "lpLocked": null,
+    "unlockDate": null,
+    "flags": null
+  },
+  "liquidityUsd": null,
+  "tokenOwnershipConfirmed": "unknown",
+  "agentIdentity": null,
+  "signals": {
+    "skillFiles": 0,
+    "selfTests": 0,
+    "x402": "unknown"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "label": "UNKNOWN",
+      "text": "Whether 0xa7d2607c6bd39ae9521e514026cbb078405ab322 is a contract on Base",
+      "check": "chain",
+      "missing": "Base's node answered 429.",
+      "field": "chain"
+    },
+    {
+      "id": "c2",
+      "label": "UNKNOWN",
+      "text": "Whether 0x03c4738ee98ae44591e1a4a4f3cab6641d95dd9a is a contract on Base",
+      "check": "chain",
+      "missing": "Base's node answered 429.",
+      "field": "chain"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "0xb94704422c2a1e396835a571837aa5ae53285a95 (Registry) is a contract on Base (chain 8453).",
+      "check": "chain",
+      "source": "https://mainnet.base.org#eth_getCode:0xb94704422c2a1e396835a571837aa5ae53285a95",
+      "field": "chain"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Etherscan V2 (Base) says 0xa7d2607c6bd39ae9521e514026cbb078405ab322's source is verified (Blockscout's Base API did not answer).",
+      "check": "contract",
+      "source": "https://api.etherscan.io/v2/api?chainid=8453&module=contract&action=getsourcecode&address=0xa7d2607c6bd39ae9521e514026cbb078405ab322",
+      "field": "contractVerified"
+    },
+    {
+      "id": "c5",
+      "label": "UNKNOWN",
+      "text": "Token security",
+      "check": "security",
+      "missing": "It names no token contract on Base, so GoPlus was not asked.",
+      "field": "holders"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "base/basenames has 0 raw commits in the last 30 days (context, not a rank).",
+      "check": "shipping",
+      "source": "https://github.com/base/basenames/commits/main",
+      "field": "rawCommits30d",
+      "context": true
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "base/basenames publishes no skill as skills/<slug>/SKILL.md.",
+      "check": "identity",
+      "source": "https://github.com/base/basenames/tree/main",
+      "field": "skillFiles"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "No folder of its keeps a SELFTEST_OUTPUT.md.",
+      "check": "identity",
+      "source": "https://github.com/base/basenames/tree/main",
+      "field": "selfTests"
+    },
+    {
+      "id": "c9",
+      "label": "UNKNOWN",
+      "text": "Whether it takes x402 payments",
+      "check": "identity",
+      "missing": "No path in its repository names x402, and a dependency it uses would not show as one.",
+      "field": "x402"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "0 real-work ships in the last 30 UTC days.",
+      "check": "shipping",
+      "field": "shipped30d",
+      "source": "https://hivemindos.app/builders/#rules",
+      "inputs": [
+        "none"
+      ],
+      "math": "count of the cited ships dated on or after 2026-11-01"
+    },
+    {
+      "id": "c11",
+      "label": "DERIVED",
+      "text": "Status: Dormant.",
+      "check": "shipping",
+      "field": "status",
+      "source": "https://hivemindos.app/builders/#rules",
+      "inputs": [
+        "none"
+      ],
+      "math": "no counted ship in the last 90 days with a readable builder source → Dormant: a builder source was readable and shows no ship in 90 days."
+    }
+  ],
+  "researchedBy": "547",
+  "reviewedBy": "632",
+  "receiptHash": "0xcffd28b445ae5904251e3f141b835c9cf99a905dd0376f0edf18c0a5f12923f2",
+  "lastChecked": "2026-11-30T00:22:20.024Z",
+  "nextCheck": "2026-12-07T00:22:20.024Z",
+  "receipt": {
+    "agent": "632",
+    "lineAt": 1795998501461,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-632/blob/main/builder-index/basenames.json"
+  }
+}
