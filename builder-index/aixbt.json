@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "aixbt",
+  "name": "AIXBT",
+  "category": "agent-product",
+  "chainId": 8453,
+  "links": {
+    "site": "https://aixbt.tech",
+    "x": "https://x.com/aixbt_agent"
+  },
+  "contracts": [
+    {
+      "address": "0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+      "role": "token",
+      "label": "AIXBT"
+    }
+  ],
+  "status": null,
+  "shipped30d": null,
+  "rawCommits30d": null,
+  "lastShip": null,
+  "ships": [],
+  "contractVerified": true,
+  "deployer": null,
+  "security": {
+    "holders": null,
+    "lpLocked": null,
+    "unlockDate": null,
+    "flags": null
+  },
+  "liquidityUsd": null,
+  "tokenOwnershipConfirmed": "yes",
+  "agentIdentity": null,
+  "signals": {
+    "skillFiles": null,
+    "selfTests": null,
+    "x402": "unknown"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825 (AIXBT) is a contract on Base (chain 8453).",
+      "check": "chain",
+      "source": "https://mainnet.base.org#eth_getCode:0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+      "field": "chain"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Etherscan V2 (Base) says 0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825's source is verified (Blockscout's Base API did not answer).",
+      "check": "contract",
+      "source": "https://api.etherscan.io/v2/api?chainid=8453&module=contract&action=getsourcecode&address=0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+      "field": "contractVerified"
+    },
+    {
+      "id": "c3",
+      "label": "UNKNOWN",
+      "text": "GoPlus's security checks of 0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+      "check": "security",
+      "missing": "GoPlus has no record of this token on Base.",
+      "field": "holders"
+    },
+    {
+      "id": "c4",
+      "label": "UNKNOWN",
+      "text": "Its liquidity on Base",
+      "check": "market",
+      "missing": "Neither DexScreener nor GeckoTerminal lists a Base pool for it.",
+      "field": "liquidityUsd"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Its own page names 0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825 as its token.",
+      "check": "ownership",
+      "source": "https://docs.aixbt.tech/resources/tokenomics.mdx",
+      "field": "tokenOwnershipConfirmed"
+    },
+    {
+      "id": "c6",
+      "label": "UNKNOWN",
+      "text": "The skills, self-tests and x402 use in its own code",
+      "check": "identity",
+      "missing": "It names no official repository, so its tree was not read.",
+      "field": "skillFiles"
+    },
+    {
+      "id": "c7",
+      "label": "UNKNOWN",
+      "text": "Ships in the last 30 days",
+      "check": "shipping",
+      "missing": "It has no official GitHub to read. Blockscout gave no deploy of its named contracts.",
+      "field": "shipped30d"
+    },
+    {
+      "id": "c8",
+      "label": "UNKNOWN",
+      "text": "Its shipping status",
+      "check": "shipping",
+      "missing": "It has no official GitHub to read. Blockscout gave no deploy of its named contracts.",
+      "field": "status"
+    }
+  ],
+  "researchedBy": "632",
+  "reviewedBy": "1071",
+  "receiptHash": "0x8dd1675490520ce42e426eaa89502cd558a55edffb9b292754b5e76e89b0102e",
+  "lastChecked": "2026-11-30T01:17:20.050Z",
+  "nextCheck": "2026-12-07T01:17:20.050Z",
+  "receipt": {
+    "agent": "1071",
+    "lineAt": 1796001740429,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/builder-index/aixbt.json"
+  }
+}
