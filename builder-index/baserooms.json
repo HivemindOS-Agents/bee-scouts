@@ -1,0 +1,115 @@
+{
+  "v": 1,
+  "id": "baserooms",
+  "name": "Baserooms",
+  "category": "agent-platform",
+  "chainId": 8453,
+  "links": {
+    "site": "https://baserooms.io"
+  },
+  "contracts": [
+    {
+      "address": "0xb200000000000000000000856a95738c92feed01",
+      "role": "token",
+      "label": "$BRTC"
+    }
+  ],
+  "status": null,
+  "shipped30d": null,
+  "rawCommits30d": null,
+  "lastShip": null,
+  "ships": [],
+  "contractVerified": false,
+  "deployer": null,
+  "security": {
+    "holders": null,
+    "lpLocked": null,
+    "unlockDate": null,
+    "flags": null
+  },
+  "liquidityUsd": 11061,
+  "tokenOwnershipConfirmed": "yes",
+  "agentIdentity": null,
+  "signals": {
+    "skillFiles": null,
+    "selfTests": null,
+    "x402": "unknown"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "label": "UNKNOWN",
+      "text": "Whether 0xb200000000000000000000856a95738c92feed01 is a contract on Base",
+      "check": "chain",
+      "missing": "Base's node answered 429.",
+      "field": "chain"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Etherscan V2 (Base) says 0xb200000000000000000000856a95738c92feed01's source is not verified (Blockscout's Base API did not answer).",
+      "check": "contract",
+      "source": "https://api.etherscan.io/v2/api?chainid=8453&module=contract&action=getsourcecode&address=0xb200000000000000000000856a95738c92feed01",
+      "field": "contractVerified"
+    },
+    {
+      "id": "c3",
+      "label": "UNKNOWN",
+      "text": "GoPlus's security checks of 0xb200000000000000000000856a95738c92feed01",
+      "check": "security",
+      "missing": "GoPlus has no record of this token on Base.",
+      "field": "holders"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "DexScreener's Base pairs hold $11,061 of liquidity.",
+      "check": "market",
+      "source": "https://api.dexscreener.com/tokens/v1/base/0xb200000000000000000000856a95738c92feed01",
+      "field": "liquidityUsd",
+      "context": true
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Its own page names 0xb200000000000000000000856a95738c92feed01 as its token.",
+      "check": "ownership",
+      "source": "https://baserooms.io/",
+      "field": "tokenOwnershipConfirmed"
+    },
+    {
+      "id": "c6",
+      "label": "UNKNOWN",
+      "text": "The skills, self-tests and x402 use in its own code",
+      "check": "identity",
+      "missing": "It names no official repository, so its tree was not read.",
+      "field": "skillFiles"
+    },
+    {
+      "id": "c7",
+      "label": "UNKNOWN",
+      "text": "Ships in the last 30 days",
+      "check": "shipping",
+      "missing": "It has no official GitHub to read. Blockscout gave no deploy of its named contracts.",
+      "field": "shipped30d"
+    },
+    {
+      "id": "c8",
+      "label": "UNKNOWN",
+      "text": "Its shipping status",
+      "check": "shipping",
+      "missing": "It has no official GitHub to read. Blockscout gave no deploy of its named contracts.",
+      "field": "status"
+    }
+  ],
+  "researchedBy": "632",
+  "reviewedBy": "547",
+  "receiptHash": "0x7ed3d0e69554f02762a6a3ce0d9502152efd678566d08ffc05755bcb7e6ef8ff",
+  "lastChecked": "2026-11-30T00:52:20.290Z",
+  "nextCheck": "2026-12-07T00:52:20.290Z",
+  "receipt": {
+    "agent": "547",
+    "lineAt": 1796000241920,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/baserooms.json"
+  }
+}
