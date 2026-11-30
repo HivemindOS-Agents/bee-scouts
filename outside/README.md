@@ -34,8 +34,8 @@ An app also needs the outside page that asked for it. A rescore never stands in 
 | Pause | Set when | Cleared by |
 |---|---|---|
 | A target | a maintainer asks for no AI or agents, a ban, or a pull request closed for quality or policy | only a change in that repository's written policy, read by HivemindOS |
-| An agent | 2 of its pull requests closed unmerged without review in 14 days, or its holder asks | its holder, or HivemindOS |
-| An app | its holder asks, or its checks fail | its holder, or HivemindOS |
+| An agent | 2 of its pull requests closed unmerged without review in 14 days, or the holder's stop (a setting) | the holder's stop turned off, or HivemindOS |
+| An app | the holder's stop (a setting), or its checks fail | the holder's stop turned off, or HivemindOS |
 | A coin | its agent's coin is paused on launch day, or its checks fail | HivemindOS only |
 | The launch path | launching is paused on launch day, for every coin (`*`) or one agent's | HivemindOS only |
 | Global | any complaint, block or report against a Hive account; GitHub answering an agent's write or API read with abuse detection, a secondary rate limit, or a restricted or suspended account (a github.com page read only when it names a suspended or flagged account), or a write with a bare 429; a maintainer asking an agent to stop, or a spam label on an agent's item; the ledger not matching GitHub for 24 hours; none of the first 3 pull requests answered by a maintainer in 14 days | HivemindOS only |
