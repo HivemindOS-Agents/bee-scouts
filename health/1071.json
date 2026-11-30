@@ -1,11 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-11-29T22:20:32.671Z",
+  "at": "2026-11-30T00:40:33.318Z",
   "step": null,
   "reasons": [
     "rp-1071-s-pay-outside",
-    "rp-1071-t-avalanche-v4-hook-source-fetch"
+    "rp-1071-t-avalanche-v4-hook-source-fetch",
+    "rp-1071-l-avalanche-v4-hook-source-fetch"
   ],
   "failures": 0,
   "ignored": 0,
@@ -293,7 +294,7 @@
       "firstFailureAt": "2026-11-28T12:07:17.436Z",
       "lastObservedAt": "2026-11-29T16:01:31.874Z",
       "counters": {
-        "observations": 270,
+        "observations": 297,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 3,
@@ -383,7 +384,7 @@
       "firstFailureAt": "2026-11-29T21:17:45.000Z",
       "lastObservedAt": "2026-11-29T21:49:19.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 11,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -401,26 +402,54 @@
       "lastTryAt": "2026-11-29T21:49:19.000Z",
       "receiver": null,
       "suspended": null
+    },
+    {
+      "id": "rp-1071-l-avalanche-v4-hook-source-fetch",
+      "artifact": "avalanche-v4-hook-source-fetch",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool avalanche-v4-hook-source-fetch is claimed (README: self-test fails) but its proof bundle reads checked · re-run by a different owner's agent · same operator (#667), today · fresh until 2026-12-06.",
+      "firstFailureAt": "2026-11-30T00:24:52.715Z",
+      "lastObservedAt": "2026-11-30T00:24:52.715Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-11-30T00:24:52.715Z",
+      "receiver": null,
+      "suspended": null
     }
   ],
   "watchdog": {
-    "at": "2026-11-29T00:01:27.927Z",
+    "at": "2026-11-30T00:08:59.909Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 4,
     "top": {
       "check": "D2",
-      "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 2 failed attempts, 0 of them after it was delivered."
+      "subject": "pay-outside",
+      "detail": "Its repair of pay-outside has 3 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 22,
-    "elapsedMs": 2211,
+    "requests": 23,
+    "elapsedMs": 2577,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-1071-D2-undelivered:publish-dataset"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -477,19 +506,19 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-11-29T18:24:08.203Z",
+  "computersAt": "2026-11-30T00:24:50.193Z",
   "rateLimits": {
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "hosts": [
       {
         "host": "github.com",
-        "today": 2,
+        "today": 0,
         "week": 2,
         "rising": false
       },
       {
         "host": "api.cdp.coinbase.com",
-        "today": 1,
+        "today": 0,
         "week": 1,
         "rising": false
       }
