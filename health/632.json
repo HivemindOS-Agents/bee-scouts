@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-30T08:55:44.846Z",
+  "at": "2026-11-30T15:14:18.477Z",
   "step": null,
   "reasons": [
     "rp-632-s-pay-outside"
@@ -412,7 +412,7 @@
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
       "lastObservedAt": "2026-11-30T06:33:13.200Z",
       "counters": {
-        "observations": 476,
+        "observations": 601,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 5,
@@ -465,43 +465,33 @@
       "id": "rp-632-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "firstFailureAt": "2026-11-30T08:54:31.157Z",
-      "lastObservedAt": "2026-11-30T08:54:31.157Z",
+      "cause": "The step came to nothing, and no reason was recorded.",
+      "firstFailureAt": "2026-11-28T22:30:44.155Z",
+      "lastObservedAt": "2026-11-28T22:32:29.442Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
+        "observations": 9,
+        "failedAttempts": 1,
         "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
+        "recurrences": 5,
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "step: a publish-dataset step ended done (dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359)",
       "escalation": null,
-      "lastTryAt": "2026-11-30T08:54:31.157Z",
-      "hb062": "visible, not blocking until 2026-12-02T08:54:31.157Z"
+      "lastTryAt": "2026-11-28T22:32:29.442Z",
+      "receiver": null,
+      "suspended": null
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-632-s-publish-dataset",
-      "play": "publish-dataset",
-      "at": "2026-11-30T08:54:31.157Z",
-      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "filter": "hb043:topic"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-11-30T00:11:08.706Z",
     "version": "watchdog-v1",
@@ -557,20 +547,20 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-30T06:32:58.345Z",
+  "computersAt": "2026-11-30T12:38:00.022Z",
   "rateLimits": {
     "day": "2026-11-30",
     "hosts": [
       {
+        "host": "huggingface.co",
+        "today": 4,
+        "week": 7,
+        "rising": true
+      },
+      {
         "host": "api.cdp.coinbase.com",
         "today": 1,
         "week": 1,
-        "rising": false
-      },
-      {
-        "host": "huggingface.co",
-        "today": 0,
-        "week": 3,
         "rising": false
       },
       {
