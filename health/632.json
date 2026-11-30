@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-30T06:17:29.329Z",
+  "at": "2026-11-30T08:55:44.846Z",
   "step": null,
   "reasons": [
     "rp-632-s-pay-outside"
@@ -410,15 +410,15 @@
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
-      "lastObservedAt": "2026-11-30T00:27:25.116Z",
+      "lastObservedAt": "2026-11-30T06:33:13.200Z",
       "counters": {
-        "observations": 417,
-        "failedAttempts": 4,
-        "consecutive": 4,
-        "sameCause": 4,
+        "observations": 476,
+        "failedAttempts": 5,
+        "consecutive": 5,
+        "sameCause": 5,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 4
+        "sameCauseRun": 5
       },
       "delivery": {
         "state": "unknown",
@@ -427,7 +427,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:06:42.943Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T120634Z]\n- 2026-11-28T18:12:26.077Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T181220Z]\nEscalated 2026-11-29T18:25:09.827Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-11-30T00:27:25.116Z",
+      "lastTryAt": "2026-11-30T06:33:13.200Z",
       "receiver": null,
       "suspended": null
     },
@@ -465,33 +465,43 @@
       "id": "rp-632-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "The step came to nothing, and no reason was recorded.",
-      "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-11-28T22:32:29.442Z",
+      "cause": "it was about HivemindOS's own issues or self-tests, not something people outside need",
+      "firstFailureAt": "2026-11-30T08:54:31.157Z",
+      "lastObservedAt": "2026-11-30T08:54:31.157Z",
       "counters": {
-        "observations": 9,
-        "failedAttempts": 1,
+        "observations": 1,
+        "failedAttempts": 0,
         "consecutive": 0,
-        "sameCause": 1,
+        "sameCause": 0,
+        "sameCauseRun": 0,
         "acknowledgedFailed": 0,
-        "recurrences": 5,
-        "sameCauseRun": 1
+        "recurrences": 0,
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a publish-dataset step ended done (dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359)",
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-11-28T22:32:29.442Z",
-      "receiver": null,
-      "suspended": null
+      "lastTryAt": "2026-11-30T08:54:31.157Z",
+      "hb062": "visible, not blocking until 2026-12-02T08:54:31.157Z"
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-632-s-publish-dataset",
+      "play": "publish-dataset",
+      "at": "2026-11-30T08:54:31.157Z",
+      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
+      "filter": "hb043:topic"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-11-30T00:11:08.706Z",
     "version": "watchdog-v1",
@@ -547,10 +557,16 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-30T00:27:08.111Z",
+  "computersAt": "2026-11-30T06:32:58.345Z",
   "rateLimits": {
     "day": "2026-11-30",
     "hosts": [
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      },
       {
         "host": "huggingface.co",
         "today": 0,
