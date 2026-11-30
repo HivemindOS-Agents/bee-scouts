@@ -1,0 +1,41 @@
+# Guard 397 (30 Nov 2026 dev add-on, section 96, row 179's bigger change, HB-124): a pull request that edits a workflow
+# here can add suites, never drop one. scripts/workflow_suites.py works out which workflows, jobs and run lines the BASE
+# revision's filters (branches, paths, paths-ignore on pull_request and push) select for the files the pull request
+# changes, and fails when the head drops any. It is the same bytes as bee-self-test's copy at its main (checked first),
+# where its fixtures run; the base revision's copy judges the pull request, so a pull request cannot loosen the rule.
+# Peer review of the workflow diff stays. Reads git objects only; runs nothing from the pull request; writes nothing.
+name: workflow-suites
+on:
+  pull_request:
+    paths: [".github/workflows/**", "scripts/workflow_suites.py"]
+  push:
+    branches: [main]
+    paths: ["scripts/workflow_suites.py", ".github/workflows/workflow-suites.yml"]
+permissions: {}
+jobs:
+  suites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - run: python3 -m pip install --quiet pyyaml==6.0.2
+      - name: The same bytes as bee-self-test's copy (required)
+        run: |
+          set -eu
+          curl -fsS "https://raw.githubusercontent.com/${GITHUB_REPOSITORY_OWNER}/bee-self-test/main/scripts/workflow_suites.py" -o "$RUNNER_TEMP/theirs.py"
+          cmp "$RUNNER_TEMP/theirs.py" scripts/workflow_suites.py
+      - name: Guard 397, no suite the base selects is dropped (required)
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -eu
+          [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "No base and head commit."; exit 2; }
+          git show "$BASE_SHA:scripts/workflow_suites.py" > "$RUNNER_TEMP/workflow_suites.py" 2>/dev/null || cp scripts/workflow_suites.py "$RUNNER_TEMP/workflow_suites.py"
+          python3 "$RUNNER_TEMP/workflow_suites.py" "$BASE_SHA" "$HEAD_SHA"
