@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-11-29T20:59:42.606Z",
+  "at": "2026-11-30T06:00:19.983Z",
   "step": null,
   "reasons": [
     "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
@@ -592,15 +592,15 @@
       "runner": null,
       "cause": "The step came to nothing, and no reason was recorded.",
       "firstFailureAt": "2026-11-28T12:19:32.194Z",
-      "lastObservedAt": "2026-11-29T18:34:39.773Z",
+      "lastObservedAt": "2026-11-30T04:04:09.487Z",
       "counters": {
-        "observations": 266,
-        "failedAttempts": 3,
-        "consecutive": 3,
-        "sameCause": 3,
+        "observations": 432,
+        "failedAttempts": 5,
+        "consecutive": 5,
+        "sameCause": 5,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 3
+        "sameCauseRun": 5
       },
       "delivery": {
         "state": "unknown",
@@ -609,7 +609,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its pay-outside play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The step came to nothing, and no reason was recorded.\n- 2026-11-28T12:19:32.194Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T121924Z]\n- 2026-11-28T18:23:23.194Z failed (not yet delivered): The step came to nothing, and no reason was recorded. [step:own-outside-20261128T182318Z]\nEscalated 2026-11-29T18:34:14.938Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-11-29T18:34:39.773Z",
+      "lastTryAt": "2026-11-30T04:04:09.487Z",
       "receiver": null,
       "suspended": null
     },
@@ -654,7 +654,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-11-29T20:58:29.115Z",
       "counters": {
-        "observations": 131,
+        "observations": 271,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -693,23 +693,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-11-29T00:10:32.541Z",
+    "at": "2026-11-30T00:09:39.875Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 8,
+    "findingsOpen": 7,
     "top": {
-      "check": "D22",
-      "subject": "tools/opp-547-38-gfx950-mi355x-summary/SUMMARY.md",
-      "detail": "A step said it built tools/opp-547-38-gfx950-mi355x-summary/SUMMARY.md; it is not in the commit."
+      "check": "D2",
+      "subject": "pay-outside",
+      "detail": "Its repair of pay-outside has 3 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 2720,
+    "elapsedMs": 2785,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-547-D22-tools/opp-547-38-gfx950-mi355x-summary/SUMMARY.md",
-        "wd-547-D22-tools/opp-547-38-gfx950-mi355x-summary/SELFTEST_OUTPUT.md"
+        "wd-547-D22-tools/opp-547-38-gfx950-mi355x-summary/self_test.py"
       ],
       "contradictions": []
     }
@@ -756,45 +755,20 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-11-29T18:18:49.146Z",
+  "computersAt": "2026-11-30T00:26:57.132Z",
   "rateLimits": {
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "hosts": [
       {
         "host": "github.com",
-        "today": 2,
+        "today": 0,
         "week": 2,
         "rising": false
       }
     ]
   },
-  "repo": {
-    "at": "2026-11-29T06:00:21.365Z",
-    "files": 1631,
-    "bytes": 9049714,
-    "code_files": 109,
-    "code_test_files": 46,
-    "code_bytes": 561053,
-    "docs_files": 1018,
-    "logs_data_files": 468,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 2,
-    "code_file_share": 0.0668,
-    "code_nonmedia_byte_share": 0.1026,
-    "tools": 53,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver",
-      "tools/self-launch/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-11-28: red · build + verified ship 16%, under 50% · 99 commits",
+    "line": "Focus 2026-11-29: red · build + verified ship 39%, under 50% · 96 commits",
     "flagged": true,
     "days": [
       {
@@ -820,7 +794,39 @@
         "verdict": "RED",
         "commits": 99,
         "buildShip": 0.16161616161616163
+      },
+      {
+        "day": "2026-11-29",
+        "verdict": "RED",
+        "commits": 96,
+        "buildShip": 0.3854166666666667
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-11-30T06:00:22.035Z",
+    "files": 1667,
+    "bytes": 9175928,
+    "code_files": 112,
+    "code_test_files": 46,
+    "code_bytes": 582011,
+    "docs_files": 1030,
+    "logs_data_files": 489,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 2,
+    "code_file_share": 0.0672,
+    "code_nonmedia_byte_share": 0.104,
+    "tools": 53,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver",
+      "tools/self-launch/ has no self_test.py and no recorded waiver"
     ]
   }
 }
