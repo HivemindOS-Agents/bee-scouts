@@ -154,7 +154,9 @@ GOOD_BODY = ("Fixes the off-by-one in `parse_range` (reproducer below).\n\nThis 
              "If you'd rather not receive agent PRs, say so here and we'll close this and not send more.\n"
              "Agent card: https://hivemindos.app/agents/hivepunkz/547\n")
 ROW = {"agent": "547", "target": "someone/somelib", "url": "https://github.com/someone/somelib/pull/12", "status": "opened",
-       "gate": "a" * 64, "openedAt": "2026-11-26T00:00:00Z", "closedAt": None, "firstResponseAt": None, "reviewed": False}
+       "gate": "a" * 64, "openedAt": "2026-11-26T00:00:00Z", "closedAt": None, "firstResponseAt": None, "reviewed": False,
+       "candidate": "cand-547-001", "file": "src/range.py", "signal": "https://github.com/someone/somelib/issues/3",
+       "dedupe": {"query": "repo:someone/somelib range.py parse_range in:title,body", "at": "2026-11-25T23:00:00Z", "matches": 0}}
 
 
 class LedgerBodies(unittest.TestCase):
@@ -193,3 +195,49 @@ class LedgerBodies(unittest.TestCase):
 
     def test_an_opened_row_with_no_url_is_named(self):
         self.assertFails(self.ledger(GOOD_BODY, {**ROW, "url": None}), "opened with no GitHub pull request or issue url")
+
+
+class LedgerDuplicates(unittest.TestCase):
+    """B-46 (16 Nov 2026 checklist): CI refuses a ledger with a known duplicate, a row with no duplicate search, and an
+    ask to withdraw left open. Rules only; the bodies are LedgerBodies' cases."""
+    def problems(self, rows, now="2026-11-28T00:00:00Z"):
+        sys.path.insert(0, str(SCRIPT.parent))
+        import check_outside as co
+        from datetime import datetime
+        return co.ledger_problems(rows, datetime.fromisoformat(now.replace("Z", "+00:00")).timestamp())
+
+    def test_a_row_with_its_search_passes(self):
+        self.assertEqual(self.problems([ROW]), [])
+
+    def test_a_known_duplicate_is_refused(self):
+        second = {**ROW, "url": "https://github.com/someone/somelib/pull/13", "agent": "632", "candidate": "cand-632-004"}
+        got = self.problems([ROW, second])
+        self.assertEqual(got, ["https://github.com/someone/somelib/pull/13: a second item for one defect (first: https://github.com/someone/somelib/pull/12)"])
+
+    def test_a_search_that_found_one_or_none_made_is_refused(self):
+        found = {**ROW, "dedupe": {**ROW["dedupe"], "matches": 1}}
+        late = {**ROW, "dedupe": {**ROW["dedupe"], "at": "2026-11-26T01:00:00Z"}}
+        self.assertEqual(self.problems([found]), ["https://github.com/someone/somelib/pull/12: opened over 1 known duplicate"])
+        self.assertEqual(self.problems([late]), ["https://github.com/someone/somelib/pull/12: its duplicate search was made after it opened"])
+        self.assertEqual(self.problems([{k: v for k, v in ROW.items() if k != "dedupe"}]), ["https://github.com/someone/somelib/pull/12: no duplicate search recorded"])
+
+    def test_an_ask_to_withdraw_is_answered_within_a_day(self):
+        asked = {**ROW, "withdrawAsked": {"at": "2026-11-27T12:00:00Z", "words": "please close this"}}
+        self.assertEqual(self.problems([asked], "2026-11-28T00:00:00Z"), [])
+        self.assertEqual(self.problems([asked], "2026-11-28T13:00:00Z"), ["https://github.com/someone/somelib/pull/12: a maintainer asked for it to be withdrawn over a day ago and it is still open"])
+        self.assertEqual(self.problems([{**asked, "status": "withdrawn"}], "2026-12-01T00:00:00Z"), [])
+
+    def test_the_whole_check_fails_on_the_duplicate(self):
+        case = LedgerBodies("test_the_disclosed_body_passes")
+        case.setUp()
+        self.addCleanup(case.tearDown)
+        second = {**ROW, "url": None, "status": "opening", "candidate": "cand-547-001"}
+        case.commit("outside: a global pause", line(GLOBAL), True)
+        (case.repo / "outside" / "LEDGER.jsonl").write_text(line(ROW, second))
+        bodies = case.repo.parent / (case.repo.name + "-bodies")
+        bodies.mkdir()
+        self.addCleanup(shutil.rmtree, bodies, ignore_errors=True)
+        (bodies / "someone__somelib__12.md").write_text(GOOD_BODY)
+        code, out = case.check("--bodies", bodies)
+        self.assertEqual(code, 1, out)
+        self.assertIn("a second item for one defect", out)

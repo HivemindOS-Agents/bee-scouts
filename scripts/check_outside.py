@@ -9,6 +9,9 @@ core/agent-outside-desk.ts; this is the check anyone can run on the repository:
     only an open row may gain clearedBy and clearedAt; a row cleared in any earlier version keeps that clearing;
   - a global pause is cleared by the host only;
   - outside/PAUSE is present exactly while a global pause is open;
+  - every ledger row carries its duplicate search, made before it opened and finding nothing; no two rows cover one
+    defect (the same candidate, upstream ask, or open file on a target); a maintainer's ask to withdraw is answered
+    within a day (B-46, 16 Nov checklist; core agent-outside-gate.ts agentOutsideLedgerProblems is the first copy);
   - every ledger row's body, as posted on GitHub, carries the disclosure and no promotion (B-43, 16 Nov checklist; the
     25 Nov update's B-43r): it says `AI agent (HivePunk #<n>, HivemindOS)`, the words of HivemindOS's
     agentOutsideDisclosure, and it holds no airdrop, token, holder, reward, launch, USDC, wallet or giveaway word, no
@@ -130,6 +133,56 @@ def body_name(url):
     return f"{m.group(1)}__{m.group(2)}__{m.group(3)}.md" if m else None
 
 
+OPEN = ("opening", "opened", "changes_requested")
+WITHDRAW_AFTER_S = 24 * 3600
+
+
+def _ts(value):
+    from datetime import datetime
+    try:
+        return datetime.fromisoformat(str(value).replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return None
+
+
+def same_defect(earlier, r):
+    """B-46 "one defect = one item": an earlier row on the same target for the same candidate, the same upstream ask,
+    or the same file while both are open. The second copy of core agentOutsideSameDefect (agent-outside-gate.ts)."""
+    target, is_open = str(r.get("target") or "").lower(), r.get("status") in OPEN
+    for o in earlier:
+        if str(o.get("target") or "").lower() != target or (o.get("url") and o.get("url") == r.get("url")):
+            continue
+        if (r.get("candidate") and o.get("candidate") == r.get("candidate")) or (r.get("signal") and o.get("signal") == r.get("signal")) \
+                or (is_open and r.get("file") and o.get("file") == r.get("file") and o.get("status") in OPEN):
+            return o
+    return None
+
+
+def ledger_problems(rows, now):
+    """B-46 (16 Nov 2026 checklist): every row shows its duplicate search, made before it opened and finding nothing;
+    no two rows cover one defect; a maintainer's ask to withdraw is answered within a day. The second copy of core
+    agentOutsideLedgerProblems (hivemind-os/src/shared/hive/core/agent-outside-gate.ts); change both together."""
+    out = []
+    for i, r in enumerate(rows):
+        where = r.get("url") or f"row {i + 1}"
+        d = r.get("dedupe")
+        if not isinstance(d, dict) or not d.get("query") or not d.get("at"):
+            out.append(f"{where}: no duplicate search recorded")
+        else:
+            searched, opened = _ts(d.get("at")), _ts(r.get("openedAt")) if r.get("openedAt") else None
+            if searched is not None and opened is not None and searched > opened:
+                out.append(f"{where}: its duplicate search was made after it opened")
+            if isinstance(d.get("matches"), int) and d["matches"] > 0:
+                out.append(f"{where}: opened over {d['matches']} known duplicate{'' if d['matches'] == 1 else 's'}")
+        first = same_defect(rows[:i], r)
+        if first is not None:
+            out.append(f"{where}: a second item for one defect (first: {first.get('url') or 'an earlier row'})")
+        asked = r.get("withdrawAsked")
+        if isinstance(asked, dict) and r.get("status") in OPEN and (_ts(asked.get("at")) or now) < now - WITHDRAW_AFTER_S:
+            out.append(f"{where}: a maintainer asked for it to be withdrawn over a day ago and it is still open")
+    return out
+
+
 def ledger_rows():
     if not os.path.exists("outside/LEDGER.jsonl"):
         return []
@@ -241,6 +294,9 @@ def main(previous_path=None, bodies=None):
                 continue
             for said in body_problems(open(path, encoding="utf-8", errors="replace").read(), str(r.get("agent"))):
                 problems.append(f"ledger line {n} ({r['url']}): {said}")
+    # B-46: a duplicate search on every row, one item a defect, a maintainer's ask to withdraw answered within a day.
+    import time as _time
+    problems += [f"ledger {said}" for said in ledger_problems(ledger_rows(), float(os.environ.get("OUTSIDE_CHECK_NOW") or _time.time()))]
     # The trend board (BS10): every row has its licence, its AI policy and when it was checked, within 14 days.
     if os.path.exists("outside/trends.jsonl"):
         from datetime import datetime, timezone
