@@ -1,11 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-11-30T16:35:54.937Z",
+  "at": "2026-11-30T16:51:32.790Z",
   "step": null,
   "reasons": [
-    "rp-632-s-pay-outside",
-    "rp-632-t-opendesign-9552-repro-checklist"
+    "rp-632-s-pay-outside"
   ],
   "failures": 0,
   "ignored": 0,
@@ -413,7 +412,7 @@
       "firstFailureAt": "2026-11-28T12:06:42.943Z",
       "lastObservedAt": "2026-11-30T06:33:13.200Z",
       "counters": {
-        "observations": 631,
+        "observations": 636,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 5,
@@ -496,16 +495,16 @@
       "id": "rp-632-t-opendesign-9552-repro-checklist",
       "artifact": "opendesign-9552-repro-checklist",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL row without issue source rejected by tool (AssertionError('validate_rows accepted mutated rows'))",
       "firstFailureAt": "2026-11-30T15:31:01.000Z",
-      "lastObservedAt": "2026-11-30T16:02:43.000Z",
+      "lastObservedAt": "2026-11-30T16:21:04.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -516,9 +515,9 @@
         "at": "2026-11-30T16:02:02.515Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46460766770)",
       "escalation": null,
-      "lastTryAt": "2026-11-30T16:02:43.000Z",
+      "lastTryAt": "2026-11-30T16:21:04.000Z",
       "receiver": null,
       "suspended": null
     }
