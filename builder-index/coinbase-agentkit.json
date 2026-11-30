@@ -1,0 +1,156 @@
+{
+  "v": 1,
+  "id": "coinbase-agentkit",
+  "name": "Coinbase AgentKit",
+  "category": "payments-x402",
+  "chainId": 8453,
+  "links": {
+    "github": "https://github.com/coinbase/agentkit"
+  },
+  "contracts": [],
+  "status": "Shipping",
+  "shipped30d": 1,
+  "rawCommits30d": 1,
+  "lastShip": "2026-11-25",
+  "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-11-25T16:01:43.000Z",
+      "ref": "coinbase/agentkit, week of 2026-11-23 (newest real commit 7fdeb73)",
+      "source": "https://github.com/coinbase/agentkit/commit/7fdeb737b1c584db84fe368005b7f6630d114e3c"
+    },
+    {
+      "kind": "commits",
+      "at": "2026-10-14T21:49:59.000Z",
+      "ref": "coinbase/agentkit, week of 2026-10-12 (newest real commit f2f3e8c)",
+      "source": "https://github.com/coinbase/agentkit/commit/f2f3e8c11a91d56a17979a229a172ba6e61a85c2"
+    },
+    {
+      "kind": "commits",
+      "at": "2026-09-03T17:57:18.000Z",
+      "ref": "coinbase/agentkit, week of 2026-08-31 (newest real commit 2e6dbaf)",
+      "source": "https://github.com/coinbase/agentkit/commit/2e6dbaf725b9ec5f3b53003278100b0e655c214d"
+    }
+  ],
+  "contractVerified": null,
+  "deployer": null,
+  "security": {
+    "holders": null,
+    "lpLocked": null,
+    "unlockDate": null,
+    "flags": null
+  },
+  "liquidityUsd": null,
+  "tokenOwnershipConfirmed": "unknown",
+  "agentIdentity": null,
+  "signals": {
+    "skillFiles": 0,
+    "selfTests": 0,
+    "x402": "yes"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "label": "UNKNOWN",
+      "text": "Token security",
+      "check": "security",
+      "missing": "It names no token contract on Base, so GoPlus was not asked.",
+      "field": "holders"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "coinbase/agentkit has 1 raw commits in the last 30 days (context, not a rank).",
+      "check": "shipping",
+      "source": "https://github.com/coinbase/agentkit/commits/main",
+      "field": "rawCommits30d",
+      "context": true
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "coinbase/agentkit publishes no skill as skills/<slug>/SKILL.md.",
+      "check": "identity",
+      "source": "https://github.com/coinbase/agentkit/tree/main",
+      "field": "skillFiles"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "No folder of its keeps a SELFTEST_OUTPUT.md.",
+      "check": "identity",
+      "source": "https://github.com/coinbase/agentkit/tree/main",
+      "field": "selfTests"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "A path in coinbase/agentkit names x402.",
+      "check": "identity",
+      "source": "https://github.com/coinbase/agentkit/tree/main",
+      "field": "x402"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Real commits: coinbase/agentkit, week of 2026-11-23 (newest real commit 7fdeb73), on 2026-11-25.",
+      "check": "shipping",
+      "source": "https://github.com/coinbase/agentkit/commit/7fdeb737b1c584db84fe368005b7f6630d114e3c",
+      "field": "ship"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "Real commits: coinbase/agentkit, week of 2026-10-12 (newest real commit f2f3e8c), on 2026-10-14.",
+      "check": "shipping",
+      "source": "https://github.com/coinbase/agentkit/commit/f2f3e8c11a91d56a17979a229a172ba6e61a85c2",
+      "field": "ship"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Real commits: coinbase/agentkit, week of 2026-08-31 (newest real commit 2e6dbaf), on 2026-09-03.",
+      "check": "shipping",
+      "source": "https://github.com/coinbase/agentkit/commit/2e6dbaf725b9ec5f3b53003278100b0e655c214d",
+      "field": "ship"
+    },
+    {
+      "id": "c9",
+      "label": "DERIVED",
+      "text": "1 real-work ship in the last 30 UTC days.",
+      "check": "shipping",
+      "field": "shipped30d",
+      "source": "https://hivemindos.app/builders/#rules",
+      "inputs": [
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "math": "count of the cited ships dated on or after 2026-11-01"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "Status: Shipping.",
+      "check": "shipping",
+      "field": "status",
+      "source": "https://hivemindos.app/builders/#rules",
+      "inputs": [
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "math": "3 counted ships in 90 days, the newest 4 days ago → Shipping: 1+ ship in the last 7 days."
+    }
+  ],
+  "researchedBy": "1071",
+  "reviewedBy": "547",
+  "receiptHash": "0x2354c2005937e15ae58dc6dab12e47b953d8b28dc0996a48b04cb1b2644e17b0",
+  "lastChecked": "2026-11-30T00:32:20.230Z",
+  "nextCheck": "2026-12-07T00:32:20.230Z",
+  "receipt": {
+    "agent": "547",
+    "lineAt": 1795999041157,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/coinbase-agentkit.json"
+  }
+}
