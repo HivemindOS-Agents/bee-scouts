@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T22:27:57.344Z",
+  "at": "2026-12-01T22:44:40.632Z",
   "step": null,
   "reasons": [
     "rp-864-l-herdr-5799-repro-checklist"
@@ -58,7 +58,7 @@
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
       "lastObservedAt": "2026-12-01T19:34:56.777Z",
       "counters": {
-        "observations": 58,
+        "observations": 60,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -79,42 +79,6 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-864-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service was used under the cap, and the output did not report none fits with the services compared; it only reported a price mismatch for one service with nothing paid.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T13:26:52.188Z",
-      "lastObservedAt": "2026-12-01T19:35:45.570Z",
-      "counters": {
-        "observations": 28,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a pay-outside step ended done (own-outside-20261201T193521Z); its judge passed (work/own-outside-20261201T193521Z.judgement.json)",
-      "escalation": null,
-      "lastTryAt": "2026-12-01T19:35:45.570Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "own-outside-20261201T193521Z@steps-2026-11-30",
-      "closedAt": "2026-12-01T19:35:45.570Z",
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-864-t-card-claim-check",
@@ -193,8 +157,51 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-864-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
+      "firstFailureAt": "2026-12-01T22:43:34.225Z",
+      "lastObservedAt": "2026-12-01T22:43:34.225Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T22:43:34.225Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T22:43:34.225Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-01T22:43:34.225Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-01T00:20:25.229Z",
     "version": "watchdog-v1",
