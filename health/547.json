@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-01T16:44:07.267Z",
+  "at": "2026-12-01T16:45:44.298Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary"
@@ -695,7 +695,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-01T13:44:39.127Z",
       "counters": {
-        "observations": 659,
+        "observations": 661,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 4,
@@ -859,18 +859,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: api.aiskills402.com).",
+      "cause": "No vetted outside service under $1 fits this step (compared: x402.freeq.one).",
       "firstFailureAt": "2026-11-29T18:34:39.773Z",
-      "lastObservedAt": "2026-12-01T10:34:31.660Z",
+      "lastObservedAt": "2026-12-01T16:44:27.370Z",
       "counters": {
-        "observations": 6,
+        "observations": 7,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 6
+        "policySkips": 7
       },
       "delivery": {
         "state": "unknown",
@@ -879,8 +879,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T10:34:31.660Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T10:34:31.660Z",
+      "lastTryAt": "2026-12-01T16:44:27.370Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T16:44:27.370Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -927,6 +927,13 @@
       "play": "pay-outside",
       "at": "2026-12-01T10:34:31.660Z",
       "reason": "No vetted outside service under $1 fits this step (compared: api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-01T16:44:27.370Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: x402.freeq.one).",
       "filter": "hb141:no-fit"
     },
     {
