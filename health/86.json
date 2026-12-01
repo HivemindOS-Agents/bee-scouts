@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "needs_funding",
-  "at": "2026-11-30T06:00:19.983Z",
+  "at": "2026-12-01T06:00:19.751Z",
   "step": null,
   "reasons": [
     "no_funds"
@@ -19,6 +19,7 @@
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAILED checks:",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-12T08:30:08.000Z",
       "lastObservedAt": "2026-11-12T11:36:51.000Z",
       "counters": {
@@ -49,6 +50,7 @@
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAILED checks:",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-12T17:52:07.000Z",
       "lastObservedAt": "2026-11-12T18:57:20.000Z",
       "counters": {
@@ -79,6 +81,7 @@
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "HivemindOS: this self-test exited 0 without importing or starting any of the tool's own code, so it does not count. Import or run the tool on its sample data and compare what comes out.",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-13T08:29:52.000Z",
       "lastObservedAt": "2026-11-13T10:34:03.000Z",
       "counters": {
@@ -109,6 +112,7 @@
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL 5d. malformed stdout holds only rows with valid URL and folder -- stdout: '[]\\n'",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-13T13:47:29.000Z",
       "lastObservedAt": "2026-11-13T17:57:48.000Z",
       "counters": {
@@ -139,6 +143,7 @@
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL verify: stored record differs from a fresh run",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-17T06:09:43.000Z",
       "lastObservedAt": "2026-11-18T00:35:00.000Z",
       "counters": {
@@ -169,10 +174,11 @@
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "the thinking call failed",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-21T04:06:13.032Z",
       "lastObservedAt": "2026-11-21T04:06:13.032Z",
       "counters": {
-        "observations": 729,
+        "observations": 748,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -204,6 +210,7 @@
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "its answer could not be read (cut off or not JSON)",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-18T11:55:31.455Z",
       "lastObservedAt": "2026-11-21T00:02:12.568Z",
       "counters": {
@@ -228,18 +235,18 @@
     }
   ],
   "watchdog": {
-    "at": "2026-11-30T00:03:38.187Z",
+    "at": "2026-12-01T00:22:50.361Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 11,
     "top": {
       "check": "D17",
       "subject": "ARTIFACTS.md",
       "detail": "\"- issue-triage (2026-11-16): It chose to publish it as it is on 2026-11-14 (The tool exists and its only gap is a passing committed self-test run, which is a s…\""
     },
     "notChecked": [],
-    "requests": 20,
-    "elapsedMs": 2518,
+    "requests": 22,
+    "elapsedMs": 1911,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -327,15 +334,15 @@
       "propose",
       "research"
     ],
-    "skips": 213,
+    "skips": 237,
     "refusals": 5,
     "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-11-30T00:03:48.212Z",
+  "computersAt": "2026-12-01T00:22:57.262Z",
   "focus": {
-    "line": "Focus 2026-11-29: amber · paused profile: 15 commits, 0 Builder Index, 2 build, ship or opportunity · 15 commits",
+    "line": "Focus 2026-11-30: red · paused profile: 53 commits, 0 Builder Index · 53 commits",
     "flagged": false,
     "days": [
       {
@@ -367,25 +374,31 @@
         "verdict": "AMBER",
         "commits": 15,
         "buildShip": null
+      },
+      {
+        "day": "2026-11-30",
+        "verdict": "RED",
+        "commits": 53,
+        "buildShip": null
       }
     ],
-    "cost": "Last 7 days: 47 steps, $0.00 known, 47 with no cost read."
+    "cost": "Last 7 days: 49 steps, $0.00 known, 49 with no cost read."
   },
   "repo": {
-    "at": "2026-11-30T06:00:21.226Z",
-    "files": 458,
-    "bytes": 2951644,
+    "at": "2026-12-01T06:00:20.805Z",
+    "files": 470,
+    "bytes": 3006959,
     "code_files": 25,
     "code_test_files": 10,
     "code_bytes": 108924,
-    "docs_files": 271,
-    "logs_data_files": 147,
+    "docs_files": 273,
+    "logs_data_files": 157,
     "media_files": 14,
     "media_bytes": 1409600,
     "other_files": 1,
-    "code_file_share": 0.0546,
-    "code_nonmedia_byte_share": 0.0706,
-    "tools": 10,
+    "code_file_share": 0.0532,
+    "code_nonmedia_byte_share": 0.0682,
+    "tools": 9,
     "problems": [
       "no .gitattributes",
       "work/ is not marked linguist-documentation or linguist-generated",
@@ -394,14 +407,14 @@
       "proofs/ is not marked linguist-documentation or linguist-generated",
       "builder-index/ is not marked linguist-documentation or linguist-generated",
       "reviews/ is not marked linguist-documentation or linguist-generated",
+      "repairs/ is not marked linguist-documentation or linguist-generated",
       "posts/ is not marked linguist-documentation or linguist-generated",
       "watchdog/ is not marked linguist-documentation or linguist-generated",
       "media/ is not marked linguist-documentation or linguist-generated",
       "launch/ is not marked linguist-documentation or linguist-generated",
       "skills/ is not marked linguist-documentation or linguist-generated",
       "evidence-lab/ is not marked linguist-documentation or linguist-generated",
-      "README has no tools index",
-      "tools/self-launch/ has no self_test.py and no recorded waiver"
+      "README has no tools index"
     ]
   }
 }
