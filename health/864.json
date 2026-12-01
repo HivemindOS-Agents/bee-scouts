@@ -1,14 +1,12 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T20:38:03.301Z",
+  "at": "2026-12-01T20:53:29.371Z",
   "step": null,
   "reasons": [
-    "rp-864-t-herdr-5799-repro-checklist",
-    "rp-864-l-herdr-5799-repro-checklist",
-    "failing: herdr-5799-repro-checklist x2"
+    "rp-864-l-herdr-5799-repro-checklist"
   ],
-  "failures": 2,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -17,17 +15,17 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL detail of R-01 appears in Markdown",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
-      "lastObservedAt": "2026-12-01T07:40:26.000Z",
+      "lastObservedAt": "2026-12-01T20:23:28.000Z",
       "counters": {
         "observations": 52,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -38,17 +36,19 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46737044992)",
       "escalation": null,
-      "lastTryAt": "2026-12-01T07:40:26.000Z",
+      "lastTryAt": "2026-12-01T20:23:28.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "19943cd04bb624cec60c1c9ebbc2f8849e22f066",
       "fingerprint": {
         "id": "fb543d0ff",
         "check": "fail detail of r-# appears in markdown",
         "field": null,
         "seen": 47
       },
+      "closedAt": "2026-12-01T20:23:28.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -100,7 +100,7 @@
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
       "lastObservedAt": "2026-12-01T19:34:56.777Z",
       "counters": {
-        "observations": 50,
+        "observations": 51,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -294,11 +294,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-864-t-herdr-5799-repro-checklist",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
       {
         "id": "rp-864-l-herdr-5799-repro-checklist",
         "cause_code": "lab-mismatch",
