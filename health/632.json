@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-01T18:32:37.942Z",
+  "at": "2026-12-01T18:36:25.955Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset"
@@ -513,7 +513,7 @@
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
       "lastObservedAt": "2026-12-01T16:06:29.525Z",
       "counters": {
-        "observations": 292,
+        "observations": 294,
         "failedAttempts": 7,
         "consecutive": 6,
         "sameCause": 1,
@@ -594,16 +594,16 @@
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev).",
       "firstFailureAt": "2026-11-30T00:27:25.116Z",
-      "lastObservedAt": "2026-12-01T12:26:47.234Z",
+      "lastObservedAt": "2026-12-01T18:35:11.434Z",
       "counters": {
-        "observations": 5,
+        "observations": 6,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 5
+        "policySkips": 6
       },
       "delivery": {
         "state": "unknown",
@@ -612,8 +612,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T12:26:47.234Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T12:26:47.234Z",
+      "lastTryAt": "2026-12-01T18:35:11.434Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T18:35:11.434Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -652,6 +652,13 @@
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
       "at": "2026-12-01T12:26:47.234Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-01T18:35:11.434Z",
       "reason": "No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev).",
       "filter": "hb141:no-fit"
     }
