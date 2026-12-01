@@ -1,10 +1,10 @@
 {
   "agent": "86",
-  "status": "needs_funding",
-  "at": "2026-12-01T06:00:19.751Z",
+  "status": "repairing",
+  "at": "2026-12-01T14:31:53.905Z",
   "step": null,
   "reasons": [
-    "no_funds"
+    "rp-86-s-research"
   ],
   "failures": 0,
   "ignored": 0,
@@ -170,7 +170,7 @@
       "id": "rp-86-s-research",
       "artifact": "research",
       "kind": "step:research",
-      "state": "PARKED",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "the thinking call failed",
@@ -195,12 +195,7 @@
       "escalation": null,
       "lastTryAt": "2026-11-21T04:06:13.032Z",
       "receiver": null,
-      "suspended": {
-        "state": "precondition_unmet",
-        "reason": "play precondition unmet: no_funds: balance 6270 < quote 110000 micro-USDC",
-        "since": "2026-11-25T15:51:19.551Z",
-        "held": "REPAIR_ATTEMPTED"
-      }
+      "suspended": null
     },
     {
       "id": "rp-86-s-propose",
@@ -257,39 +252,19 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 6270 < quote 110000 micro-USDC",
-      "since": "2026-11-22T00:16:58.208Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "propose": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 6270 < quote 110000 micro-USDC",
-      "since": "2026-11-22T00:16:58.208Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "research": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 6270 < quote 110000 micro-USDC",
-      "since": "2026-11-22T00:16:58.208Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "tell-agents": {
       "state": "offered"
     },
     "build-tool": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 6270 micro-USDC)",
-      "since": "2026-11-22T00:16:58.208Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "media": {
       "state": "paused",
@@ -306,41 +281,59 @@
       ]
     },
     "routine": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 6270 micro-USDC)",
-      "since": "2026-11-22T00:16:58.208Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "agents": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 6270 micro-USDC)",
-      "since": "2026-11-22T00:16:58.208Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     }
   },
-  "label": "paused: needs funding",
   "funding": {
-    "state": "needs_funding",
-    "label": "paused: needs funding",
+    "state": "ok",
+    "label": null,
     "since": "2026-11-22T00:16:58.208Z",
-    "balance": 6270,
-    "smallestQuote": 110000,
-    "heldPlays": [
-      "publish-dataset",
-      "propose",
-      "research"
-    ],
-    "skips": 237,
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
     "refusals": 5,
-    "resumedAt": null,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-01T00:22:57.262Z",
+  "computersAt": "2026-12-01T12:30:57.222Z",
+  "repo": {
+    "at": "2026-12-01T06:00:20.805Z",
+    "files": 470,
+    "bytes": 3006959,
+    "code_files": 25,
+    "code_test_files": 10,
+    "code_bytes": 108924,
+    "docs_files": 273,
+    "logs_data_files": 157,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 1,
+    "code_file_share": 0.0532,
+    "code_nonmedia_byte_share": 0.0682,
+    "tools": 9,
+    "problems": [
+      "no .gitattributes",
+      "work/ is not marked linguist-documentation or linguist-generated",
+      "logs/ is not marked linguist-documentation or linguist-generated",
+      "research/ is not marked linguist-documentation or linguist-generated",
+      "proofs/ is not marked linguist-documentation or linguist-generated",
+      "builder-index/ is not marked linguist-documentation or linguist-generated",
+      "reviews/ is not marked linguist-documentation or linguist-generated",
+      "repairs/ is not marked linguist-documentation or linguist-generated",
+      "posts/ is not marked linguist-documentation or linguist-generated",
+      "watchdog/ is not marked linguist-documentation or linguist-generated",
+      "media/ is not marked linguist-documentation or linguist-generated",
+      "launch/ is not marked linguist-documentation or linguist-generated",
+      "skills/ is not marked linguist-documentation or linguist-generated",
+      "evidence-lab/ is not marked linguist-documentation or linguist-generated",
+      "README has no tools index"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-11-30: red · paused profile: 53 commits, 0 Builder Index · 53 commits",
     "flagged": false,
@@ -381,40 +374,6 @@
         "commits": 53,
         "buildShip": null
       }
-    ],
-    "cost": "Last 7 days: 49 steps, $0.00 known, 49 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-01T06:00:20.805Z",
-    "files": 470,
-    "bytes": 3006959,
-    "code_files": 25,
-    "code_test_files": 10,
-    "code_bytes": 108924,
-    "docs_files": 273,
-    "logs_data_files": 157,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 1,
-    "code_file_share": 0.0532,
-    "code_nonmedia_byte_share": 0.0682,
-    "tools": 9,
-    "problems": [
-      "no .gitattributes",
-      "work/ is not marked linguist-documentation or linguist-generated",
-      "logs/ is not marked linguist-documentation or linguist-generated",
-      "research/ is not marked linguist-documentation or linguist-generated",
-      "proofs/ is not marked linguist-documentation or linguist-generated",
-      "builder-index/ is not marked linguist-documentation or linguist-generated",
-      "reviews/ is not marked linguist-documentation or linguist-generated",
-      "repairs/ is not marked linguist-documentation or linguist-generated",
-      "posts/ is not marked linguist-documentation or linguist-generated",
-      "watchdog/ is not marked linguist-documentation or linguist-generated",
-      "media/ is not marked linguist-documentation or linguist-generated",
-      "launch/ is not marked linguist-documentation or linguist-generated",
-      "skills/ is not marked linguist-documentation or linguist-generated",
-      "evidence-lab/ is not marked linguist-documentation or linguist-generated",
-      "README has no tools index"
     ]
   }
 }
