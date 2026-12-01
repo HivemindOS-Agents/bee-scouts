@@ -1,52 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-01T16:41:52.628Z",
+  "at": "2026-12-01T16:44:07.267Z",
   "step": null,
   "reasons": [
-    "rp-547-t-opp-547-38-gfx950-mi355x-summary",
-    "rp-547-t-gfx950-mi355x-publish-note"
+    "rp-547-t-opp-547-38-gfx950-mi355x-summary"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-f-agent-memory-lint-fixtures",
-      "artifact": "agent-memory-lint-fixtures",
-      "kind": "frozen",
-      "state": "RELEASED",
-      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
-      "runner": null,
-      "cause": "Its frozen target is not clean yet.",
-      "causeOf": "policy",
-      "firstFailureAt": "2026-11-12T09:43:10.132Z",
-      "lastObservedAt": "2026-11-12T09:58:53.547Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 0
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-12T09:43:14.571Z"
-      },
-      "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": "publication: the frozen gate read its public page back clean",
-      "escalation": null,
-      "lastTryAt": "2026-11-12T09:58:53.547Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-12T09:58:53.547Z",
-      "cause_code": "frozen-not-clean",
-      "cause_class": "defect",
-      "cause_line": "Its frozen target's public page is not clean yet."
-    },
     {
       "id": "rp-547-t-agent-memory-lint-fixtures-index-v4",
       "artifact": "agent-memory-lint-fixtures-index-v4",
@@ -731,7 +695,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-01T13:44:39.127Z",
       "counters": {
-        "observations": 657,
+        "observations": 659,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 4,
@@ -850,17 +814,17 @@
       "id": "rp-547-t-gfx950-mi355x-publish-note",
       "artifact": "gfx950-mi355x-publish-note",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: card names 'hivepunk-547-db38b7a4/gfx950-mi355x-vllm-summary'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T15:55:05.000Z",
-      "lastObservedAt": "2026-12-01T15:55:05.000Z",
+      "lastObservedAt": "2026-12-01T16:26:52.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -871,17 +835,19 @@
         "at": "2026-12-01T16:26:13.168Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46691171339)",
       "escalation": null,
-      "lastTryAt": "2026-12-01T16:26:13.168Z",
+      "lastTryAt": "2026-12-01T16:26:52.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "7d94361507fea3d490f67faefe5bd89f30b3ced3",
       "fingerprint": {
         "id": "f25dfdaa1",
         "check": "fail",
         "field": null,
         "seen": 1
       },
+      "closedAt": "2026-12-01T16:26:52.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1139,11 +1105,6 @@
       {
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "named-folder-missing",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-t-gfx950-mi355x-publish-note",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
