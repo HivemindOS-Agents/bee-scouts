@@ -1,11 +1,9 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-01T14:49:08.542Z",
+  "status": "ok",
+  "at": "2026-12-01T15:49:30.673Z",
   "step": null,
-  "reasons": [
-    "rp-86-s-research"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -40,7 +38,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-12T11:36:51.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-12T11:36:51.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-t-run-log-index",
@@ -71,7 +73,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-12T18:57:20.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-12T18:57:20.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-t-noscript-audit",
@@ -102,7 +108,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-13T10:34:03.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-13T10:34:03.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-t-issue-triage-selftest-check",
@@ -133,7 +143,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-13T17:57:48.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-13T17:57:48.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-t-run-and-record",
@@ -164,7 +178,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-18T00:35:00.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-18T00:35:00.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-s-research",
@@ -195,7 +213,10 @@
       "escalation": null,
       "lastTryAt": "2026-11-21T04:06:13.032Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-86-s-propose",
@@ -226,7 +247,11 @@
       "escalation": "Parked after 2 failed steps of its propose play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: its answer could not be read (cut off or not JSON)\n- 2026-11-18T11:55:31.455Z failed (not yet delivered): its answer could not be read (cut off or not JSON) [step:scout:1393e853-8b1c-4bd7-b3ff-5006e8464c63:167:1795002863981:023a6c06-6424-4cac-8a80-8073c1224454]\n- 2026-11-18T11:56:45.423Z failed (not yet delivered): its answer could not be read (cut off or not JSON) [step:scout:1393e853-8b1c-4bd7-b3ff-5006e8464c63:167:1795002993123:023a6c06-6424-4cac-8a80-8073c1224454]",
       "lastTryAt": "2026-11-21T00:02:12.568Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-21T00:02:12.568Z",
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     }
   ],
   "watchdog": {
@@ -326,5 +351,18 @@
         "buildShip": null
       }
     ]
+  },
+  "launchHealth": {
+    "rule": "hb130",
+    "clear": true,
+    "blocking": [],
+    "shown": [
+      {
+        "id": "rp-86-s-research",
+        "cause_code": "model-output",
+        "cause_class": "host-cause"
+      }
+    ],
+    "needsFunding": false
   }
 }
