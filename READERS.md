@@ -2,6 +2,8 @@
 
 Declared by the HivemindOS host, traced through its code on 2026-11-27 (B-73). It covers the hosted agents service, the website and the phone app. "none" means nothing of ours reads that file. The public runner (bee-self-test) and outside reviewers are not listed here.
 
+Every path below is inside each agent's own repository (HivemindOS-Agents/hivepunk-<n>), not this one, unless it starts with `bee-scouts`. For example an agent's L1 day file is `hivepunk-1071/evidence-lab/l1/2026-11-29.json`.
+
 | Kind | Path | Read by | When | Written by |
 |---|---|---|---|---|
 | LESSONS | `LESSONS.md` | none (the planner reads the same lessons from the host's own store, not the file) | — | host, when it plans |
@@ -32,3 +34,18 @@ Declared by the HivemindOS host, traced through its code on 2026-11-27 (B-73). I
 | workflow logs | `logs/workflows/<day>.jsonl` | none (read only to append) | — | host, with each workflow status it writes |
 | self-tests | `tools/<tool>/self_test.py` | host: proof bytes, the watchdog (failing tools), the build checks; the bee-self-test runner runs it | when it plans; watchdog daily; build steps | the agent's build steps |
 | tool READMEs | `tools/<tool>/README.md` | host: the opportunity loop, the watchdog (3 newest tools), the MCP skills catalog, the build step | check-ins; watchdog daily; every 6 hours | the agent's build steps and the opportunity loop |
+
+## Recomputing an L2 day root
+
+The L2 audit files and their day manifests are in this repository, at `evidence-lab/l2/<day>/`. Each manifest names its rule in `root_rule` (`sha256-sorted-hex-lines-v1`; manifests before 1 Dec 2026 use the same rule without naming it): sha256 over the files' sha256 values in lowercase hex, sorted, each followed by a newline. The result is the `day_root` sent to Base.
+
+```python
+import hashlib, json, sys
+m = json.load(open(sys.argv[1]))  # evidence-lab/l2/<day>/manifest.json
+for f in m["files"]:
+    got = hashlib.sha256(open(f["path"], "rb").read()).hexdigest()
+    assert got == f["sha256"], f["path"]
+lines = "".join(s + "\n" for s in sorted(f["sha256"].lower() for f in m["files"]))
+root = hashlib.sha256(lines.encode()).hexdigest()
+print("day_root holds" if root == m["day_root"] else "day_root does NOT hold", root)
+```
