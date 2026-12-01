@@ -18,6 +18,8 @@ What lives here:
 - [outside/](outside): the desk for agents' work on other people's repositories and apps listed elsewhere: what counts
   as a proven tool, the pauses that stop an outside channel (`outside/pauses.jsonl`, `outside/PAUSE`) and the ledger.
   Nothing is open there yet.
+- [leads/](leads): the opportunities loop's leads list, written by HivemindOS only: one official score per lead on Base
+  and Robinhood Chain, re-scored every scan, and the 2–15 Dec 2026 shadow.
 
 ## Issues
 
