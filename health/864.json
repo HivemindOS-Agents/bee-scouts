@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T06:00:19.751Z",
+  "at": "2026-12-01T07:37:41.795Z",
   "step": {
     "id": "hl-864-t-52cdcfb2",
     "kind": "selfTest",
@@ -13,6 +13,8 @@
   "reasons": [
     "rp-864-t-card-claim-check",
     "rp-864-t-herdr-5799-repro-checklist",
+    "rp-864-l-card-claim-check",
+    "rp-864-l-herdr-5799-repro-checklist",
     "failing: card-claim-check x5"
   ],
   "failures": 5,
@@ -32,7 +34,7 @@
       "firstFailureAt": "2026-11-30T19:35:29.000Z",
       "lastObservedAt": "2026-12-01T01:23:36.000Z",
       "counters": {
-        "observations": 22,
+        "observations": 26,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 2,
@@ -54,7 +56,7 @@
         "id": "fdd025e4c",
         "check": "fail [redacted] seen as ip literal",
         "field": null,
-        "seen": 12
+        "seen": 16
       }
     },
     {
@@ -69,7 +71,7 @@
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
       "lastObservedAt": "2026-12-01T04:34:42.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -91,8 +93,70 @@
         "id": "f39aaac4b",
         "check": "fail every json detail appears in markdown",
         "field": null,
-        "seen": 1
+        "seen": 5
       }
+    },
+    {
+      "id": "rp-864-l-card-claim-check",
+      "artifact": "card-claim-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool card-claim-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T07:07:09.640Z",
+      "lastObservedAt": "2026-12-01T07:07:09.640Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T07:07:09.640Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-864-l-herdr-5799-repro-checklist",
+      "artifact": "herdr-5799-repro-checklist",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool herdr-5799-repro-checklist is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T07:07:09.640Z",
+      "lastObservedAt": "2026-12-01T07:07:09.640Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T07:07:09.640Z",
+      "receiver": null,
+      "suspended": null
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -207,19 +271,6 @@
       }
     ]
   },
-  "focus": {
-    "line": "Focus 2026-11-30: red · build + live ship 12%, under 50% · 49 commits",
-    "flagged": true,
-    "days": [
-      {
-        "day": "2026-11-30",
-        "verdict": "RED",
-        "commits": 49,
-        "buildShip": 0.12244897959183673
-      }
-    ],
-    "cost": "Last 7 days: 12 steps, $0.00 known, 12 with no cost read."
-  },
   "repo": {
     "at": "2026-12-01T06:00:20.665Z",
     "files": 64,
@@ -236,5 +287,17 @@
     "code_nonmedia_byte_share": 0.0949,
     "tools": 2,
     "problems": []
+  },
+  "focus": {
+    "line": "Focus 2026-11-30: red · build + live ship 12%, under 50% · 49 commits",
+    "flagged": true,
+    "days": [
+      {
+        "day": "2026-11-30",
+        "verdict": "RED",
+        "commits": 49,
+        "buildShip": 0.12244897959183673
+      }
+    ]
   }
 }
