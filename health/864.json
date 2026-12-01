@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T14:49:48.037Z",
+  "at": "2026-12-01T16:24:21.302Z",
   "step": {
     "id": "hl-864-t-52cdcfb2",
     "kind": "selfTest",
@@ -15,7 +15,6 @@
     "rp-864-l-card-claim-check",
     "rp-864-l-herdr-5799-repro-checklist",
     "rp-864-s-pay-outside",
-    "rp-864-t-card-claim-check",
     "failing: herdr-5799-repro-checklist x2"
   ],
   "failures": 2,
@@ -35,7 +34,7 @@
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
       "lastObservedAt": "2026-12-01T07:40:26.000Z",
       "counters": {
-        "observations": 28,
+        "observations": 35,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -57,8 +56,11 @@
         "id": "fb543d0ff",
         "check": "fail detail of r-# appears in markdown",
         "field": null,
-        "seen": 23
-      }
+        "seen": 30
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-l-card-claim-check",
@@ -72,7 +74,7 @@
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
       "lastObservedAt": "2026-12-01T13:25:01.294Z",
       "counters": {
-        "observations": 25,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -89,7 +91,10 @@
       "escalation": null,
       "lastTryAt": "2026-12-01T07:07:09.640Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-864-l-herdr-5799-repro-checklist",
@@ -103,7 +108,7 @@
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
       "lastObservedAt": "2026-12-01T13:25:01.294Z",
       "counters": {
-        "observations": 25,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -120,7 +125,10 @@
       "escalation": null,
       "lastTryAt": "2026-12-01T07:07:09.640Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -134,7 +142,7 @@
       "firstFailureAt": "2026-12-01T13:26:52.188Z",
       "lastObservedAt": "2026-12-01T13:26:52.188Z",
       "counters": {
-        "observations": 6,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -151,7 +159,10 @@
       "escalation": null,
       "lastTryAt": "2026-12-01T13:26:52.188Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-864-t-card-claim-check",
@@ -174,15 +185,26 @@
         "sameCauseRun": 3
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-01T16:22:57.651Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T14:03:52.000Z",
+      "lastTryAt": "2026-12-01T16:22:57.651Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-01T14:34:07.103Z",
+        "receipts": [
+          "rp-864-t-card-claim-check--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "watchdog": {
@@ -278,5 +300,38 @@
         "buildShip": 0.12244897959183673
       }
     ]
+  },
+  "launchHealth": {
+    "rule": "hb130",
+    "clear": true,
+    "blocking": [],
+    "shown": [
+      {
+        "id": "rp-864-t-herdr-5799-repro-checklist",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-l-card-claim-check",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-l-herdr-5799-repro-checklist",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-card-claim-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      }
+    ],
+    "needsFunding": false
   }
 }
