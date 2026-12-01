@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T02:24:48.456Z",
+  "at": "2026-12-01T04:02:41.157Z",
   "step": null,
   "reasons": [
     "rp-864-t-card-claim-check",
@@ -24,7 +24,7 @@
       "firstFailureAt": "2026-11-30T19:35:29.000Z",
       "lastObservedAt": "2026-12-01T01:23:36.000Z",
       "counters": {
-        "observations": 12,
+        "observations": 19,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 2,
@@ -46,7 +46,7 @@
         "id": "fdd025e4c",
         "check": "fail [redacted] seen as ip literal",
         "field": null,
-        "seen": 2
+        "seen": 9
       }
     },
     {
@@ -56,18 +56,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: agent402.tools, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.com).",
+      "cause": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
       "firstFailureAt": "2026-11-30T21:11:13.221Z",
-      "lastObservedAt": "2026-11-30T21:11:13.221Z",
+      "lastObservedAt": "2026-12-01T04:01:31.070Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -76,8 +76,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-11-30T21:11:13.221Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-02T21:11:13.221Z"
+      "lastTryAt": "2026-12-01T04:01:31.070Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T04:01:31.070Z"
     }
   ],
   "policySkips": [
@@ -86,6 +86,13 @@
       "play": "pay-outside",
       "at": "2026-11-30T21:11:13.221Z",
       "reason": "No vetted outside service under $1 fits this step (compared: agent402.tools, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-01T04:01:31.070Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
