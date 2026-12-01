@@ -1,13 +1,20 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-01T23:09:42.579Z",
-  "step": null,
+  "at": "2026-12-01T23:25:17.517Z",
+  "step": {
+    "id": "hl-547-t-5d9210a0",
+    "kind": "selfTest",
+    "tool": "gfx950-step-headings-check",
+    "play": "build",
+    "action": "Make the self-test of tools/gfx950-step-headings-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-01T23:25:17.517Z"
+  },
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary",
     "rp-547-s-pay-outside"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -661,7 +668,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-01T19:58:00.551Z",
       "counters": {
-        "observations": 720,
+        "observations": 722,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -780,19 +787,19 @@
       "id": "rp-547-t-gfx950-step-headings-check",
       "artifact": "gfx950-step-headings-check",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e4). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "FAIL: good sample has no errors: ['Step 1 carries 2 labels (FACT, DERIVED); exactly one FACT/DERIVED/UNKNOWN label is required', 'Step 2 carries 2 labels (DERIVED, UNKNOWN); exactly one FACT/DERIVED/U",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-30T07:32:47.000Z",
-      "lastObservedAt": "2026-12-01T19:59:13.953Z",
+      "lastObservedAt": "2026-12-01T22:54:35.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 1,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -803,9 +810,15 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T22:54:07.612Z",
+      "lastTryAt": "2026-12-01T22:54:35.000Z",
       "receiver": null,
       "suspended": null,
+      "fingerprint": {
+        "id": "fc1218cb4",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
       "testEditHold": {
         "since": "2026-12-01T19:59:13.953Z",
         "receipts": [
@@ -830,7 +843,7 @@
       "firstFailureAt": "2026-12-01T22:51:16.561Z",
       "lastObservedAt": "2026-12-01T22:51:16.561Z",
       "counters": {
-        "observations": 3,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
