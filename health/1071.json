@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T14:11:04.805Z",
+  "at": "2026-12-01T15:44:37.241Z",
   "step": {
     "id": "hl-1071-t-a71fd20d",
     "kind": "selfTest",
@@ -11,8 +11,6 @@
     "openedAt": "2026-12-01T13:01:53.272Z"
   },
   "reasons": [
-    "rp-1071-s-publish-dataset",
-    "rp-1071-t-avalanche-v4-hook-source-fetch",
     "rp-1071-t-llmd-component-version-gap"
   ],
   "failures": 1,
@@ -49,7 +47,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-12T09:28:44.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-12T09:28:44.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-f-provenance-row",
@@ -80,7 +82,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-12T10:01:13.995Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-12T10:01:13.995Z",
+      "cause_code": "frozen-not-clean",
+      "cause_class": "defect",
+      "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
       "id": "rp-1071-t-glb-metadata",
@@ -111,7 +117,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-13T09:04:01.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-13T09:04:01.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-t-glb-pad-cases",
@@ -142,7 +152,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-15T17:44:34.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-15T17:44:34.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-t-glb-fixture-byte-layouts",
@@ -173,7 +187,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-19T13:15:48.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-19T13:15:48.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-t-fixprotocol-modifyliquidities-reentrancy-cases",
@@ -204,7 +222,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-21T08:30:00.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-21T08:30:00.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-s-research",
@@ -236,7 +258,11 @@
       "lastTryAt": "2026-12-01T00:56:34.286Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "research-20788:249d8303-5ff6-48c6-b83f-19bf1802ab5d:604:1796086503647:8ead413e-3a18-4df7-a056-88a79d94c6c7@steps-2026-11-30"
+      "resolvedIn": "research-20788:249d8303-5ff6-48c6-b83f-19bf1802ab5d:604:1796086503647:8ead413e-3a18-4df7-a056-88a79d94c6c7@steps-2026-11-30",
+      "closedAt": "2026-12-01T00:56:34.286Z",
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-1071-t-agent-dispatch",
@@ -267,7 +293,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-26T02:31:19.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-26T02:31:19.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-s-publish-dataset",
@@ -276,12 +306,12 @@
       "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its publish-dataset play: its judge, its notes and its step record gave none.",
+      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T14:07:10.447Z",
       "counters": {
-        "observations": 1192,
+        "observations": 1228,
         "failedAttempts": 10,
         "consecutive": 7,
         "sameCause": 3,
@@ -298,17 +328,25 @@
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: base-v4-hooks-index cannot be published as a dataset: tool_no_data.\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T14:23:17.678Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586:1795962125613:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T20:28:37.190Z passed (not yet delivered):  [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:587:1795983998173:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-30T00:57:03.930Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796000223930]\n- 2026-11-30T07:00:40.583Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796022040583]\nEscalated 2026-11-30T17:04:15.835Z: parked 50 h with no new input.",
       "lastTryAt": "2026-12-01T14:07:10.447Z",
       "receiver": {
-        "who": "HivemindOS host: its step record",
+        "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
-        "at": "2026-12-01T01:59:36.510Z",
-        "returned": "No reason was recorded for these failures: the record is the gap, not the agent's work. It closes on this play's next done step.",
-        "returnedAt": "2026-12-01T01:59:36.510Z"
+        "at": "2026-12-01T15:44:37.241Z",
+        "returned": "Escalated with its reason: The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset. Build one first; nothing was uploaded. The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-01T15:44:37.241Z"
       },
       "suspended": null,
       "reopened": {
         "at": "2026-11-30T17:04:15.835Z",
         "why": "reopened: judge failed (row 140, 30 Nov 2026)"
-      }
+      },
+      "parkedExternal": {
+        "at": "2026-12-01T15:44:37.241Z",
+        "reason": "3 publish tries in a row failed for one reason: The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset. Build one first; nothing was uploaded.",
+        "ask": null
+      },
+      "cause_code": "publish-parked",
+      "cause_class": "external",
+      "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
     },
     {
       "id": "rp-1071-t-kubernetes-sandbox-profile",
@@ -339,7 +377,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-29T06:52:16.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-29T06:52:16.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-l-avalanche-v4-hook-source-fetch",
@@ -370,7 +412,11 @@
       "escalation": null,
       "lastTryAt": "2026-12-01T06:59:03.834Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-12-01T06:59:03.834Z",
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-1071-s-build-tool",
@@ -401,7 +447,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-30T01:00:13.125Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-30T01:00:13.125Z",
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
@@ -432,7 +482,18 @@
       "escalation": null,
       "lastTryAt": "2026-12-01T09:54:52.017Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-01T09:54:42.394Z",
+        "receipts": [
+          "rp-1071-t-avalanche-v4-hook-source-fetch--e2"
+        ],
+        "requeuedAt": "2026-12-01T15:44:37.241Z",
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-t-llmd-component-version-gap",
@@ -446,7 +507,7 @@
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
       "lastObservedAt": "2026-12-01T12:31:14.000Z",
       "counters": {
-        "observations": 9,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -468,8 +529,11 @@
         "id": "ff7b213b2",
         "check": "fail",
         "field": null,
-        "seen": 9
-      }
+        "seen": 15
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -499,7 +563,10 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-01T14:09:55.496Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T14:09:55.496Z"
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T14:09:55.496Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -697,5 +764,28 @@
         "buildShip": 0.08771929824561403
       }
     ]
+  },
+  "launchHealth": {
+    "rule": "hb130",
+    "clear": true,
+    "blocking": [],
+    "shown": [
+      {
+        "id": "rp-1071-s-publish-dataset",
+        "cause_code": "publish-parked",
+        "cause_class": "external"
+      },
+      {
+        "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-llmd-component-version-gap",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      }
+    ],
+    "needsFunding": false
   }
 }
