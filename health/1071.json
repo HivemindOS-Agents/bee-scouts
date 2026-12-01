@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T01:59:36.510Z",
+  "at": "2026-12-01T02:01:10.983Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
@@ -275,7 +275,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T01:58:33.024Z",
       "counters": {
-        "observations": 872,
+        "observations": 878,
         "failedAttempts": 8,
         "consecutive": 5,
         "sameCause": 1,
@@ -347,7 +347,7 @@
       "firstFailureAt": "2026-11-29T21:17:45.000Z",
       "lastObservedAt": "2026-12-01T00:08:54.000Z",
       "counters": {
-        "observations": 115,
+        "observations": 116,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 2,
@@ -369,7 +369,7 @@
         "id": "f86c70288",
         "check": "fail",
         "field": null,
-        "seen": 37
+        "seen": 38
       }
     },
     {
@@ -384,7 +384,7 @@
       "firstFailureAt": "2026-11-30T00:24:52.715Z",
       "lastObservedAt": "2026-12-01T00:55:25.241Z",
       "counters": {
-        "observations": 109,
+        "observations": 110,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -441,18 +441,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step.",
+      "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev, www.x402financialdata.com).",
       "firstFailureAt": "2026-11-29T16:01:31.874Z",
-      "lastObservedAt": "2026-11-30T09:09:22.782Z",
+      "lastObservedAt": "2026-12-01T01:59:59.653Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -461,8 +461,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-11-30T09:09:22.782Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-02T09:09:22.782Z"
+      "lastTryAt": "2026-12-01T01:59:59.653Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T01:59:59.653Z"
     }
   ],
   "policySkips": [
@@ -485,6 +485,13 @@
       "play": "pay-outside",
       "at": "2026-11-30T09:09:22.782Z",
       "reason": "No vetted outside service under $1 fits this step.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-01T01:59:59.653Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev, www.x402financialdata.com).",
       "filter": "hb141:no-fit"
     }
   ],
