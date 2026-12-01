@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T19:11:17.409Z",
+  "at": "2026-12-01T19:12:43.653Z",
   "step": {
     "id": "hl-1071-t-a71fd20d",
     "kind": "selfTest",
@@ -11,7 +11,8 @@
     "openedAt": "2026-12-01T13:01:53.272Z"
   },
   "reasons": [
-    "rp-1071-t-llmd-component-version-gap"
+    "rp-1071-t-llmd-component-version-gap",
+    "rp-1071-l-llmd-component-version-gap"
   ],
   "failures": 1,
   "ignored": 0,
@@ -311,7 +312,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T14:07:10.447Z",
       "counters": {
-        "observations": 1306,
+        "observations": 1312,
         "failedAttempts": 10,
         "consecutive": 7,
         "sameCause": 3,
@@ -465,7 +466,7 @@
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
       "lastObservedAt": "2026-12-01T12:31:14.000Z",
       "counters": {
-        "observations": 28,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -487,7 +488,7 @@
         "id": "ff7b213b2",
         "check": "fail",
         "field": null,
-        "seen": 28
+        "seen": 29
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -534,6 +535,40 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-1071-l-llmd-component-version-gap",
+      "artifact": "llmd-component-version-gap",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool llmd-component-version-gap is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#65), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T19:11:15.242Z",
+      "lastObservedAt": "2026-12-01T19:11:15.242Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T19:11:15.242Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -777,6 +812,11 @@
         "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-l-llmd-component-version-gap",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
