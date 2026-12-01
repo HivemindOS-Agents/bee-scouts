@@ -1,11 +1,9 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-01T12:28:02.196Z",
+  "status": "ok",
+  "at": "2026-12-01T15:34:26.384Z",
   "step": null,
-  "reasons": [
-    "rp-632-s-publish-dataset"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -40,7 +38,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-12T10:05:17.691Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-12T10:05:17.691Z",
+      "cause_code": "frozen-not-clean",
+      "cause_class": "defect",
+      "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
       "id": "rp-632-t-fixture-card-web",
@@ -71,7 +73,11 @@
       "escalation": "Parked after 3 acknowledged failed attempts on the self-test of tools/fixture-card-web/. Latest cause: FAIL sample data/ directory not found at /home/runner/work/bee-self-test/bee-self-test/work/tools/fixture-card-web/fixture_card_test_fixtures/out/data\n- 2026-11-12T12:18:00.000Z failed (not yet delivered): FAIL verify command not found [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43216592478]\n- 2026-11-12T12:51:50.000Z failed: FAIL sample data/ directory not found at /home/runner/work/bee-self-test/bee-self-test/work/tools/fixture-card-web/fixture_card_test_fixtures/out/data [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43221778879]\n- 2026-11-12T13:32:12.000Z failed: FAIL sample data/ directory not found at /home/runner/work/bee-self-test/bee-self-test/work/tools/fixture-card-web/fixture_card_test_fixtures/out/data [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43228200342]\n- 2026-11-12T14:07:48.000Z failed: FAIL fixture_card.py exited 1 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43233960617]",
       "lastTryAt": "2026-11-12T18:06:14.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-12T18:06:14.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-t-run-record-lint",
@@ -102,7 +108,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-13T10:32:10.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-13T10:32:10.000Z",
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
     },
     {
       "id": "rp-632-t-hf-trending-models",
@@ -133,7 +143,11 @@
       "escalation": "Parked after 3 acknowledged failed attempts on the self-test of tools/hf-trending-models/. Latest cause: FAIL unexpected survivors: acme/aurora-7b, acme/aurora-7b-gptq, arcturus/aurora-7b-awq, beta/nebula-13b, fleet/a1, fleet/a2, fleet/a3, fleet/a4, fleet/a5, epsilon/longctx-8b\n- 2026-11-14T09:41:08.000Z failed (not yet delivered): FAIL unexpected survivors: acme/aurora-7b-gptq, fleet/a2, fleet/a3, fleet/a4, fleet/a5, fleet/a6 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43581699189]\n- 2026-11-14T15:52:03.000Z failed (not yet delivered): FAIL unexpected survivors: acme/aurora-7b-gptq, fleet/a2, fleet/a3, fleet/a4, fleet/a5, fleet/a6 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43612446654]\n- 2026-11-15T00:31:27.000Z failed: FAIL unexpected survivors: acme/aurora-7b-gptq, fleet/a2, fleet/a3, fleet/a4, fleet/a5, fleet/a6 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43658576782]\n- 2026-11-15T01:06:55.000Z failed: FAIL unexpected survivors: acme/aurora-7b, acme/aurora-7b-gptq, arcturus/aurora-7b-awq, beta/nebula-13b, fleet/a1, fleet/a2, fleet/a3, fleet/a4, fleet/a5, epsilon/longctx-8b [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43661497415]\n- 2026-11-15T01:40:41.000Z failed: FAIL arcturus/aurora-7b-awq why contains 'quantization of a trending model': got 'no clear why - popular but unremarkable' [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43664185945]",
       "lastTryAt": "2026-11-16T06:21:12.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-16T06:21:12.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-t-hf-run-lint-fixture-card",
@@ -164,7 +178,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-16T00:20:47.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-16T00:20:47.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-t-run-record-lint-fixtures",
@@ -195,7 +213,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-17T02:24:04.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-17T02:24:04.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-s-media",
@@ -226,7 +248,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-17T03:26:45.397Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-18T13:04:17.703Z",
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-t-run-record-lint-dataset-export",
@@ -257,7 +283,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-19T00:59:26.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-19T00:59:26.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-t-call-home-repro-test",
@@ -288,7 +318,11 @@
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/call-home-repro-test/. It stays parked until its files change. Latest cause: FAIL accept [redacted]: 'redacted' does not appear to be an IPv4 or IPv6 address\n- 2026-11-19T20:10:07.000Z failed (not yet delivered): FAIL accept [redacted]: 'redacted' does not appear to be an IPv4 or IPv6 address [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44605815567]\n- 2026-11-19T20:42:13.000Z failed: FAIL accept [redacted]: 'redacted' does not appear to be an IPv4 or IPv6 address [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44611319199]",
       "lastTryAt": "2026-11-20T00:09:20.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-20T00:09:20.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-s-research",
@@ -319,7 +353,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-21T11:08:38.293Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-21T11:08:38.293Z",
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-t-card-fixtures-checker-examples-extract",
@@ -350,7 +388,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-21T22:06:01.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-21T22:06:01.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-t-fastify-decorators-maintenance-status",
@@ -381,7 +423,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-22T11:34:12.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-22T11:34:12.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-t-uniswap-v4-core-release-watch",
@@ -412,7 +458,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-25T21:22:08.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-25T21:22:08.000Z",
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-t-hf-issue-comment-draft",
@@ -443,7 +493,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-28T15:48:30.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-28T15:48:30.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-s-publish-dataset",
@@ -452,12 +506,12 @@
       "state": "PARKED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its publish-dataset play: its judge, its notes and its step record gave none.",
+      "cause": "The publish pre-check refused it: it names tools/opendesign-9552-repro-checklist/, whose self-test has not passed since its last commit.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
       "lastObservedAt": "2026-12-01T10:00:25.139Z",
       "counters": {
-        "observations": 266,
+        "observations": 278,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 3,
@@ -478,7 +532,20 @@
       "reopened": {
         "at": "2026-11-30T17:07:06.850Z",
         "why": "reopened: judge failed (row 140, 30 Nov 2026)"
-      }
+      },
+      "namedFolder": {
+        "tool": "opendesign-9552-repro-checklist",
+        "onBranch": true,
+        "at": "2026-12-01T10:00:25.139Z"
+      },
+      "parkedExternal": {
+        "at": "2026-12-01T15:34:26.384Z",
+        "reason": "3 publish tries in a row failed for one reason: The publish pre-check refused it: it names tools/opendesign-9552-repro-checklist/, whose self-test has not passed since its last commit. Make it pass first; nothing was uploaded.",
+        "ask": "opendesign-9552-repro-checklist"
+      },
+      "cause_code": "publish-parked",
+      "cause_class": "external",
+      "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
     },
     {
       "id": "rp-632-t-opendesign-9552-repro-checklist",
@@ -509,7 +576,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-30T16:21:04.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-30T16:21:04.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -539,7 +610,10 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-01T12:26:47.234Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T12:26:47.234Z"
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T12:26:47.234Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -642,7 +716,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-01T06:54:05.975Z",
+  "computersAt": "2026-12-01T12:58:53.419Z",
   "rateLimits": {
     "day": "2026-12-01",
     "hosts": [
@@ -728,5 +802,18 @@
         "buildShip": 0.25149700598802394
       }
     ]
+  },
+  "launchHealth": {
+    "rule": "hb130",
+    "clear": true,
+    "blocking": [],
+    "shown": [
+      {
+        "id": "rp-632-s-publish-dataset",
+        "cause_code": "publish-parked",
+        "cause_class": "external"
+      }
+    ],
+    "needsFunding": false
   }
 }
