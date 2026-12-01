@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T23:50:49.311Z",
+  "at": "2026-12-01T23:52:08.048Z",
   "step": null,
   "reasons": [
     "rp-864-l-herdr-5799-repro-checklist"
@@ -58,7 +58,7 @@
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
       "lastObservedAt": "2026-12-01T19:34:56.777Z",
       "counters": {
-        "observations": 65,
+        "observations": 66,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -120,13 +120,13 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e2). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
-      "lastObservedAt": "2026-12-01T23:34:35.000Z",
+      "lastObservedAt": "2026-12-01T23:50:53.549Z",
       "counters": {
         "observations": 52,
         "failedAttempts": 2,
@@ -137,17 +137,23 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-01T23:34:00.521Z"
+        "state": "delivered",
+        "at": "2026-12-01T23:50:59.198Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46771019137)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T23:34:35.000Z",
+      "lastTryAt": "2026-12-01T23:50:59.198Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "a7ea92f8f281e160ea6fefbc08828dbef19ac66e",
-      "closedAt": "2026-12-01T23:34:35.000Z",
+      "testEditHold": {
+        "since": "2026-12-01T23:50:53.549Z",
+        "receipts": [
+          "rp-864-t-herdr-5799-repro-checklist--e2"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -299,6 +305,11 @@
         "id": "rp-864-l-herdr-5799-repro-checklist",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-herdr-5799-repro-checklist",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
