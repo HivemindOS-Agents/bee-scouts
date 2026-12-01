@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T19:12:43.653Z",
+  "at": "2026-12-01T20:20:28.626Z",
   "step": {
     "id": "hl-1071-t-a71fd20d",
     "kind": "selfTest",
@@ -12,7 +12,8 @@
   },
   "reasons": [
     "rp-1071-t-llmd-component-version-gap",
-    "rp-1071-l-llmd-component-version-gap"
+    "rp-1071-l-llmd-component-version-gap",
+    "rp-1071-s-pay-outside"
   ],
   "failures": 1,
   "ignored": 0,
@@ -305,20 +306,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
+      "cause": "The publish pre-check refused it: it names tools/llmd-component-version-gap/, whose self-test has not passed since its last commit.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
-      "lastObservedAt": "2026-12-01T14:07:10.447Z",
+      "lastObservedAt": "2026-12-01T20:15:06.187Z",
       "counters": {
-        "observations": 1312,
-        "failedAttempts": 10,
-        "consecutive": 7,
-        "sameCause": 3,
+        "observations": 1361,
+        "failedAttempts": 11,
+        "consecutive": 8,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
-        "sameCauseRun": 3
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -327,7 +328,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: base-v4-hooks-index cannot be published as a dataset: tool_no_data.\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T14:23:17.678Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586:1795962125613:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T20:28:37.190Z passed (not yet delivered):  [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:587:1795983998173:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-30T00:57:03.930Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796000223930]\n- 2026-11-30T07:00:40.583Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796022040583]\nEscalated 2026-11-30T17:04:15.835Z: parked 50 h with no new input.",
-      "lastTryAt": "2026-12-01T14:07:10.447Z",
+      "lastTryAt": "2026-12-01T20:15:06.187Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -339,6 +340,11 @@
       "reopened": {
         "at": "2026-11-30T17:04:15.835Z",
         "why": "reopened: judge failed (row 140, 30 Nov 2026)"
+      },
+      "namedFolder": {
+        "tool": "llmd-component-version-gap",
+        "onBranch": true,
+        "at": "2026-12-01T20:15:06.187Z"
       },
       "parkedExternal": {
         "at": "2026-12-01T15:44:37.241Z",
@@ -466,7 +472,7 @@
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
       "lastObservedAt": "2026-12-01T12:31:14.000Z",
       "counters": {
-        "observations": 29,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -488,7 +494,7 @@
         "id": "ff7b213b2",
         "check": "fail",
         "field": null,
-        "seen": 29
+        "seen": 37
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -548,7 +554,7 @@
       "firstFailureAt": "2026-12-01T19:11:15.242Z",
       "lastObservedAt": "2026-12-01T19:11:15.242Z",
       "counters": {
-        "observations": 1,
+        "observations": 9,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -574,34 +580,36 @@
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev, x402.agentindex.world).",
-      "firstFailureAt": "2026-11-30T03:06:50.740Z",
-      "lastObservedAt": "2026-12-01T14:09:55.496Z",
+      "cause": "router.sasona.ai did not give a price that matches its listing.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T20:19:15.440Z",
+      "lastObservedAt": "2026-12-01T20:19:15.440Z",
       "counters": {
-        "observations": 5,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
+        "sameCauseRun": 1,
         "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T14:09:55.496Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T14:09:55.496Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-01T20:19:15.440Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -721,15 +729,15 @@
     "day": "2026-12-01",
     "hosts": [
       {
-        "host": "github.com",
-        "today": 0,
+        "host": "api.cdp.coinbase.com",
+        "today": 1,
         "week": 2,
         "rising": false
       },
       {
-        "host": "api.cdp.coinbase.com",
+        "host": "github.com",
         "today": 0,
-        "week": 1,
+        "week": 2,
         "rising": false
       }
     ]
@@ -816,6 +824,11 @@
       {
         "id": "rp-1071-l-llmd-component-version-gap",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-pay-outside",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
