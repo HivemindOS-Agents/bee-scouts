@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-01T23:57:07.942Z",
+  "at": "2026-12-01T23:58:45.977Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary",
@@ -661,7 +661,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-01T19:58:00.551Z",
       "counters": {
-        "observations": 726,
+        "observations": 728,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -777,48 +777,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-547-t-gfx950-step-headings-check",
-      "artifact": "gfx950-step-headings-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: good sample has no errors: ['Step 1 carries 2 labels (FACT, DERIVED); exactly one FACT/DERIVED/UNKNOWN label is required', 'Step 2 carries 2 labels (DERIVED, UNKNOWN); exactly one FACT/DERIVED/U",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-30T07:32:47.000Z",
-      "lastObservedAt": "2026-12-01T23:26:30.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-01T22:54:07.612Z"
-      },
-      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46769735896)",
-      "escalation": null,
-      "lastTryAt": "2026-12-01T23:26:30.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "da455a8762d8155bbca759092dcb201b99708739",
-      "fingerprint": {
-        "id": "fc1218cb4",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-01T23:26:30.000Z",
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-547-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -830,7 +788,7 @@
       "firstFailureAt": "2026-12-01T22:51:16.561Z",
       "lastObservedAt": "2026-12-01T22:51:16.561Z",
       "counters": {
-        "observations": 9,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -852,6 +810,48 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-547-t-gfx950-step-headings-check",
+      "artifact": "gfx950-step-headings-check",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e5). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-11-30T07:32:47.000Z",
+      "lastObservedAt": "2026-12-01T23:57:11.898Z",
+      "counters": {
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 1,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "delivered",
+        "at": "2026-12-01T23:57:24.997Z"
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T23:57:24.997Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-01T23:57:11.898Z",
+        "receipts": [
+          "rp-547-t-gfx950-step-headings-check--e5"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "policySkips": [
@@ -922,12 +922,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-547-D22-tools/gfx950-step-headings-check/SUMMARY.md",
-          "released": "rp-547-t-gfx950-step-headings-check"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -1072,6 +1067,11 @@
         "id": "rp-547-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-gfx950-step-headings-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
