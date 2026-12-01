@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T11:20:43.673Z",
+  "at": "2026-12-01T13:28:04.145Z",
   "step": {
     "id": "hl-864-t-52cdcfb2",
     "kind": "selfTest",
@@ -15,6 +15,7 @@
     "rp-864-t-herdr-5799-repro-checklist",
     "rp-864-l-card-claim-check",
     "rp-864-l-herdr-5799-repro-checklist",
+    "rp-864-s-pay-outside",
     "failing: card-claim-check x6",
     "failing: herdr-5799-repro-checklist x2"
   ],
@@ -35,7 +36,7 @@
       "firstFailureAt": "2026-11-30T19:35:29.000Z",
       "lastObservedAt": "2026-12-01T10:48:45.000Z",
       "counters": {
-        "observations": 35,
+        "observations": 44,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -57,7 +58,7 @@
         "id": "fdd025e4c",
         "check": "fail [redacted] seen as ip literal",
         "field": null,
-        "seen": 25
+        "seen": 34
       }
     },
     {
@@ -72,7 +73,7 @@
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
       "lastObservedAt": "2026-12-01T07:40:26.000Z",
       "counters": {
-        "observations": 14,
+        "observations": 23,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -94,7 +95,7 @@
         "id": "fb543d0ff",
         "check": "fail detail of r-# appears in markdown",
         "field": null,
-        "seen": 9
+        "seen": 18
       }
     },
     {
@@ -107,9 +108,9 @@
       "cause": "HiveOS Evidence Lab: the tool card-claim-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
-      "lastObservedAt": "2026-12-01T07:07:09.640Z",
+      "lastObservedAt": "2026-12-01T13:25:01.294Z",
       "counters": {
-        "observations": 11,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -138,9 +139,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-5799-repro-checklist is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
-      "lastObservedAt": "2026-12-01T07:07:09.640Z",
+      "lastObservedAt": "2026-12-01T13:25:01.294Z",
       "counters": {
-        "observations": 11,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -156,6 +157,37 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-01T07:07:09.640Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-864-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service was used under the cap, and the output did not report none fits with the services compared; it only reported a price mismatch for one service with nothing paid.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T13:26:52.188Z",
+      "lastObservedAt": "2026-12-01T13:26:52.188Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T13:26:52.188Z",
       "receiver": null,
       "suspended": null
     }
