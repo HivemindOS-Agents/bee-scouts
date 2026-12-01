@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T14:34:03.682Z",
+  "at": "2026-12-01T14:49:48.037Z",
   "step": {
     "id": "hl-864-t-52cdcfb2",
     "kind": "selfTest",
@@ -15,6 +15,7 @@
     "rp-864-l-card-claim-check",
     "rp-864-l-herdr-5799-repro-checklist",
     "rp-864-s-pay-outside",
+    "rp-864-t-card-claim-check",
     "failing: herdr-5799-repro-checklist x2"
   ],
   "failures": 2,
@@ -22,44 +23,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-864-t-card-claim-check",
-      "artifact": "card-claim-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL [redacted] seen as IP literal",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-30T19:35:29.000Z",
-      "lastObservedAt": "2026-12-01T14:03:52.000Z",
-      "counters": {
-        "observations": 46,
-        "failedAttempts": 6,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 5,
-        "recurrences": 0,
-        "sameCauseRun": 3
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-30T20:08:25.263Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46663040063)",
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (5 in all, 4 after it was delivered) on the self-test of tools/card-claim-check/. It stays parked until its files change. Latest cause: FAIL [redacted] seen as IP literal\n- 2026-11-30T19:35:29.000Z failed (not yet delivered): socket.gaierror: [Errno -2] Name or service not known [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46496845251]\n- 2026-11-30T20:09:01.000Z failed: socket.gaierror: [Errno -2] Name or service not known [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46502871642]\n- 2026-11-30T23:19:54.000Z failed: socket.gaierror: [Errno -2] Name or service not known [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46535557212]\n- 2026-12-01T00:21:50.000Z failed: FAIL [redacted] seen as IP literal [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46544517421]\n- 2026-12-01T01:23:36.000Z failed: FAIL [redacted] seen as IP literal [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46552905174]",
-      "lastTryAt": "2026-12-01T14:03:52.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "72bc1b7f6077003693e0df3f5d54c42c57300024",
-      "fingerprint": {
-        "id": "fdd025e4c",
-        "check": "fail [redacted] seen as ip literal",
-        "field": null,
-        "seen": 36
-      }
-    },
     {
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
@@ -72,7 +35,7 @@
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
       "lastObservedAt": "2026-12-01T07:40:26.000Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -94,7 +57,7 @@
         "id": "fb543d0ff",
         "check": "fail detail of r-# appears in markdown",
         "field": null,
-        "seen": 22
+        "seen": 23
       }
     },
     {
@@ -109,7 +72,7 @@
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
       "lastObservedAt": "2026-12-01T13:25:01.294Z",
       "counters": {
-        "observations": 24,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -140,7 +103,7 @@
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
       "lastObservedAt": "2026-12-01T13:25:01.294Z",
       "counters": {
-        "observations": 24,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -171,7 +134,7 @@
       "firstFailureAt": "2026-12-01T13:26:52.188Z",
       "lastObservedAt": "2026-12-01T13:26:52.188Z",
       "counters": {
-        "observations": 5,
+        "observations": 6,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -187,6 +150,37 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-01T13:26:52.188Z",
+      "receiver": null,
+      "suspended": null
+    },
+    {
+      "id": "rp-864-t-card-claim-check",
+      "artifact": "card-claim-check",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-11-30T19:35:29.000Z",
+      "lastObservedAt": "2026-12-01T14:34:07.103Z",
+      "counters": {
+        "observations": 46,
+        "failedAttempts": 6,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 5,
+        "recurrences": 0,
+        "sameCauseRun": 3
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T14:03:52.000Z",
       "receiver": null,
       "suspended": null
     }
