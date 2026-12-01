@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T22:55:56.336Z",
+  "at": "2026-12-01T23:11:26.579Z",
   "step": {
     "id": "hl-1071-t-a71fd20d",
     "kind": "selfTest",
@@ -313,7 +313,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T20:15:06.187Z",
       "counters": {
-        "observations": 1421,
+        "observations": 1427,
         "failedAttempts": 11,
         "consecutive": 8,
         "sameCause": 1,
@@ -472,7 +472,7 @@
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
       "lastObservedAt": "2026-12-01T12:31:14.000Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -494,47 +494,11 @@
         "id": "ff7b213b2",
         "check": "fail",
         "field": null,
-        "seen": 47
+        "seen": 48
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
-      "artifact": "avalanche-v4-hook-source-fetch",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e3). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-29T21:17:45.000Z",
-      "lastObservedAt": "2026-12-01T22:25:32.000Z",
-      "counters": {
-        "observations": 131,
-        "failedAttempts": 7,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 6,
-        "recurrences": 0,
-        "sameCauseRun": 7
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-01T18:55:51.340Z"
-      },
-      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46759492749)",
-      "escalation": null,
-      "lastTryAt": "2026-12-01T22:25:32.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "70041120f0f826cd4f3c836c73ad3112119e399f",
-      "closedAt": "2026-12-01T22:25:32.000Z",
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-l-llmd-component-version-gap",
@@ -548,7 +512,7 @@
       "firstFailureAt": "2026-12-01T19:11:15.242Z",
       "lastObservedAt": "2026-12-01T19:11:15.242Z",
       "counters": {
-        "observations": 19,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -582,7 +546,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-01T20:19:15.440Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -604,6 +568,48 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
+      "artifact": "avalanche-v4-hook-source-fetch",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e4). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-11-29T21:17:45.000Z",
+      "lastObservedAt": "2026-12-01T22:56:00.163Z",
+      "counters": {
+        "observations": 131,
+        "failedAttempts": 7,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 6,
+        "recurrences": 0,
+        "sameCauseRun": 7
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T22:25:32.000Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-01T22:56:00.163Z",
+        "receipts": [
+          "rp-1071-t-avalanche-v4-hook-source-fetch--e4"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "policySkips": [
@@ -819,6 +825,11 @@
         "id": "rp-1071-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
