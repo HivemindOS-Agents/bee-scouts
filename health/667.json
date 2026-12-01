@@ -1,10 +1,9 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-01T14:55:32.204Z",
+  "at": "2026-12-01T15:57:59.656Z",
   "step": null,
   "reasons": [
-    "rp-667-s-propose",
     "rp-667-s-agents"
   ],
   "failures": 0,
@@ -41,7 +40,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-13T05:44:50.000Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-13T05:44:50.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-667-f-cardkeys",
@@ -72,7 +75,11 @@
       "escalation": null,
       "lastTryAt": "2026-11-13T07:41:22.338Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "closedAt": "2026-11-13T07:41:22.338Z",
+      "cause_code": "frozen-not-clean",
+      "cause_class": "defect",
+      "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
       "id": "rp-667-s-propose",
@@ -103,7 +110,10 @@
       "escalation": null,
       "lastTryAt": "2026-11-20T06:17:44.280Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-667-s-agents",
@@ -134,7 +144,10 @@
       "escalation": null,
       "lastTryAt": "2026-11-22T00:17:57.425Z",
       "receiver": null,
-      "suspended": null
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -159,6 +172,55 @@
       ],
       "contradictions": []
     }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "precondition_unmet",
+      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
+      "reopenOn": [
+        "USDC added to its wallet"
+      ]
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-21T06:14:08.559Z",
+    "balance": 1004780,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 241,
+    "refusals": 8,
+    "resumedAt": "2026-12-01T14:33:36.614Z",
+    "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-01T12:32:47.993Z",
@@ -235,5 +297,23 @@
         "buildShip": null
       }
     ]
+  },
+  "launchHealth": {
+    "rule": "hb130",
+    "clear": true,
+    "blocking": [],
+    "shown": [
+      {
+        "id": "rp-667-s-propose",
+        "cause_code": "model-output",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-667-s-agents",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      }
+    ],
+    "needsFunding": false
   }
 }
