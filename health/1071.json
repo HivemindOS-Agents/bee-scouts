@@ -1,13 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T10:10:25.014Z",
-  "step": null,
+  "at": "2026-12-01T13:01:56.525Z",
+  "step": {
+    "id": "hl-1071-t-a71fd20d",
+    "kind": "selfTest",
+    "tool": "llmd-component-version-gap",
+    "play": "build",
+    "action": "Make the self-test of tools/llmd-component-version-gap/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-01T13:01:53.272Z"
+  },
   "reasons": [
     "rp-1071-s-publish-dataset",
-    "rp-1071-t-avalanche-v4-hook-source-fetch"
+    "rp-1071-t-avalanche-v4-hook-source-fetch",
+    "rp-1071-t-llmd-component-version-gap"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -273,7 +281,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T08:02:57.950Z",
       "counters": {
-        "observations": 1077,
+        "observations": 1143,
         "failedAttempts": 9,
         "consecutive": 6,
         "sameCause": 2,
@@ -427,6 +435,43 @@
       "suspended": null
     },
     {
+      "id": "rp-1071-t-llmd-component-version-gap",
+      "artifact": "llmd-component-version-gap",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: four pins found",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T12:31:14.000Z",
+      "lastObservedAt": "2026-12-01T12:31:14.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-01T12:31:14.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "ff7b213b2",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      }
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -569,7 +614,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-01T06:59:03.097Z",
+  "computersAt": "2026-12-01T13:01:53.272Z",
   "rateLimits": {
     "day": "2026-12-01",
     "hosts": [
