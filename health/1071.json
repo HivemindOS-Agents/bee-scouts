@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T06:59:07.455Z",
+  "at": "2026-12-01T07:14:43.040Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
-    "rp-1071-l-avalanche-v4-hook-source-fetch",
     "rp-1071-t-avalanche-v4-hook-source-fetch"
   ],
   "failures": 0,
@@ -274,7 +273,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T01:58:33.024Z",
       "counters": {
-        "observations": 992,
+        "observations": 998,
         "failedAttempts": 8,
         "consecutive": 5,
         "sameCause": 1,
@@ -338,17 +337,17 @@
       "id": "rp-1071-l-avalanche-v4-hook-source-fetch",
       "artifact": "avalanche-v4-hook-source-fetch",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool avalanche-v4-hook-source-fetch is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#667), today · fresh until 2026-12-07 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-30T00:24:52.715Z",
-      "lastObservedAt": "2026-12-01T00:55:25.241Z",
+      "lastObservedAt": "2026-12-01T06:59:03.834Z",
       "counters": {
         "observations": 129,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -359,9 +358,9 @@
         "at": "2026-12-01T00:08:17.867Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #667 came back REPRODUCED at f971ab9",
       "escalation": null,
-      "lastTryAt": "2026-12-01T00:08:17.867Z",
+      "lastTryAt": "2026-12-01T06:59:03.834Z",
       "receiver": null,
       "suspended": null
     },
