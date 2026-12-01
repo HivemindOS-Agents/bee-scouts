@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T01:11:10.642Z",
+  "at": "2026-12-01T01:59:36.510Z",
   "step": null,
   "reasons": [
     "rp-1071-s-publish-dataset",
@@ -268,20 +268,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "base-v4-hooks-index cannot be published as a dataset: tool_no_data.",
+      "cause": "No reason was recorded for this failure of its publish-dataset play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
-      "lastObservedAt": "2026-11-30T18:56:30.039Z",
+      "lastObservedAt": "2026-12-01T01:58:33.024Z",
       "counters": {
-        "observations": 847,
-        "failedAttempts": 7,
-        "consecutive": 4,
-        "sameCause": 4,
+        "observations": 872,
+        "failedAttempts": 8,
+        "consecutive": 5,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
-        "sameCauseRun": 4
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -290,13 +290,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: base-v4-hooks-index cannot be published as a dataset: tool_no_data.\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T14:23:17.678Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586:1795962125613:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T20:28:37.190Z passed (not yet delivered):  [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:587:1795983998173:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-30T00:57:03.930Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796000223930]\n- 2026-11-30T07:00:40.583Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796022040583]\nEscalated 2026-11-30T17:04:15.835Z: parked 50 h with no new input.",
-      "lastTryAt": "2026-11-30T18:56:30.039Z",
+      "lastTryAt": "2026-12-01T01:58:33.024Z",
       "receiver": {
-        "who": "HivemindOS host: the repair rule (HB-065)",
+        "who": "HivemindOS host: its step record",
         "by": "rule",
-        "at": "2026-11-30T17:04:15.835Z",
-        "returned": "Escalated with its reason: base-v4-hooks-index cannot be published as a dataset: tool_no_data. The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
-        "returnedAt": "2026-11-30T17:04:15.835Z"
+        "at": "2026-12-01T01:59:36.510Z",
+        "returned": "No reason was recorded for these failures: the record is the gap, not the agent's work. It closes on this play's next done step.",
+        "returnedAt": "2026-12-01T01:59:36.510Z"
       },
       "suspended": null,
       "reopened": {
@@ -347,7 +347,7 @@
       "firstFailureAt": "2026-11-29T21:17:45.000Z",
       "lastObservedAt": "2026-12-01T00:08:54.000Z",
       "counters": {
-        "observations": 111,
+        "observations": 115,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 2,
@@ -369,7 +369,7 @@
         "id": "f86c70288",
         "check": "fail",
         "field": null,
-        "seen": 33
+        "seen": 37
       }
     },
     {
@@ -384,7 +384,7 @@
       "firstFailureAt": "2026-11-30T00:24:52.715Z",
       "lastObservedAt": "2026-12-01T00:55:25.241Z",
       "counters": {
-        "observations": 105,
+        "observations": 109,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
