@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-01T17:31:50.039Z",
+  "at": "2026-12-01T19:51:24.600Z",
   "step": {
     "id": "hl-864-t-52cdcfb2",
     "kind": "selfTest",
@@ -12,9 +12,7 @@
   },
   "reasons": [
     "rp-864-t-herdr-5799-repro-checklist",
-    "rp-864-l-card-claim-check",
     "rp-864-l-herdr-5799-repro-checklist",
-    "rp-864-s-pay-outside",
     "failing: herdr-5799-repro-checklist x2"
   ],
   "failures": 2,
@@ -34,7 +32,7 @@
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
       "lastObservedAt": "2026-12-01T07:40:26.000Z",
       "counters": {
-        "observations": 41,
+        "observations": 50,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -56,7 +54,7 @@
         "id": "fb543d0ff",
         "check": "fail detail of r-# appears in markdown",
         "field": null,
-        "seen": 36
+        "seen": 45
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -66,17 +64,17 @@
       "id": "rp-864-l-card-claim-check",
       "artifact": "card-claim-check",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool card-claim-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
-      "lastObservedAt": "2026-12-01T13:25:01.294Z",
+      "lastObservedAt": "2026-12-01T19:34:56.777Z",
       "counters": {
-        "observations": 38,
+        "observations": 46,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -87,11 +85,12 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #1071 came back REPRODUCED at 1d0c51e",
       "escalation": null,
-      "lastTryAt": "2026-12-01T07:07:09.640Z",
+      "lastTryAt": "2026-12-01T19:34:56.777Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-01T19:34:56.777Z",
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -106,9 +105,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-5799-repro-checklist is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
-      "lastObservedAt": "2026-12-01T13:25:01.294Z",
+      "lastObservedAt": "2026-12-01T19:34:56.777Z",
       "counters": {
-        "observations": 38,
+        "observations": 47,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -134,17 +133,17 @@
       "id": "rp-864-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "No vetted service was used under the cap, and the output did not report none fits with the services compared; it only reported a price mismatch for one service with nothing paid.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T13:26:52.188Z",
-      "lastObservedAt": "2026-12-01T13:26:52.188Z",
+      "lastObservedAt": "2026-12-01T19:35:45.570Z",
       "counters": {
-        "observations": 19,
+        "observations": 28,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -155,11 +154,13 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a pay-outside step ended done (own-outside-20261201T193521Z); its judge passed (work/own-outside-20261201T193521Z.judgement.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-01T13:26:52.188Z",
+      "lastTryAt": "2026-12-01T19:35:45.570Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "own-outside-20261201T193521Z@steps-2026-11-30",
+      "closedAt": "2026-12-01T19:35:45.570Z",
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -306,18 +307,8 @@
         "cause_class": "defect"
       },
       {
-        "id": "rp-864-l-card-claim-check",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-864-l-herdr-5799-repro-checklist",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-864-s-pay-outside",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
