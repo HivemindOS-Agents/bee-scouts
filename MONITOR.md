@@ -111,7 +111,7 @@ Stopped in settings: #<n>, #<n>
 ### Step repairs (daily sweep)
 
 ```
-Sweep 2026-11-30 06:00 UTC
+Sweep 2026-12-01 06:00 UTC
 #21: pass
 #65: pass
 #86: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
@@ -124,15 +124,18 @@ Sweep 2026-11-30 06:00 UTC
 #228: pass
 #425: pass
 #544: pass
-#547: step:pay-outside escalated after 5 same-cause failures (5 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
-#547: step:publish-dataset parked after 2 same-cause failures (2 in all): The host's check refused the answer's format., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:pay-outside repairing, 1 failed attempt: No reason was recorded for this failure of its pay-outside play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:publish-dataset escalated after 2 same-cause failures (5 in all): No reason was recorded for this failure of its publish-dataset play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
 #576: pass
-#632: step:pay-outside escalated after 4 same-cause failures (4 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:publish-dataset parked after 2 same-cause failures (5 in all): No reason was recorded for this failure of its publish-dataset play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (the directory listed none under the cap)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
 #667: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#667: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 1854 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#667: step:agents parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 1854 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#1071: step:pay-outside escalated after 4 same-cause failures (4 in all): The step came to nothing, and no reason was recorded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
-Platform cause in 3 agents (#547, #632, #1071), pay-outside: the step came to nothing, and no reason was recorded.
+#667: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 4780 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
+#667: step:agents parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 4780 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
+#864: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
+#1071: step:publish-dataset escalated after 1 same-cause failures (8 in all): No reason was recorded for this failure of its publish-dataset play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+#1071: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev, www.x402financialdata.com)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+Platform cause in 3 agents (#547, #632, #1071), publish-dataset: no reason was recorded for this failure of its publish-dataset play: its judge, its notes and its step record gave none.
 ```
 
 ## Changes to the checks
