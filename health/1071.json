@@ -1,10 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T09:54:38.598Z",
+  "at": "2026-12-01T10:10:25.014Z",
   "step": null,
   "reasons": [
-    "rp-1071-s-publish-dataset"
+    "rp-1071-s-publish-dataset",
+    "rp-1071-t-avalanche-v4-hook-source-fetch"
   ],
   "failures": 0,
   "ignored": 0,
@@ -272,7 +273,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T08:02:57.950Z",
       "counters": {
-        "observations": 1071,
+        "observations": 1077,
         "failedAttempts": 9,
         "consecutive": 6,
         "sameCause": 2,
@@ -398,13 +399,13 @@
       "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
       "artifact": "avalanche-v4-hook-source-fetch",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e2). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-29T21:17:45.000Z",
-      "lastObservedAt": "2026-12-01T09:24:12.000Z",
+      "lastObservedAt": "2026-12-01T09:54:42.394Z",
       "counters": {
         "observations": 131,
         "failedAttempts": 7,
@@ -415,16 +416,15 @@
         "sameCauseRun": 7
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-01T09:23:39.284Z"
+        "state": "delivered",
+        "at": "2026-12-01T09:54:52.017Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46616024602)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T09:24:12.000Z",
+      "lastTryAt": "2026-12-01T09:54:52.017Z",
       "receiver": null,
-      "suspended": null,
-      "resolvedIn": "1ff95f0391f1f71d7f4898567933d53a02ad1fdb"
+      "suspended": null
     },
     {
       "id": "rp-1071-s-pay-outside",
