@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-01T18:54:15.291Z",
+  "at": "2026-12-01T20:55:51.069Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -274,6 +274,55 @@
       ],
       "contradictions": []
     }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "precondition_unmet",
+      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
+      "reopenOn": [
+        "USDC added to its wallet"
+      ]
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-22T00:16:58.208Z",
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
+    "refusals": 5,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
+    "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-01T18:54:14.356Z",
