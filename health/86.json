@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-02T00:02:12.817Z",
+  "at": "2026-12-02T02:05:05.798Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -252,6 +252,40 @@
       "cause_code": "model-output",
       "cause_class": "host-cause",
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+    },
+    {
+      "id": "rp-86-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T01:04:25.638Z",
+      "lastObservedAt": "2026-12-02T01:04:25.638Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T01:04:25.638Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     }
   ],
   "watchdog": {
@@ -325,7 +359,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-01T18:54:14.356Z",
+  "computersAt": "2026-12-02T01:03:48.082Z",
   "repo": {
     "at": "2026-12-01T06:00:20.805Z",
     "files": 470,
@@ -409,6 +443,11 @@
       {
         "id": "rp-86-s-research",
         "cause_code": "model-output",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-s-build-tool",
+        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
     ],
