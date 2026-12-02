@@ -1,14 +1,14 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-02T10:19:58.620Z",
+  "at": "2026-12-02T10:36:22.773Z",
   "step": {
-    "id": "hl-632-t-f2a41b0e",
+    "id": "hl-632-t-f9ebbe41",
     "kind": "selfTest",
     "tool": "asterdrive-release-timeline",
     "play": "build",
-    "action": "Build tools/asterdrive-release-timeline/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
-    "openedAt": "2026-12-02T10:03:42.196Z"
+    "action": "Make the self-test of tools/asterdrive-release-timeline/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-02T10:36:22.773Z"
   },
   "reasons": [
     "rp-632-t-asterdrive-release-timeline"
@@ -515,7 +515,7 @@
       "state": "ESCALATED",
       "failureClass": "MISSING_INPUT",
       "runner": null,
-      "cause": "The publish pre-check refused it: it names tools/asterdrive-release-timeline/, which is missing from its branch.",
+      "cause": "The publish pre-check refused it: it names tools/asterdrive-release-timeline/, whose self-test has not passed since its last commit.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
       "lastObservedAt": "2026-12-02T07:22:14.993Z",
@@ -550,7 +550,7 @@
       },
       "namedFolder": {
         "tool": "asterdrive-release-timeline",
-        "onBranch": false,
+        "onBranch": true,
         "at": "2026-12-02T07:22:14.993Z"
       },
       "parkedExternal": {
@@ -618,13 +618,13 @@
         "sameCauseRun": 0
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-02T10:03:50.532Z"
+        "state": "acknowledged",
+        "at": "2026-12-02T10:20:48.582Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T10:03:50.532Z",
+      "lastTryAt": "2026-12-02T10:20:48.582Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "named-folder-missing",
@@ -635,13 +635,13 @@
       "id": "rp-632-t-asterdrive-718-migration-stack",
       "artifact": "asterdrive-718-migration-stack",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e3). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T03:08:34.000Z",
-      "lastObservedAt": "2026-12-02T09:47:34.092Z",
+      "lastObservedAt": "2026-12-02T10:04:51.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -656,19 +656,13 @@
         "at": "2026-12-02T10:04:24.008Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46857444629)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T10:04:24.008Z",
+      "lastTryAt": "2026-12-02T10:04:51.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-02T09:47:34.092Z",
-        "receipts": [
-          "rp-632-t-asterdrive-718-migration-stack--e3"
-        ],
-        "requeuedAt": null,
-        "peerAskedAt": null
-      },
+      "resolvedIn": "fccb96f459c9fb7b3ce0c7fec06d7c32153c59bd",
+      "closedAt": "2026-12-02T10:04:51.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -898,11 +892,6 @@
         "id": "rp-632-t-asterdrive-release-timeline",
         "cause_code": "named-folder-missing",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-t-asterdrive-718-migration-stack",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
