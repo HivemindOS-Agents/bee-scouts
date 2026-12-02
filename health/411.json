@@ -1,14 +1,58 @@
 {
   "agent": "411",
   "status": "ok",
-  "at": "2026-12-02T21:37:31.298Z",
+  "at": "2026-12-02T21:58:58.678Z",
   "step": null,
   "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
-  "repairs": [],
+  "repairs": [
+    {
+      "id": "rp-411-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, www.x402financialdata.com). www.x402financialdata.com gave no price that match…",
+      "firstFailureAt": "2026-12-02T21:57:48.921Z",
+      "lastObservedAt": "2026-12-02T21:57:48.921Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T21:57:48.921Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T21:57:48.921Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
+    }
+  ],
+  "policySkips": [
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-02T21:57:48.921Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, www.x402financialdata.com). www.x402financialdata.com gave no price that match…",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-02T21:37:18.368Z",
     "version": "watchdog-v1",
@@ -68,7 +112,9 @@
   "computers": [],
   "computersAt": "2026-12-02T21:37:27.260Z",
   "publishable": {
-    "tools": [],
+    "tools": [
+      "receipt-lint"
+    ],
     "rejectedPlans": 0
   },
   "checkedServices": {
