@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "ok",
-  "at": "2026-12-02T07:46:41.518Z",
+  "at": "2026-12-02T08:49:58.869Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -150,7 +150,7 @@
         "receipts": [
           "rp-864-t-herdr-5799-repro-checklist--e4"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-02T08:32:40.819Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
@@ -169,7 +169,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-02T06:42:50.571Z",
       "counters": {
-        "observations": 8,
+        "observations": 13,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -198,18 +198,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, agent-data-tools.revmesh2074.workers.dev).",
+      "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
       "firstFailureAt": "2026-12-01T22:43:34.225Z",
-      "lastObservedAt": "2026-12-02T04:49:05.030Z",
+      "lastObservedAt": "2026-12-02T08:48:48.800Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -218,8 +218,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T04:49:05.030Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T04:49:05.030Z",
+      "lastTryAt": "2026-12-02T08:48:48.800Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T08:48:48.800Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -238,6 +238,13 @@
       "play": "pay-outside",
       "at": "2026-12-02T04:49:05.030Z",
       "reason": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-02T08:48:48.800Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -295,7 +302,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-02T02:26:49.443Z",
+  "computersAt": "2026-12-02T08:32:40.819Z",
   "rateLimits": {
     "day": "2026-12-02",
     "hosts": [
