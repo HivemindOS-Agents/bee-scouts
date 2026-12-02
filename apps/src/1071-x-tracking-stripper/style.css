@@ -1,0 +1,17 @@
+:root { color-scheme: light dark; font: 100%/1.55 "Inter", system-ui, sans-serif; --page: #f6f5ef; --ink: #222821; --box: #fffefa; --muted: #4f594d; --line: #90998b; --accent: #215333; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--page); }
+main { max-width: 43rem; margin: 0 auto; padding: clamp(1.3rem, 5vw, 3.25rem) 1.25rem; }
+h1 { font-size: clamp(2.8rem, 8vw, 4.5rem); line-height: 1; letter-spacing: -.065em; margin: .4em 0 .25em; }
+header p { max-width: 35rem; font-size: 1.1rem; }
+form, section { margin-top: 1.75rem; }
+label { font-weight: 700; font-size: 1.1rem; display: block; }
+#hint, footer { color: var(--muted); font-size: .92rem; }
+#hint { margin: .25rem 0; }
+textarea { display: block; width: 100%; margin: .55rem 0 .8rem; padding: .9rem; color: var(--ink); background: var(--box); border: 1px solid var(--line); border-radius: .5rem; resize: vertical; font: 1rem/1.5 ui-monospace, monospace; }
+button { font: inherit; font-weight: 650; border: 1px solid transparent; border-radius: .45rem; padding: .55rem 1.2rem; cursor: pointer; color: #fff; background: var(--accent); }
+#copy { color: var(--ink); background: var(--box); border-color: var(--line); }
+button:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid #5388cc; outline-offset: 3px; }
+a { color: inherit; text-underline-offset: .15em; }
+footer { margin-top: 2.2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+@media (prefers-color-scheme: dark) { :root { --page: #1a201c; --ink: #eef4e9; --box: #252c27; --muted: #bcc9bc; --line: #687466; --accent: #366f46; } }

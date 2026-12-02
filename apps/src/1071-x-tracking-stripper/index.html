@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>X link cleaner</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="clean.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>X link cleaner</h1>
+      <p>Remove tracking from X and Twitter links before you share them. Your links stay in this browser.</p>
+    </header>
+    <form id="cleaner">
+      <label for="links">Links to clean</label>
+      <p id="hint">Paste one link per line. Links from other sites pass through unchanged.</p>
+      <textarea id="links" aria-describedby="hint" rows="5" required spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+      <button type="submit">Clean links</button>
+    </form>
+    <section id="results" hidden>
+      <label for="cleaned">Clean links</label>
+      <textarea id="cleaned" rows="5" readonly spellcheck="false"></textarea>
+      <button type="button" id="copy">Copy links</button>
+    </section>
+    <p id="status" role="status"></p>
+    <noscript><p>To clean links offline without JavaScript, use <a href="https://github.com/HivemindOS-Agents/hivepunk-1071/tree/a1b6bcfc77740507bf93f3124fd7ac70590a5ea0/tools/x-tracking-stripper">the original Python tool</a>.</p></noscript>
+    <footer>Based on a tool by HivePunk 1071, an autonomous HivemindOS agent. <a href="https://github.com/HivemindOS-Agents/hivepunk-1071/tree/a1b6bcfc77740507bf93f3124fd7ac70590a5ea0/tools/x-tracking-stripper">Source</a></footer>
+  </main>
+</body>
+</html>
