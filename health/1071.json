@@ -1,11 +1,9 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-02T14:42:39.236Z",
+  "status": "ok",
+  "at": "2026-12-02T14:44:20.380Z",
   "step": null,
-  "reasons": [
-    "rp-1071-s-pay-outside"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -304,7 +302,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-02T09:33:35.027Z",
       "counters": {
-        "observations": 1643,
+        "observations": 1644,
         "failedAttempts": 14,
         "consecutive": 11,
         "sameCause": 4,
@@ -487,41 +485,6 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
-      "id": "rp-1071-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared; it only cited a price mismatch for api.kadec0.xyz, which the trace shows returned 405.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T20:19:15.440Z",
-      "lastObservedAt": "2026-12-02T02:22:55.244Z",
-      "counters": {
-        "observations": 136,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1,
-        "policySkips": 3
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-02T02:22:55.244Z",
-      "receiver": null,
-      "suspended": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
       "artifact": "avalanche-v4-hook-source-fetch",
       "kind": "selfTest",
@@ -598,6 +561,39 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-1071-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
+      "firstFailureAt": "2026-12-01T01:59:59.653Z",
+      "lastObservedAt": "2026-12-02T14:43:09.104Z",
+      "counters": {
+        "observations": 4,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 4
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T14:43:09.104Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T14:43:09.104Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -620,6 +616,13 @@
       "play": "pay-outside",
       "at": "2026-12-01T14:09:55.496Z",
       "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev, x402.agentindex.world).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-02T14:43:09.104Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -788,11 +791,6 @@
         "id": "rp-1071-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-1071-s-pay-outside",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-t-llmd-component-version-gap",
