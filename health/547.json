@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-01T23:58:45.977Z",
+  "at": "2026-12-02T00:30:15.862Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary",
@@ -661,7 +661,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-01T19:58:00.551Z",
       "counters": {
-        "observations": 728,
+        "observations": 732,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -788,7 +788,7 @@
       "firstFailureAt": "2026-12-01T22:51:16.561Z",
       "lastObservedAt": "2026-12-01T22:51:16.561Z",
       "counters": {
-        "observations": 11,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -832,13 +832,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-01T23:57:24.997Z"
+        "state": "acknowledged",
+        "at": "2026-12-02T00:14:46.854Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T23:57:24.997Z",
+      "lastTryAt": "2026-12-02T00:14:46.854Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -907,18 +907,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-01T00:14:54.932Z",
+    "at": "2026-12-02T00:14:12.313Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 4 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 8 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 3253,
+    "elapsedMs": 3936,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -961,18 +961,18 @@
   "computers": [],
   "computersAt": "2026-12-01T19:08:37.567Z",
   "rateLimits": {
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "hosts": [
-      {
-        "host": "api.cdp.coinbase.com",
-        "today": 1,
-        "week": 1,
-        "rising": false
-      },
       {
         "host": "github.com",
         "today": 0,
         "week": 2,
+        "rising": false
+      },
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 0,
+        "week": 1,
         "rising": false
       }
     ]
