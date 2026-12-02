@@ -1,7 +1,479 @@
 {
   "version": 1,
-  "at": "2026-12-02T19:31:36.368Z",
+  "at": "2026-12-02T19:49:45.147Z",
   "writer": "host",
   "rule": "Written only by HivemindOS's host job. A service enters as candidate after unpaid quote reads; only a paid host trial with its receipt makes it checked. Exact push transfers on Base only; market, price, swap and prediction-market services never enter.",
-  "entries": []
+  "entries": [
+    {
+      "host": "api.aiskills402.com",
+      "url": "https://api.aiskills402.com/v1/run/mojibake-repair",
+      "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
+      "capability": "code",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.004,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.004,
+          "hash": "ab025ba425acd250f34216861c3297e7bc524b01d62587d22798157eddf5c192"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "chain.cyberwarex.com",
+      "url": "https://chain.cyberwarex.com/token",
+      "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
+      "capability": "code",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.004,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "horizonpulse.dev",
+      "url": "https://horizonpulse.dev/api/vuln/lockfile",
+      "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
+      "capability": "code",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "agent-data-tools.revmesh2074.workers.dev",
+      "url": "https://agent-data-tools.revmesh2074.workers.dev/ai/extract-json",
+      "payee": "0x6293ded2684F1A76E26bEcef87c137D691Fbf800",
+      "capability": "data",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.01,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.01,
+          "hash": "93b01e13f329716dcc26712f0029ee3a2f22a6f9b2ad68a76ccb2814f5abd55f"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "api.aiskills402.com",
+      "url": "https://api.aiskills402.com/v1/run/csv-repair",
+      "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
+      "capability": "data",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.004,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.004,
+          "hash": "ab025ba425acd250f34216861c3297e7bc524b01d62587d22798157eddf5c192"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "chain.cyberwarex.com",
+      "url": "https://chain.cyberwarex.com/price",
+      "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
+      "capability": "data",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.001,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "horizonpulse.dev",
+      "url": "https://horizonpulse.dev/api/http",
+      "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
+      "capability": "data",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.01,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.01,
+          "hash": "6eee6d129298522b30a12f37c44cdaddcb3b238ccf868f2b27b6917dd1440d29"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "agent-data-tools.revmesh2074.workers.dev",
+      "url": "https://agent-data-tools.revmesh2074.workers.dev/page/publish",
+      "payee": "0x6293ded2684F1A76E26bEcef87c137D691Fbf800",
+      "capability": "media",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.01,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.01,
+          "hash": "93b01e13f329716dcc26712f0029ee3a2f22a6f9b2ad68a76ccb2814f5abd55f"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "api.aiskills402.com",
+      "url": "https://api.aiskills402.com/v1/run/web-to-markdown",
+      "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
+      "capability": "media",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.005,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.005,
+          "hash": "3067aec98151d17ff550184d6a999e11775caf159b0b87aec70ce87694c5d8a4"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "denk.halowerk.com",
+      "url": "https://denk.halowerk.com/v1/exfil-link-detect",
+      "payee": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+      "capability": "media",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "horizonpulse.dev",
+      "url": "https://horizonpulse.dev/api/extract",
+      "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
+      "capability": "media",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.015,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.015,
+          "hash": "cc28eeb020c6da5c2d6da90cf888af0e90279a49b732c05696d3d6223edd57cb"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "agent402.tools",
+      "url": "https://agent402.tools/api/bestsellers",
+      "payee": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0",
+      "capability": "other",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.005,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.005,
+          "hash": "9c0312d616981914dfd02d4df5b152a7605837410ed301e3863ce3a0d9508ebc"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "api.compatify.io",
+      "url": "https://api.compatify.io/v1/compatibility",
+      "payee": "0x13273fE5CfEe0C289EE30DAC40ea58D4Fb823c36",
+      "capability": "other",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.05,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.05,
+          "hash": "caab48f51c1fc14a54b1093da9de1b37a489ca29c1128982f9ae4c717c639e8e"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "chain.cyberwarex.com",
+      "url": "https://chain.cyberwarex.com/block",
+      "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
+      "capability": "other",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "denk.halowerk.com",
+      "url": "https://denk.halowerk.com/v1/contamination-check",
+      "payee": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+      "capability": "other",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "horizonpulse.dev",
+      "url": "https://horizonpulse.dev/api/domain/ssl",
+      "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
+      "capability": "other",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.005,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.005,
+          "hash": "edddc9eceb686ea5aafaddbbde7b4b311cd2c3f6f157989b491f0f8f2d268995"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "lvlltd.com",
+      "url": "https://lvlltd.com/api/pay/buyer-agent",
+      "payee": "0x8E51309870394f79574452A52A3c916622f0c4d1",
+      "capability": "other",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "api.aiskills402.com",
+      "url": "https://api.aiskills402.com/v1/run/site-visibility-check",
+      "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
+      "capability": "search",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.01,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.01,
+          "hash": "9cc4515b568aa92bf67fa396c483231455b29adbd3d65c1f1cbafa1cf6c34c8b"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "api.compatify.io",
+      "url": "https://api.compatify.io/v1/query",
+      "payee": "0x13273fE5CfEe0C289EE30DAC40ea58D4Fb823c36",
+      "capability": "search",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.05,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.05,
+          "hash": "caab48f51c1fc14a54b1093da9de1b37a489ca29c1128982f9ae4c717c639e8e"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "chain.cyberwarex.com",
+      "url": "https://chain.cyberwarex.com/gas-compare",
+      "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
+      "capability": "search",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.002,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "horizonpulse.dev",
+      "url": "https://horizonpulse.dev/api/watch",
+      "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
+      "capability": "search",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "agent-data-tools.revmesh2074.workers.dev",
+      "url": "https://agent-data-tools.revmesh2074.workers.dev/memory/list",
+      "payee": "0x6293ded2684F1A76E26bEcef87c137D691Fbf800",
+      "capability": "text",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0.002,
+      "state": "candidate",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [
+        {
+          "at": "2026-12-02T19:49:45.147Z",
+          "quoteUsd": 0.002,
+          "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": null
+    },
+    {
+      "host": "api.aiskills402.com",
+      "url": "https://api.aiskills402.com/v1/skills/srt-translate/file",
+      "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
+      "capability": "text",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    },
+    {
+      "host": "denk.halowerk.com",
+      "url": "https://denk.halowerk.com/v1/human-approval-link",
+      "payee": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
+      "capability": "text",
+      "capability.source": "host",
+      "scheme": "push-transfer",
+      "quote_usd": 0,
+      "state": "removed",
+      "since": "2026-12-02T19:49:45.147Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-09T19:49:45.147Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-09T19:49:45.147Z"
+      }
+    }
+  ]
 }
