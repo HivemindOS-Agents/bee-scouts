@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-02T06:04:54.586Z",
+  "at": "2026-12-02T06:20:52.628Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary"
@@ -660,7 +660,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T02:19:25.770Z",
       "counters": {
-        "observations": 779,
+        "observations": 781,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 2,
@@ -796,13 +796,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-02T04:57:35.335Z"
+        "state": "acknowledged",
+        "at": "2026-12-02T06:05:21.634Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T04:57:35.335Z",
+      "lastTryAt": "2026-12-02T06:05:21.634Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -920,6 +920,39 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
