@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "ok",
-  "at": "2026-12-02T06:00:19.749Z",
+  "at": "2026-12-02T06:32:04.468Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -511,7 +511,7 @@
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
       "lastObservedAt": "2026-12-02T01:14:18.534Z",
       "counters": {
-        "observations": 345,
+        "observations": 347,
         "failedAttempts": 9,
         "consecutive": 8,
         "sameCause": 3,
@@ -609,13 +609,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-02T04:57:53.601Z"
+        "state": "acknowledged",
+        "at": "2026-12-02T06:16:12.629Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T04:57:53.601Z",
+      "lastTryAt": "2026-12-02T06:16:12.629Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -623,7 +623,7 @@
         "receipts": [
           "rp-632-t-asterdrive-718-migration-stack--e1"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-02T06:15:50.002Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
@@ -779,6 +779,27 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-02T06:00:21.292Z",
+    "files": 1658,
+    "bytes": 11671683,
+    "code_files": 85,
+    "code_test_files": 34,
+    "code_bytes": 431298,
+    "docs_files": 969,
+    "logs_data_files": 546,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 4,
+    "code_file_share": 0.0513,
+    "code_nonmedia_byte_share": 0.0816,
+    "tools": 36,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-01: red · build + live ship 27%, under 50% · 113 commits",
     "flagged": true,
@@ -825,28 +846,6 @@
         "commits": 113,
         "buildShip": 0.2743362831858407
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-02T06:00:21.292Z",
-    "files": 1658,
-    "bytes": 11671683,
-    "code_files": 85,
-    "code_test_files": 34,
-    "code_bytes": 431298,
-    "docs_files": 969,
-    "logs_data_files": 546,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 4,
-    "code_file_share": 0.0513,
-    "code_nonmedia_byte_share": 0.0816,
-    "tools": 36,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "launchHealth": {
