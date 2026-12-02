@@ -1,10 +1,9 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-02T01:01:25.025Z",
+  "at": "2026-12-02T01:33:28.413Z",
   "step": null,
   "reasons": [
-    "rp-1071-l-llmd-component-version-gap",
     "rp-1071-s-pay-outside"
   ],
   "failures": 0,
@@ -305,7 +304,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T20:15:06.187Z",
       "counters": {
-        "observations": 1466,
+        "observations": 1475,
         "failedAttempts": 11,
         "consecutive": 8,
         "sameCause": 1,
@@ -456,17 +455,17 @@
       "id": "rp-1071-l-llmd-component-version-gap",
       "artifact": "llmd-component-version-gap",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool llmd-component-version-gap is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#65), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T19:11:15.242Z",
-      "lastObservedAt": "2026-12-01T19:11:15.242Z",
+      "lastObservedAt": "2026-12-02T01:16:52.560Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -477,11 +476,12 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #65 came back REPRODUCED at 55cb0f9",
       "escalation": null,
-      "lastTryAt": "2026-12-01T19:11:15.242Z",
+      "lastTryAt": "2026-12-02T01:16:52.560Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-02T01:16:52.560Z",
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -498,7 +498,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-01T20:19:15.440Z",
       "counters": {
-        "observations": 19,
+        "observations": 21,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -584,13 +584,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-02T01:17:43.812Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T00:15:08.000Z",
+      "lastTryAt": "2026-12-02T01:17:43.812Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -716,7 +716,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-01T19:11:14.449Z",
+  "computersAt": "2026-12-02T01:16:51.301Z",
   "rateLimits": {
     "day": "2026-12-02",
     "hosts": [
@@ -802,11 +802,6 @@
         "id": "rp-1071-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-1071-l-llmd-component-version-gap",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-s-pay-outside",
