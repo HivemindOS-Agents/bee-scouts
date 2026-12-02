@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-02T06:38:01.102Z",
+  "at": "2026-12-02T08:28:14.203Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary"
@@ -658,15 +658,15 @@
       "cause": "The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, which is missing from its branch.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
-      "lastObservedAt": "2026-12-02T02:19:25.770Z",
+      "lastObservedAt": "2026-12-02T08:27:08.284Z",
       "counters": {
-        "observations": 785,
-        "failedAttempts": 9,
-        "consecutive": 9,
-        "sameCause": 2,
+        "observations": 802,
+        "failedAttempts": 10,
+        "consecutive": 10,
+        "sameCause": 3,
         "acknowledgedFailed": 0,
         "recurrences": 7,
-        "sameCauseRun": 2,
+        "sameCauseRun": 3,
         "policySkips": 2
       },
       "delivery": {
@@ -676,7 +676,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The host's check refused the answer's format.\n- 2026-11-29T10:59:32.905Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:764:1795949702758:60c57783-030b-4ee2-a85f-c07bc629f275]\n- 2026-11-29T20:58:29.115Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:767:1795985834331:60c57783-030b-4ee2-a85f-c07bc629f275]\nEscalated 2026-11-30T21:05:20.558Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-02T02:19:25.770Z",
+      "lastTryAt": "2026-12-02T08:27:08.284Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -796,13 +796,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-02T08:26:59.828Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T06:05:49.000Z",
+      "lastTryAt": "2026-12-02T08:26:59.828Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -810,7 +810,7 @@
         "receipts": [
           "rp-547-t-gfx950-step-headings-check--e7"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-02T08:26:52.837Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
@@ -956,7 +956,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-02T01:17:03.534Z",
+  "computersAt": "2026-12-02T07:25:04.649Z",
   "rateLimits": {
     "day": "2026-12-02",
     "hosts": [
