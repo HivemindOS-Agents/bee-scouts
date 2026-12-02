@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-02T00:45:49.260Z",
+  "at": "2026-12-02T01:01:25.025Z",
   "step": null,
   "reasons": [
     "rp-1071-l-llmd-component-version-gap",
@@ -305,7 +305,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T20:15:06.187Z",
       "counters": {
-        "observations": 1461,
+        "observations": 1466,
         "failedAttempts": 11,
         "consecutive": 8,
         "sameCause": 1,
@@ -453,48 +453,6 @@
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
-      "id": "rp-1071-t-llmd-component-version-gap",
-      "artifact": "llmd-component-version-gap",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: four pins found",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T12:31:14.000Z",
-      "lastObservedAt": "2026-12-02T00:15:08.000Z",
-      "counters": {
-        "observations": 52,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-02T00:14:18.034Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46777135630)",
-      "escalation": null,
-      "lastTryAt": "2026-12-02T00:15:08.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "77711be30b289099c0d15b9b706c7c97f522029e",
-      "fingerprint": {
-        "id": "ff7b213b2",
-        "check": "fail",
-        "field": null,
-        "seen": 52
-      },
-      "closedAt": "2026-12-02T00:15:08.000Z",
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-1071-l-llmd-component-version-gap",
       "artifact": "llmd-component-version-gap",
       "kind": "lab",
@@ -506,7 +464,7 @@
       "firstFailureAt": "2026-12-01T19:11:15.242Z",
       "lastObservedAt": "2026-12-01T19:11:15.242Z",
       "counters": {
-        "observations": 26,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -540,7 +498,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-01T20:19:15.440Z",
       "counters": {
-        "observations": 18,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -597,6 +555,48 @@
         "since": "2026-12-01T22:56:00.163Z",
         "receipts": [
           "rp-1071-t-avalanche-v4-hook-source-fetch--e4"
+        ],
+        "requeuedAt": "2026-12-02T01:01:25.025Z",
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-1071-t-llmd-component-version-gap",
+      "artifact": "llmd-component-version-gap",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T12:31:14.000Z",
+      "lastObservedAt": "2026-12-02T00:45:53.138Z",
+      "counters": {
+        "observations": 52,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T00:15:08.000Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-02T00:45:53.138Z",
+        "receipts": [
+          "rp-1071-t-llmd-component-version-gap--e1"
         ],
         "requeuedAt": null,
         "peerAskedAt": null
@@ -815,6 +815,11 @@
       },
       {
         "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-llmd-component-version-gap",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
