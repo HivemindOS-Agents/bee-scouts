@@ -1,10 +1,9 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-02T17:48:28.245Z",
+  "at": "2026-12-02T19:24:56.864Z",
   "step": null,
   "reasons": [
-    "rp-864-s-pay-outside",
     "rp-864-s-propose"
   ],
   "failures": 0,
@@ -43,6 +42,11 @@
       "receiver": null,
       "suspended": null,
       "closedAt": "2026-12-01T19:34:56.777Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "1d0c51e",
+        "ranAt": "2026-12-01T19:34:56.777Z"
+      },
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -78,6 +82,11 @@
       "receiver": null,
       "suspended": null,
       "closedAt": "2026-12-02T01:40:43.550Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "6dd48da",
+        "ranAt": "2026-12-02T01:40:43.550Z"
+      },
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -114,6 +123,11 @@
       "suspended": null,
       "resolvedIn": "52ad2b47acd417de270fe94b3fd2d835a053e045",
       "closedAt": "2026-12-01T17:14:42.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46700769930",
+        "ranAt": "2026-12-01T17:14:42.000Z"
+      },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -150,6 +164,11 @@
       "suspended": null,
       "resolvedIn": "research-20789:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:30:1796207219597:1d78cec0-a1a8-4b00-bbcb-c4cd71534d87@steps-2026-11-30",
       "closedAt": "2026-12-02T10:28:58.878Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "bc87fdf1",
+        "ranAt": "2026-12-02T10:28:58.878Z"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -197,46 +216,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-864-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "REGRESSED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-02T13:10:08.120Z",
-      "lastObservedAt": "2026-12-02T13:10:08.120Z",
-      "counters": {
-        "observations": 3,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1,
-        "policySkips": 3
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-02T13:10:08.120Z",
-      "receiver": null,
-      "suspended": null,
-      "regressed": {
-        "at": "2026-12-02T13:10:08.120Z",
-        "input": "steps-2026-11-30",
-        "was": "own-outside-20261201T193521Z@steps-2026-11-30"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-864-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
@@ -248,7 +227,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-02T14:30:46.166Z",
       "counters": {
-        "observations": 2,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -269,6 +248,39 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-864-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com). denk.halowerk.com gave no price that matches its listing.…",
+      "firstFailureAt": "2026-12-01T22:43:34.225Z",
+      "lastObservedAt": "2026-12-02T19:23:46.794Z",
+      "counters": {
+        "observations": 4,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 4
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T19:23:46.794Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T19:23:46.794Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -291,6 +303,13 @@
       "play": "pay-outside",
       "at": "2026-12-02T08:48:48.800Z",
       "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-02T19:23:46.794Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com). denk.halowerk.com gave no price that matches its listing.…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -395,6 +414,12 @@
       }
     ]
   },
+  "publishable": {
+    "tools": [
+      "card-claim-check"
+    ],
+    "rejectedPlans": 0
+  },
   "launchHealth": {
     "rule": "hb130",
     "clear": true,
@@ -404,11 +429,6 @@
         "id": "rp-864-t-herdr-5799-repro-checklist",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-864-s-pay-outside",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-864-s-propose",
