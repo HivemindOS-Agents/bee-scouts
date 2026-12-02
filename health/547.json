@@ -1,11 +1,10 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-02T04:11:05.470Z",
+  "at": "2026-12-02T04:59:01.516Z",
   "step": null,
   "reasons": [
-    "rp-547-t-opp-547-38-gfx950-mi355x-summary",
-    "rp-547-s-pay-outside"
+    "rp-547-t-opp-547-38-gfx950-mi355x-summary"
   ],
   "failures": 0,
   "ignored": 0,
@@ -661,7 +660,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T02:19:25.770Z",
       "counters": {
-        "observations": 763,
+        "observations": 771,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 2,
@@ -777,41 +776,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-547-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service was used under the cap, and the output did not report that none fits while naming the services compared; it only cited a price mismatch for one service.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T22:51:16.561Z",
-      "lastObservedAt": "2026-12-01T22:51:16.561Z",
-      "counters": {
-        "observations": 45,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1,
-        "policySkips": 4
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-01T22:51:16.561Z",
-      "receiver": null,
-      "suspended": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-547-t-gfx950-step-headings-check",
       "artifact": "gfx950-step-headings-check",
       "kind": "selfTest",
@@ -832,13 +796,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-02T04:57:35.335Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T02:37:48.000Z",
+      "lastTryAt": "2026-12-02T04:57:35.335Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -852,6 +816,39 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-547-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (the directory listed none under the cap).",
+      "firstFailureAt": "2026-12-01T00:15:27.771Z",
+      "lastObservedAt": "2026-12-02T04:57:50.756Z",
+      "counters": {
+        "observations": 5,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 5
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T04:57:50.756Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T04:57:50.756Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -881,6 +878,13 @@
       "play": "pay-outside",
       "at": "2026-12-01T16:44:27.370Z",
       "reason": "No vetted outside service under $1 fits this step (compared: x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-02T04:57:50.756Z",
+      "reason": "No vetted outside service under $1 fits this step (the directory listed none under the cap).",
       "filter": "hb141:no-fit"
     },
     {
@@ -1054,11 +1058,6 @@
       {
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "named-folder-missing",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-s-pay-outside",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
