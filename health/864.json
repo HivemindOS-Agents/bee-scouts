@@ -1,11 +1,9 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-02T00:23:26.545Z",
+  "status": "ok",
+  "at": "2026-12-02T01:56:00.251Z",
   "step": null,
-  "reasons": [
-    "rp-864-l-herdr-5799-repro-checklist"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -50,17 +48,17 @@
       "id": "rp-864-l-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool herdr-5799-repro-checklist is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T07:07:09.640Z",
-      "lastObservedAt": "2026-12-01T19:34:56.777Z",
+      "lastObservedAt": "2026-12-02T01:40:43.550Z",
       "counters": {
-        "observations": 68,
+        "observations": 73,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -71,11 +69,12 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #632 came back REPRODUCED at 6dd48da",
       "escalation": null,
-      "lastTryAt": "2026-12-01T07:07:09.640Z",
+      "lastTryAt": "2026-12-02T01:40:43.550Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-02T01:40:43.550Z",
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -151,7 +150,7 @@
         "receipts": [
           "rp-864-t-herdr-5799-repro-checklist--e2"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-02T01:56:00.251Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
@@ -301,11 +300,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-864-l-herdr-5799-repro-checklist",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
         "cause_code": "test-edit-green",
