@@ -1,11 +1,9 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-02T11:41:46.840Z",
+  "status": "ok",
+  "at": "2026-12-02T11:43:41.691Z",
   "step": null,
-  "reasons": [
-    "rp-632-t-asterdrive-release-timeline"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -594,13 +592,13 @@
       "id": "rp-632-t-asterdrive-release-timeline",
       "artifact": "asterdrive-release-timeline",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "no_test",
       "cause": "The publish pre-check refused it: it names tools/asterdrive-release-timeline/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T07:22:14.993Z",
-      "lastObservedAt": "2026-12-02T07:22:14.993Z",
+      "lastObservedAt": "2026-12-02T11:26:41.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 0,
@@ -615,11 +613,13 @@
         "at": "2026-12-02T10:20:48.582Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46871203027)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T10:20:48.582Z",
+      "lastTryAt": "2026-12-02T11:26:41.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "235b87fcba1058371af95a766bfd1132e61ec07a",
+      "closedAt": "2026-12-02T11:26:41.000Z",
       "cause_code": "named-folder-missing",
       "cause_class": "defect",
       "cause_line": "The publish pre-check names a tools folder that is not on the branch."
@@ -673,18 +673,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev).",
+      "cause": "No vetted outside service under $1 fits this step (compared: lvlltd.com).",
       "firstFailureAt": "2026-12-01T00:17:24.782Z",
-      "lastObservedAt": "2026-12-01T18:35:11.434Z",
+      "lastObservedAt": "2026-12-02T11:42:27.649Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -693,8 +693,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T18:35:11.434Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-03T18:35:11.434Z",
+      "lastTryAt": "2026-12-02T11:42:27.649Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T11:42:27.649Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -727,6 +727,13 @@
       "play": "pay-outside",
       "at": "2026-12-01T18:35:11.434Z",
       "reason": "No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-02T11:42:27.649Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: lvlltd.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -886,11 +893,6 @@
         "id": "rp-632-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-632-t-asterdrive-release-timeline",
-        "cause_code": "named-folder-missing",
-        "cause_class": "defect"
       },
       {
         "id": "rp-632-t-asterdrive-718-migration-stack",
