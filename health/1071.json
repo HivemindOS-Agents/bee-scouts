@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-02T12:33:26.754Z",
+  "at": "2026-12-02T12:49:35.679Z",
   "step": null,
   "reasons": [
     "rp-1071-s-pay-outside"
@@ -304,7 +304,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-02T09:33:35.027Z",
       "counters": {
-        "observations": 1634,
+        "observations": 1635,
         "failedAttempts": 14,
         "consecutive": 11,
         "sameCause": 4,
@@ -498,7 +498,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-02T02:22:55.244Z",
       "counters": {
-        "observations": 118,
+        "observations": 120,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -525,13 +525,13 @@
       "id": "rp-1071-t-llmd-component-version-gap",
       "artifact": "llmd-component-version-gap",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e3). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
-      "lastObservedAt": "2026-12-02T07:06:33.733Z",
+      "lastObservedAt": "2026-12-02T12:18:25.000Z",
       "counters": {
         "observations": 52,
         "failedAttempts": 1,
@@ -546,19 +546,13 @@
         "at": "2026-12-02T09:33:35.027Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46879714972)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T09:33:35.027Z",
+      "lastTryAt": "2026-12-02T12:18:25.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-02T07:06:33.733Z",
-        "receipts": [
-          "rp-1071-t-llmd-component-version-gap--e3"
-        ],
-        "requeuedAt": "2026-12-02T09:17:51.253Z",
-        "peerAskedAt": null
-      },
+      "resolvedIn": "cd403430d16d4051c3abc99d945aa783e6c22f57",
+      "closedAt": "2026-12-02T12:18:25.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -799,11 +793,6 @@
         "id": "rp-1071-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-t-llmd-component-version-gap",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       },
       {
         "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
