@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-02T16:46:14.700Z",
+  "at": "2026-12-02T17:01:57.585Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -581,7 +581,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T14:39:57.899Z",
       "counters": {
-        "observations": 873,
+        "observations": 875,
         "failedAttempts": 11,
         "consecutive": 11,
         "sameCause": 1,
@@ -741,13 +741,13 @@
       "id": "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
       "artifact": "fixprotocol-modifyliquidities-nonreentrant",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e3). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-21T03:11:27.000Z",
-      "lastObservedAt": "2026-12-02T14:23:44.549Z",
+      "lastObservedAt": "2026-12-02T16:36:41.000Z",
       "counters": {
         "observations": 192,
         "failedAttempts": 12,
@@ -762,19 +762,13 @@
         "at": "2026-12-02T16:30:41.301Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46927061435)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T16:30:41.301Z",
+      "lastTryAt": "2026-12-02T16:36:41.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-02T14:23:44.549Z",
-        "receipts": [
-          "rp-547-t-fixprotocol-modifyliquidities-nonreentrant--e3"
-        ],
-        "requeuedAt": "2026-12-02T16:29:37.267Z",
-        "peerAskedAt": null
-      },
+      "resolvedIn": "7568fcd63049ad9972eba69b5d65adcbe005ebd3",
+      "closedAt": "2026-12-02T16:36:41.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1029,11 +1023,6 @@
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
