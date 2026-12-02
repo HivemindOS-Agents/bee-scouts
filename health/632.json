@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "ok",
-  "at": "2026-12-02T07:19:59.777Z",
+  "at": "2026-12-02T07:22:08.666Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -511,7 +511,7 @@
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
       "lastObservedAt": "2026-12-02T01:14:18.534Z",
       "counters": {
-        "observations": 350,
+        "observations": 351,
         "failedAttempts": 9,
         "consecutive": 8,
         "sameCause": 3,
@@ -592,13 +592,13 @@
       "id": "rp-632-t-asterdrive-718-migration-stack",
       "artifact": "asterdrive-718-migration-stack",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e2). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T03:08:34.000Z",
-      "lastObservedAt": "2026-12-02T06:48:45.000Z",
+      "lastObservedAt": "2026-12-02T07:20:04.664Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -609,17 +609,23 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-02T06:16:12.629Z"
+        "state": "delivered",
+        "at": "2026-12-02T07:20:46.767Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46827535282)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T06:48:45.000Z",
+      "lastTryAt": "2026-12-02T07:20:46.767Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "22a9bd1acd1fd592daa455401d839931747c43f5",
-      "closedAt": "2026-12-02T06:48:45.000Z",
+      "testEditHold": {
+        "since": "2026-12-02T07:20:04.664Z",
+        "receipts": [
+          "rp-632-t-asterdrive-718-migration-stack--e2"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -844,6 +850,11 @@
         "id": "rp-632-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-632-t-asterdrive-718-migration-stack",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
