@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-02T17:01:57.585Z",
+  "at": "2026-12-02T17:49:56.566Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -581,7 +581,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T14:39:57.899Z",
       "counters": {
-        "observations": 875,
+        "observations": 883,
         "failedAttempts": 11,
         "consecutive": 11,
         "sameCause": 1,
@@ -780,18 +780,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: chain.cyberwarex.com, agent-data-tools.revmesh2074.workers.dev, agent402.tools, x402-seller-m8nx.onrender.com, x402.freeq.one).",
+      "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
       "firstFailureAt": "2026-12-01T00:15:27.771Z",
-      "lastObservedAt": "2026-12-02T11:44:10.008Z",
+      "lastObservedAt": "2026-12-02T17:48:43.783Z",
       "counters": {
-        "observations": 6,
+        "observations": 7,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 6
+        "policySkips": 7
       },
       "delivery": {
         "state": "unknown",
@@ -800,8 +800,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T11:44:10.008Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T11:44:10.008Z",
+      "lastTryAt": "2026-12-02T17:48:43.783Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T17:48:43.783Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -848,6 +848,13 @@
       "play": "pay-outside",
       "at": "2026-12-02T11:44:10.008Z",
       "reason": "No vetted outside service under $1 fits this step (compared: chain.cyberwarex.com, agent-data-tools.revmesh2074.workers.dev, agent402.tools, x402-seller-m8nx.onrender.com, x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-02T17:48:43.783Z",
+      "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
       "filter": "hb141:no-fit"
     },
     {
