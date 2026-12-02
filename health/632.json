@@ -1,12 +1,10 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-02T03:55:18.388Z",
+  "status": "ok",
+  "at": "2026-12-02T04:11:06.009Z",
   "step": null,
-  "reasons": [
-    "rp-632-t-asterdrive-718-migration-stack"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -513,7 +511,7 @@
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
       "lastObservedAt": "2026-12-02T01:14:18.534Z",
       "counters": {
-        "observations": 337,
+        "observations": 338,
         "failedAttempts": 9,
         "consecutive": 8,
         "sameCause": 3,
@@ -594,17 +592,17 @@
       "id": "rp-632-t-asterdrive-718-migration-stack",
       "artifact": "asterdrive-718-migration-stack",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "ModuleNotFoundError: No module named 'migration_stack_check'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T03:08:34.000Z",
-      "lastObservedAt": "2026-12-02T03:08:34.000Z",
+      "lastObservedAt": "2026-12-02T03:40:29.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -615,17 +613,19 @@
         "at": "2026-12-02T03:39:48.202Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46804226751)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T03:39:48.202Z",
+      "lastTryAt": "2026-12-02T03:40:29.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "f45298182993376afd48996ea7cfa5dd7f2be335",
       "fingerprint": {
         "id": "f187f4db2",
         "check": "modulenotfounderror",
         "field": null,
         "seen": 1
       },
+      "closedAt": "2026-12-02T03:40:29.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -851,11 +851,6 @@
         "id": "rp-632-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-632-t-asterdrive-718-migration-stack",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
