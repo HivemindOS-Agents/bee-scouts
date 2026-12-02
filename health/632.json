@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-02T15:45:04.128Z",
+  "at": "2026-12-02T16:00:39.637Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset"
@@ -625,13 +625,13 @@
       "id": "rp-632-t-asterdrive-718-migration-stack",
       "artifact": "asterdrive-718-migration-stack",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e5). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T03:08:34.000Z",
-      "lastObservedAt": "2026-12-02T13:18:28.714Z",
+      "lastObservedAt": "2026-12-02T15:30:03.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -646,19 +646,13 @@
         "at": "2026-12-02T13:35:37.638Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46915268870)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T13:35:37.638Z",
+      "lastTryAt": "2026-12-02T15:30:03.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-02T13:18:28.714Z",
-        "receipts": [
-          "rp-632-t-asterdrive-718-migration-stack--e5"
-        ],
-        "requeuedAt": "2026-12-02T15:29:04.370Z",
-        "peerAskedAt": null
-      },
+      "resolvedIn": "ab186d0aa0694aada8228cc4f2fd6ed23a0d7eb7",
+      "closedAt": "2026-12-02T15:30:03.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -890,11 +884,6 @@
         "id": "rp-632-s-publish-dataset",
         "cause_code": "step-judge-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-t-asterdrive-718-migration-stack",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
