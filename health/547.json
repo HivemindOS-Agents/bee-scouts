@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-02T09:31:44.746Z",
+  "at": "2026-12-02T09:47:21.256Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary"
@@ -660,7 +660,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T08:27:08.284Z",
       "counters": {
-        "observations": 810,
+        "observations": 812,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 3,
@@ -779,13 +779,13 @@
       "id": "rp-547-t-gfx950-step-headings-check",
       "artifact": "gfx950-step-headings-check",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e7). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-30T07:32:47.000Z",
-      "lastObservedAt": "2026-12-02T06:22:29.323Z",
+      "lastObservedAt": "2026-12-02T09:16:44.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 2,
@@ -800,19 +800,13 @@
         "at": "2026-12-02T09:16:12.854Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46849321656)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T09:16:12.854Z",
+      "lastTryAt": "2026-12-02T09:16:44.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-02T06:22:29.323Z",
-        "receipts": [
-          "rp-547-t-gfx950-step-headings-check--e7"
-        ],
-        "requeuedAt": "2026-12-02T08:26:52.837Z",
-        "peerAskedAt": null
-      },
+      "resolvedIn": "2cf5b71db610ff685d6b683b7ab2e7f77a725b24",
+      "closedAt": "2026-12-02T09:16:44.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1065,11 +1059,6 @@
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "named-folder-missing",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-t-gfx950-step-headings-check",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
