@@ -1,9 +1,11 @@
 {
   "agent": "632",
-  "status": "ok",
-  "at": "2026-12-02T14:24:02.394Z",
+  "status": "repairing",
+  "at": "2026-12-02T15:13:34.725Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-632-s-publish-dataset"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -544,14 +546,9 @@
         "onBranch": true,
         "at": "2026-12-02T13:35:37.638Z"
       },
-      "parkedExternal": {
-        "at": "2026-12-02T01:15:24.086Z",
-        "reason": "3 publish tries in a row failed for one reason: The publish pre-check refused it: it names tools/opendesign-9552-repro-checklist/, whose self-test has not passed since its last commit. Make it pass first; nothing was uploaded.",
-        "ask": "opendesign-9552-repro-checklist"
-      },
-      "cause_code": "publish-parked",
-      "cause_class": "external",
-      "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
+      "cause_code": "step-judge-failed",
+      "cause_class": "defect",
+      "cause_line": "The step ended, and its own run judge failed it."
     },
     {
       "id": "rp-632-t-opendesign-9552-repro-checklist",
@@ -891,8 +888,8 @@
     "shown": [
       {
         "id": "rp-632-s-publish-dataset",
-        "cause_code": "publish-parked",
-        "cause_class": "external"
+        "cause_code": "step-judge-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-632-t-asterdrive-718-migration-stack",
