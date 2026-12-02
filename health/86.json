@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-02T06:00:19.749Z",
+  "at": "2026-12-02T08:15:15.993Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -257,21 +257,21 @@
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T01:04:25.638Z",
-      "lastObservedAt": "2026-12-02T01:04:25.638Z",
+      "lastObservedAt": "2026-12-02T07:14:31.439Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 8,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -279,8 +279,8 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-02T01:04:25.638Z",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-02T01:04:25.638Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:187]\n- 2026-12-02T07:14:31.439Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:191]",
+      "lastTryAt": "2026-12-02T07:14:31.439Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "host-record-gap",
@@ -323,7 +323,15 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
+      "since": "2026-12-02T07:14:31.439Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-03T07:14:31.439Z)"
+      ]
     },
     "media": {
       "state": "paused",
@@ -359,7 +367,24 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-02T01:03:48.082Z",
+  "computersAt": "2026-12-02T07:09:38.770Z",
+  "repo": {
+    "at": "2026-12-02T06:00:21.433Z",
+    "files": 486,
+    "bytes": 3038482,
+    "code_files": 25,
+    "code_test_files": 10,
+    "code_bytes": 108924,
+    "docs_files": 280,
+    "logs_data_files": 165,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 2,
+    "code_file_share": 0.0514,
+    "code_nonmedia_byte_share": 0.0669,
+    "tools": 9,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-01: red · build + live ship 20%, under 50% · 25 commits",
     "flagged": true,
@@ -406,25 +431,7 @@
         "commits": 25,
         "buildShip": 0.2
       }
-    ],
-    "cost": "Last 7 days: 48 steps, $0.00 known, 48 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-02T06:00:21.433Z",
-    "files": 486,
-    "bytes": 3038482,
-    "code_files": 25,
-    "code_test_files": 10,
-    "code_bytes": 108924,
-    "docs_files": 280,
-    "logs_data_files": 165,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 2,
-    "code_file_share": 0.0514,
-    "code_nonmedia_byte_share": 0.0669,
-    "tools": 9,
-    "problems": []
+    ]
   },
   "launchHealth": {
     "rule": "hb130",
