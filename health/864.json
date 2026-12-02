@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "ok",
-  "at": "2026-12-02T06:00:19.749Z",
+  "at": "2026-12-02T06:09:22.121Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -136,13 +136,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-02T04:32:13.665Z"
+        "state": "acknowledged",
+        "at": "2026-12-02T05:53:52.760Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T04:32:13.665Z",
+      "lastTryAt": "2026-12-02T05:53:52.760Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -273,25 +273,6 @@
       }
     ]
   },
-  "focus": {
-    "line": "Focus 2026-12-01: red · build + live ship 36%, under 50% · 195 commits",
-    "flagged": true,
-    "days": [
-      {
-        "day": "2026-11-30",
-        "verdict": "RED",
-        "commits": 49,
-        "buildShip": 0.12244897959183673
-      },
-      {
-        "day": "2026-12-01",
-        "verdict": "RED",
-        "commits": 195,
-        "buildShip": 0.3641025641025641
-      }
-    ],
-    "cost": "Last 7 days: 28 steps, $0.00 known, 28 with no cost read."
-  },
   "repo": {
     "at": "2026-12-02T06:00:22.678Z",
     "files": 118,
@@ -308,6 +289,24 @@
     "code_nonmedia_byte_share": 0.0788,
     "tools": 2,
     "problems": []
+  },
+  "focus": {
+    "line": "Focus 2026-12-01: red · build + live ship 36%, under 50% · 195 commits",
+    "flagged": true,
+    "days": [
+      {
+        "day": "2026-11-30",
+        "verdict": "RED",
+        "commits": 49,
+        "buildShip": 0.12244897959183673
+      },
+      {
+        "day": "2026-12-01",
+        "verdict": "RED",
+        "commits": 195,
+        "buildShip": 0.3641025641025641
+      }
+    ]
   },
   "launchHealth": {
     "rule": "hb130",
