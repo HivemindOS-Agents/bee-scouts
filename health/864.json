@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "ok",
-  "at": "2026-12-02T09:22:52.330Z",
+  "at": "2026-12-02T09:24:24.248Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -116,42 +116,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-864-t-herdr-5799-repro-checklist",
-      "artifact": "herdr-5799-repro-checklist",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e4). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T04:34:42.000Z",
-      "lastObservedAt": "2026-12-02T09:06:17.000Z",
-      "counters": {
-        "observations": 52,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-02T07:45:39.611Z"
-      },
-      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46847590118)",
-      "escalation": null,
-      "lastTryAt": "2026-12-02T09:06:17.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "ba230369c57b63dd3ae426ffc2a281fd9ae15ae9",
-      "closedAt": "2026-12-02T09:06:17.000Z",
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
       "id": "rp-864-s-research",
       "artifact": "research",
       "kind": "step:research",
@@ -163,7 +127,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-02T06:42:50.571Z",
       "counters": {
-        "observations": 16,
+        "observations": 17,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -184,6 +148,48 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-864-t-herdr-5799-repro-checklist",
+      "artifact": "herdr-5799-repro-checklist",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e5). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T04:34:42.000Z",
+      "lastObservedAt": "2026-12-02T09:22:56.309Z",
+      "counters": {
+        "observations": 52,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "delivered",
+        "at": "2026-12-02T09:23:02.193Z"
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T09:23:02.193Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-02T09:22:56.309Z",
+        "receipts": [
+          "rp-864-t-herdr-5799-repro-checklist--e5"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -351,6 +357,11 @@
       {
         "id": "rp-864-s-research",
         "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-t-herdr-5799-repro-checklist",
+        "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
     ],
