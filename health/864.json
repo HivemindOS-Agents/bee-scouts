@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "ok",
-  "at": "2026-12-02T08:49:58.869Z",
+  "at": "2026-12-02T09:22:52.330Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -119,13 +119,13 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e4). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T04:34:42.000Z",
-      "lastObservedAt": "2026-12-02T06:25:16.128Z",
+      "lastObservedAt": "2026-12-02T09:06:17.000Z",
       "counters": {
         "observations": 52,
         "failedAttempts": 2,
@@ -140,19 +140,13 @@
         "at": "2026-12-02T07:45:39.611Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46847590118)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T07:45:39.611Z",
+      "lastTryAt": "2026-12-02T09:06:17.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-02T06:25:16.128Z",
-        "receipts": [
-          "rp-864-t-herdr-5799-repro-checklist--e4"
-        ],
-        "requeuedAt": "2026-12-02T08:32:40.819Z",
-        "peerAskedAt": null
-      },
+      "resolvedIn": "ba230369c57b63dd3ae426ffc2a281fd9ae15ae9",
+      "closedAt": "2026-12-02T09:06:17.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -169,7 +163,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-02T06:42:50.571Z",
       "counters": {
-        "observations": 13,
+        "observations": 16,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -354,11 +348,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-864-t-herdr-5799-repro-checklist",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
       {
         "id": "rp-864-s-research",
         "cause_code": "host-record-gap",
