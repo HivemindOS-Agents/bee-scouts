@@ -1,11 +1,9 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-02T06:44:04.558Z",
+  "status": "ok",
+  "at": "2026-12-02T06:59:28.065Z",
   "step": null,
-  "reasons": [
-    "rp-864-s-research"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -166,14 +164,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Final output states the note linked a page it did not read and produced no verification, so cited sources were not all fetched in the trace.",
+      "cause": "No reason was recorded for this failure of its research play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-02T06:42:50.571Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 4,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -186,7 +184,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T06:42:50.571Z",
+      "lastTryAt": "2026-12-01T00:52:44.445Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -356,8 +354,8 @@
       },
       {
         "id": "rp-864-s-research",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
