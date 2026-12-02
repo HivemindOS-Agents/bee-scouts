@@ -1,14 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-02T00:29:52.453Z",
+  "at": "2026-12-02T00:45:49.260Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-llmd-component-version-gap",
     "rp-1071-l-llmd-component-version-gap",
     "rp-1071-s-pay-outside"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -306,7 +305,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T20:15:06.187Z",
       "counters": {
-        "observations": 1456,
+        "observations": 1461,
         "failedAttempts": 11,
         "consecutive": 8,
         "sameCause": 1,
@@ -457,17 +456,17 @@
       "id": "rp-1071-t-llmd-component-version-gap",
       "artifact": "llmd-component-version-gap",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: four pins found",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
-      "lastObservedAt": "2026-12-01T12:31:14.000Z",
+      "lastObservedAt": "2026-12-02T00:15:08.000Z",
       "counters": {
         "observations": 52,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -478,17 +477,19 @@
         "at": "2026-12-02T00:14:18.034Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46777135630)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T00:14:18.034Z",
+      "lastTryAt": "2026-12-02T00:15:08.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "77711be30b289099c0d15b9b706c7c97f522029e",
       "fingerprint": {
         "id": "ff7b213b2",
         "check": "fail",
         "field": null,
         "seen": 52
       },
+      "closedAt": "2026-12-02T00:15:08.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -505,7 +506,7 @@
       "firstFailureAt": "2026-12-01T19:11:15.242Z",
       "lastObservedAt": "2026-12-01T19:11:15.242Z",
       "counters": {
-        "observations": 25,
+        "observations": 26,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -539,7 +540,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-01T20:19:15.440Z",
       "counters": {
-        "observations": 17,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -801,11 +802,6 @@
         "id": "rp-1071-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-1071-t-llmd-component-version-gap",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-l-llmd-component-version-gap",
