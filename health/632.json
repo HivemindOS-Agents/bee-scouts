@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-01T18:36:25.955Z",
+  "at": "2026-12-02T00:41:34.433Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset"
@@ -506,20 +506,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "The publish pre-check refused it: it names tools/opendesign-9552-repro-checklist/, whose self-test has not passed since its last commit.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-12-01T16:06:29.525Z",
+      "lastObservedAt": "2026-12-01T22:16:15.542Z",
       "counters": {
-        "observations": 294,
-        "failedAttempts": 7,
-        "consecutive": 6,
-        "sameCause": 1,
+        "observations": 322,
+        "failedAttempts": 8,
+        "consecutive": 7,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 5,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -528,7 +528,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data.\n- 2026-11-28T22:30:44.155Z failed (not yet delivered): It cited a source it had not read. [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795904928275:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-28T22:32:29.442Z passed (not yet delivered):  [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-30T02:53:03.344Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796007183344]\n- 2026-11-30T18:11:23.745Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796062283745]\nEscalated 2026-12-01T18:17:08.190Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-01T16:06:29.525Z",
+      "lastTryAt": "2026-12-01T22:16:15.542Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -593,17 +593,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev).",
-      "firstFailureAt": "2026-11-30T00:27:25.116Z",
+      "firstFailureAt": "2026-11-30T06:33:13.200Z",
       "lastObservedAt": "2026-12-01T18:35:11.434Z",
       "counters": {
-        "observations": 6,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 6
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -620,13 +620,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-11-30T00:27:25.116Z",
-      "reason": "No vetted outside service under $1 fits this step.",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -665,23 +658,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-01T00:01:05.554Z",
+    "at": "2026-12-02T00:08:37.453Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 8,
+    "findingsOpen": 10,
     "top": {
-      "check": "D17",
-      "subject": "ARTIFACTS.md",
-      "detail": "\"- Stuck after 2 drafts, it chose to publish it as it is (2026-11-27): It decided on: \"learned: A reproduction checklist only counts once it is posted where the…\""
+      "check": "D2",
+      "subject": "publish-dataset",
+      "detail": "Its repair of publish-dataset has 7 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3154,
+    "elapsedMs": 3307,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D17---Stuck-after-2-drafts-it-chose-to-publish-it-as-it-is-2026-11-27-:-It-decide-"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -719,9 +710,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-01T12:58:53.419Z",
+  "computersAt": "2026-12-01T19:07:19.686Z",
   "rateLimits": {
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "hosts": [
       {
         "host": "huggingface.co",
