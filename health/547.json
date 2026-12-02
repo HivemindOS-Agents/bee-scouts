@@ -1,11 +1,16 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-02T09:47:21.256Z",
-  "step": null,
-  "reasons": [
-    "rp-547-t-opp-547-38-gfx950-mi355x-summary"
-  ],
+  "status": "ok",
+  "at": "2026-12-02T10:02:55.671Z",
+  "step": {
+    "id": "hl-547-t-54064459",
+    "kind": "selfTest",
+    "tool": "fixprotocol-modifyliquidities-nonreentrant",
+    "play": "build",
+    "action": "Make the check of tools/fixprotocol-modifyliquidities-nonreentrant/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-02T10:02:55.671Z"
+  },
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -660,7 +665,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T08:27:08.284Z",
       "counters": {
-        "observations": 812,
+        "observations": 814,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 3,
@@ -729,9 +734,14 @@
       "lastTryAt": null,
       "receiver": null,
       "suspended": null,
-      "cause_code": "named-folder-missing",
-      "cause_class": "defect",
-      "cause_line": "The publish pre-check names a tools folder that is not on the branch."
+      "parkedExternal": {
+        "at": "2026-12-02T10:02:55.671Z",
+        "reason": "Its publish ask is parked (question 168): tools/opp-547-38-gfx950-mi355x-summary/ is not offered again until that ask is.",
+        "ask": "opp-547-38-gfx950-mi355x-summary"
+      },
+      "cause_code": "publish-parked",
+      "cause_class": "external",
+      "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
     },
     {
       "id": "rp-547-t-gfx950-mi355x-publish-note",
@@ -779,13 +789,13 @@
       "id": "rp-547-t-gfx950-step-headings-check",
       "artifact": "gfx950-step-headings-check",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e7). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e8). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-30T07:32:47.000Z",
-      "lastObservedAt": "2026-12-02T09:16:44.000Z",
+      "lastObservedAt": "2026-12-02T09:47:25.360Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 2,
@@ -796,17 +806,23 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-02T09:16:12.854Z"
+        "state": "unknown",
+        "at": null
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46849321656)",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-02T09:16:44.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "2cf5b71db610ff685d6b683b7ab2e7f77a725b24",
-      "closedAt": "2026-12-02T09:16:44.000Z",
+      "testEditHold": {
+        "since": "2026-12-02T09:47:25.360Z",
+        "receipts": [
+          "rp-547-t-gfx950-step-headings-check--e8"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1057,8 +1073,13 @@
       },
       {
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
-        "cause_code": "named-folder-missing",
-        "cause_class": "defect"
+        "cause_code": "publish-parked",
+        "cause_class": "external"
+      },
+      {
+        "id": "rp-547-t-gfx950-step-headings-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
