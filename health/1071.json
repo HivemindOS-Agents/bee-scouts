@@ -1,15 +1,8 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-01T23:11:26.579Z",
-  "step": {
-    "id": "hl-1071-t-a71fd20d",
-    "kind": "selfTest",
-    "tool": "llmd-component-version-gap",
-    "play": "build",
-    "action": "Make the self-test of tools/llmd-component-version-gap/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-01T13:01:53.272Z"
-  },
+  "at": "2026-12-02T00:29:52.453Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-llmd-component-version-gap",
     "rp-1071-l-llmd-component-version-gap",
@@ -313,7 +306,7 @@
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-01T20:15:06.187Z",
       "counters": {
-        "observations": 1427,
+        "observations": 1456,
         "failedAttempts": 11,
         "consecutive": 8,
         "sameCause": 1,
@@ -472,7 +465,7 @@
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
       "lastObservedAt": "2026-12-01T12:31:14.000Z",
       "counters": {
-        "observations": 48,
+        "observations": 52,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -481,20 +474,20 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-02T00:14:18.034Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T12:31:14.000Z",
+      "lastTryAt": "2026-12-02T00:14:18.034Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "ff7b213b2",
         "check": "fail",
         "field": null,
-        "seen": 48
+        "seen": 52
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -512,7 +505,7 @@
       "firstFailureAt": "2026-12-01T19:11:15.242Z",
       "lastObservedAt": "2026-12-01T19:11:15.242Z",
       "counters": {
-        "observations": 20,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +539,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-01T20:19:15.440Z",
       "counters": {
-        "observations": 12,
+        "observations": 17,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -590,13 +583,13 @@
         "sameCauseRun": 7
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-02T00:13:50.213Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-01T22:25:32.000Z",
+      "lastTryAt": "2026-12-02T00:13:50.213Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -651,23 +644,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-01T00:07:33.855Z",
+    "at": "2026-12-02T00:13:05.761Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 4,
     "top": {
-      "check": "D22",
-      "subject": "tools/base-v4-hooks-index/base_v4_hooks.json",
-      "detail": "A step said it built tools/base-v4-hooks-index/base_v4_hooks.json; it is not in the commit."
+      "check": "D2",
+      "subject": "publish-dataset",
+      "detail": "Its repair of publish-dataset has 11 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3063,
+    "elapsedMs": 3623,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-1071-D22-tools/base-v4-hooks-index/base_v4_hooks.json"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -726,11 +717,11 @@
   ],
   "computersAt": "2026-12-01T19:11:14.449Z",
   "rateLimits": {
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
-        "today": 1,
+        "today": 0,
         "week": 2,
         "rising": false
       },
