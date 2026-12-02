@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-02T11:41:52.014Z",
+  "at": "2026-12-02T11:43:45.616Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -9,41 +9,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-agent-memory-lint-fixture-catalog",
-      "artifact": "agent-memory-lint-fixture-catalog",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: could not import generate_catalog: name 'dedent' is not defined",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-14T09:14:49.000Z",
-      "lastObservedAt": "2026-11-15T00:03:05.000Z",
-      "counters": {
-        "observations": 63,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-15T00:02:52.177Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43656218220)",
-      "escalation": null,
-      "lastTryAt": "2026-11-15T00:03:05.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-15T00:03:05.000Z",
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-547-t-hf-publish-check",
       "artifact": "hf-publish-check",
@@ -538,13 +503,13 @@
       "id": "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
       "artifact": "fixprotocol-modifyliquidities-nonreentrant",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "Closed fixed-verified on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-21T03:11:27.000Z",
-      "lastObservedAt": "2026-11-27T09:51:37.119Z",
+      "lastObservedAt": "2026-12-02T11:26:53.000Z",
       "counters": {
         "observations": 192,
         "failedAttempts": 12,
@@ -559,19 +524,13 @@
         "at": "2026-12-02T11:09:36.395Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46871223663)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T11:09:36.395Z",
+      "lastTryAt": "2026-12-02T11:26:53.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-11-30T17:01:15.675Z",
-        "receipts": [
-          "rp-547-t-fixprotocol-modifyliquidities-nonreentrant--e1"
-        ],
-        "requeuedAt": "2026-12-01T15:34:58.657Z",
-        "peerAskedAt": null
-      },
+      "resolvedIn": "555f9bc841705387a0617a29761f8f6560d0ddc6",
+      "closedAt": "2026-12-02T11:26:53.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -658,7 +617,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T08:27:08.284Z",
       "counters": {
-        "observations": 826,
+        "observations": 828,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 3,
@@ -1048,11 +1007,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-547-t-fixprotocol-modifyliquidities-nonreentrant",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
       {
         "id": "rp-547-s-publish-dataset",
         "cause_code": "publish-parked",
