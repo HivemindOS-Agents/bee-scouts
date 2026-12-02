@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-01T20:55:51.069Z",
+  "at": "2026-12-02T00:01:05.540Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -255,18 +255,18 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-01T00:22:50.361Z",
+    "at": "2026-12-02T00:00:59.223Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 11,
+    "findingsOpen": 3,
     "top": {
       "check": "D17",
       "subject": "ARTIFACTS.md",
       "detail": "\"- issue-triage (2026-11-16): It chose to publish it as it is on 2026-11-14 (The tool exists and its only gap is a passing committed self-test run, which is a s…\""
     },
     "notChecked": [],
-    "requests": 22,
-    "elapsedMs": 1911,
+    "requests": 23,
+    "elapsedMs": 2738,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -274,55 +274,6 @@
       ],
       "contradictions": []
     }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
-      "reopenOn": [
-        "USDC added to its wallet"
-      ]
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
-  "funding": {
-    "state": "ok",
-    "label": null,
-    "since": "2026-11-22T00:16:58.208Z",
-    "balance": 1006270,
-    "smallestQuote": null,
-    "heldPlays": [],
-    "skips": 245,
-    "refusals": 5,
-    "resumedAt": "2026-12-01T14:31:51.303Z",
-    "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-01T18:54:14.356Z",
