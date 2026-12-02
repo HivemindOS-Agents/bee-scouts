@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-02T22:50:54.027Z",
+  "at": "2026-12-02T23:07:02.255Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check"
@@ -591,17 +591,17 @@
       "id": "rp-1071-t-llmd-component-version-gap",
       "artifact": "llmd-component-version-gap",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: scan_file dedup + file field",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T12:31:14.000Z",
-      "lastObservedAt": "2026-12-02T15:02:03.000Z",
+      "lastObservedAt": "2026-12-02T22:35:53.000Z",
       "counters": {
         "observations": 53,
         "failedAttempts": 2,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -612,28 +612,32 @@
         "at": "2026-12-02T15:01:16.237Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46986518715)",
       "escalation": null,
-      "lastTryAt": "2026-12-02T15:02:03.000Z",
+      "lastTryAt": "2026-12-02T22:35:53.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "a846a03733ebd41566dcb76c9dd0c4838cd92406",
       "fingerprint": {
         "id": "ff7b213b2",
         "check": "fail",
         "field": null,
         "seen": 1
       },
-      "testEditHold": {
-        "since": "2026-12-02T12:49:39.759Z",
-        "receipts": [
-          "rp-1071-t-llmd-component-version-gap--e4"
-        ],
-        "requeuedAt": "2026-12-02T14:59:50.551Z",
-        "peerAskedAt": null
+      "closedAt": "2026-12-02T22:35:53.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46986518715",
+        "ranAt": "2026-12-02T22:35:53.000Z"
       },
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "originalAssertion": {
+        "sha256": "0c5093ff850d1b337a7cb18de7b32ffe5fa8f9ec5703918474cd3670db5892d4",
+        "ranAt": "2026-12-02T22:35:53.000Z",
+        "passed": true
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-t-oak-release-check",
@@ -905,6 +909,7 @@
       "dispatch-evidence-status",
       "kubernetes-sandbox-profile",
       "link-drop-silent-report",
+      "llmd-component-version-gap",
       "selftest-audit",
       "x-tracking-stripper"
     ],
@@ -924,11 +929,6 @@
         "id": "rp-1071-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-1071-t-llmd-component-version-gap",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       },
       {
         "id": "rp-1071-t-oak-release-check",
