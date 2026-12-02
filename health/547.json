@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-02T03:08:32.550Z",
+  "at": "2026-12-02T03:40:05.194Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary",
@@ -661,7 +661,7 @@
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
       "lastObservedAt": "2026-12-02T02:19:25.770Z",
       "counters": {
-        "observations": 755,
+        "observations": 759,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 2,
@@ -788,7 +788,7 @@
       "firstFailureAt": "2026-12-01T22:51:16.561Z",
       "lastObservedAt": "2026-12-01T22:51:16.561Z",
       "counters": {
-        "observations": 37,
+        "observations": 41,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -815,13 +815,13 @@
       "id": "rp-547-t-gfx950-step-headings-check",
       "artifact": "gfx950-step-headings-check",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e5). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e6). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-30T07:32:47.000Z",
-      "lastObservedAt": "2026-12-02T02:37:48.000Z",
+      "lastObservedAt": "2026-12-02T03:08:36.239Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 2,
@@ -832,17 +832,23 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-02T00:14:46.854Z"
+        "state": "unknown",
+        "at": null
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46796472298)",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-02T02:37:48.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "dba4d6ab93675cb54a919f766c8f2720acdde1c2",
-      "closedAt": "2026-12-02T02:37:48.000Z",
+      "testEditHold": {
+        "since": "2026-12-02T03:08:36.239Z",
+        "receipts": [
+          "rp-547-t-gfx950-step-headings-check--e6"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1061,6 +1067,11 @@
         "id": "rp-547-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-gfx950-step-headings-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
