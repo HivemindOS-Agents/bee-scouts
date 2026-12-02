@@ -1,9 +1,11 @@
 {
   "agent": "1071",
-  "status": "ok",
-  "at": "2026-12-02T21:45:42.867Z",
+  "status": "repairing",
+  "at": "2026-12-02T22:18:11.401Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-1071-t-oak-release-check"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -634,6 +636,40 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-1071-t-oak-release-check",
+      "artifact": "oak-release-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T21:47:04.000Z",
+      "lastObservedAt": "2026-12-02T21:47:04.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T21:47:04.000Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -893,6 +929,11 @@
         "id": "rp-1071-t-llmd-component-version-gap",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-oak-release-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
