@@ -1,9 +1,19 @@
 {
   "agent": "864",
-  "status": "ok",
-  "at": "2026-12-02T10:43:29.453Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-02T17:31:58.710Z",
+  "step": {
+    "id": "hl-864-t-ea1f9743",
+    "kind": "selfTest",
+    "tool": "herdr-5799-repro-checklist",
+    "play": "build",
+    "action": "Make the check of tools/herdr-5799-repro-checklist/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-02T17:31:57.878Z"
+  },
+  "reasons": [
+    "rp-864-s-pay-outside",
+    "rp-864-s-propose"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -186,7 +196,7 @@
         "receipts": [
           "rp-864-t-herdr-5799-repro-checklist--e5"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-02T17:31:57.878Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
@@ -197,34 +207,75 @@
       "id": "rp-864-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
-      "firstFailureAt": "2026-12-01T22:43:34.225Z",
-      "lastObservedAt": "2026-12-02T08:48:48.800Z",
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T13:10:08.120Z",
+      "lastObservedAt": "2026-12-02T13:10:08.120Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1,
         "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T08:48:48.800Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T08:48:48.800Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-02T13:10:08.120Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-02T13:10:08.120Z",
+        "input": "steps-2026-11-30",
+        "was": "own-outside-20261201T193521Z@steps-2026-11-30"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-864-s-propose",
+      "artifact": "propose",
+      "kind": "step:propose",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No issue or pull request was opened; the agent reported failure instead of proposing anything.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T14:30:46.166Z",
+      "lastObservedAt": "2026-12-02T14:30:46.166Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-02T14:30:46.166Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -304,7 +355,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-02T08:32:40.819Z",
+  "computersAt": "2026-12-02T17:31:57.878Z",
   "rateLimits": {
     "day": "2026-12-02",
     "hosts": [
@@ -360,6 +411,16 @@
         "id": "rp-864-t-herdr-5799-repro-checklist",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-s-propose",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
