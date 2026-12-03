@@ -1,14 +1,14 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-03T08:14:33.525Z",
+  "at": "2026-12-03T08:30:53.617Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
     "rp-632-s-build-tool",
     "rp-632-t-aeon-skill-schedule-checker"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -748,21 +748,21 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
-      "lastObservedAt": "2026-12-03T07:27:03.995Z",
+      "lastObservedAt": "2026-12-03T08:15:32.981Z",
       "counters": {
-        "observations": 46,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 1,
+        "observations": 49,
+        "failedAttempts": 3,
+        "consecutive": 3,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -770,8 +770,8 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-03T07:27:03.995Z",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).\n- 2026-12-02T22:31:32.822Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:752]\n- 2026-12-03T07:27:03.995Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:769]\n- 2026-12-03T08:15:32.981Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:771]",
+      "lastTryAt": "2026-12-03T08:15:32.981Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -790,7 +790,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-03T02:49:34.270Z",
       "counters": {
-        "observations": 21,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -957,7 +957,15 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
+      "since": "2026-12-03T08:15:32.981Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-04T08:15:32.981Z)"
+      ]
     },
     "media": {
       "state": "paused",
