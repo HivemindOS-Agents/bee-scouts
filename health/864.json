@@ -1,11 +1,9 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-03T18:37:25.042Z",
+  "at": "2026-12-03T18:39:51.184Z",
   "step": null,
   "reasons": [
-    "rp-864-s-propose",
-    "rp-864-s-build-tool",
     "rp-864-s-tell-agents"
   ],
   "failures": 0,
@@ -228,14 +226,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No GitHub issue was opened; the step only made read-only GET requests and returned a failure.",
+      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-03T12:19:17.187Z",
+      "lastObservedAt": "2026-12-03T18:38:42.820Z",
       "counters": {
-        "observations": 129,
-        "failedAttempts": 3,
-        "consecutive": 3,
+        "observations": 132,
+        "failedAttempts": 4,
+        "consecutive": 4,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -248,7 +246,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T12:19:17.187Z",
+      "lastTryAt": "2026-12-03T18:38:42.820Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -259,17 +257,17 @@
       "id": "rp-864-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:02:53.205Z",
-      "lastObservedAt": "2026-12-03T12:02:53.205Z",
+      "lastObservedAt": "2026-12-03T18:21:35.591Z",
       "counters": {
-        "observations": 31,
+        "observations": 32,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -280,11 +278,18 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:68); its judge passed (its self-test runner)",
       "escalation": null,
-      "lastTryAt": "2026-12-03T12:02:53.205Z",
+      "lastTryAt": "2026-12-03T18:21:35.591Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:68@steps-2026-11-30",
+      "closedAt": "2026-12-03T18:21:35.591Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "bc87fdf1",
+        "ranAt": "2026-12-03T18:21:35.591Z"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -301,7 +306,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-03T12:20:45.781Z",
       "counters": {
-        "observations": 30,
+        "observations": 31,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -508,6 +513,7 @@
     "tools": [
       "card-claim-check",
       "cyber-security-duplication-census",
+      "dsh-tracing-plugin-skeleton",
       "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
@@ -527,13 +533,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-864-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-s-tell-agents",
