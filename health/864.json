@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-03T12:21:53.968Z",
+  "at": "2026-12-03T12:24:43.083Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-03T12:19:17.187Z",
       "counters": {
-        "observations": 73,
+        "observations": 77,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -267,7 +267,7 @@
       "firstFailureAt": "2026-12-03T12:02:53.205Z",
       "lastObservedAt": "2026-12-03T12:02:53.205Z",
       "counters": {
-        "observations": 3,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -296,14 +296,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The post did not go up; the only share attempt returned 409 and no public link was produced.",
+      "cause": "The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the…",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-03T12:20:45.781Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 4,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -316,7 +316,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T12:20:45.781Z",
+      "lastTryAt": "2026-12-02T00:08:05.682Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -330,18 +330,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com). denk.halowerk.com gave no price that matches its listing.…",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
       "firstFailureAt": "2026-12-01T22:43:34.225Z",
-      "lastObservedAt": "2026-12-02T19:23:46.794Z",
+      "lastObservedAt": "2026-12-03T12:23:34.556Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -350,8 +350,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T19:23:46.794Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T19:23:46.794Z",
+      "lastTryAt": "2026-12-03T12:23:34.556Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-05T12:23:34.556Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -384,6 +384,13 @@
       "play": "pay-outside",
       "at": "2026-12-02T19:23:46.794Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com). denk.halowerk.com gave no price that matches its listing.…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-03T12:23:34.556Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
       "filter": "hb141:no-fit"
     }
   ],
