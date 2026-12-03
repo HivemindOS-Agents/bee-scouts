@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-03T22:33:42.067Z",
+  "at": "2026-12-03T22:49:24.009Z",
   "step": null,
   "reasons": [
     "rp-310-s-build-tool"
@@ -23,7 +23,7 @@
       "firstFailureAt": "2026-12-03T00:37:00.664Z",
       "lastObservedAt": "2026-12-03T00:37:00.664Z",
       "counters": {
-        "observations": 98,
+        "observations": 99,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -117,6 +117,39 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-03T17:38:06.983Z",
   "repo": {
@@ -150,8 +183,7 @@
   },
   "publishable": {
     "tools": [
-      "hf-unanswered-discussions",
-      "research-receipt-lint"
+      "hf-unanswered-discussions"
     ],
     "rejectedPlans": 0
   },
