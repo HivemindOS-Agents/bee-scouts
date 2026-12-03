@@ -1,13 +1,21 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-03T06:36:34.972Z",
-  "step": null,
+  "at": "2026-12-03T07:58:05.717Z",
+  "step": {
+    "id": "hl-632-t-a0fe98d9",
+    "kind": "selfTest",
+    "tool": "aeon-skill-schedule-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/aeon-skill-schedule-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-03T07:58:03.311Z"
+  },
   "reasons": [
     "rp-632-s-publish-dataset",
-    "rp-632-s-build-tool"
+    "rp-632-s-build-tool",
+    "rp-632-t-aeon-skill-schedule-checker"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -748,16 +756,16 @@
       "artifact": "build-tool",
       "kind": "step:build-tool",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "INVALID_FORMAT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
+      "cause": "Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
-      "lastObservedAt": "2026-12-02T22:31:32.822Z",
+      "lastObservedAt": "2026-12-03T07:27:03.995Z",
       "counters": {
-        "observations": 37,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 44,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -770,7 +778,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T22:31:32.822Z",
+      "lastTryAt": "2026-12-03T07:27:03.995Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -789,7 +797,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-03T02:49:34.270Z",
       "counters": {
-        "observations": 15,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -810,6 +818,46 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-632-t-aeon-skill-schedule-checker",
+      "artifact": "aeon-skill-schedule-checker",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "FAIL README and ARTIFACTS record status (AssertionError('README missing report note'))",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-03T07:27:42.000Z",
+      "lastObservedAt": "2026-12-03T07:27:42.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-03T07:27:42.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fe15aef9e",
+        "check": "fail readme and artifacts record status (assertionerror('readme missing report n",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1052,8 +1100,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "rp-632-s-build-tool",
+        "why": "an open money, security or identity repair (step-failed)"
+      }
+    ],
     "shown": [
       {
         "id": "rp-632-s-publish-dataset",
@@ -1061,14 +1114,14 @@
         "cause_class": "defect"
       },
       {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-632-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-aeon-skill-schedule-checker",
+        "cause_code": "selftest-missing-input",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
