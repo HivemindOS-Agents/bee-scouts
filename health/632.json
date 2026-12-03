@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-02T22:46:55.485Z",
+  "at": "2026-12-03T00:22:38.650Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
@@ -755,7 +755,7 @@
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
       "lastObservedAt": "2026-12-02T22:31:32.822Z",
       "counters": {
-        "observations": 1,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -785,17 +785,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agent402.tools).",
-      "firstFailureAt": "2026-12-01T00:17:24.782Z",
+      "firstFailureAt": "2026-12-01T06:22:05.292Z",
       "lastObservedAt": "2026-12-02T16:47:30.913Z",
       "counters": {
-        "observations": 6,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 6
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -812,13 +812,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-01T00:17:24.782Z",
-      "reason": "No vetted outside service under $1 fits this step (the directory listed none under the cap).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -857,18 +850,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-02T00:08:37.453Z",
+    "at": "2026-12-03T00:06:45.951Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 10,
+    "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 7 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 12 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3307,
+    "elapsedMs": 4541,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -911,22 +904,22 @@
   "computers": [],
   "computersAt": "2026-12-02T19:43:56.983Z",
   "rateLimits": {
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "hosts": [
       {
         "host": "huggingface.co",
         "today": 0,
-        "week": 7,
-        "rising": false
-      },
-      {
-        "host": "api.cdp.coinbase.com",
-        "today": 0,
-        "week": 1,
+        "week": 9,
         "rising": false
       },
       {
         "host": "github.com",
+        "today": 0,
+        "week": 5,
+        "rising": false
+      },
+      {
+        "host": "api.cdp.coinbase.com",
         "today": 0,
         "week": 1,
         "rising": false
@@ -1004,6 +997,7 @@
   },
   "publishable": {
     "tools": [
+      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "fastify-decorators-maintenance-status",
