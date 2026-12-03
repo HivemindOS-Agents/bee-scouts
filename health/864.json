@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-03T22:03:28.007Z",
+  "at": "2026-12-03T22:51:17.947Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents"
@@ -231,7 +231,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-03T18:38:42.820Z",
       "counters": {
-        "observations": 177,
+        "observations": 189,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -306,7 +306,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-03T18:41:26.204Z",
       "counters": {
-        "observations": 60,
+        "observations": 68,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -336,17 +336,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
-      "firstFailureAt": "2026-12-01T22:43:34.225Z",
+      "firstFailureAt": "2026-12-02T04:49:05.030Z",
       "lastObservedAt": "2026-12-03T12:23:34.556Z",
       "counters": {
-        "observations": 5,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 5
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -363,13 +363,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-01T22:43:34.225Z",
-      "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -513,6 +506,7 @@
     "tools": [
       "card-claim-check",
       "cyber-security-duplication-census",
+      "dsh-tracing-plugin-skeleton",
       "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
