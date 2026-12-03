@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-03T06:00:19.761Z",
+  "at": "2026-12-03T06:27:14.399Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -651,7 +651,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T04:50:44.000Z",
       "counters": {
-        "observations": 22,
+        "observations": 24,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -827,6 +827,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-03T06:00:23.138Z",
+    "files": 1617,
+    "bytes": 8057671,
+    "code_files": 97,
+    "code_test_files": 44,
+    "code_bytes": 495396,
+    "docs_files": 936,
+    "logs_data_files": 557,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 2,
+    "code_file_share": 0.06,
+    "code_nonmedia_byte_share": 0.0973,
+    "tools": 43,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-02: red · build + live ship 33%, under 50% · 400 commits",
     "flagged": true,
@@ -873,33 +890,15 @@
         "commits": 400,
         "buildShip": 0.325
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-03T06:00:23.138Z",
-    "files": 1617,
-    "bytes": 8057671,
-    "code_files": 97,
-    "code_test_files": 44,
-    "code_bytes": 495396,
-    "docs_files": 936,
-    "logs_data_files": 557,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 2,
-    "code_file_share": 0.06,
-    "code_nonmedia_byte_share": 0.0973,
-    "tools": 43,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
       "artifact-link-check",
       "claim-label-check",
-      "cursor-restore-retry",
       "dataset-share-pack",
       "heading-check",
+      "line-length-check",
       "llmd-component-version-gap",
       "readme-link-check",
       "receipt-check",
