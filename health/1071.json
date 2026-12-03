@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-03T05:05:34.997Z",
+  "at": "2026-12-03T05:21:57.037Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check"
@@ -643,21 +643,21 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "PARKED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-03T02:56:54.000Z",
+      "lastObservedAt": "2026-12-03T04:50:44.000Z",
       "counters": {
-        "observations": 19,
-        "failedAttempts": 4,
-        "consecutive": 4,
-        "sameCause": 2,
+        "observations": 20,
+        "failedAttempts": 5,
+        "consecutive": 5,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 4
+        "sameCauseRun": 5
       },
       "delivery": {
         "state": "unknown",
@@ -666,7 +666,7 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 0 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)\n- 2026-12-02T21:47:04.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46977993152:gates]\n- 2026-12-02T23:24:26.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46994258173:gates]\n- 2026-12-03T00:45:46.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47005862497:gates]\n- 2026-12-03T02:56:54.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47023734940:gates]",
-      "lastTryAt": "2026-12-03T02:56:54.000Z",
+      "lastTryAt": "2026-12-03T04:50:44.000Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "selftest-assert-failed",
@@ -896,7 +896,6 @@
     "tools": [
       "artifact-link-check",
       "avalanche-v4-hook-source-fetch",
-      "base-v4-hooks-index",
       "claim-label-check",
       "cursor-restore-retry",
       "dataset-share-pack",
