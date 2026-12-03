@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-02T08:15:15.993Z",
+  "at": "2026-12-03T05:43:24.180Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -40,6 +40,11 @@
       "receiver": null,
       "suspended": null,
       "closedAt": "2026-11-12T11:36:51.000Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43210633684",
+        "ranAt": "2026-11-12T11:36:51.000Z"
+      },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -75,6 +80,11 @@
       "receiver": null,
       "suspended": null,
       "closedAt": "2026-11-12T18:57:20.000Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43285117300",
+        "ranAt": "2026-11-12T18:57:20.000Z"
+      },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -110,6 +120,11 @@
       "receiver": null,
       "suspended": null,
       "closedAt": "2026-11-13T10:34:03.000Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43410015743",
+        "ranAt": "2026-11-13T10:34:03.000Z"
+      },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -145,6 +160,11 @@
       "receiver": null,
       "suspended": null,
       "closedAt": "2026-11-13T17:57:48.000Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43477893047",
+        "ranAt": "2026-11-13T17:57:48.000Z"
+      },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -180,6 +200,11 @@
       "receiver": null,
       "suspended": null,
       "closedAt": "2026-11-18T00:35:00.000Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44208969610",
+        "ranAt": "2026-11-18T00:35:00.000Z"
+      },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -219,41 +244,6 @@
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
-      "id": "rp-86-s-propose",
-      "artifact": "propose",
-      "kind": "step:propose",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": null,
-      "cause": "its answer could not be read (cut off or not JSON)",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-18T11:55:31.455Z",
-      "lastObservedAt": "2026-11-21T00:02:12.568Z",
-      "counters": {
-        "observations": 4,
-        "failedAttempts": 4,
-        "consecutive": 0,
-        "sameCause": 4,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 4
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a propose step ended done (scout:1393e853-8b1c-4bd7-b3ff-5006e8464c63:181:1795219274740:023a6c06-6424-4cac-8a80-8073c1224454)",
-      "escalation": "Parked after 2 failed steps of its propose play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: its answer could not be read (cut off or not JSON)\n- 2026-11-18T11:55:31.455Z failed (not yet delivered): its answer could not be read (cut off or not JSON) [step:scout:1393e853-8b1c-4bd7-b3ff-5006e8464c63:167:1795002863981:023a6c06-6424-4cac-8a80-8073c1224454]\n- 2026-11-18T11:56:45.423Z failed (not yet delivered): its answer could not be read (cut off or not JSON) [step:scout:1393e853-8b1c-4bd7-b3ff-5006e8464c63:167:1795002993123:023a6c06-6424-4cac-8a80-8073c1224454]",
-      "lastTryAt": "2026-11-21T00:02:12.568Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-21T00:02:12.568Z",
-      "cause_code": "model-output",
-      "cause_class": "host-cause",
-      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
-    },
-    {
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -265,7 +255,7 @@
       "firstFailureAt": "2026-12-02T01:04:25.638Z",
       "lastObservedAt": "2026-12-02T07:14:31.439Z",
       "counters": {
-        "observations": 8,
+        "observations": 66,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -286,26 +276,59 @@
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+    },
+    {
+      "id": "rp-86-s-propose",
+      "artifact": "propose",
+      "kind": "step:propose",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-03T05:42:11.509Z",
+      "lastObservedAt": "2026-12-03T05:42:11.509Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-03T05:42:11.509Z",
+      "receiver": null,
+      "suspended": null,
+      "loggingGap": true,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
-    "at": "2026-12-02T00:00:59.223Z",
+    "at": "2026-12-03T00:37:56.406Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 5,
     "top": {
-      "check": "D17",
-      "subject": "ARTIFACTS.md",
-      "detail": "\"- issue-triage (2026-11-16): It chose to publish it as it is on 2026-11-14 (The tool exists and its only gap is a passing committed self-test run, which is a s…\""
+      "check": "D2",
+      "subject": "build-tool",
+      "detail": "Its repair of build-tool has 2 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2738,
+    "elapsedMs": 3625,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-86-D17---issue-triage-2026-11-16-:-It-chose-to-publish-it-as-it-is-on-2026-11-14-The-"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -367,7 +390,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-02T07:09:38.770Z",
+  "computersAt": "2026-12-03T01:38:35.921Z",
   "repo": {
     "at": "2026-12-02T06:00:21.433Z",
     "files": 486,
@@ -433,6 +456,24 @@
       }
     ]
   },
+  "publishable": {
+    "tools": [
+      "card-claims-check",
+      "hex2rgb",
+      "issue-triage-selftest-check",
+      "noscript-audit",
+      "run-and-record",
+      "run-log-index",
+      "run-log-index-fixture-check",
+      "self-test-run-index"
+    ],
+    "rejectedPlans": 0
+  },
+  "checkedServices": {
+    "listRead": true,
+    "checked": 0,
+    "byCapability": {}
+  },
   "launchHealth": {
     "rule": "hb130",
     "clear": true,
@@ -445,6 +486,11 @@
       },
       {
         "id": "rp-86-s-build-tool",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
