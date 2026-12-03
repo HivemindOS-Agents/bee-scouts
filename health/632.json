@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-03T02:50:47.672Z",
+  "at": "2026-12-03T06:00:19.761Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
@@ -755,7 +755,7 @@
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
       "lastObservedAt": "2026-12-02T22:31:32.822Z",
       "counters": {
-        "observations": 23,
+        "observations": 34,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -789,7 +789,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-03T02:49:34.270Z",
       "counters": {
-        "observations": 1,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -967,37 +967,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-02T06:00:21.292Z",
-    "files": 1658,
-    "bytes": 11671683,
-    "code_files": 85,
-    "code_test_files": 34,
-    "code_bytes": 431298,
-    "docs_files": 969,
-    "logs_data_files": 546,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 4,
-    "code_file_share": 0.0513,
-    "code_nonmedia_byte_share": 0.0816,
-    "tools": 36,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-01: red · build + live ship 27%, under 50% · 113 commits",
+    "line": "Focus 2026-12-02: red · build + live ship 35%, under 50% · 319 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-25",
-        "verdict": "RED",
-        "commits": 78,
-        "buildShip": 0.2692307692307692
-      },
       {
         "day": "2026-11-26",
         "verdict": "RED",
@@ -1033,12 +1006,39 @@
         "verdict": "RED",
         "commits": 113,
         "buildShip": 0.2743362831858407
+      },
+      {
+        "day": "2026-12-02",
+        "verdict": "RED",
+        "commits": 319,
+        "buildShip": 0.34796238244514105
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-03T06:00:23.173Z",
+    "files": 1804,
+    "bytes": 12174874,
+    "code_files": 98,
+    "code_test_files": 39,
+    "code_bytes": 494841,
+    "docs_files": 1031,
+    "logs_data_files": 617,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 4,
+    "code_file_share": 0.0543,
+    "code_nonmedia_byte_share": 0.0855,
+    "tools": 38,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
     "tools": [
-      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "fastify-decorators-maintenance-status",
