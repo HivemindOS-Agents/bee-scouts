@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-03T00:22:38.650Z",
+  "at": "2026-12-03T01:11:48.103Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
@@ -755,7 +755,7 @@
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
       "lastObservedAt": "2026-12-02T22:31:32.822Z",
       "counters": {
-        "observations": 8,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -784,18 +784,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agent402.tools).",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
       "firstFailureAt": "2026-12-01T06:22:05.292Z",
-      "lastObservedAt": "2026-12-02T16:47:30.913Z",
+      "lastObservedAt": "2026-12-03T01:10:36.036Z",
       "counters": {
-        "observations": 5,
+        "observations": 6,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 5
+        "policySkips": 6
       },
       "delivery": {
         "state": "unknown",
@@ -804,8 +804,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T16:47:30.913Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T16:47:30.913Z",
+      "lastTryAt": "2026-12-03T01:10:36.036Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-05T01:10:36.036Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -845,6 +845,13 @@
       "play": "pay-outside",
       "at": "2026-12-02T16:47:30.913Z",
       "reason": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agent402.tools).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-03T01:10:36.036Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
