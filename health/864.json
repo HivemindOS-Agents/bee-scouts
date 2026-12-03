@@ -1,11 +1,9 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-03T01:40:46.916Z",
+  "status": "ok",
+  "at": "2026-12-03T02:46:59.341Z",
   "step": null,
-  "reasons": [
-    "rp-864-s-propose"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -226,14 +224,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the agent reported failure instead of proposing anything.",
+      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-02T14:30:46.166Z",
+      "lastObservedAt": "2026-12-03T02:31:30.655Z",
       "counters": {
-        "observations": 25,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 31,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -246,7 +244,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T14:30:46.166Z",
+      "lastTryAt": "2026-12-03T02:31:30.655Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -425,7 +423,8 @@
     "tools": [
       "card-claim-check",
       "herdr-5799-repro-checklist",
-      "mcp-duration-check"
+      "mcp-duration-check",
+      "vllm-attention-patch-inventory"
     ],
     "rejectedPlans": 0
   },
@@ -441,8 +440,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
