@@ -1,12 +1,11 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-03T08:30:53.617Z",
+  "at": "2026-12-03T08:46:38.757Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
-    "rp-632-s-build-tool",
-    "rp-632-t-aeon-skill-schedule-checker"
+    "rp-632-s-build-tool"
   ],
   "failures": 0,
   "ignored": 0,
@@ -756,7 +755,7 @@
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
       "lastObservedAt": "2026-12-03T08:15:32.981Z",
       "counters": {
-        "observations": 49,
+        "observations": 52,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -790,7 +789,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-03T02:49:34.270Z",
       "counters": {
-        "observations": 22,
+        "observations": 23,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -816,17 +815,17 @@
       "id": "rp-632-t-aeon-skill-schedule-checker",
       "artifact": "aeon-skill-schedule-checker",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
       "cause": "FAIL README and ARTIFACTS record status (AssertionError('README missing report note'))",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T07:27:42.000Z",
-      "lastObservedAt": "2026-12-03T07:27:42.000Z",
+      "lastObservedAt": "2026-12-03T08:16:03.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -837,16 +836,23 @@
         "at": "2026-12-03T07:58:51.363Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47064925967)",
       "escalation": null,
-      "lastTryAt": "2026-12-03T07:58:51.363Z",
+      "lastTryAt": "2026-12-03T08:16:03.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "ed5aca4d6ca29b556ffd7720f1b937bc3d8d0c5e",
       "fingerprint": {
         "id": "fe15aef9e",
         "check": "fail readme and artifacts record status (assertionerror('readme missing report n",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-03T08:16:03.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47064925967",
+        "ranAt": "2026-12-03T08:16:03.000Z"
       },
       "cause_code": "selftest-missing-input",
       "cause_class": "defect",
@@ -1080,6 +1086,7 @@
   },
   "publishable": {
     "tools": [
+      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "fastify-decorators-maintenance-status",
@@ -1118,11 +1125,6 @@
         "id": "rp-632-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-t-aeon-skill-schedule-checker",
-        "cause_code": "selftest-missing-input",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
