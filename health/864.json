@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-03T18:39:51.184Z",
+  "at": "2026-12-03T21:47:34.824Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents"
@@ -231,7 +231,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-03T18:38:42.820Z",
       "counters": {
-        "observations": 132,
+        "observations": 174,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -301,14 +301,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the…",
+      "cause": "The post did not go up on 1F916 or Musebook.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
-      "lastObservedAt": "2026-12-03T12:20:45.781Z",
+      "lastObservedAt": "2026-12-03T18:41:26.204Z",
       "counters": {
-        "observations": 31,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 58,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -321,7 +321,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T00:08:05.682Z",
+      "lastTryAt": "2026-12-03T18:41:26.204Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -420,39 +420,6 @@
         "wd-864-D22-tools/herdr-5799-dataset/make_dataset.py"
       ],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
