@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-03T19:53:56.964Z",
+  "at": "2026-12-03T22:50:39.283Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check",
@@ -508,47 +508,6 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
-      "id": "rp-1071-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared; it only cited a price mismatch for api.kadec0.xyz, which the trace shows returned 405.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T20:19:15.440Z",
-      "lastObservedAt": "2026-12-02T14:43:09.104Z",
-      "counters": {
-        "observations": 138,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "policy skip: No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
-      "escalation": null,
-      "lastTryAt": "2026-12-02T02:22:55.244Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "skip:step:own-outside-20261202T144301Z",
-      "closedAt": "2026-12-02T14:43:09.104Z",
-      "closedRecord": {
-        "kind": "skip",
-        "ref": "skip:step:own-outside-20261202T144301Z",
-        "ranAt": "2026-12-02T14:43:09.104Z"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
       "artifact": "avalanche-v4-hook-source-fetch",
       "kind": "selfTest",
@@ -653,7 +612,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T17:24:12.000Z",
       "counters": {
-        "observations": 53,
+        "observations": 69,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -687,7 +646,7 @@
       "firstFailureAt": "2026-12-03T18:31:38.719Z",
       "lastObservedAt": "2026-12-03T18:48:06.424Z",
       "counters": {
-        "observations": 13,
+        "observations": 45,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -709,8 +668,51 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, tanod.dev).",
+      "firstFailureAt": "2026-12-03T22:49:31.532Z",
+      "lastObservedAt": "2026-12-03T22:49:31.532Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-03T22:49:31.532Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-05T22:49:31.532Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-03T22:49:31.532Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, tanod.dev).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-03T00:11:52.402Z",
     "version": "watchdog-v1",
