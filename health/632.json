@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-03T06:00:19.761Z",
+  "at": "2026-12-03T06:36:34.972Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
@@ -755,7 +755,7 @@
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
       "lastObservedAt": "2026-12-02T22:31:32.822Z",
       "counters": {
-        "observations": 34,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -789,7 +789,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-03T02:49:34.270Z",
       "counters": {
-        "observations": 12,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -819,17 +819,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
-      "firstFailureAt": "2026-12-01T06:22:05.292Z",
+      "firstFailureAt": "2026-12-01T12:26:47.234Z",
       "lastObservedAt": "2026-12-03T01:10:36.036Z",
       "counters": {
-        "observations": 6,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 6
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -846,13 +846,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-01T06:22:05.292Z",
-      "reason": "No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -967,6 +960,27 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-03T06:00:23.173Z",
+    "files": 1804,
+    "bytes": 12174874,
+    "code_files": 98,
+    "code_test_files": 39,
+    "code_bytes": 494841,
+    "docs_files": 1031,
+    "logs_data_files": 617,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 4,
+    "code_file_share": 0.0543,
+    "code_nonmedia_byte_share": 0.0855,
+    "tools": 38,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-02: red · build + live ship 35%, under 50% · 319 commits",
     "flagged": true,
@@ -1013,28 +1027,6 @@
         "commits": 319,
         "buildShip": 0.34796238244514105
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-03T06:00:23.173Z",
-    "files": 1804,
-    "bytes": 12174874,
-    "code_files": 98,
-    "code_test_files": 39,
-    "code_bytes": 494841,
-    "docs_files": 1031,
-    "logs_data_files": 617,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 4,
-    "code_file_share": 0.0543,
-    "code_nonmedia_byte_share": 0.0855,
-    "tools": 38,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
