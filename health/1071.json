@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-03T18:47:28.733Z",
+  "at": "2026-12-03T19:03:27.844Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check",
@@ -612,7 +612,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T17:24:12.000Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -638,21 +638,21 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T18:31:38.719Z",
-      "lastObservedAt": "2026-12-03T18:31:38.719Z",
+      "lastObservedAt": "2026-12-03T18:48:06.424Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 4,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -660,8 +660,8 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-03T18:31:38.719Z",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed\n- 2026-12-03T18:31:38.719Z failed (not yet delivered): the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed [step:build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:726]\n- 2026-12-03T18:48:06.424Z failed (not yet delivered): the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed [step:build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:727]",
+      "lastTryAt": "2026-12-03T18:48:06.424Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -746,7 +746,15 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed",
+      "since": "2026-12-03T18:48:06.424Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-04T18:48:06.424Z)"
+      ]
     },
     "media": {
       "state": "paused",
