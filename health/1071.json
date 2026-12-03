@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-03T05:21:57.037Z",
+  "at": "2026-12-03T06:00:19.761Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check"
@@ -651,7 +651,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T04:50:44.000Z",
       "counters": {
-        "observations": 20,
+        "observations": 22,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -827,33 +827,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-02T06:00:21.594Z",
-    "files": 1382,
-    "bytes": 7302524,
-    "code_files": 68,
-    "code_test_files": 32,
-    "code_bytes": 326019,
-    "docs_files": 819,
-    "logs_data_files": 468,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 2,
-    "code_file_share": 0.0492,
-    "code_nonmedia_byte_share": 0.0751,
-    "tools": 31,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-01: red · build + live ship 31%, under 50% · 169 commits",
+    "line": "Focus 2026-12-02: red · build + live ship 33%, under 50% · 400 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-25",
-        "verdict": "RED",
-        "commits": 77,
-        "buildShip": 0.3116883116883117
-      },
       {
         "day": "2026-11-26",
         "verdict": "RED",
@@ -889,13 +866,36 @@
         "verdict": "RED",
         "commits": 169,
         "buildShip": 0.3136094674556213
+      },
+      {
+        "day": "2026-12-02",
+        "verdict": "RED",
+        "commits": 400,
+        "buildShip": 0.325
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-03T06:00:23.138Z",
+    "files": 1617,
+    "bytes": 8057671,
+    "code_files": 97,
+    "code_test_files": 44,
+    "code_bytes": 495396,
+    "docs_files": 936,
+    "logs_data_files": 557,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 2,
+    "code_file_share": 0.06,
+    "code_nonmedia_byte_share": 0.0973,
+    "tools": 43,
+    "problems": []
   },
   "publishable": {
     "tools": [
       "artifact-link-check",
-      "avalanche-v4-hook-source-fetch",
       "claim-label-check",
       "cursor-restore-retry",
       "dataset-share-pack",
@@ -903,7 +903,8 @@
       "llmd-component-version-gap",
       "readme-link-check",
       "receipt-check",
-      "selftest-audit"
+      "table-check",
+      "trailing-whitespace-check"
     ],
     "rejectedPlans": 0
   },
