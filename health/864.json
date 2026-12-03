@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "ok",
-  "at": "2026-12-03T02:46:59.341Z",
+  "at": "2026-12-03T06:00:19.761Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -229,7 +229,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-03T02:31:30.655Z",
       "counters": {
-        "observations": 31,
+        "observations": 42,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -384,25 +384,8 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-02T06:00:22.678Z",
-    "files": 118,
-    "bytes": 392815,
-    "code_files": 4,
-    "code_test_files": 2,
-    "code_bytes": 30961,
-    "docs_files": 51,
-    "logs_data_files": 62,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0.0339,
-    "code_nonmedia_byte_share": 0.0788,
-    "tools": 2,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-01: red · build + live ship 36%, under 50% · 195 commits",
+    "line": "Focus 2026-12-02: red · build + live ship 48%, under 50% · 197 commits",
     "flagged": true,
     "days": [
       {
@@ -416,14 +399,39 @@
         "verdict": "RED",
         "commits": 195,
         "buildShip": 0.3641025641025641
+      },
+      {
+        "day": "2026-12-02",
+        "verdict": "RED",
+        "commits": 197,
+        "buildShip": 0.48223350253807107
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-03T06:00:22.599Z",
+    "files": 227,
+    "bytes": 749020,
+    "code_files": 12,
+    "code_test_files": 6,
+    "code_bytes": 76844,
+    "docs_files": 101,
+    "logs_data_files": 113,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0.0529,
+    "code_nonmedia_byte_share": 0.1026,
+    "tools": 6,
+    "problems": []
   },
   "publishable": {
     "tools": [
       "card-claim-check",
       "herdr-5799-repro-checklist",
       "mcp-duration-check",
+      "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
     ],
     "rejectedPlans": 0
