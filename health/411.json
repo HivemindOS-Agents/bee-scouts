@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-03T05:06:58.448Z",
+  "at": "2026-12-03T06:00:19.761Z",
   "step": null,
   "reasons": [
     "rp-411-s-build-tool"
@@ -23,7 +23,7 @@
       "firstFailureAt": "2026-12-03T04:51:37.865Z",
       "lastObservedAt": "2026-12-03T04:51:37.865Z",
       "counters": {
-        "observations": 1,
+        "observations": 6,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -145,9 +145,40 @@
   },
   "computers": [],
   "computersAt": "2026-12-03T03:45:38.877Z",
+  "focus": {
+    "line": "Focus 2026-12-02: red · build + live ship 33%, under 50% · 27 commits",
+    "flagged": true,
+    "days": [
+      {
+        "day": "2026-12-02",
+        "verdict": "RED",
+        "commits": 27,
+        "buildShip": 0.3333333333333333
+      }
+    ],
+    "cost": "Last 7 days: 9 steps, $0.00 known, 9 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-03T06:00:21.022Z",
+    "files": 55,
+    "bytes": 169050,
+    "code_files": 5,
+    "code_test_files": 2,
+    "code_bytes": 43687,
+    "docs_files": 29,
+    "logs_data_files": 20,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0.0909,
+    "code_nonmedia_byte_share": 0.2584,
+    "tools": 2,
+    "problems": []
+  },
   "publishable": {
     "tools": [
-      "receipt-lint"
+      "receipt-lint",
+      "uniswap-v4-hook-check"
     ],
     "rejectedPlans": 0
   },
