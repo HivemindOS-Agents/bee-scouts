@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-03T07:33:03.239Z",
+  "at": "2026-12-03T07:49:29.896Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check"
@@ -643,21 +643,21 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-03T04:50:44.000Z",
+      "lastObservedAt": "2026-12-03T07:18:00.000Z",
       "counters": {
-        "observations": 25,
-        "failedAttempts": 5,
-        "consecutive": 5,
-        "sameCause": 1,
+        "observations": 26,
+        "failedAttempts": 6,
+        "consecutive": 6,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 5
+        "sameCauseRun": 6
       },
       "delivery": {
         "state": "unknown",
@@ -665,8 +665,8 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 0 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)\n- 2026-12-02T21:47:04.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46977993152:gates]\n- 2026-12-02T23:24:26.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46994258173:gates]\n- 2026-12-03T00:45:46.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47005862497:gates]\n- 2026-12-03T02:56:54.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47023734940:gates]",
-      "lastTryAt": "2026-12-03T04:50:44.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (6 in all, 0 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)\n- 2026-12-02T23:24:26.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46994258173:gates]\n- 2026-12-03T00:45:46.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47005862497:gates]\n- 2026-12-03T02:56:54.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47023734940:gates]\n- 2026-12-03T04:50:44.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47038158725:gates]\n- 2026-12-03T07:18:00.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47056759603:gates]",
+      "lastTryAt": "2026-12-03T07:18:00.000Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "selftest-assert-failed",
@@ -803,7 +803,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-03T01:49:23.617Z",
+  "computersAt": "2026-12-03T07:49:26.932Z",
   "rateLimits": {
     "day": "2026-12-03",
     "hosts": [
@@ -894,7 +894,6 @@
   },
   "publishable": {
     "tools": [
-      "artifact-link-check",
       "claim-label-check",
       "cursor-restore-retry",
       "dataset-share-pack",
