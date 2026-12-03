@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-03T19:03:27.844Z",
+  "at": "2026-12-03T19:53:56.964Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check",
@@ -338,20 +338,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The publish pre-check refused it: it names tools/llmd-component-version-gap/, whose self-test has not passed since its last commit.",
+      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
-      "lastObservedAt": "2026-12-02T15:48:56.896Z",
+      "lastObservedAt": "2026-12-03T19:03:46.630Z",
       "counters": {
-        "observations": 1646,
-        "failedAttempts": 15,
-        "consecutive": 12,
-        "sameCause": 5,
+        "observations": 1647,
+        "failedAttempts": 16,
+        "consecutive": 13,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
-        "sameCauseRun": 5
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -360,7 +360,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: base-v4-hooks-index cannot be published as a dataset: tool_no_data.\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T14:23:17.678Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586:1795962125613:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T20:28:37.190Z passed (not yet delivered):  [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:587:1795983998173:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-30T00:57:03.930Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796000223930]\n- 2026-11-30T07:00:40.583Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796022040583]\nEscalated 2026-11-30T17:04:15.835Z: parked 50 h with no new input.",
-      "lastTryAt": "2026-12-02T15:48:56.896Z",
+      "lastTryAt": "2026-12-03T19:03:46.630Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -508,6 +508,47 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-1071-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared; it only cited a price mismatch for api.kadec0.xyz, which the trace shows returned 405.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T20:19:15.440Z",
+      "lastObservedAt": "2026-12-02T14:43:09.104Z",
+      "counters": {
+        "observations": 138,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
+      "escalation": null,
+      "lastTryAt": "2026-12-02T02:22:55.244Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261202T144301Z",
+      "closedAt": "2026-12-02T14:43:09.104Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261202T144301Z",
+        "ranAt": "2026-12-02T14:43:09.104Z"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
       "artifact": "avalanche-v4-hook-source-fetch",
       "kind": "selfTest",
@@ -612,7 +653,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T17:24:12.000Z",
       "counters": {
-        "observations": 48,
+        "observations": 53,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -646,7 +687,7 @@
       "firstFailureAt": "2026-12-03T18:31:38.719Z",
       "lastObservedAt": "2026-12-03T18:48:06.424Z",
       "counters": {
-        "observations": 3,
+        "observations": 13,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -668,51 +709,8 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
-    },
-    {
-      "id": "rp-1071-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
-      "firstFailureAt": "2026-12-02T14:43:09.104Z",
-      "lastObservedAt": "2026-12-02T14:43:09.104Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-02T14:43:09.104Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T14:43:09.104Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-02T14:43:09.104Z",
-      "reason": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-03T00:11:52.402Z",
     "version": "watchdog-v1",
@@ -793,7 +791,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-03T13:51:04.885Z",
+  "computersAt": "2026-12-03T19:53:54.480Z",
   "rateLimits": {
     "day": "2026-12-03",
     "hosts": [
