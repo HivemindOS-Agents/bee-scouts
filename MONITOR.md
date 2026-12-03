@@ -111,29 +111,39 @@ Stopped in settings: #<n>, #<n>
 ### Step repairs (daily sweep)
 
 ```
-Sweep 2026-12-02 06:00 UTC
+Sweep 2026-12-03 06:00 UTC
 #21: pass
 #65: pass
 #86: step:research repairing, 1 failed attempt: the thinking call failed, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
-#86: step:build-tool repairing, 1 failed attempt: No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
+#86: step:build-tool parked after 2 same-cause failures (2 in all): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
+#86: step:propose repairing, 1 failed attempt: No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
 #91: pass
 #104: pass
 #106: pass
 #115: pass
 #134: pass
 #228: pass
+#310: step:build-tool repairing, 1 failed attempt: Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); README.md (the host commits at most 4 files a step)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/310.json
+#310: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev). agent-data-tools.revmesh2074.workers.d, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/310.json
+#411: step:build-tool repairing, 1 failed attempt: Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); GOAL.md (the host commits at most 4 files a step)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
+#411: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, www.x402financialdata.com). www.x402fin, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
 #425: pass
 #544: pass
-#547: step:publish-dataset escalated after 2 same-cause failures (9 in all): The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, which is missing from its branch., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
-#547: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (the directory listed none under the cap)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:publish-dataset escalated after 1 same-cause failures (12 in all): The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
 #576: pass
-#632: step:publish-dataset escalated after 3 same-cause failures (9 in all): The publish pre-check refused it: it names tools/opendesign-9552-repro-checklist/, whose self-test has not passed since its last commit., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
-#632: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (compared: x402.opendata.best, denk.halowerk.com, tanod.dev)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
-#667: step:propose repairing, 7 failed attempts: its answer could not be read (cut off or not JSON), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#667: step:agents repairing, 6 failed attempts: Nothing came of it this time., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#864: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, agent-data-tools.revmesh, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
-#1071: step:publish-dataset escalated after 3 same-cause failures (13 in all): The publish pre-check refused it: it names tools/llmd-component-version-gap/, whose self-test has not passed since its last commit., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
-#1071: step:pay-outside repairing, 2 failed attempts: No vetted service was used, and the output did not report that none fits while naming the services compared; it only cited a price mismatch for api.kadec0.xyz, , https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+#632: step:publish-dataset escalated after 1 same-cause failures (13 in all): The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:build-tool repairing, 1 failed attempt: Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:propose repairing, 1 failed attempt: No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#667: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
+#667: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 6014 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
+#667: step:agents parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 6014 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
+#864: step:propose repairing, 2 failed attempts: No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
+#864: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com). denk.halowerk.com g, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
+#1071: step:publish-dataset escalated after 5 same-cause failures (15 in all): The publish pre-check refused it: it names tools/llmd-component-version-gap/, whose self-test has not passed since its last commit., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+#1071: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+Platform cause in 3 agents (#86, #632, #864), propose: no reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.
 ```
 
 ## Changes to the checks
