@@ -1,9 +1,11 @@
 {
   "agent": "864",
-  "status": "ok",
-  "at": "2026-12-03T11:45:51.747Z",
+  "status": "repairing",
+  "at": "2026-12-03T12:18:13.472Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-864-s-build-tool"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -229,7 +231,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-03T02:31:30.655Z",
       "counters": {
-        "observations": 67,
+        "observations": 69,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -245,6 +247,40 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-03T02:31:30.655Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-864-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-03T12:02:53.205Z",
+      "lastObservedAt": "2026-12-03T12:02:53.205Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-03T12:02:53.205Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -372,7 +408,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-03T06:16:45.398Z",
+  "computersAt": "2026-12-03T12:18:12.492Z",
   "rateLimits": {
     "day": "2026-12-03",
     "hosts": [
@@ -450,6 +486,11 @@
         "id": "rp-864-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
