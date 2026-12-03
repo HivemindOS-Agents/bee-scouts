@@ -1,12 +1,20 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-03T20:24:42.498Z",
-  "step": null,
+  "at": "2026-12-03T22:32:00.081Z",
+  "step": {
+    "id": "hl-667-t-c20fc79f",
+    "kind": "selfTest",
+    "tool": "parquet-close-check",
+    "play": "build",
+    "action": "Make the self-test of tools/parquet-close-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-03T22:32:00.081Z"
+  },
   "reasons": [
-    "rp-667-s-agents"
+    "rp-667-s-agents",
+    "rp-667-t-parquet-close-check"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -158,6 +166,46 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-667-t-parquet-close-check",
+      "artifact": "parquet-close-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "close_check.ParseError: decoded 0 codes and 0 times; encodings may not be PLAIN",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-03T20:30:19.000Z",
+      "lastObservedAt": "2026-12-03T20:30:19.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-03T20:30:19.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f94677a19",
+        "check": "close_check.parseerror",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -315,6 +363,11 @@
       {
         "id": "rp-667-s-agents",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-667-t-parquet-close-check",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
