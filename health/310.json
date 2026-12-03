@@ -1,14 +1,50 @@
 {
   "agent": "310",
-  "status": "ok",
-  "at": "2026-12-02T23:47:39.545Z",
+  "status": "repairing",
+  "at": "2026-12-03T00:52:18.768Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-310-s-build-tool"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
+    {
+      "id": "rp-310-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); README.md (the host commits at most 4 files a step).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-03T00:37:00.664Z",
+      "lastObservedAt": "2026-12-03T00:37:00.664Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-03T00:37:00.664Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
     {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
@@ -54,7 +90,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-02T23:22:20.820Z",
+    "at": "2026-12-03T00:03:33.651Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 2,
@@ -64,12 +100,10 @@
       "detail": "GitHub names no licence for its repository."
     },
     "notChecked": [
-      "D4",
-      "D2",
       "D8"
     ],
-    "requests": 8,
-    "elapsedMs": 1548,
+    "requests": 11,
+    "elapsedMs": 2797,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -126,7 +160,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-310-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
