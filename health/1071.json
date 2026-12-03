@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-02T23:55:43.427Z",
+  "at": "2026-12-03T01:16:52.253Z",
   "step": null,
   "reasons": [
     "rp-1071-t-oak-release-check"
@@ -643,21 +643,21 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "PARKED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-02T23:24:26.000Z",
+      "lastObservedAt": "2026-12-03T00:45:46.000Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
+        "observations": 8,
+        "failedAttempts": 3,
+        "consecutive": 3,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 3
       },
       "delivery": {
         "state": "unknown",
@@ -666,7 +666,7 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)\n- 2026-12-02T21:47:04.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46977993152:gates]\n- 2026-12-02T23:24:26.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46994258173:gates]",
-      "lastTryAt": "2026-12-02T23:24:26.000Z",
+      "lastTryAt": "2026-12-03T00:45:46.000Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "selftest-assert-failed",
@@ -739,18 +739,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-02T00:13:05.761Z",
+    "at": "2026-12-03T00:11:52.402Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 4,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 11 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 15 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3623,
+    "requests": 23,
+    "elapsedMs": 3593,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -812,14 +812,8 @@
   ],
   "computersAt": "2026-12-02T19:35:05.277Z",
   "rateLimits": {
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "hosts": [
-      {
-        "host": "portal.reqproof.com",
-        "today": 1,
-        "week": 1,
-        "rising": false
-      },
       {
         "host": "api.cdp.coinbase.com",
         "today": 0,
@@ -830,6 +824,12 @@
         "host": "github.com",
         "today": 0,
         "week": 2,
+        "rising": false
+      },
+      {
+        "host": "portal.reqproof.com",
+        "today": 0,
+        "week": 1,
         "rising": false
       }
     ]
@@ -901,10 +901,10 @@
   },
   "publishable": {
     "tools": [
-      "agent-dispatch",
       "artifact-link-check",
       "avalanche-v4-hook-source-fetch",
       "base-v4-hooks-index",
+      "cursor-restore-retry",
       "dispatch-evidence-status",
       "kubernetes-sandbox-profile",
       "link-drop-silent-report",
