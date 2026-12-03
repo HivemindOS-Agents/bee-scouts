@@ -1,10 +1,10 @@
 {
   "agent": "667",
-  "status": "needs_funding",
-  "at": "2026-12-03T06:00:19.761Z",
+  "status": "repairing",
+  "at": "2026-12-03T20:24:42.498Z",
   "step": null,
   "reasons": [
-    "no_funds"
+    "rp-667-s-agents"
   ],
   "failures": 0,
   "ignored": 0,
@@ -95,7 +95,7 @@
       "id": "rp-667-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
-      "state": "PARKED",
+      "state": "OPEN",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "its answer could not be read (cut off or not JSON)",
@@ -120,21 +120,16 @@
       "escalation": null,
       "lastTryAt": "2026-11-20T06:17:44.280Z",
       "receiver": null,
-      "suspended": {
-        "state": "precondition_unmet",
-        "reason": "play precondition unmet: no_funds: balance 6014 < quote 110000 micro-USDC",
-        "since": "2026-12-03T00:08:31.447Z",
-        "held": "OPEN"
-      },
-      "cause_code": "needs-funding",
-      "cause_class": "funding",
-      "cause_line": "The play is paused because funds do not cover the next quote."
+      "suspended": null,
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-667-s-agents",
       "artifact": "agents",
       "kind": "step:agents",
-      "state": "PARKED",
+      "state": "OPEN",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Nothing came of it this time.",
@@ -159,15 +154,10 @@
       "escalation": null,
       "lastTryAt": "2026-11-22T00:17:57.425Z",
       "receiver": null,
-      "suspended": {
-        "state": "precondition_unmet",
-        "reason": "play precondition unmet: no_funds: paused for funding, so no play is offered (balance 6014 micro-USDC)",
-        "since": "2026-12-03T00:08:31.447Z",
-        "held": "OPEN"
-      },
-      "cause_code": "needs-funding",
-      "cause_class": "funding",
-      "cause_line": "The play is paused because funds do not cover the next quote."
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -191,39 +181,19 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 6014 < quote 110000 micro-USDC",
-      "since": "2026-12-03T00:07:24.210Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "propose": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 6014 < quote 110000 micro-USDC",
-      "since": "2026-12-03T00:07:24.210Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "research": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 6014 < quote 110000 micro-USDC",
-      "since": "2026-12-03T00:07:24.210Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "tell-agents": {
       "state": "offered"
     },
     "build-tool": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 6014 micro-USDC)",
-      "since": "2026-12-03T00:07:24.210Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "media": {
       "state": "paused",
@@ -233,48 +203,46 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
-      "reopenOn": [
-        "USDC added to its wallet"
-      ]
+      "state": "offered"
     },
     "routine": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 6014 micro-USDC)",
-      "since": "2026-12-03T00:07:24.210Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "agents": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 6014 micro-USDC)",
-      "since": "2026-12-03T00:07:24.210Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     }
   },
-  "label": "paused: needs funding",
   "funding": {
-    "state": "needs_funding",
-    "label": "paused: needs funding",
+    "state": "ok",
+    "label": null,
     "since": "2026-12-03T00:07:24.210Z",
-    "balance": 6014,
-    "smallestQuote": 110000,
-    "heldPlays": [
-      "publish-dataset",
-      "propose",
-      "research"
-    ],
-    "skips": 6,
+    "balance": 601840,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 20,
     "refusals": 1,
-    "resumedAt": null,
+    "resumedAt": "2026-12-03T20:24:41.188Z",
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-03T02:09:44.974Z",
+  "computersAt": "2026-12-03T20:24:41.469Z",
+  "repo": {
+    "at": "2026-12-03T06:00:20.646Z",
+    "files": 407,
+    "bytes": 1646897,
+    "code_files": 3,
+    "code_test_files": 1,
+    "code_bytes": 15855,
+    "docs_files": 296,
+    "logs_data_files": 103,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 2,
+    "code_file_share": 0.0074,
+    "code_nonmedia_byte_share": 0.0124,
+    "tools": 1,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-02: red · paused profile: 57 commits, 0 Builder Index · 57 commits",
     "flagged": true,
@@ -321,25 +289,7 @@
         "commits": 57,
         "buildShip": null
       }
-    ],
-    "cost": "Last 7 days: 50 steps, $0.00 known, 50 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-03T06:00:20.646Z",
-    "files": 407,
-    "bytes": 1646897,
-    "code_files": 3,
-    "code_test_files": 1,
-    "code_bytes": 15855,
-    "docs_files": 296,
-    "logs_data_files": 103,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 2,
-    "code_file_share": 0.0074,
-    "code_nonmedia_byte_share": 0.0124,
-    "tools": 1,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -354,14 +304,20 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
+    "clear": true,
+    "blocking": [],
+    "shown": [
       {
-        "id": "needs_funding",
-        "why": "paused: needs funding (23 Nov rule)"
+        "id": "rp-667-s-propose",
+        "cause_code": "model-output",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-667-s-agents",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
-    "shown": [],
-    "needsFunding": true
+    "needsFunding": false
   }
 }
