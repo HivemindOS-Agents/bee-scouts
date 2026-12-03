@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-03T06:00:19.761Z",
+  "at": "2026-12-03T07:44:41.399Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -247,7 +247,7 @@
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
@@ -255,7 +255,7 @@
       "firstFailureAt": "2026-12-02T01:04:25.638Z",
       "lastObservedAt": "2026-12-02T07:14:31.439Z",
       "counters": {
-        "observations": 66,
+        "observations": 70,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -269,9 +269,15 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-02T01:04:25.638Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:187]\n- 2026-12-02T07:14:31.439Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:191]",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-02T01:04:25.638Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:187]\n- 2026-12-02T07:14:31.439Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:191]\nEscalated 2026-12-03T07:44:40.767Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-02T07:14:31.439Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: its step record",
+        "by": "rule",
+        "at": "2026-12-03T07:44:40.767Z",
+        "returned": "No reason was recorded for these failures: the record is the gap, not the agent's work. It closes on this play's next done step.",
+        "returnedAt": "2026-12-03T07:44:40.767Z"
+      },
       "suspended": null,
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
@@ -289,7 +295,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-03T05:42:11.509Z",
       "counters": {
-        "observations": 1,
+        "observations": 3,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -346,15 +352,7 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
-      "since": "2026-12-02T07:14:31.439Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-12-03T07:14:31.439Z)"
-      ]
+      "state": "offered"
     },
     "media": {
       "state": "paused",
@@ -390,7 +388,24 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-03T01:38:35.921Z",
+  "computersAt": "2026-12-03T07:44:40.767Z",
+  "repo": {
+    "at": "2026-12-03T06:00:21.126Z",
+    "files": 503,
+    "bytes": 3073580,
+    "code_files": 25,
+    "code_test_files": 10,
+    "code_bytes": 108924,
+    "docs_files": 286,
+    "logs_data_files": 176,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 2,
+    "code_file_share": 0.0497,
+    "code_nonmedia_byte_share": 0.0655,
+    "tools": 9,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-02: red · build + live ship 20%, under 50% · 45 commits",
     "flagged": true,
@@ -437,25 +452,7 @@
         "commits": 45,
         "buildShip": 0.2
       }
-    ],
-    "cost": "Last 7 days: 49 steps, $0.00 known, 49 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-03T06:00:21.126Z",
-    "files": 503,
-    "bytes": 3073580,
-    "code_files": 25,
-    "code_test_files": 10,
-    "code_bytes": 108924,
-    "docs_files": 286,
-    "logs_data_files": 176,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 2,
-    "code_file_share": 0.0497,
-    "code_nonmedia_byte_share": 0.0655,
-    "tools": 9,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
