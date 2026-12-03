@@ -1,11 +1,9 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-03T06:32:38.501Z",
+  "status": "ok",
+  "at": "2026-12-03T10:07:29.694Z",
   "step": null,
-  "reasons": [
-    "rp-547-s-build-tool"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -616,16 +614,16 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
-      "causeOf": "agent",
+      "cause": "The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, which is missing from its branch.",
+      "causeOf": "provider",
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
-      "lastObservedAt": "2026-12-03T02:11:00.723Z",
+      "lastObservedAt": "2026-12-03T07:57:17.376Z",
       "counters": {
-        "observations": 904,
-        "failedAttempts": 12,
-        "consecutive": 12,
+        "observations": 905,
+        "failedAttempts": 13,
+        "consecutive": 13,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 7,
@@ -639,7 +637,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The host's check refused the answer's format.\n- 2026-11-29T10:59:32.905Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:764:1795949702758:60c57783-030b-4ee2-a85f-c07bc629f275]\n- 2026-11-29T20:58:29.115Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:767:1795985834331:60c57783-030b-4ee2-a85f-c07bc629f275]\nEscalated 2026-11-30T21:05:20.558Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-03T02:11:00.723Z",
+      "lastTryAt": "2026-12-03T07:57:17.376Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -649,9 +647,9 @@
       },
       "suspended": null,
       "namedFolder": {
-        "tool": "gfx950-step-headings-check",
-        "onBranch": true,
-        "at": "2026-12-02T14:39:57.899Z"
+        "tool": "opp-547-38-gfx950-mi355x-summary",
+        "onBranch": false,
+        "at": "2026-12-03T07:57:17.376Z"
       },
       "parkedExternal": {
         "at": "2026-12-01T15:34:58.657Z",
@@ -834,17 +832,17 @@
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); hollow_pool.json (the host commits at most 4 files a step).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T06:17:12.552Z",
-      "lastObservedAt": "2026-12-03T06:17:12.552Z",
+      "lastObservedAt": "2026-12-03T09:02:31.727Z",
       "counters": {
-        "observations": 1,
+        "observations": 20,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -855,12 +853,19 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:851); its judge passed (its self-test runner)",
       "escalation": null,
-      "lastTryAt": "2026-12-03T06:17:12.552Z",
+      "lastTryAt": "2026-12-03T09:02:31.727Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:851@steps-2026-11-30",
       "loggingGap": true,
+      "closedAt": "2026-12-03T09:02:31.727Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "9edd7884",
+        "ranAt": "2026-12-03T09:02:31.727Z"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -1006,7 +1011,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-03T01:54:17.365Z",
+  "computersAt": "2026-12-03T07:55:43.555Z",
   "rateLimits": {
     "day": "2026-12-03",
     "hosts": [
@@ -1107,8 +1112,8 @@
       "gfx950-step-headings-check",
       "kinematics-check",
       "microduck-stated-facts",
-      "opp-547-824-uniswap-v4-upgrade-watch",
-      "stated-facts-check"
+      "stated-facts-check",
+      "uniswap-v4-upgrade-watch"
     ],
     "rejectedPlans": 0
   },
@@ -1131,11 +1136,6 @@
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-547-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
