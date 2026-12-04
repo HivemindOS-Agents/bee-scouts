@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-04T08:48:29.776Z",
+  "at": "2026-12-04T10:42:04.097Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -114,7 +114,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-04T03:26:59.616Z",
       "counters": {
-        "observations": 25,
+        "observations": 35,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -143,18 +143,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev). agent-data-tools.revmesh2074.workers.dev gave no price that matches its listi…",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agents.204-168-199-108.sslip.io).",
       "firstFailureAt": "2026-12-02T23:46:30.767Z",
-      "lastObservedAt": "2026-12-03T03:30:34.116Z",
+      "lastObservedAt": "2026-12-04T10:40:53.768Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -163,8 +163,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T03:30:34.116Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-05T03:30:34.116Z",
+      "lastTryAt": "2026-12-04T10:40:53.768Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T10:40:53.768Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -183,6 +183,13 @@
       "play": "pay-outside",
       "at": "2026-12-03T03:30:34.116Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev). agent-data-tools.revmesh2074.workers.dev gave no price that matches its listi…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-04T10:40:53.768Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agents.204-168-199-108.sslip.io).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -292,6 +299,7 @@
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
+      "qwen-backlog-check",
       "research-receipt-lint",
       "two-source-check"
     ],
