@@ -1,12 +1,20 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-04T22:56:25.631Z",
-  "step": null,
+  "at": "2026-12-04T23:27:12.496Z",
+  "step": {
+    "id": "hl-86-t-6637483e",
+    "kind": "selfTest",
+    "tool": "hf-space-mcp-config",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-space-mcp-config/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-04T23:27:12.496Z"
+  },
   "reasons": [
-    "rp-86-s-build-tool"
+    "rp-86-s-build-tool",
+    "rp-86-t-hf-space-mcp-config"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -265,7 +273,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-04T02:41:28.230Z",
       "counters": {
-        "observations": 56,
+        "observations": 57,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -300,7 +308,7 @@
       "firstFailureAt": "2026-12-04T22:25:44.870Z",
       "lastObservedAt": "2026-12-04T22:25:44.870Z",
       "counters": {
-        "observations": 1,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -326,6 +334,46 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-t-hf-space-mcp-config",
+      "artifact": "hf-space-mcp-config",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL 41. --dry-run (file) exits 0, prints plan, writes nothing hf_space_mcp_config: batch: row 1: malformed JSON (Expecting value: line 1 column 1 (char 0))",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T22:26:11.000Z",
+      "lastObservedAt": "2026-12-04T22:26:11.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T22:26:11.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f95ee261e",
+        "check": "fail #. --dry-run (file) exits #, prints plan, writes nothing hf_space_mcp_conf",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -535,6 +583,11 @@
       {
         "id": "rp-86-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-t-hf-space-mcp-config",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
