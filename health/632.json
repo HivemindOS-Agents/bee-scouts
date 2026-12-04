@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T20:56:16.908Z",
+  "at": "2026-12-04T23:21:42.873Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -12,9 +12,10 @@
   },
   "reasons": [
     "rp-632-s-publish-dataset",
-    "rp-632-t-attribution-docs"
+    "rp-632-t-attribution-docs",
+    "rp-632-t-opp-632-364"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -764,7 +765,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 180,
+        "observations": 190,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -912,6 +913,46 @@
       "cause_code": "named-folder-missing",
       "cause_class": "defect",
       "cause_line": "The publish pre-check names a tools folder that is not on the branch."
+    },
+    {
+      "id": "rp-632-t-opp-632-364",
+      "artifact": "opp-632-364",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL t_bad_snapshot_three_problems: AssertionError([\"aeon.yml schedule 0: bad cron 'not a cron'\", 'aeon.yml schedule 0: unknown skill demo-skill', 'aeon.yml schedule 1: duplicate name dup', 'aeon.yml",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T22:50:42.000Z",
+      "lastObservedAt": "2026-12-04T22:50:42.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T22:50:42.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f8893ac99",
+        "check": "fail t_bad_snapshot_three_problems",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1131,6 +1172,7 @@
     "tools": [
       "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
+      "asterdrive-release-timeline",
       "bankr-skill-checker",
       "fastify-decorators-maintenance-status",
       "hallucination-report-opp-632-53",
@@ -1138,7 +1180,6 @@
       "hf-dataset-card-lint",
       "hf-issue-comment-draft",
       "opendesign-9552-repro-checklist",
-      "sas-phone-claim-check",
       "uniswap-v4-core-release-watch"
     ],
     "rejectedPlans": 0
@@ -1166,6 +1207,11 @@
       {
         "id": "rp-632-t-attribution-docs",
         "cause_code": "named-folder-missing",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-opp-632-364",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
