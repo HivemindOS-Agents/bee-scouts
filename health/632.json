@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-03T18:45:28.506Z",
+  "at": "2026-12-04T06:00:20.055Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
@@ -579,14 +579,14 @@
       "state": "ESCALATED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
+      "cause": "The publish pre-check refused it: it names tools/uniswap-v4-core-release-watch/, whose self-test has not passed since its last commit.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-12-03T15:05:09.874Z",
+      "lastObservedAt": "2026-12-04T03:23:15.998Z",
       "counters": {
-        "observations": 370,
-        "failedAttempts": 15,
-        "consecutive": 14,
+        "observations": 372,
+        "failedAttempts": 17,
+        "consecutive": 16,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -599,7 +599,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data.\n- 2026-11-28T22:30:44.155Z failed (not yet delivered): It cited a source it had not read. [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795904928275:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-28T22:32:29.442Z passed (not yet delivered):  [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-30T02:53:03.344Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796007183344]\n- 2026-11-30T18:11:23.745Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796062283745]\nEscalated 2026-12-01T18:17:08.190Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-03T15:05:09.874Z",
+      "lastTryAt": "2026-12-04T03:23:15.998Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -613,9 +613,9 @@
         "why": "reopened: judge failed (row 140, 30 Nov 2026)"
       },
       "namedFolder": {
-        "tool": "aeon-skill-schedule-checker",
+        "tool": "uniswap-v4-core-release-watch",
         "onBranch": true,
-        "at": "2026-12-03T09:02:26.644Z"
+        "at": "2026-12-04T03:23:15.998Z"
       },
       "cause_code": "step-judge-failed",
       "cause_class": "defect",
@@ -755,7 +755,7 @@
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
       "lastObservedAt": "2026-12-03T08:15:32.981Z",
       "counters": {
-        "observations": 184,
+        "observations": 325,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -787,11 +787,11 @@
       "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-03T02:49:34.270Z",
+      "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 67,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 115,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -804,7 +804,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T02:49:34.270Z",
+      "lastTryAt": "2026-12-04T03:25:37.095Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -924,22 +924,27 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-03T00:06:45.951Z",
+    "at": "2026-12-04T00:13:27.144Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 12 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 15 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 4541,
+    "elapsedMs": 5323,
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": []
+      "contradictions": [
+        {
+          "finding": "wd-632-D22-tools/aeon-skill-schedule-checker/SKILL.md",
+          "released": "rp-632-t-aeon-skill-schedule-checker"
+        }
+      ]
     }
   },
   "plays": {
@@ -984,9 +989,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-03T14:16:10.669Z",
+  "computersAt": "2026-12-04T02:19:36.327Z",
   "rateLimits": {
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1008,37 +1013,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-03T06:00:23.173Z",
-    "files": 1804,
-    "bytes": 12174874,
-    "code_files": 98,
-    "code_test_files": 39,
-    "code_bytes": 494841,
-    "docs_files": 1031,
-    "logs_data_files": 617,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 4,
-    "code_file_share": 0.0543,
-    "code_nonmedia_byte_share": 0.0855,
-    "tools": 38,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-02: red · build + live ship 35%, under 50% · 319 commits",
+    "line": "Focus 2026-12-03: red · build + live ship 45%, under 50% · 212 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-26",
-        "verdict": "RED",
-        "commits": 100,
-        "buildShip": 0.19
-      },
       {
         "day": "2026-11-27",
         "verdict": "RED",
@@ -1074,7 +1052,35 @@
         "verdict": "RED",
         "commits": 319,
         "buildShip": 0.34796238244514105
+      },
+      {
+        "day": "2026-12-03",
+        "verdict": "RED",
+        "commits": 212,
+        "buildShip": 0.4528301886792453
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-04T06:00:21.704Z",
+    "files": 1851,
+    "bytes": 12432330,
+    "code_files": 101,
+    "code_test_files": 41,
+    "code_bytes": 506164,
+    "docs_files": 1048,
+    "logs_data_files": 644,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 4,
+    "code_file_share": 0.0546,
+    "code_nonmedia_byte_share": 0.0837,
+    "tools": 38,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
