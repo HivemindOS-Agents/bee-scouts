@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-04T01:27:53.378Z",
+  "at": "2026-12-04T06:00:20.055Z",
   "step": {
     "id": "hl-1071-t-9c4bcfd4",
     "kind": "selfTest",
@@ -620,7 +620,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T17:24:12.000Z",
       "counters": {
-        "observations": 81,
+        "observations": 99,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -654,7 +654,7 @@
       "firstFailureAt": "2026-12-03T18:31:38.719Z",
       "lastObservedAt": "2026-12-03T18:48:06.424Z",
       "counters": {
-        "observations": 69,
+        "observations": 105,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -835,10 +835,16 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-03T19:53:54.480Z",
+  "computersAt": "2026-12-04T01:59:29.004Z",
   "rateLimits": {
     "day": "2026-12-04",
     "hosts": [
+      {
+        "host": "insights4vc.substack.com",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      },
       {
         "host": "api.cdp.coinbase.com",
         "today": 0,
@@ -859,33 +865,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-03T06:00:23.138Z",
-    "files": 1617,
-    "bytes": 8057671,
-    "code_files": 97,
-    "code_test_files": 44,
-    "code_bytes": 495396,
-    "docs_files": 936,
-    "logs_data_files": 557,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 2,
-    "code_file_share": 0.06,
-    "code_nonmedia_byte_share": 0.0973,
-    "tools": 43,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-02: red · build + live ship 33%, under 50% · 400 commits",
+    "line": "Focus 2026-12-03: red · build + live ship 35%, under 50% · 520 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-26",
-        "verdict": "RED",
-        "commits": 117,
-        "buildShip": 0.41025641025641024
-      },
       {
         "day": "2026-11-27",
         "verdict": "RED",
@@ -921,8 +904,32 @@
         "verdict": "RED",
         "commits": 400,
         "buildShip": 0.325
+      },
+      {
+        "day": "2026-12-03",
+        "verdict": "RED",
+        "commits": 520,
+        "buildShip": 0.34615384615384615
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-04T06:00:21.700Z",
+    "files": 1778,
+    "bytes": 8745768,
+    "code_files": 110,
+    "code_test_files": 50,
+    "code_bytes": 583366,
+    "docs_files": 1019,
+    "logs_data_files": 622,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 2,
+    "code_file_share": 0.0619,
+    "code_nonmedia_byte_share": 0.1009,
+    "tools": 49,
+    "problems": []
   },
   "publishable": {
     "tools": [
