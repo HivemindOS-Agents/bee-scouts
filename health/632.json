@@ -1,11 +1,19 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T11:45:43.885Z",
-  "step": null,
+  "at": "2026-12-04T12:49:30.755Z",
+  "step": {
+    "id": "hl-632-t-f1e4937c",
+    "kind": "selfTest",
+    "tool": "aeon-skill-schedule-checker",
+    "play": "build",
+    "action": "In tools/aeon-skill-schedule-checker/: Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon. Change nothing else; the runner re-runs it.",
+    "openedAt": "2026-12-04T12:49:30.755Z"
+  },
   "reasons": [
     "rp-632-s-publish-dataset",
-    "rp-632-s-build-tool"
+    "rp-632-s-build-tool",
+    "rp-632-t-aeon-skill-schedule-checker"
   ],
   "failures": 0,
   "ignored": 0,
@@ -755,7 +763,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 142,
+        "observations": 147,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -778,53 +786,6 @@
       "cause_line": "A step of this play failed."
     },
     {
-      "id": "rp-632-t-aeon-skill-schedule-checker",
-      "artifact": "aeon-skill-schedule-checker",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "MISSING_INPUT",
-      "runner": "assertion_failure",
-      "cause": "FAIL README and ARTIFACTS record status (AssertionError('README missing report note'))",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-03T07:27:42.000Z",
-      "lastObservedAt": "2026-12-03T08:16:03.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-03T07:58:51.363Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47064925967)",
-      "escalation": null,
-      "lastTryAt": "2026-12-03T08:16:03.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "ed5aca4d6ca29b556ffd7720f1b937bc3d8d0c5e",
-      "fingerprint": {
-        "id": "fe15aef9e",
-        "check": "fail readme and artifacts record status (assertionerror('readme missing report n",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-03T08:16:03.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47064925967",
-        "ranAt": "2026-12-03T08:16:03.000Z"
-      },
-      "cause_code": "selftest-missing-input",
-      "cause_class": "defect",
-      "cause_line": "A self-test could not find a file or input it needs."
-    },
-    {
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -836,7 +797,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-04T11:12:33.777Z",
       "counters": {
-        "observations": 9,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -862,6 +823,45 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-632-t-aeon-skill-schedule-checker",
+      "artifact": "aeon-skill-schedule-checker",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:13:00.000Z",
+      "lastObservedAt": "2026-12-04T11:13:00.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T11:13:00.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-04T11:13:00.000Z",
+        "input": "d4d97ba23e3538a39ae42c4dd6dada71331ea2b3",
+        "was": "ed5aca4d6ca29b556ffd7720f1b937bc3d8d0c5e"
+      },
+      "cause_code": "disclosure-missing",
+      "cause_class": "defect",
+      "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -944,12 +944,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-632-D22-tools/aeon-skill-schedule-checker/SKILL.md",
-          "released": "rp-632-t-aeon-skill-schedule-checker"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -1081,7 +1076,6 @@
   },
   "publishable": {
     "tools": [
-      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "fastify-decorators-maintenance-status",
@@ -1119,6 +1113,11 @@
       {
         "id": "rp-632-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-aeon-skill-schedule-checker",
+        "cause_code": "disclosure-missing",
         "cause_class": "defect"
       }
     ],
