@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-04T13:52:42.155Z",
+  "at": "2026-12-04T14:08:43.658Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents"
@@ -185,7 +185,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-04T03:48:18.643Z",
       "counters": {
-        "observations": 392,
+        "observations": 395,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-03T18:41:26.204Z",
       "counters": {
-        "observations": 202,
+        "observations": 204,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -333,13 +333,13 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e7). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T04:35:18.000Z",
-      "lastObservedAt": "2026-12-04T11:24:00.226Z",
+      "lastObservedAt": "2026-12-04T13:37:07.000Z",
       "counters": {
         "observations": 26,
         "failedAttempts": 2,
@@ -354,18 +354,22 @@
         "at": "2026-12-04T11:24:06.801Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47345487617)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T11:24:06.801Z",
+      "lastTryAt": "2026-12-04T13:37:07.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-04T11:24:00.226Z",
-        "receipts": [
-          "rp-864-t-herdr-5799-repro-checklist--e7"
-        ],
-        "requeuedAt": "2026-12-04T13:35:58.369Z",
-        "peerAskedAt": null
+      "resolvedIn": "fd53ac37ef23577ea599ab2561f2bc571b5dae46",
+      "closedAt": "2026-12-04T13:37:07.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47345487617",
+        "ranAt": "2026-12-04T13:37:07.000Z"
+      },
+      "originalAssertion": {
+        "sha256": "631f7a47b8b515ab76fefabd048eb9eac78480b51246a673d884322bf5c8204e",
+        "ranAt": "2026-12-04T13:37:07.000Z",
+        "passed": true
       },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -546,6 +550,7 @@
       "card-claim-check",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
@@ -571,11 +576,6 @@
         "id": "rp-864-s-tell-agents",
         "cause_code": "step-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-864-t-herdr-5799-repro-checklist",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
