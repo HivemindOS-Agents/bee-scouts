@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-04T04:48:32.474Z",
+  "at": "2026-12-04T05:21:54.469Z",
   "step": null,
   "reasons": [
     "rp-411-s-research"
@@ -64,7 +64,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-04T02:08:57.502Z",
       "counters": {
-        "observations": 13,
+        "observations": 17,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -98,7 +98,7 @@
       "firstFailureAt": "2026-12-04T01:25:47.000Z",
       "lastObservedAt": "2026-12-04T04:17:46.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 6,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -135,18 +135,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev).",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
       "firstFailureAt": "2026-12-02T21:57:48.921Z",
-      "lastObservedAt": "2026-12-04T00:01:47.943Z",
+      "lastObservedAt": "2026-12-04T05:20:46.505Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -155,8 +155,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T00:01:47.943Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T00:01:47.943Z",
+      "lastTryAt": "2026-12-04T05:20:46.505Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T05:20:46.505Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -175,6 +175,13 @@
       "play": "pay-outside",
       "at": "2026-12-04T00:01:47.943Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-04T05:20:46.505Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
