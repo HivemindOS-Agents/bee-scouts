@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-04T01:35:02.800Z",
+  "at": "2026-12-04T02:36:02.256Z",
   "step": null,
   "reasons": [
     "rp-667-s-agents",
@@ -96,21 +96,21 @@
       "id": "rp-667-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
-      "state": "OPEN",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "its answer could not be read (cut off or not JSON)",
+      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-11-20T06:17:44.280Z",
+      "lastObservedAt": "2026-12-04T01:35:48.847Z",
       "counters": {
-        "observations": 1212,
-        "failedAttempts": 7,
-        "consecutive": 0,
-        "sameCause": 0,
+        "observations": 1213,
+        "failedAttempts": 8,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 3
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -119,12 +119,12 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-11-20T06:17:44.280Z",
+      "lastTryAt": "2026-12-04T01:35:48.847Z",
       "receiver": null,
       "suspended": null,
-      "cause_code": "model-output",
-      "cause_class": "host-cause",
-      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-667-s-agents",
@@ -161,53 +161,6 @@
       "cause_line": "A step of this play failed."
     },
     {
-      "id": "rp-667-t-parquet-close-check",
-      "artifact": "parquet-close-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "close_check.ParseError: decoded 0 codes and 0 times; encodings may not be PLAIN",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-03T20:30:19.000Z",
-      "lastObservedAt": "2026-12-03T23:33:58.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-03T23:33:19.346Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109)",
-      "escalation": null,
-      "lastTryAt": "2026-12-03T23:33:58.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "2673190b24e5b751199c23c8ae57d1f83c206363",
-      "fingerprint": {
-        "id": "f94677a19",
-        "check": "close_check.parseerror",
-        "field": null,
-        "seen": 2
-      },
-      "closedAt": "2026-12-03T23:33:58.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109",
-        "ranAt": "2026-12-03T23:33:58.000Z"
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-667-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -219,7 +172,7 @@
       "firstFailureAt": "2026-12-04T00:34:26.961Z",
       "lastObservedAt": "2026-12-04T00:34:26.961Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -240,6 +193,48 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-667-t-parquet-close-check",
+      "artifact": "parquet-close-check",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-03T20:30:19.000Z",
+      "lastObservedAt": "2026-12-04T01:35:07.086Z",
+      "counters": {
+        "observations": 2,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "delivered",
+        "at": "2026-12-04T01:35:23.053Z"
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T01:35:23.053Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-04T01:35:07.086Z",
+        "receipts": [
+          "rp-667-t-parquet-close-check--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "watchdog": {
@@ -307,7 +302,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-03T20:24:41.469Z",
+  "computersAt": "2026-12-04T02:35:53.722Z",
   "repo": {
     "at": "2026-12-03T06:00:20.646Z",
     "files": 407,
@@ -375,8 +370,7 @@
   },
   "publishable": {
     "tools": [
-      "cardkeys",
-      "parquet-close-check"
+      "cardkeys"
     ],
     "rejectedPlans": 0
   },
@@ -392,7 +386,7 @@
     "shown": [
       {
         "id": "rp-667-s-propose",
-        "cause_code": "model-output",
+        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       },
       {
@@ -404,6 +398,11 @@
         "id": "rp-667-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-667-t-parquet-close-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
