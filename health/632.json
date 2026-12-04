@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T18:44:09.180Z",
+  "at": "2026-12-04T20:40:32.603Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -291,7 +291,7 @@
       "suspended": null,
       "closedAt": "2026-11-18T13:04:17.703Z",
       "closedRecord": {
-        "kind": "other",
+        "kind": "release",
         "ref": null,
         "ranAt": "2026-11-18T13:04:17.703Z"
       },
@@ -703,7 +703,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46896313689",
-        "ranAt": "2026-12-02T13:53:29.000Z"
+        "ranAt": "2026-12-02T13:53:29.000Z",
+        "sha": "6f6dfc93dec1411256c57134027e5191c07c73d4"
       },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -744,7 +745,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46915268870",
-        "ranAt": "2026-12-02T15:30:03.000Z"
+        "ranAt": "2026-12-02T15:30:03.000Z",
+        "sha": "ab186d0aa0694aada8228cc4f2fd6ed23a0d7eb7"
       },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -762,7 +764,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 171,
+        "observations": 179,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -870,7 +872,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47338024089",
-        "ranAt": "2026-12-04T12:51:01.000Z"
+        "ranAt": "2026-12-04T12:51:01.000Z",
+        "sha": "e0b5e5aee870c6746d970be05f7f45aa7c436b80"
       },
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
@@ -918,7 +921,7 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
-      "firstFailureAt": "2026-12-03T01:10:36.036Z",
+      "firstFailureAt": "2026-12-04T11:29:06.463Z",
       "lastObservedAt": "2026-12-04T11:29:06.463Z",
       "counters": {
         "observations": 3,
@@ -938,7 +941,7 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-04T11:29:06.463Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T11:29:06.463Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T11:29:06.463Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -992,41 +995,8 @@
       ]
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
-  "computersAt": "2026-12-04T14:32:05.212Z",
+  "computersAt": "2026-12-04T20:40:32.011Z",
   "rateLimits": {
     "day": "2026-12-04",
     "hosts": [
