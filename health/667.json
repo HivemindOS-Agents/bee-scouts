@@ -1,13 +1,13 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-04T00:33:40.179Z",
+  "at": "2026-12-04T01:35:02.800Z",
   "step": null,
   "reasons": [
     "rp-667-s-agents",
-    "rp-667-t-parquet-close-check"
+    "rp-667-s-build-tool"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -164,17 +164,17 @@
       "id": "rp-667-t-parquet-close-check",
       "artifact": "parquet-close-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "close_check.ParseError: decoded 0 codes and 0 times; encodings may not be PLAIN",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T20:30:19.000Z",
-      "lastObservedAt": "2026-12-03T20:30:19.000Z",
+      "lastObservedAt": "2026-12-03T23:33:58.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -185,20 +185,61 @@
         "at": "2026-12-03T23:33:19.346Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109)",
       "escalation": null,
-      "lastTryAt": "2026-12-03T23:33:19.346Z",
+      "lastTryAt": "2026-12-03T23:33:58.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "2673190b24e5b751199c23c8ae57d1f83c206363",
       "fingerprint": {
         "id": "f94677a19",
         "check": "close_check.parseerror",
         "field": null,
         "seen": 2
       },
+      "closedAt": "2026-12-03T23:33:58.000Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47228430109",
+        "ranAt": "2026-12-03T23:33:58.000Z"
+      },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-667-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "the host left out SELFTEST_OUTPUT.md, ARTIFACTS.md, which it writes itself, so no file of it was committed",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T00:34:26.961Z",
+      "lastObservedAt": "2026-12-04T00:34:26.961Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T00:34:26.961Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -334,7 +375,8 @@
   },
   "publishable": {
     "tools": [
-      "cardkeys"
+      "cardkeys",
+      "parquet-close-check"
     ],
     "rejectedPlans": 0
   },
@@ -359,8 +401,8 @@
         "cause_class": "defect"
       },
       {
-        "id": "rp-667-t-parquet-close-check",
-        "cause_code": "selftest-assert-failed",
+        "id": "rp-667-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
