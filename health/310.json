@@ -1,9 +1,11 @@
 {
   "agent": "310",
-  "status": "ok",
-  "at": "2026-12-04T02:04:06.069Z",
+  "status": "repairing",
+  "at": "2026-12-04T03:25:44.569Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-310-s-build-tool"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -13,20 +15,20 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); README.md (the host commits at most 4 files a step).",
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
-      "firstFailureAt": "2026-12-03T00:37:00.664Z",
-      "lastObservedAt": "2026-12-03T22:34:04.122Z",
+      "firstFailureAt": "2026-12-04T03:10:26.182Z",
+      "lastObservedAt": "2026-12-04T03:10:26.182Z",
       "counters": {
-        "observations": 100,
+        "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 0,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -34,17 +36,15 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:14); its judge passed (its self-test runner)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T22:34:04.122Z",
+      "lastTryAt": "2026-12-04T03:10:26.182Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:14@steps-2026-11-30",
-      "closedAt": "2026-12-03T22:34:04.122Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "cd901660",
-        "ranAt": "2026-12-03T22:34:04.122Z"
+      "regressed": {
+        "at": "2026-12-04T03:10:26.182Z",
+        "input": "steps-2026-11-30",
+        "was": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:14@steps-2026-11-30"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -201,7 +201,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-310-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
