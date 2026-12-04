@@ -1,10 +1,18 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T16:48:50.534Z",
-  "step": null,
+  "at": "2026-12-04T18:27:36.822Z",
+  "step": {
+    "id": "hl-632-t-e1222f06",
+    "kind": "selfTest",
+    "tool": "attribution-docs-",
+    "play": "build",
+    "action": "Build tools/attribution-docs-/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
+    "openedAt": "2026-12-04T18:27:36.822Z"
+  },
   "reasons": [
-    "rp-632-s-publish-dataset"
+    "rp-632-s-publish-dataset",
+    "rp-632-t-attribution-docs"
   ],
   "failures": 0,
   "ignored": 0,
@@ -576,20 +584,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "MISSING_INPUT",
       "runner": null,
-      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
+      "cause": "The publish pre-check refused it: it names tools/attribution-docs-/, which is missing from its branch.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-12-04T16:14:42.747Z",
+      "lastObservedAt": "2026-12-04T18:26:19.189Z",
       "counters": {
-        "observations": 374,
-        "failedAttempts": 19,
-        "consecutive": 18,
-        "sameCause": 2,
+        "observations": 375,
+        "failedAttempts": 20,
+        "consecutive": 19,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -598,7 +606,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data.\n- 2026-11-28T22:30:44.155Z failed (not yet delivered): It cited a source it had not read. [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795904928275:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-28T22:32:29.442Z passed (not yet delivered):  [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-30T02:53:03.344Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796007183344]\n- 2026-11-30T18:11:23.745Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796062283745]\nEscalated 2026-12-01T18:17:08.190Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-04T16:14:42.747Z",
+      "lastTryAt": "2026-12-04T18:26:19.189Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -612,13 +620,13 @@
         "why": "reopened: judge failed (row 140, 30 Nov 2026)"
       },
       "namedFolder": {
-        "tool": "uniswap-v4-core-release-watch",
-        "onBranch": true,
-        "at": "2026-12-04T03:23:15.998Z"
+        "tool": "attribution-docs-",
+        "onBranch": false,
+        "at": "2026-12-04T18:26:19.189Z"
       },
-      "cause_code": "step-judge-failed",
+      "cause_code": "named-folder-missing",
       "cause_class": "defect",
-      "cause_line": "The step ended, and its own run judge failed it."
+      "cause_line": "The publish pre-check names a tools folder that is not on the branch."
     },
     {
       "id": "rp-632-t-opendesign-9552-repro-checklist",
@@ -754,7 +762,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 163,
+        "observations": 170,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -867,6 +875,40 @@
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
       "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
+    },
+    {
+      "id": "rp-632-t-attribution-docs",
+      "artifact": "attribution-docs-",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "MISSING_INPUT",
+      "runner": "no_test",
+      "cause": "The publish pre-check refused it: it names tools/attribution-docs-/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T18:26:19.189Z",
+      "lastObservedAt": "2026-12-04T18:26:19.189Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 0
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": null,
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "named-folder-missing",
+      "cause_class": "defect",
+      "cause_line": "The publish pre-check names a tools folder that is not on the branch."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1106,13 +1148,18 @@
     "shown": [
       {
         "id": "rp-632-s-publish-dataset",
-        "cause_code": "step-judge-failed",
+        "cause_code": "named-folder-missing",
         "cause_class": "defect"
       },
       {
         "id": "rp-632-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-attribution-docs",
+        "cause_code": "named-folder-missing",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
