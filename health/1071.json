@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-04T19:57:36.792Z",
+  "at": "2026-12-04T22:09:46.937Z",
   "step": {
     "id": "hl-1071-t-29733efe",
     "kind": "selfTest",
@@ -13,10 +13,9 @@
   "reasons": [
     "rp-1071-t-oak-release-check",
     "rp-1071-t-oak-pinned-dataset-builder",
-    "rp-1071-t-x402-robinhood-claims-register",
-    "rp-1071-t-skill-pin-checker"
+    "rp-1071-t-x402-robinhood-claims-register"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -296,7 +295,8 @@
       "closedRecord": {
         "kind": "judge",
         "ref": "249d8303",
-        "ranAt": "2026-12-01T00:56:34.286Z"
+        "ranAt": "2026-12-01T00:56:34.286Z",
+        "judgeId": "research-20788:249d8303-5ff6-48c6-b83f-19bf1802ab5d:604:1796086503647:8ead413e-3a18-4df7-a056-88a79d94c6c7"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -551,7 +551,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46899758014",
-        "ranAt": "2026-12-02T14:11:54.000Z"
+        "ranAt": "2026-12-02T14:11:54.000Z",
+        "sha": "22a02e5c0ea7bfc0aedc7730e8475d7c5c1c71be"
       },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -598,7 +599,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46986518715",
-        "ranAt": "2026-12-02T22:35:53.000Z"
+        "ranAt": "2026-12-02T22:35:53.000Z",
+        "sha": "a846a03733ebd41566dcb76c9dd0c4838cd92406"
       },
       "originalAssertion": {
         "sha256": "0c5093ff850d1b337a7cb18de7b32ffe5fa8f9ec5703918474cd3670db5892d4",
@@ -621,7 +623,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T17:24:12.000Z",
       "counters": {
-        "observations": 161,
+        "observations": 171,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -723,7 +725,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-04T19:27:14.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 9,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -745,11 +747,17 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 9
       },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "testEditHold": {
+        "since": "2026-12-04T21:38:54.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -779,7 +787,7 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-03T22:49:31.532Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-05T22:49:31.532Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-05T22:49:31.532Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -816,7 +824,12 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 3 episodes in 14 days (episodes 2, 4, 3, the latest 2026-11-29T20:28Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-11-29T20:28:37.190Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-09T15:46:22.342Z)"
+      ]
     },
     "propose": {
       "state": "offered"
@@ -867,7 +880,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-04T14:03:05.619Z",
+  "computersAt": "2026-12-04T20:13:30.900Z",
   "rateLimits": {
     "day": "2026-12-04",
     "hosts": [
@@ -1009,8 +1022,8 @@
       },
       {
         "id": "rp-1071-t-skill-pin-checker",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
