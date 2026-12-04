@@ -1,9 +1,11 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-04T00:02:21.199Z",
+  "status": "repairing",
+  "at": "2026-12-04T02:09:38.089Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-86-s-build-tool"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -244,46 +246,6 @@
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
-      "id": "rp-86-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": null,
-      "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-02T01:04:25.638Z",
-      "lastObservedAt": "2026-12-02T07:14:31.439Z",
-      "counters": {
-        "observations": 78,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-02T01:04:25.638Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:187]\n- 2026-12-02T07:14:31.439Z failed (not yet delivered): No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [step:build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:191]\nEscalated 2026-12-03T07:44:40.767Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-02T07:14:31.439Z",
-      "receiver": {
-        "who": "HivemindOS host: its step record",
-        "by": "rule",
-        "at": "2026-12-03T07:44:40.767Z",
-        "returned": "No reason was recorded for these failures: the record is the gap, not the agent's work. It closes on this play's next done step.",
-        "returnedAt": "2026-12-03T07:44:40.767Z"
-      },
-      "suspended": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
-    },
-    {
       "id": "rp-86-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
@@ -295,7 +257,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-03T05:42:11.509Z",
       "counters": {
-        "observations": 7,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -314,6 +276,45 @@
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "the host left out SELFTEST_OUTPUT.md, ARTIFACTS.md, which it writes itself, so no file of it was committed",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T01:38:43.225Z",
+      "lastObservedAt": "2026-12-04T01:38:43.225Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T01:38:43.225Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-04T01:38:43.225Z",
+        "input": "steps-2026-11-30",
+        "was": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:194@steps-2026-11-30"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -452,6 +453,7 @@
   },
   "publishable": {
     "tools": [
+      "caption-motion-check",
       "card-claims-check",
       "hex2rgb",
       "issue-triage-selftest-check",
@@ -479,14 +481,14 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-86-s-build-tool",
+        "id": "rp-86-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-86-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "id": "rp-86-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
