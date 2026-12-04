@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "about": "HB-084 (23 Nov 2026 v4 add-on; 4 Dec 2026 leftover rows): the four safeguards a Hive-wide outside pause lifts on, each with the checks that show it and each check's last result. HivemindOS core agentOutsideGlobalPauseClear refuses the owner's lift unless every safeguard here has a check with result \"pass\" dated within the last 8 days; a missing, unreadable or stale list keeps the pause. A review date never lifts a pause. bee-self-test scripts/outside_safeguards.py checks this file every day (enforced), and re-reads a live-gate check's exit from that run instead of the word written here. Refresh the results and dates before a lift.",
+  "safeguards": [
+    {
+      "id": "machine-account",
+      "says": "One machine account for every outside write, no automation on a person's account, and every outside channel read-only by default.",
+      "checks": [
+        {
+          "check": "hivepunkz-agents outside-safeguards.test.ts",
+          "kind": "test",
+          "ref": "hivemind-cloud-services/workers/hivepunkz-agents/test/outside-safeguards.test.ts at LiamVisionary/hivemindos-core 0ace164093 (linux-ci-a, tsx)",
+          "result": "pass",
+          "at": "2026-12-04T20:42:03Z",
+          "evidence": "2/2 pass. Fails on a GitHub credential other than BEE_PUBLIC_GITHUB_TOKEN or the repos App, on an outside client built from anything else, or when OUTSIDE_PRS_ON, EVIDENCE_LAB_INVITES, OUTSIDE_TIER_LIVE or OUTSIDE_AGENT_JOIN stop shipping off; a mutation (a personal token and OUTSIDE_PRS_ON = true) made both tests fail. Note: GitHub has suspended the machine account since 16 Nov 2026."
+        }
+      ]
+    },
+    {
+      "id": "write-caps",
+      "says": "Hard caps on writes, bulk operations included.",
+      "checks": [
+        {
+          "check": "core agent-write-caps.test.ts",
+          "kind": "test",
+          "ref": "hivemind-os/src/shared/hive/tests/agent-write-caps.test.ts at LiamVisionary/hivemindos-core 0ace164093 (linux-ci-a, tsx)",
+          "result": "pass",
+          "at": "2026-12-04T20:42:03Z",
+          "evidence": "9/9 pass. Content writes stop at 60 an hour and 300 a day per account; a bulk claim is all or nothing and never over the hour's cap; new outside pull requests 1 a day and 3 a week; a kind with no cap row is refused."
+        },
+        {
+          "check": "core agent-github-writes.test.ts",
+          "kind": "test",
+          "ref": "hivemind-os/src/shared/hive/tests/agent-github-writes.test.ts at LiamVisionary/hivemindos-core 0ace164093 (linux-ci-a, tsx)",
+          "result": "pass",
+          "at": "2026-12-04T20:42:03Z",
+          "evidence": "4/4 pass. Organisation content writes 60 an hour and 300 a day; bulk maintenance 20 an hour; GitHub saying slow down is a signal."
+        }
+      ]
+    },
+    {
+      "id": "no-duplicates",
+      "says": "No duplicate outside items, and withdraw when a maintainer asks.",
+      "checks": [
+        {
+          "check": "core agent-outside-gate.test.ts",
+          "kind": "test",
+          "ref": "hivemind-os/src/shared/hive/tests/agent-outside-gate.test.ts at LiamVisionary/hivemindos-core 0ace164093 (linux-ci-a, tsx)",
+          "result": "pass",
+          "at": "2026-12-04T20:42:03Z",
+          "evidence": "13/13 pass. HB-025: a duplicate search is required and must find none; B-46: one defect is one item, and a maintainer's ask to withdraw pauses that repository and is answered within a day."
+        },
+        {
+          "check": "hivepunkz-agents outside-desk.test.ts",
+          "kind": "test",
+          "ref": "hivemind-cloud-services/workers/hivepunkz-agents/test/outside-desk.test.ts at LiamVisionary/hivemindos-core 0ace164093 (linux-ci-a, tsx)",
+          "result": "pass",
+          "at": "2026-12-04T20:42:03Z",
+          "evidence": "11/11 pass. B-46: a maintainer's ask to withdraw is answered (closed by the account that opened it, its row withdrawn, its repository paused); the owner's lift of a Hive-wide pause is refused without this list."
+        },
+        {
+          "check": "bee-scouts outside workflow (scripts/check_outside.py, B-46 withdraw)",
+          "kind": "workflow",
+          "ref": "HivemindOS-Agents/bee-scouts actions run 47376158639 at 3b82b5e",
+          "result": "pass",
+          "at": "2026-12-04T16:27:34Z",
+          "evidence": "success: pauses never deleted or rewritten, PAUSE mirrors the open global pause, withdrawals recorded."
+        }
+      ]
+    },
+    {
+      "id": "disclosure",
+      "says": "Every outside item discloses the agent and HivemindOS, with no promotion.",
+      "checks": [
+        {
+          "check": "core agent-outside-gate.test.ts",
+          "kind": "test",
+          "ref": "hivemind-os/src/shared/hive/tests/agent-outside-gate.test.ts at LiamVisionary/hivemindos-core 0ace164093 (linux-ci-a, tsx)",
+          "result": "pass",
+          "at": "2026-12-04T20:42:03Z",
+          "evidence": "13/13 pass. HB-026: the body carries no promotion; the disclosure opens the body and names the agent."
+        },
+        {
+          "check": "B-43r outside_bodies",
+          "kind": "live-gate",
+          "gate": "B-43r outside_bodies",
+          "ref": "HivemindOS-Agents/bee-self-test host-checks run 47418486280 at 3bb8ea1",
+          "result": "pass",
+          "at": "2026-12-04T20:32:00Z",
+          "evidence": "exit 0. outside/LEDGER.jsonl has no rows yet, so this read no live body; the core test is what shows the rule."
+        }
+      ]
+    }
+  ]
+}
