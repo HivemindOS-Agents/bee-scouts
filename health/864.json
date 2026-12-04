@@ -1,12 +1,20 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-03T22:51:17.947Z",
-  "step": null,
+  "at": "2026-12-04T01:28:35.501Z",
+  "step": {
+    "id": "hl-864-t-71a877d8",
+    "kind": "selfTest",
+    "tool": "dsh-tracing-plugin-skeleton",
+    "play": "build",
+    "action": "Make the self-test of tools/dsh-tracing-plugin-skeleton/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-04T01:28:35.501Z"
+  },
   "reasons": [
-    "rp-864-s-tell-agents"
+    "rp-864-s-tell-agents",
+    "rp-864-t-dsh-tracing-plugin-skeleton"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -229,11 +237,11 @@
       "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-03T18:38:42.820Z",
+      "lastObservedAt": "2026-12-04T00:41:36.282Z",
       "counters": {
-        "observations": 189,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 223,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -246,7 +254,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T18:38:42.820Z",
+      "lastTryAt": "2026-12-04T00:41:36.282Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -306,7 +314,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-03T18:41:26.204Z",
       "counters": {
-        "observations": 68,
+        "observations": 90,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -327,6 +335,46 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-864-t-dsh-tracing-plugin-skeleton",
+      "artifact": "dsh-tracing-plugin-skeleton",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL plugin.anomalies messy",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T01:12:40.000Z",
+      "lastObservedAt": "2026-12-04T01:12:40.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T01:12:40.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f1789aeb4",
+        "check": "fail plugin.anomalies messy",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -394,24 +442,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-03T00:00:54.727Z",
+    "at": "2026-12-04T00:07:48.323Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
-      "subject": "herdr-5799-repro-checklist",
-      "detail": "Its repair of herdr-5799-repro-checklist has 2 failed attempts, 0 of them after it was delivered."
+      "subject": "propose",
+      "detail": "Its repair of propose has 4 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 14,
-    "elapsedMs": 5065,
+    "requests": 22,
+    "elapsedMs": 3137,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-864-D2-undelivered:herdr-5799-repro-checklist",
-        "wd-864-D22-tools/herdr-5799-dataset/make_dataset.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -449,9 +494,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-03T18:21:02.135Z",
+  "computersAt": "2026-12-04T00:23:41.442Z",
   "rateLimits": {
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "hosts": [
       {
         "host": "github.com",
@@ -506,7 +551,6 @@
     "tools": [
       "card-claim-check",
       "cyber-security-duplication-census",
-      "dsh-tracing-plugin-skeleton",
       "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
@@ -532,6 +576,11 @@
       {
         "id": "rp-864-s-tell-agents",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-dsh-tracing-plugin-skeleton",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
