@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "ok",
-  "at": "2026-12-04T15:37:13.633Z",
+  "at": "2026-12-04T16:08:57.909Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -95,7 +95,7 @@
       "id": "rp-411-t-receipt-check",
       "artifact": "receipt-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "claimed but never committed: tools/receipt-check/ARTIFACTS.md (D22)",
@@ -103,9 +103,9 @@
       "firstFailureAt": "2026-12-04T01:25:47.000Z",
       "lastObservedAt": "2026-12-04T04:17:46.000Z",
       "counters": {
-        "observations": 52,
+        "observations": 53,
         "failedAttempts": 2,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -116,22 +116,26 @@
         "at": "2026-12-04T04:17:16.860Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47265471894)",
       "escalation": null,
       "lastTryAt": "2026-12-04T04:17:46.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-04T02:10:10.567Z",
-        "receipts": [
-          "rp-411-t-receipt-check--e1"
-        ],
-        "requeuedAt": "2026-12-04T04:16:28.729Z",
-        "peerAskedAt": null
+      "resolvedIn": "5e97bb3760a21e7ec40315e70d20be4c63711836",
+      "closedAt": "2026-12-04T04:17:46.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47265471894",
+        "ranAt": "2026-12-04T04:17:46.000Z"
       },
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "originalAssertion": {
+        "sha256": "91d5b28232fba8130b1b5f4db7bf469e0fbd0369fee70fe257e1e6bca827ab63",
+        "ranAt": "2026-12-04T04:17:46.000Z",
+        "passed": true
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-t-hive-receipt-validator",
@@ -344,6 +348,7 @@
       "hf-trending-audit",
       "hive-receipt-validator",
       "qwen-backlog-check",
+      "receipt-check",
       "receipt-lint",
       "uniswap-v4-hook-check"
     ],
@@ -358,13 +363,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-411-t-receipt-check",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
