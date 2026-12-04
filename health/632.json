@@ -1,13 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T11:28:30.949Z",
+  "at": "2026-12-04T11:30:17.672Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
     "rp-632-s-build-tool"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -755,7 +755,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 140,
+        "observations": 141,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -836,7 +836,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-04T11:12:33.777Z",
       "counters": {
-        "observations": 1,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -870,18 +870,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.sitecheck-api.workers.dev).",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
       "firstFailureAt": "2026-12-02T11:42:27.649Z",
-      "lastObservedAt": "2026-12-03T10:07:53.059Z",
+      "lastObservedAt": "2026-12-04T11:29:06.463Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -890,8 +890,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T10:07:53.059Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-05T10:07:53.059Z",
+      "lastTryAt": "2026-12-04T11:29:06.463Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T11:29:06.463Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -924,6 +924,13 @@
       "play": "pay-outside",
       "at": "2026-12-03T10:07:53.059Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.sitecheck-api.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-04T11:29:06.463Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1081,6 +1088,7 @@
   },
   "publishable": {
     "tools": [
+      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "fastify-decorators-maintenance-status",
