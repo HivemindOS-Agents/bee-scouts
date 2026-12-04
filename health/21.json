@@ -1,7 +1,7 @@
 {
   "agent": "21",
   "status": "ok",
-  "at": "2026-12-03T06:00:19.761Z",
+  "at": "2026-12-04T05:55:48.764Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -9,6 +9,83 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [],
+  "watchdog": {
+    "at": "2026-12-04T05:54:16.206Z",
+    "version": "watchdog-v1",
+    "mode": "report",
+    "findingsOpen": 2,
+    "top": {
+      "check": "D14",
+      "subject": "LICENSE",
+      "detail": "GitHub names no licence for its repository."
+    },
+    "notChecked": [
+      "D8"
+    ],
+    "requests": 8,
+    "elapsedMs": 1502,
+    "intake": {
+      "mode": "observe",
+      "noRepair": [],
+      "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "precondition_unmet",
+      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
+      "reopenOn": [
+        "USDC added to its wallet"
+      ]
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "computers": [],
+  "computersAt": "2026-12-04T05:55:47.998Z",
+  "repo": {
+    "at": "2026-12-03T06:00:20.800Z",
+    "files": 6,
+    "bytes": 37757,
+    "code_files": 0,
+    "code_test_files": 0,
+    "code_bytes": 0,
+    "docs_files": 2,
+    "logs_data_files": 3,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0,
+    "code_nonmedia_byte_share": 0,
+    "tools": 0,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-02: amber · build + live ship 0%, under 50% · 3 commits",
     "flagged": true,
@@ -55,25 +132,11 @@
         "commits": 3,
         "buildShip": 0
       }
-    ],
-    "cost": "Last 7 days: 0 steps, $0.00 known."
+    ]
   },
-  "repo": {
-    "at": "2026-12-03T06:00:20.800Z",
-    "files": 6,
-    "bytes": 37757,
-    "code_files": 0,
-    "code_test_files": 0,
-    "code_bytes": 0,
-    "docs_files": 2,
-    "logs_data_files": 3,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0,
-    "code_nonmedia_byte_share": 0,
-    "tools": 0,
-    "problems": []
+  "publishable": {
+    "tools": [],
+    "rejectedPlans": 0
   },
   "checkedServices": {
     "listRead": true,
