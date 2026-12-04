@@ -1,12 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T09:33:26.790Z",
+  "at": "2026-12-04T11:28:30.949Z",
   "step": null,
   "reasons": [
-    "rp-632-s-publish-dataset"
+    "rp-632-s-publish-dataset",
+    "rp-632-s-build-tool"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -743,53 +744,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": null,
-      "cause": "Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-02T22:31:32.822Z",
-      "lastObservedAt": "2026-12-04T08:27:22.035Z",
-      "counters": {
-        "observations": 379,
-        "failedAttempts": 3,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:777); its judge passed (its self-test runner)",
-      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).\n- 2026-12-02T22:31:32.822Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:752]\n- 2026-12-03T07:27:03.995Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:769]\n- 2026-12-03T08:15:32.981Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:771]\nEscalated 2026-12-04T08:24:33.873Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-04T08:27:22.035Z",
-      "receiver": {
-        "who": "HivemindOS host: the repair rule (HB-065)",
-        "by": "rule",
-        "at": "2026-12-04T08:24:33.873Z",
-        "returned": "Escalated with its reason: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
-        "returnedAt": "2026-12-04T08:24:33.873Z"
-      },
-      "suspended": null,
-      "resolvedIn": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:777@steps-2026-11-30",
-      "closedAt": "2026-12-04T08:27:22.035Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "b26d7421",
-        "ranAt": "2026-12-04T08:27:22.035Z"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-632-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
@@ -801,7 +755,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 133,
+        "observations": 140,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -869,6 +823,45 @@
       "cause_code": "selftest-missing-input",
       "cause_class": "defect",
       "cause_line": "A self-test could not find a file or input it needs."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-04T11:12:33.777Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T11:12:33.777Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-04T11:12:33.777Z",
+        "input": "steps-2026-11-30",
+        "was": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:777@steps-2026-11-30"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1088,7 +1081,6 @@
   },
   "publishable": {
     "tools": [
-      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "fastify-decorators-maintenance-status",
@@ -1122,6 +1114,11 @@
         "id": "rp-632-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
