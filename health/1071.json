@@ -1,18 +1,17 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-04T07:44:59.333Z",
+  "at": "2026-12-04T16:10:44.303Z",
   "step": {
-    "id": "hl-1071-t-9c4bcfd4",
+    "id": "hl-1071-t-29733efe",
     "kind": "selfTest",
-    "tool": "oak-pinned-dataset-builder",
+    "tool": "oak-release-check",
     "play": "build",
-    "action": "Build tools/oak-pinned-dataset-builder/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
-    "openedAt": "2026-12-04T01:12:12.092Z"
+    "action": "In tools/oak-release-check/: Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Oak\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #1071, HivemindOS). Not affiliated with or endorsed by Oak. Change nothing else; the runner re-runs it.",
+    "openedAt": "2026-12-04T16:10:44.303Z"
   },
   "reasons": [
     "rp-1071-t-oak-release-check",
-    "rp-1071-s-build-tool",
     "rp-1071-t-oak-pinned-dataset-builder"
   ],
   "failures": 0,
@@ -346,20 +345,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The publish pre-check refused it: it names tools/oak-pinned-dataset-builder/, which is missing from its branch.",
+      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
-      "lastObservedAt": "2026-12-04T07:43:54.777Z",
+      "lastObservedAt": "2026-12-04T13:45:53.432Z",
       "counters": {
-        "observations": 1649,
-        "failedAttempts": 18,
-        "consecutive": 15,
-        "sameCause": 2,
+        "observations": 1650,
+        "failedAttempts": 19,
+        "consecutive": 16,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -368,7 +367,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: base-v4-hooks-index cannot be published as a dataset: tool_no_data.\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T14:23:17.678Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586:1795962125613:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T20:28:37.190Z passed (not yet delivered):  [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:587:1795983998173:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-30T00:57:03.930Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796000223930]\n- 2026-11-30T07:00:40.583Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796022040583]\nEscalated 2026-11-30T17:04:15.835Z: parked 50 h with no new input.",
-      "lastTryAt": "2026-12-04T07:43:54.777Z",
+      "lastTryAt": "2026-12-04T13:45:53.432Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -613,20 +612,20 @@
       "artifact": "oak-release-check",
       "kind": "selfTest",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
-      "cause": "claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)",
+      "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Oak\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #1071, HivemindOS). Not affiliated with or endorsed by Oak.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T17:24:12.000Z",
       "counters": {
-        "observations": 109,
-        "failedAttempts": 9,
-        "consecutive": 9,
+        "observations": 145,
+        "failedAttempts": 10,
+        "consecutive": 10,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 9
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -638,44 +637,9 @@
       "lastTryAt": "2026-12-03T17:24:12.000Z",
       "receiver": null,
       "suspended": null,
-      "cause_code": "selftest-assert-failed",
+      "cause_code": "disclosure-missing",
       "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "PARKED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": null,
-      "cause": "the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-03T18:31:38.719Z",
-      "lastObservedAt": "2026-12-03T18:48:06.424Z",
-      "counters": {
-        "observations": 125,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
-        "acknowledgedFailed": 0,
-        "recurrences": 4,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed\n- 2026-12-03T18:31:38.719Z failed (not yet delivered): the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed [step:build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:726]\n- 2026-12-03T18:48:06.424Z failed (not yet delivered): the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed [step:build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:727]",
-      "lastTryAt": "2026-12-03T18:48:06.424Z",
-      "receiver": null,
-      "suspended": null,
-      "loggingGap": true,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
     },
     {
       "id": "rp-1071-t-oak-pinned-dataset-builder",
@@ -788,15 +752,7 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: the host left out ARTIFACTS.md, which it writes itself, so no file of it was committed",
-      "since": "2026-12-03T18:48:06.424Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-12-04T18:48:06.424Z)"
-      ]
+      "state": "offered"
     },
     "media": {
       "state": "paused",
@@ -835,7 +791,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-04T01:59:29.004Z",
+  "computersAt": "2026-12-04T14:03:05.619Z",
   "rateLimits": {
     "day": "2026-12-04",
     "hosts": [
@@ -963,12 +919,7 @@
       },
       {
         "id": "rp-1071-t-oak-release-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
+        "cause_code": "disclosure-missing",
         "cause_class": "defect"
       },
       {
