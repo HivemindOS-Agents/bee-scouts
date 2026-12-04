@@ -1,13 +1,12 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-04T01:44:42.522Z",
+  "at": "2026-12-04T02:00:23.707Z",
   "step": null,
   "reasons": [
-    "rp-864-s-tell-agents",
-    "rp-864-t-dsh-tracing-plugin-skeleton"
+    "rp-864-s-tell-agents"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -232,7 +231,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-04T00:41:36.282Z",
       "counters": {
-        "observations": 226,
+        "observations": 229,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -307,7 +306,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-03T18:41:26.204Z",
       "counters": {
-        "observations": 92,
+        "observations": 94,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -333,17 +332,17 @@
       "id": "rp-864-t-dsh-tracing-plugin-skeleton",
       "artifact": "dsh-tracing-plugin-skeleton",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL plugin.anomalies messy",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T01:12:40.000Z",
-      "lastObservedAt": "2026-12-04T01:12:40.000Z",
+      "lastObservedAt": "2026-12-04T01:29:51.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -354,16 +353,23 @@
         "at": "2026-12-04T01:29:14.737Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47243902329)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T01:29:14.737Z",
+      "lastTryAt": "2026-12-04T01:29:51.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "7fc545afabc7379714f3aa716f7fd8b9f22f0130",
       "fingerprint": {
         "id": "f1789aeb4",
         "check": "fail plugin.anomalies messy",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-04T01:29:51.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47243902329",
+        "ranAt": "2026-12-04T01:29:51.000Z"
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -544,6 +550,7 @@
     "tools": [
       "card-claim-check",
       "cyber-security-duplication-census",
+      "dsh-tracing-plugin-skeleton",
       "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
@@ -569,11 +576,6 @@
       {
         "id": "rp-864-s-tell-agents",
         "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-864-t-dsh-tracing-plugin-skeleton",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
