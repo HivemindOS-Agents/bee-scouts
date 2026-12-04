@@ -1,11 +1,9 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-04T06:00:20.055Z",
+  "status": "ok",
+  "at": "2026-12-04T06:39:30.737Z",
   "step": null,
-  "reasons": [
-    "rp-411-s-research"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -56,17 +54,17 @@
       "id": "rp-411-s-research",
       "artifact": "research",
       "kind": "step:research",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Output reports nothing was produced because only 1 of the found pages could be read, too few to write from.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
-      "lastObservedAt": "2026-12-04T02:08:57.502Z",
+      "lastObservedAt": "2026-12-04T06:24:17.356Z",
       "counters": {
-        "observations": 19,
+        "observations": 22,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -77,11 +75,18 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a research step ended done (research-20791:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:37:1796365388755:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c); its judge passed (work/research-20791-0bc7ff94-1e6b-431b-8682-01b2e6a31fc6-37-1796365388755-bcbe8721-aaf3-47fc-bbe6-a70ade366f0c.judgement.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T02:08:57.502Z",
+      "lastTryAt": "2026-12-04T06:24:17.356Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "research-20791:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:37:1796365388755:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c@steps-2026-11-30",
+      "closedAt": "2026-12-04T06:24:17.356Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "0bc7ff94",
+        "ranAt": "2026-12-04T06:24:17.356Z"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -98,7 +103,7 @@
       "firstFailureAt": "2026-12-04T01:25:47.000Z",
       "lastObservedAt": "2026-12-04T04:17:46.000Z",
       "counters": {
-        "observations": 8,
+        "observations": 11,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -240,25 +245,6 @@
   },
   "computers": [],
   "computersAt": "2026-12-04T04:16:28.729Z",
-  "focus": {
-    "line": "Focus 2026-12-03: green · build + live ship 55% · 227 commits",
-    "flagged": false,
-    "days": [
-      {
-        "day": "2026-12-02",
-        "verdict": "RED",
-        "commits": 27,
-        "buildShip": 0.3333333333333333
-      },
-      {
-        "day": "2026-12-03",
-        "verdict": "GREEN",
-        "commits": 227,
-        "buildShip": 0.5462555066079295
-      }
-    ],
-    "cost": "Last 7 days: 37 steps, $0.00 known, 37 with no cost read."
-  },
   "repo": {
     "at": "2026-12-04T06:00:21.536Z",
     "files": 142,
@@ -275,6 +261,24 @@
     "code_nonmedia_byte_share": 0.1685,
     "tools": 5,
     "problems": []
+  },
+  "focus": {
+    "line": "Focus 2026-12-03: green · build + live ship 55% · 227 commits",
+    "flagged": false,
+    "days": [
+      {
+        "day": "2026-12-02",
+        "verdict": "RED",
+        "commits": 27,
+        "buildShip": 0.3333333333333333
+      },
+      {
+        "day": "2026-12-03",
+        "verdict": "GREEN",
+        "commits": 227,
+        "buildShip": 0.5462555066079295
+      }
+    ]
   },
   "publishable": {
     "tools": [
@@ -295,11 +299,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-411-s-research",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
       {
         "id": "rp-411-t-receipt-check",
         "cause_code": "test-edit-green",
