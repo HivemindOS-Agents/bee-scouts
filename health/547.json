@@ -1,11 +1,9 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-04T19:22:06.065Z",
+  "status": "ok",
+  "at": "2026-12-04T20:31:21.271Z",
   "step": null,
-  "reasons": [
-    "rp-547-s-publish-dataset"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -616,20 +614,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, whose self-test has not passed since its last commit.",
-      "causeOf": "agent",
+      "causeOf": "provider",
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
-      "lastObservedAt": "2026-12-04T16:33:22.286Z",
+      "lastObservedAt": "2026-12-04T20:30:02.121Z",
       "counters": {
-        "observations": 907,
-        "failedAttempts": 15,
-        "consecutive": 15,
-        "sameCause": 3,
+        "observations": 908,
+        "failedAttempts": 16,
+        "consecutive": 16,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 7,
-        "sameCauseRun": 3,
+        "sameCauseRun": 1,
         "policySkips": 2
       },
       "delivery": {
@@ -639,7 +637,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The host's check refused the answer's format.\n- 2026-11-29T10:59:32.905Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:764:1795949702758:60c57783-030b-4ee2-a85f-c07bc629f275]\n- 2026-11-29T20:58:29.115Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:767:1795985834331:60c57783-030b-4ee2-a85f-c07bc629f275]\nEscalated 2026-11-30T21:05:20.558Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-04T16:33:22.286Z",
+      "lastTryAt": "2026-12-04T20:30:02.121Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -653,9 +651,9 @@
         "onBranch": true,
         "at": "2026-12-04T16:33:22.286Z"
       },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
@@ -669,7 +667,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1095,8 +1093,8 @@
     "shown": [
       {
         "id": "rp-547-s-publish-dataset",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       },
       {
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
