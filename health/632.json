@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T20:40:32.603Z",
+  "at": "2026-12-04T20:56:16.908Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -764,7 +764,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 179,
+        "observations": 180,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -995,6 +995,44 @@
       ]
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 5, 4, the latest 2026-11-28T22:32Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-11-28T22:32:29.442Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-04T20:40:32.011Z",
   "rateLimits": {
@@ -1093,7 +1131,6 @@
     "tools": [
       "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
-      "asterdrive-release-timeline",
       "bankr-skill-checker",
       "fastify-decorators-maintenance-status",
       "hallucination-report-opp-632-53",
