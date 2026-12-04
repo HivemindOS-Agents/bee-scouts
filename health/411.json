@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-04T02:10:06.207Z",
+  "at": "2026-12-04T02:25:39.730Z",
   "step": null,
   "reasons": [
     "rp-411-s-research"
@@ -53,53 +53,6 @@
       "cause_line": "A step of this play failed."
     },
     {
-      "id": "rp-411-t-receipt-check",
-      "artifact": "receipt-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "UnboundLocalError: cannot access local variable 'rc' where it is not associated with a value",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T01:25:47.000Z",
-      "lastObservedAt": "2026-12-04T01:53:35.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-04T01:52:53.682Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47247221507)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T01:53:35.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "5faca5ad66e1bfb75d9a7953e2fdbcc3a837eb23",
-      "fingerprint": {
-        "id": "fb6464cd4",
-        "check": "unboundlocalerror",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-04T01:53:35.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47247221507",
-        "ranAt": "2026-12-04T01:53:35.000Z"
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-411-s-research",
       "artifact": "research",
       "kind": "step:research",
@@ -111,7 +64,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-04T02:08:57.502Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -132,6 +85,48 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-411-t-receipt-check",
+      "artifact": "receipt-check",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T01:25:47.000Z",
+      "lastObservedAt": "2026-12-04T02:10:10.567Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T01:53:35.000Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-04T02:10:10.567Z",
+        "receipts": [
+          "rp-411-t-receipt-check--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -271,7 +266,6 @@
     "tools": [
       "claude-messages-adapter",
       "qwen-backlog-check",
-      "receipt-check",
       "receipt-lint",
       "uniswap-v4-hook-check"
     ],
@@ -291,6 +285,11 @@
         "id": "rp-411-s-research",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-t-receipt-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
