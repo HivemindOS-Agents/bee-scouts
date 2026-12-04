@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T06:00:20.055Z",
+  "at": "2026-12-04T08:24:34.823Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset",
@@ -747,7 +747,7 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
@@ -755,7 +755,7 @@
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
       "lastObservedAt": "2026-12-03T08:15:32.981Z",
       "counters": {
-        "observations": 325,
+        "observations": 364,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -769,9 +769,15 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).\n- 2026-12-02T22:31:32.822Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:752]\n- 2026-12-03T07:27:03.995Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:769]\n- 2026-12-03T08:15:32.981Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:771]",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).\n- 2026-12-02T22:31:32.822Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:752]\n- 2026-12-03T07:27:03.995Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:769]\n- 2026-12-03T08:15:32.981Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:771]\nEscalated 2026-12-04T08:24:33.873Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-03T08:15:32.981Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-04T08:24:33.873Z",
+        "returned": "Escalated with its reason: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-04T08:24:33.873Z"
+      },
       "suspended": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -789,7 +795,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 115,
+        "observations": 128,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -961,15 +967,7 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
-      "since": "2026-12-03T08:15:32.981Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-12-04T08:15:32.981Z)"
-      ]
+      "state": "offered"
     },
     "media": {
       "state": "paused",
@@ -989,7 +987,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-04T02:19:36.327Z",
+  "computersAt": "2026-12-04T08:24:33.873Z",
   "rateLimits": {
     "day": "2026-12-04",
     "hosts": [
@@ -1011,6 +1009,27 @@
         "week": 1,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-04T06:00:21.704Z",
+    "files": 1851,
+    "bytes": 12432330,
+    "code_files": 101,
+    "code_test_files": 41,
+    "code_bytes": 506164,
+    "docs_files": 1048,
+    "logs_data_files": 644,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 4,
+    "code_file_share": 0.0546,
+    "code_nonmedia_byte_share": 0.0837,
+    "tools": 38,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1059,28 +1078,6 @@
         "commits": 212,
         "buildShip": 0.4528301886792453
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-04T06:00:21.704Z",
-    "files": 1851,
-    "bytes": 12432330,
-    "code_files": 101,
-    "code_test_files": 41,
-    "code_bytes": 506164,
-    "docs_files": 1048,
-    "logs_data_files": 644,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 4,
-    "code_file_share": 0.0546,
-    "code_nonmedia_byte_share": 0.0837,
-    "tools": 38,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
