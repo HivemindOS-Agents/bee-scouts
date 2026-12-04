@@ -1,11 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T08:24:34.823Z",
+  "at": "2026-12-04T09:33:26.790Z",
   "step": null,
   "reasons": [
-    "rp-632-s-publish-dataset",
-    "rp-632-s-build-tool"
+    "rp-632-s-publish-dataset"
   ],
   "failures": 0,
   "ignored": 0,
@@ -579,14 +578,14 @@
       "state": "ESCALATED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The publish pre-check refused it: it names tools/uniswap-v4-core-release-watch/, whose self-test has not passed since its last commit.",
+      "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-12-04T03:23:15.998Z",
+      "lastObservedAt": "2026-12-04T09:32:08.155Z",
       "counters": {
-        "observations": 372,
-        "failedAttempts": 17,
-        "consecutive": 16,
+        "observations": 373,
+        "failedAttempts": 18,
+        "consecutive": 17,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -599,7 +598,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data.\n- 2026-11-28T22:30:44.155Z failed (not yet delivered): It cited a source it had not read. [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795904928275:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-28T22:32:29.442Z passed (not yet delivered):  [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-30T02:53:03.344Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796007183344]\n- 2026-11-30T18:11:23.745Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796062283745]\nEscalated 2026-12-01T18:17:08.190Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-04T03:23:15.998Z",
+      "lastTryAt": "2026-12-04T09:32:08.155Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -747,17 +746,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "ESCALATED",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T22:31:32.822Z",
-      "lastObservedAt": "2026-12-03T08:15:32.981Z",
+      "lastObservedAt": "2026-12-04T08:27:22.035Z",
       "counters": {
-        "observations": 364,
+        "observations": 379,
         "failedAttempts": 3,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -768,9 +767,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:777); its judge passed (its self-test runner)",
       "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).\n- 2026-12-02T22:31:32.822Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:752]\n- 2026-12-03T07:27:03.995Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:769]\n- 2026-12-03T08:15:32.981Z failed (not yet delivered): Not committed by the host: SKILL.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:771]\nEscalated 2026-12-04T08:24:33.873Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-03T08:15:32.981Z",
+      "lastTryAt": "2026-12-04T08:27:22.035Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -779,6 +778,13 @@
         "returnedAt": "2026-12-04T08:24:33.873Z"
       },
       "suspended": null,
+      "resolvedIn": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:777@steps-2026-11-30",
+      "closedAt": "2026-12-04T08:27:22.035Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "b26d7421",
+        "ranAt": "2026-12-04T08:27:22.035Z"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -795,7 +801,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 128,
+        "observations": 133,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1104,13 +1110,8 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "rp-632-s-build-tool",
-        "why": "an open money, security or identity repair (step-failed)"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-632-s-publish-dataset",
