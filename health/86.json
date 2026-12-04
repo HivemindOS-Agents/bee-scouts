@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-04T02:09:38.089Z",
+  "at": "2026-12-04T03:14:02.151Z",
   "step": null,
   "reasons": [
     "rp-86-s-build-tool"
@@ -255,11 +255,11 @@
       "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-03T05:42:11.509Z",
+      "lastObservedAt": "2026-12-04T02:41:28.230Z",
       "counters": {
-        "observations": 11,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 15,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -272,7 +272,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T05:42:11.509Z",
+      "lastTryAt": "2026-12-04T02:41:28.230Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -292,7 +292,7 @@
       "firstFailureAt": "2026-12-04T01:38:43.225Z",
       "lastObservedAt": "2026-12-04T01:38:43.225Z",
       "counters": {
-        "observations": 1,
+        "observations": 10,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -318,8 +318,51 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, check.plainapi.workers.dev).",
+      "firstFailureAt": "2026-12-04T03:12:44.915Z",
+      "lastObservedAt": "2026-12-04T03:12:44.915Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T03:12:44.915Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T03:12:44.915Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-86-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-04T03:12:44.915Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, check.plainapi.workers.dev).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-04T00:01:05.023Z",
     "version": "watchdog-v1",
