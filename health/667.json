@@ -1,8 +1,15 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-04T02:36:02.256Z",
-  "step": null,
+  "at": "2026-12-04T03:40:12.410Z",
+  "step": {
+    "id": "hl-667-t-9e00d2c4",
+    "kind": "selfTest",
+    "tool": "parquet-close-check",
+    "play": "build",
+    "action": "Make the check of tools/parquet-close-check/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-04T03:40:12.410Z"
+  },
   "reasons": [
     "rp-667-s-agents",
     "rp-667-s-build-tool"
@@ -172,7 +179,7 @@
       "firstFailureAt": "2026-12-04T00:34:26.961Z",
       "lastObservedAt": "2026-12-04T00:34:26.961Z",
       "counters": {
-        "observations": 2,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -229,7 +236,7 @@
         "receipts": [
           "rp-667-t-parquet-close-check--e1"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-04T03:40:12.410Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
