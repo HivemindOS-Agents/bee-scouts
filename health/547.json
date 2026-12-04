@@ -1,9 +1,11 @@
 {
   "agent": "547",
-  "status": "ok",
-  "at": "2026-12-04T18:17:16.352Z",
+  "status": "repairing",
+  "at": "2026-12-04T19:22:06.065Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-547-s-publish-dataset"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -651,34 +653,29 @@
         "onBranch": true,
         "at": "2026-12-04T16:33:22.286Z"
       },
-      "parkedExternal": {
-        "at": "2026-12-01T15:34:58.657Z",
-        "reason": "4 publish tries in a row failed for one reason: The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded.",
-        "ask": "opp-547-38-gfx950-mi355x-summary"
-      },
-      "cause_code": "publish-parked",
-      "cause_class": "external",
-      "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
       "artifact": "opp-547-38-gfx950-mi355x-summary",
       "kind": "selfTest",
-      "state": "OPEN",
-      "failureClass": "MISSING_INPUT",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": "no_test",
-      "cause": "The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded.",
-      "causeOf": "agent",
+      "cause": "claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22)",
+      "causeOf": "provider",
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
-      "lastObservedAt": "2026-12-01T13:44:39.127Z",
+      "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
         "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 0
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -687,17 +684,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": null,
+      "lastTryAt": "2026-12-04T18:50:50.000Z",
       "receiver": null,
       "suspended": null,
-      "parkedExternal": {
-        "at": "2026-12-02T10:02:55.671Z",
-        "reason": "Its publish ask is parked (question 168): tools/opp-547-38-gfx950-mi355x-summary/ is not offered again until that ask is.",
-        "ask": "opp-547-38-gfx950-mi355x-summary"
-      },
-      "cause_code": "publish-parked",
+      "cause_code": "service-unavailable",
       "cause_class": "external",
-      "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-t-gfx950-mi355x-publish-note",
@@ -1103,12 +1095,12 @@
     "shown": [
       {
         "id": "rp-547-s-publish-dataset",
-        "cause_code": "publish-parked",
-        "cause_class": "external"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
-        "cause_code": "publish-parked",
+        "cause_code": "service-unavailable",
         "cause_class": "external"
       }
     ],
