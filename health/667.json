@@ -1,15 +1,8 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-03T23:32:56.638Z",
-  "step": {
-    "id": "hl-667-t-c20fc79f",
-    "kind": "selfTest",
-    "tool": "parquet-close-check",
-    "play": "build",
-    "action": "Make the self-test of tools/parquet-close-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-03T22:32:00.081Z"
-  },
+  "at": "2026-12-04T00:33:40.179Z",
+  "step": null,
   "reasons": [
     "rp-667-s-agents",
     "rp-667-t-parquet-close-check"
@@ -188,13 +181,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-03T22:32:16.450Z"
+        "state": "acknowledged",
+        "at": "2026-12-03T23:33:19.346Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T22:32:16.450Z",
+      "lastTryAt": "2026-12-03T23:33:19.346Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -209,10 +202,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-03T00:04:14.772Z",
+    "at": "2026-12-04T00:33:29.013Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -220,12 +213,57 @@
     },
     "notChecked": [],
     "requests": 16,
-    "elapsedMs": 3076,
+    "elapsedMs": 2692,
     "intake": {
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
     }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-12-03T00:07:24.210Z",
+    "balance": 601840,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 20,
+    "refusals": 1,
+    "resumedAt": "2026-12-03T20:24:41.188Z",
+    "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-03T20:24:41.469Z",
