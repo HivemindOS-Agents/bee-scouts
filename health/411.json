@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "ok",
-  "at": "2026-12-04T16:08:57.909Z",
+  "at": "2026-12-04T22:08:59.444Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -85,7 +85,8 @@
       "closedRecord": {
         "kind": "judge",
         "ref": "0bc7ff94",
-        "ranAt": "2026-12-04T06:24:17.356Z"
+        "ranAt": "2026-12-04T06:24:17.356Z",
+        "judgeId": "research-20791:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:37:1796365388755:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -126,7 +127,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47265471894",
-        "ranAt": "2026-12-04T04:17:46.000Z"
+        "ranAt": "2026-12-04T04:17:46.000Z",
+        "sha": "5e97bb3760a21e7ec40315e70d20be4c63711836"
       },
       "originalAssertion": {
         "sha256": "91d5b28232fba8130b1b5f4db7bf469e0fbd0369fee70fe257e1e6bca827ab63",
@@ -178,7 +180,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618",
-        "ranAt": "2026-12-04T14:29:44.000Z"
+        "ranAt": "2026-12-04T14:29:44.000Z",
+        "sha": "02f83ad3256f7236f2b07ab4ebe09af44314add9"
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -192,17 +195,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, beggar-bot-demand.beggarbot.workers.dev, agent-data-tools.revmesh2074.workers.dev). horizonpulse.dev…",
-      "firstFailureAt": "2026-12-02T21:57:48.921Z",
+      "firstFailureAt": "2026-12-04T15:36:02.585Z",
       "lastObservedAt": "2026-12-04T15:36:02.585Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -212,20 +215,13 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-04T15:36:02.585Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T15:36:02.585Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T15:36:02.585Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-02T21:57:48.921Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, www.x402financialdata.com). www.x402financialdata.com gave no price that match…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -302,7 +298,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-04T10:17:30.542Z",
+  "computersAt": "2026-12-04T16:26:49.166Z",
   "repo": {
     "at": "2026-12-04T06:00:21.536Z",
     "files": 142,
