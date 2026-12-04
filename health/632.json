@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T13:22:54.998Z",
+  "at": "2026-12-04T16:48:50.534Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset"
@@ -576,20 +576,20 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "ESCALATED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "The publish pre-check refused it: no tool folder with a passing self-test is behind this dataset.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T22:30:44.155Z",
-      "lastObservedAt": "2026-12-04T09:32:08.155Z",
+      "lastObservedAt": "2026-12-04T16:14:42.747Z",
       "counters": {
-        "observations": 373,
-        "failedAttempts": 18,
-        "consecutive": 17,
-        "sameCause": 1,
+        "observations": 374,
+        "failedAttempts": 19,
+        "consecutive": 18,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 5,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -598,7 +598,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data.\n- 2026-11-28T22:30:44.155Z failed (not yet delivered): It cited a source it had not read. [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795904928275:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-28T22:32:29.442Z passed (not yet delivered):  [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-30T02:53:03.344Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796007183344]\n- 2026-11-30T18:11:23.745Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796062283745]\nEscalated 2026-12-01T18:17:08.190Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-04T09:32:08.155Z",
+      "lastTryAt": "2026-12-04T16:14:42.747Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -754,7 +754,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 149,
+        "observations": 163,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -876,17 +876,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
-      "firstFailureAt": "2026-12-02T16:47:30.913Z",
+      "firstFailureAt": "2026-12-03T01:10:36.036Z",
       "lastObservedAt": "2026-12-04T11:29:06.463Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -903,13 +903,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-02T16:47:30.913Z",
-      "reason": "No vetted outside service under $1 fits this step (compared: ontarioprotocol.com, horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agent402.tools).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -991,7 +984,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-04T08:24:33.873Z",
+  "computersAt": "2026-12-04T14:32:05.212Z",
   "rateLimits": {
     "day": "2026-12-04",
     "hosts": [
@@ -1089,6 +1082,7 @@
       "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
+      "bankr-skill-checker",
       "fastify-decorators-maintenance-status",
       "hallucination-report-opp-632-53",
       "hf-card-lint-action",
