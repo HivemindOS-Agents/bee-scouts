@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-03T16:56:33.778Z",
+  "at": "2026-12-04T05:07:17.752Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -878,17 +878,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
-      "firstFailureAt": "2026-12-02T04:57:50.756Z",
+      "firstFailureAt": "2026-12-02T11:44:10.008Z",
       "lastObservedAt": "2026-12-02T17:48:43.783Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -905,13 +905,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-02T04:57:50.756Z",
-      "reason": "No vetted outside service under $1 fits this step (the directory listed none under the cap).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -943,23 +936,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-03T00:00:48.405Z",
+    "at": "2026-12-04T00:14:26.749Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 11 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 14 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 3844,
+    "elapsedMs": 3657,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-547-D22-tools/gfx950-mi355x-summary-publish/SUMMARY.md"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -997,9 +988,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-03T14:11:32.570Z",
+  "computersAt": "2026-12-04T02:24:40.785Z",
   "rateLimits": {
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "hosts": [
       {
         "host": "github.com",
