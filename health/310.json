@@ -1,12 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-04T04:00:06.270Z",
+  "status": "ok",
+  "at": "2026-12-04T04:32:41.289Z",
   "step": null,
-  "reasons": [
-    "rp-310-s-build-tool",
-    "rp-310-t-dcode-evaluation-request"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -16,17 +13,17 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T03:10:26.182Z",
-      "lastObservedAt": "2026-12-04T03:10:26.182Z",
+      "lastObservedAt": "2026-12-04T03:28:43.858Z",
       "counters": {
-        "observations": 7,
+        "observations": 11,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -37,15 +34,22 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:27); its judge passed (its self-test runner)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T03:10:26.182Z",
+      "lastTryAt": "2026-12-04T03:28:43.858Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:27@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-04T03:10:26.182Z",
         "input": "steps-2026-11-30",
         "was": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:14@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-04T03:28:43.858Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "cd901660",
+        "ranAt": "2026-12-04T03:28:43.858Z"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -55,17 +59,17 @@
       "id": "rp-310-t-dcode-evaluation-request",
       "artifact": "dcode-evaluation-request",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "SyntaxError: unexpected character after line continuation character",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T03:11:02.000Z",
-      "lastObservedAt": "2026-12-04T03:11:02.000Z",
+      "lastObservedAt": "2026-12-04T04:01:37.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -76,16 +80,23 @@
         "at": "2026-12-04T03:28:38.489Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47263411841)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T03:28:38.489Z",
+      "lastTryAt": "2026-12-04T04:01:37.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "692158d7e531eb1e4be4e1b0d3d6a72da7759fad",
       "fingerprint": {
         "id": "f9d4bdf90",
         "check": "syntaxerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-04T04:01:37.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47263411841",
+        "ranAt": "2026-12-04T04:01:37.000Z"
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -103,7 +114,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-04T03:26:59.616Z",
       "counters": {
-        "observations": 4,
+        "observations": 6,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -272,6 +283,7 @@
   },
   "publishable": {
     "tools": [
+      "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
       "research-receipt-lint"
@@ -288,16 +300,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-310-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-t-dcode-evaluation-request",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
       {
         "id": "rp-310-s-research",
         "cause_code": "host-record-gap",
