@@ -1,10 +1,10 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-04T06:00:20.055Z",
+  "at": "2026-12-04T08:32:08.760Z",
   "step": null,
   "reasons": [],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -114,7 +114,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-04T03:26:59.616Z",
       "counters": {
-        "observations": 14,
+        "observations": 24,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -252,25 +252,6 @@
       }
     ]
   },
-  "focus": {
-    "line": "Focus 2026-12-03: red · build + live ship 34%, under 50% · 99 commits",
-    "flagged": true,
-    "days": [
-      {
-        "day": "2026-12-02",
-        "verdict": "RED",
-        "commits": 21,
-        "buildShip": 0.19047619047619047
-      },
-      {
-        "day": "2026-12-03",
-        "verdict": "RED",
-        "commits": 99,
-        "buildShip": 0.3434343434343434
-      }
-    ],
-    "cost": "Last 7 days: 31 steps, $0.00 known, 31 with no cost read."
-  },
   "repo": {
     "at": "2026-12-04T06:00:21.475Z",
     "files": 134,
@@ -288,12 +269,31 @@
     "tools": 4,
     "problems": []
   },
+  "focus": {
+    "line": "Focus 2026-12-03: red · build + live ship 34%, under 50% · 99 commits",
+    "flagged": true,
+    "days": [
+      {
+        "day": "2026-12-02",
+        "verdict": "RED",
+        "commits": 21,
+        "buildShip": 0.19047619047619047
+      },
+      {
+        "day": "2026-12-03",
+        "verdict": "RED",
+        "commits": 99,
+        "buildShip": 0.3434343434343434
+      }
+    ]
+  },
   "publishable": {
     "tools": [
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
-      "research-receipt-lint"
+      "research-receipt-lint",
+      "two-source-check"
     ],
     "rejectedPlans": 0
   },
