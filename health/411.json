@@ -1,10 +1,19 @@
 {
   "agent": "411",
-  "status": "ok",
-  "at": "2026-12-04T00:02:59.608Z",
-  "step": null,
-  "reasons": [],
-  "failures": 0,
+  "status": "repairing",
+  "at": "2026-12-04T01:52:21.448Z",
+  "step": {
+    "id": "hl-411-t-cc71e740",
+    "kind": "selfTest",
+    "tool": "receipt-check",
+    "play": "build",
+    "action": "Make the self-test of tools/receipt-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-04T01:52:21.448Z"
+  },
+  "reasons": [
+    "rp-411-t-receipt-check"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -49,6 +58,46 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-411-t-receipt-check",
+      "artifact": "receipt-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "UnboundLocalError: cannot access local variable 'rc' where it is not associated with a value",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T01:25:47.000Z",
+      "lastObservedAt": "2026-12-04T01:25:47.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T01:25:47.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fb6464cd4",
+        "check": "unboundlocalerror",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -202,7 +251,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-411-t-receipt-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
