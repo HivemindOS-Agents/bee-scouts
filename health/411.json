@@ -1,11 +1,9 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-04T13:37:58.654Z",
+  "status": "ok",
+  "at": "2026-12-04T15:01:13.432Z",
   "step": null,
-  "reasons": [
-    "rp-411-t-hive-receipt-validator"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -105,7 +103,7 @@
       "firstFailureAt": "2026-12-04T01:25:47.000Z",
       "lastObservedAt": "2026-12-04T04:17:46.000Z",
       "counters": {
-        "observations": 43,
+        "observations": 48,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -139,17 +137,17 @@
       "id": "rp-411-t-hive-receipt-validator",
       "artifact": "hive-receipt-validator",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL sample file all valid",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T12:46:27.000Z",
-      "lastObservedAt": "2026-12-04T12:46:27.000Z",
+      "lastObservedAt": "2026-12-04T14:29:44.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -160,16 +158,23 @@
         "at": "2026-12-04T13:03:10.018Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T13:03:10.018Z",
+      "lastTryAt": "2026-12-04T14:29:44.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "02f83ad3256f7236f2b07ab4ebe09af44314add9",
       "fingerprint": {
         "id": "fa486ae3a",
         "check": "fail sample file all valid",
         "field": null,
         "seen": 2
+      },
+      "closedAt": "2026-12-04T14:29:44.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618",
+        "ranAt": "2026-12-04T14:29:44.000Z"
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -330,6 +335,7 @@
       "harness-submission-check",
       "hf-dataset-export",
       "hf-trending-audit",
+      "hive-receipt-validator",
       "qwen-backlog-check",
       "receipt-lint",
       "uniswap-v4-hook-check"
@@ -350,11 +356,6 @@
         "id": "rp-411-t-receipt-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-411-t-hive-receipt-validator",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
