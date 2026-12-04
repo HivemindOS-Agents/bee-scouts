@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-04T16:32:45.065Z",
+  "at": "2026-12-04T16:39:52.234Z",
   "step": null,
   "reasons": [
     "rp-547-s-build-tool"
@@ -621,15 +621,15 @@
       "cause": "The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, which is missing from its branch.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-29T10:59:32.905Z",
-      "lastObservedAt": "2026-12-03T15:17:35.034Z",
+      "lastObservedAt": "2026-12-04T16:33:22.286Z",
       "counters": {
-        "observations": 906,
-        "failedAttempts": 14,
-        "consecutive": 14,
-        "sameCause": 2,
+        "observations": 907,
+        "failedAttempts": 15,
+        "consecutive": 15,
+        "sameCause": 3,
         "acknowledgedFailed": 0,
         "recurrences": 7,
-        "sameCauseRun": 2,
+        "sameCauseRun": 3,
         "policySkips": 2
       },
       "delivery": {
@@ -639,7 +639,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The host's check refused the answer's format.\n- 2026-11-29T10:59:32.905Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:764:1795949702758:60c57783-030b-4ee2-a85f-c07bc629f275]\n- 2026-11-29T20:58:29.115Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:767:1795985834331:60c57783-030b-4ee2-a85f-c07bc629f275]\nEscalated 2026-11-30T21:05:20.558Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-03T15:17:35.034Z",
+      "lastTryAt": "2026-12-04T16:33:22.286Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -842,7 +842,7 @@
       "firstFailureAt": "2026-12-04T16:17:39.039Z",
       "lastObservedAt": "2026-12-04T16:17:39.039Z",
       "counters": {
-        "observations": 1,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -876,18 +876,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev).",
       "firstFailureAt": "2026-12-02T17:48:43.783Z",
-      "lastObservedAt": "2026-12-02T17:48:43.783Z",
+      "lastObservedAt": "2026-12-04T16:38:31.015Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -896,8 +896,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-02T17:48:43.783Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-04T17:48:43.783Z",
+      "lastTryAt": "2026-12-04T16:38:31.015Z",
+      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T16:38:31.015Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -909,6 +909,13 @@
       "play": "pay-outside",
       "at": "2026-12-02T17:48:43.783Z",
       "reason": "No vetted outside service under $1 fits this step (compared: agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-04T16:38:31.015Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev).",
       "filter": "hb141:no-fit"
     },
     {
@@ -1081,6 +1088,7 @@
       "gfx950-step-headings-check",
       "kinematics-check",
       "microduck-stated-facts",
+      "opp-547-824-uniswap-v4-upgrade-watch",
       "stated-facts-check",
       "uniswap-v4-upgrade-watch"
     ],
