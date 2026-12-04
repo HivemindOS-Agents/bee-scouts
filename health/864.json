@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-04T05:24:21.784Z",
+  "at": "2026-12-04T06:00:20.055Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -187,7 +187,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-04T03:48:18.643Z",
       "counters": {
-        "observations": 275,
+        "observations": 281,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -262,7 +262,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-03T18:41:26.204Z",
       "counters": {
-        "observations": 124,
+        "observations": 128,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -343,7 +343,7 @@
       "firstFailureAt": "2026-12-04T04:35:18.000Z",
       "lastObservedAt": "2026-12-04T04:54:13.000Z",
       "counters": {
-        "observations": 3,
+        "observations": 5,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -370,7 +370,7 @@
         "id": "f1a752b6e",
         "check": "fail committed data csv matches generator output",
         "field": null,
-        "seen": 3
+        "seen": 5
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -499,25 +499,8 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-03T06:00:22.599Z",
-    "files": 227,
-    "bytes": 749020,
-    "code_files": 12,
-    "code_test_files": 6,
-    "code_bytes": 76844,
-    "docs_files": 101,
-    "logs_data_files": 113,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0.0529,
-    "code_nonmedia_byte_share": 0.1026,
-    "tools": 6,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-02: red · build + live ship 48%, under 50% · 197 commits",
+    "line": "Focus 2026-12-03: green · build + live ship 54% · 330 commits",
     "flagged": true,
     "days": [
       {
@@ -537,8 +520,32 @@
         "verdict": "RED",
         "commits": 197,
         "buildShip": 0.48223350253807107
+      },
+      {
+        "day": "2026-12-03",
+        "verdict": "GREEN",
+        "commits": 330,
+        "buildShip": 0.5393939393939394
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-04T06:00:21.249Z",
+    "files": 286,
+    "bytes": 968677,
+    "code_files": 14,
+    "code_test_files": 7,
+    "code_bytes": 104583,
+    "docs_files": 126,
+    "logs_data_files": 145,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0.049,
+    "code_nonmedia_byte_share": 0.108,
+    "tools": 7,
+    "problems": []
   },
   "publishable": {
     "tools": [
