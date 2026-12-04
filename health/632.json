@@ -1,12 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T13:06:30.435Z",
+  "at": "2026-12-04T13:22:54.998Z",
   "step": null,
   "reasons": [
-    "rp-632-s-publish-dataset",
-    "rp-632-s-build-tool",
-    "rp-632-t-aeon-skill-schedule-checker"
+    "rp-632-s-publish-dataset"
   ],
   "failures": 0,
   "ignored": 0,
@@ -756,7 +754,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 148,
+        "observations": 149,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -782,17 +780,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-04T12:50:37.507Z",
       "counters": {
-        "observations": 33,
+        "observations": 37,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -803,15 +801,22 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:789); its judge passed (its self-test runner)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T11:12:33.777Z",
+      "lastTryAt": "2026-12-04T12:50:37.507Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:789@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-04T11:12:33.777Z",
         "input": "steps-2026-11-30",
         "was": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:777@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-04T12:50:37.507Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "b26d7421",
+        "ranAt": "2026-12-04T12:50:37.507Z"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -821,17 +826,17 @@
       "id": "rp-632-t-aeon-skill-schedule-checker",
       "artifact": "aeon-skill-schedule-checker",
       "kind": "selfTest",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:13:00.000Z",
-      "lastObservedAt": "2026-12-04T11:13:00.000Z",
+      "lastObservedAt": "2026-12-04T12:51:01.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -842,15 +847,22 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47338024089)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T11:13:00.000Z",
+      "lastTryAt": "2026-12-04T12:51:01.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "e0b5e5aee870c6746d970be05f7f45aa7c436b80",
       "regressed": {
         "at": "2026-12-04T11:13:00.000Z",
         "input": "d4d97ba23e3538a39ae42c4dd6dada71331ea2b3",
         "was": "ed5aca4d6ca29b556ffd7720f1b937bc3d8d0c5e"
+      },
+      "closedAt": "2026-12-04T12:51:01.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47338024089",
+        "ranAt": "2026-12-04T12:51:01.000Z"
       },
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
@@ -937,7 +949,12 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": []
+      "contradictions": [
+        {
+          "finding": "wd-632-D22-tools/aeon-skill-schedule-checker/SKILL.md",
+          "released": "rp-632-t-aeon-skill-schedule-checker"
+        }
+      ]
     }
   },
   "plays": {
@@ -1069,6 +1086,7 @@
   },
   "publishable": {
     "tools": [
+      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "fastify-decorators-maintenance-status",
@@ -1078,7 +1096,6 @@
       "hf-issue-comment-draft",
       "opendesign-9552-repro-checklist",
       "sas-phone-claim-check",
-      "simon-says-permission-request",
       "uniswap-v4-core-release-watch"
     ],
     "rejectedPlans": 0
@@ -1102,16 +1119,6 @@
         "id": "rp-632-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-t-aeon-skill-schedule-checker",
-        "cause_code": "disclosure-missing",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
