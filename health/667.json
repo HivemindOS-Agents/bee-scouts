@@ -1,11 +1,10 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-04T04:41:32.867Z",
+  "at": "2026-12-04T04:43:17.316Z",
   "step": null,
   "reasons": [
-    "rp-667-s-agents",
-    "rp-667-s-build-tool"
+    "rp-667-s-agents"
   ],
   "failures": 0,
   "ignored": 0,
@@ -164,17 +163,17 @@
       "id": "rp-667-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "the host left out SELFTEST_OUTPUT.md, ARTIFACTS.md, which it writes itself, so no file of it was committed",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T00:34:26.961Z",
-      "lastObservedAt": "2026-12-04T00:34:26.961Z",
+      "lastObservedAt": "2026-12-04T03:41:02.615Z",
       "counters": {
-        "observations": 6,
+        "observations": 7,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -185,11 +184,18 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:a693b742-f702-40e6-ac8d-b3f0aa677821:109); its judge passed (its self-test runner)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T00:34:26.961Z",
+      "lastTryAt": "2026-12-04T03:41:02.615Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:a693b742-f702-40e6-ac8d-b3f0aa677821:109@steps-2026-11-30",
+      "closedAt": "2026-12-04T03:41:02.615Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "a693b742",
+        "ranAt": "2026-12-04T03:41:02.615Z"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -198,13 +204,13 @@
       "id": "rp-667-t-parquet-close-check",
       "artifact": "parquet-close-check",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T20:30:19.000Z",
-      "lastObservedAt": "2026-12-04T01:35:07.086Z",
+      "lastObservedAt": "2026-12-04T03:41:25.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 1,
@@ -219,18 +225,22 @@
         "at": "2026-12-04T03:40:56.706Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47261003600)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T03:40:56.706Z",
+      "lastTryAt": "2026-12-04T03:41:25.000Z",
       "receiver": null,
       "suspended": null,
-      "testEditHold": {
-        "since": "2026-12-04T01:35:07.086Z",
-        "receipts": [
-          "rp-667-t-parquet-close-check--e1"
-        ],
-        "requeuedAt": "2026-12-04T03:40:12.410Z",
-        "peerAskedAt": null
+      "resolvedIn": "b6ac84f9a09ac5d2dd0f3b92e6801a329b11fdb0",
+      "closedAt": "2026-12-04T03:41:25.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47261003600",
+        "ranAt": "2026-12-04T03:41:25.000Z"
+      },
+      "originalAssertion": {
+        "sha256": "d61a67c44287fd6d8941718284f22eec8b3723d649a887ee169d893954401524",
+        "ranAt": "2026-12-04T03:41:25.000Z",
+        "passed": true
       },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -370,7 +380,8 @@
   },
   "publishable": {
     "tools": [
-      "cardkeys"
+      "cardkeys",
+      "parquet-close-check"
     ],
     "rejectedPlans": 0
   },
@@ -393,16 +404,6 @@
         "id": "rp-667-s-agents",
         "cause_code": "step-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-667-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-667-t-parquet-close-check",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
