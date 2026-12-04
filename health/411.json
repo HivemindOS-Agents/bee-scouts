@@ -1,10 +1,19 @@
 {
   "agent": "411",
-  "status": "ok",
-  "at": "2026-12-04T11:38:57.811Z",
-  "step": null,
-  "reasons": [],
-  "failures": 0,
+  "status": "repairing",
+  "at": "2026-12-04T13:03:01.376Z",
+  "step": {
+    "id": "hl-411-t-d2f34f06",
+    "kind": "selfTest",
+    "tool": "hive-receipt-validator",
+    "play": "build",
+    "action": "Make the self-test of tools/hive-receipt-validator/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-04T13:03:01.376Z"
+  },
+  "reasons": [
+    "rp-411-t-hive-receipt-validator"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -103,7 +112,7 @@
       "firstFailureAt": "2026-12-04T01:25:47.000Z",
       "lastObservedAt": "2026-12-04T04:17:46.000Z",
       "counters": {
-        "observations": 34,
+        "observations": 40,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -132,6 +141,46 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-411-t-hive-receipt-validator",
+      "artifact": "hive-receipt-validator",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL sample file all valid",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T12:46:27.000Z",
+      "lastObservedAt": "2026-12-04T12:46:27.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-04T12:46:27.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fa486ae3a",
+        "check": "fail sample file all valid",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -282,12 +331,12 @@
   },
   "publishable": {
     "tools": [
+      "audited-dataset-summary",
       "claude-messages-adapter",
       "harness-checker-report",
       "harness-submission-check",
       "hf-dataset-export",
       "hf-trending-audit",
-      "hive-receipt-validator",
       "qwen-backlog-check",
       "receipt-lint",
       "uniswap-v4-hook-check"
@@ -308,6 +357,11 @@
         "id": "rp-411-t-receipt-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-t-hive-receipt-validator",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
