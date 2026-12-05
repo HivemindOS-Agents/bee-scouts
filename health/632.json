@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-05T15:15:47.282Z",
+  "at": "2026-12-05T17:10:54.529Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -13,7 +13,8 @@
   "reasons": [
     "rp-632-s-publish-dataset",
     "rp-632-t-attribution-docs",
-    "rp-632-t-aeon-skill-schedule-checker"
+    "rp-632-t-aeon-skill-schedule-checker",
+    "failing: aeon-skill-schedule-checker x2"
   ],
   "failures": 2,
   "ignored": 0,
@@ -917,21 +918,21 @@
       "id": "rp-632-t-aeon-skill-schedule-checker",
       "artifact": "aeon-skill-schedule-checker",
       "kind": "selfTest",
-      "state": "REGRESSED",
-      "failureClass": "MISSING_INPUT",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T14:44:12.000Z",
-      "lastObservedAt": "2026-12-05T14:44:12.000Z",
+      "lastObservedAt": "2026-12-05T16:40:13.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 8,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 2,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -939,8 +940,8 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-05T14:44:12.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/aeon-skill-schedule-checker/. It stays parked until its files change. Latest cause: Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.\n- 2026-12-05T14:44:12.000Z failed (not yet delivered): Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532144349]\n- 2026-12-05T16:40:13.000Z failed (not yet delivered): Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47543312962]",
+      "lastTryAt": "2026-12-05T16:40:13.000Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -952,7 +953,7 @@
         "id": "ff310671b",
         "check": "target-class disclosure missing",
         "field": null,
-        "seen": 1
+        "seen": 8
       },
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
