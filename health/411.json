@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "ok",
-  "at": "2026-12-04T22:08:59.444Z",
+  "at": "2026-12-05T06:00:19.751Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -246,18 +246,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-04T00:01:24.380Z",
+    "at": "2026-12-05T00:07:03.082Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 4,
+    "findingsOpen": 6,
     "top": {
       "check": "D22",
-      "subject": "tools/receipt-lint-page/receipt_lint.py",
-      "detail": "A step said it built tools/receipt-lint-page/receipt_lint.py; it is not in the commit."
+      "subject": "tools/harness-submission-fixtures/export.py",
+      "detail": "A step said it built tools/harness-submission-fixtures/export.py; it is not in the commit."
     },
     "notChecked": [],
-    "requests": 19,
-    "elapsedMs": 3789,
+    "requests": 23,
+    "elapsedMs": 3291,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -298,27 +298,10 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-04T16:26:49.166Z",
-  "repo": {
-    "at": "2026-12-04T06:00:21.536Z",
-    "files": 142,
-    "bytes": 452588,
-    "code_files": 12,
-    "code_test_files": 5,
-    "code_bytes": 76280,
-    "docs_files": 68,
-    "logs_data_files": 61,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0.0845,
-    "code_nonmedia_byte_share": 0.1685,
-    "tools": 5,
-    "problems": []
-  },
+  "computersAt": "2026-12-05T04:42:59.192Z",
   "focus": {
-    "line": "Focus 2026-12-03: green · build + live ship 55% · 227 commits",
-    "flagged": false,
+    "line": "Focus 2026-12-04: red · build + live ship 47%, under 50% · 356 commits",
+    "flagged": true,
     "days": [
       {
         "day": "2026-12-02",
@@ -331,8 +314,32 @@
         "verdict": "GREEN",
         "commits": 227,
         "buildShip": 0.5462555066079295
+      },
+      {
+        "day": "2026-12-04",
+        "verdict": "RED",
+        "commits": 356,
+        "buildShip": 0.4747191011235955
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
+  },
+  "repo": {
+    "at": "2026-12-05T06:00:22.759Z",
+    "files": 302,
+    "bytes": 954541,
+    "code_files": 32,
+    "code_test_files": 11,
+    "code_bytes": 176677,
+    "docs_files": 139,
+    "logs_data_files": 129,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.106,
+    "code_nonmedia_byte_share": 0.1851,
+    "tools": 11,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -341,7 +348,6 @@
       "harness-checker-report",
       "harness-submission-check",
       "hf-dataset-export",
-      "hf-trending-audit",
       "hive-receipt-validator",
       "qwen-backlog-check",
       "receipt-check",
