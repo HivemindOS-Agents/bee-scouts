@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-05T12:22:04.580Z",
+  "at": "2026-12-05T14:49:13.260Z",
   "step": null,
   "reasons": [
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -11,47 +11,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-411-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); GOAL.md (the host commits at most 4 files a step).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-03T04:51:37.865Z",
-      "lastObservedAt": "2026-12-03T11:09:15.374Z",
-      "counters": {
-        "observations": 29,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:11); its judge passed (its self-test runner)",
-      "escalation": null,
-      "lastTryAt": "2026-12-03T11:09:15.374Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:11@steps-2026-11-30",
-      "closedAt": "2026-12-03T11:09:15.374Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "0bc7ff94",
-        "ranAt": "2026-12-03T11:09:15.374Z"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
     {
       "id": "rp-411-s-research",
       "artifact": "research",
@@ -235,6 +194,45 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-411-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T14:33:09.272Z",
+      "lastObservedAt": "2026-12-05T14:33:09.272Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T14:33:09.272Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-05T14:33:09.272Z",
+        "input": "steps-2026-11-30",
+        "was": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:11@steps-2026-11-30"
+      },
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -424,6 +422,11 @@
       {
         "id": "rp-411-t-hf-trending-audit",
         "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-s-build-tool",
+        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
     ],
