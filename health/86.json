@@ -1,13 +1,10 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-04T23:58:34.684Z",
+  "status": "ok",
+  "at": "2026-12-05T00:30:12.836Z",
   "step": null,
-  "reasons": [
-    "rp-86-s-build-tool",
-    "rp-86-t-hf-space-mcp-config"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -266,7 +263,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-04T02:41:28.230Z",
       "counters": {
-        "observations": 58,
+        "observations": 59,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -293,17 +290,17 @@
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:25:44.870Z",
-      "lastObservedAt": "2026-12-04T22:25:44.870Z",
+      "lastObservedAt": "2026-12-04T23:28:00.451Z",
       "counters": {
-        "observations": 7,
+        "observations": 10,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 3,
@@ -314,15 +311,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:214); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47446966200)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T22:25:44.870Z",
+      "lastTryAt": "2026-12-04T23:28:00.451Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:214@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-04T22:25:44.870Z",
         "input": "steps-2026-11-30",
         "was": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:205@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-04T23:28:00.451Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47446966200",
+        "ranAt": "2026-12-04T23:28:00.451Z",
+        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:214"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -332,17 +337,17 @@
       "id": "rp-86-t-hf-space-mcp-config",
       "artifact": "hf-space-mcp-config",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL 41. --dry-run (file) exits 0, prints plan, writes nothing hf_space_mcp_config: batch: row 1: malformed JSON (Expecting value: line 1 column 1 (char 0))",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:26:11.000Z",
-      "lastObservedAt": "2026-12-04T22:26:11.000Z",
+      "lastObservedAt": "2026-12-04T23:28:25.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -353,16 +358,29 @@
         "at": "2026-12-04T23:27:55.068Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47446966200)",
       "escalation": null,
-      "lastTryAt": "2026-12-04T23:27:55.068Z",
+      "lastTryAt": "2026-12-04T23:28:25.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "41b36f207410ed1cfc870444e4725bbc1f421f1e",
       "fingerprint": {
         "id": "f95ee261e",
         "check": "fail #. --dry-run (file) exits #, prints plan, writes nothing hf_space_mcp_conf",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-04T23:28:25.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47446966200",
+        "ranAt": "2026-12-04T23:28:25.000Z",
+        "sha": "41b36f207410ed1cfc870444e4725bbc1f421f1e"
+      },
+      "originalAssertion": {
+        "sha256": "3ee9ac65215fa94bc1d7746d4a48617bdc739e515ab6bb1ef38aada3a6085e48",
+        "ranAt": "2026-12-04T23:28:25.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -413,18 +431,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-04T00:01:05.023Z",
+    "at": "2026-12-05T00:30:02.218Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 4,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
-      "subject": "build-tool",
-      "detail": "Its repair of build-tool has 2 failed attempts, 0 of them after it was delivered."
+      "subject": "propose",
+      "detail": "Its repair of propose has 2 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 5615,
+    "elapsedMs": 2673,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -572,16 +590,6 @@
         "id": "rp-86-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-86-t-hf-space-mcp-config",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
