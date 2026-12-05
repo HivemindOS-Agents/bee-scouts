@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "ok",
-  "at": "2026-12-05T06:37:15.264Z",
+  "at": "2026-12-05T06:38:54.874Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -236,18 +236,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, beggar-bot-demand.beggarbot.workers.dev, agent-data-tools.revmesh2074.workers.dev). horizonpulse.dev…",
-      "firstFailureAt": "2026-12-04T15:36:02.585Z",
-      "lastObservedAt": "2026-12-04T15:36:02.585Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: 1gateway.dev). 1gateway.dev gave no price that matches its listing. Nothing was paid.",
+      "firstFailureAt": "2026-12-05T06:37:33.362Z",
+      "lastObservedAt": "2026-12-05T06:37:33.362Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -256,8 +256,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T15:36:02.585Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T15:36:02.585Z",
+      "lastTryAt": "2026-12-05T06:37:33.362Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T06:37:33.362Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -283,6 +283,13 @@
       "play": "pay-outside",
       "at": "2026-12-04T15:36:02.585Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, beggar-bot-demand.beggarbot.workers.dev, agent-data-tools.revmesh2074.workers.dev). horizonpulse.dev…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T06:37:33.362Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: 1gateway.dev). 1gateway.dev gave no price that matches its listing. Nothing was paid.",
       "filter": "hb141:no-fit"
     }
   ],
