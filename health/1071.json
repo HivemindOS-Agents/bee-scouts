@@ -1,18 +1,9 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-05T01:10:16.031Z",
-  "step": {
-    "id": "hl-1071-t-f8e328e9",
-    "kind": "selfTest",
-    "tool": "skill-pin-checker",
-    "play": "build",
-    "action": "Make the self-test of tools/skill-pin-checker/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-05T01:10:16.031Z"
-  },
-  "reasons": [
-    "rp-1071-t-oak-pinned-dataset-builder"
-  ],
+  "status": "ok",
+  "at": "2026-12-05T01:26:19.245Z",
+  "step": null,
+  "reasons": [],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -613,17 +604,17 @@
       "id": "rp-1071-t-oak-pinned-dataset-builder",
       "artifact": "oak-pinned-dataset-builder",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "TypeError: object is not iterable",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T01:11:09.030Z",
-      "lastObservedAt": "2026-12-05T00:23:08.000Z",
+      "lastObservedAt": "2026-12-05T00:55:33.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -634,16 +625,29 @@
         "at": "2026-12-04T07:43:54.777Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47457828697)",
       "escalation": null,
-      "lastTryAt": "2026-12-05T00:23:08.000Z",
+      "lastTryAt": "2026-12-05T00:55:33.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "470c94879c7d6a1d1820679df7671c5e13168c5d",
       "fingerprint": {
         "id": "ff2db8852",
         "check": "typeerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-05T00:55:33.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47457828697",
+        "ranAt": "2026-12-05T00:55:33.000Z",
+        "sha": "470c94879c7d6a1d1820679df7671c5e13168c5d"
+      },
+      "originalAssertion": {
+        "sha256": "4d05e04b3b0f3be3ce69539474598edaea90871f574a1cfde1ebadbeac0290f9",
+        "ranAt": "2026-12-05T00:55:33.000Z",
+        "passed": true
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -1007,6 +1011,7 @@
       "json-file-check",
       "line-length-check",
       "markdown-link-check",
+      "oak-pinned-dataset-builder",
       "text-encoding-check",
       "x402-robinhood-claims-register"
     ],
@@ -1026,11 +1031,6 @@
         "id": "rp-1071-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-1071-t-oak-pinned-dataset-builder",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-t-skill-pin-checker",
