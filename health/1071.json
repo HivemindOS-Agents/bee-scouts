@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T06:53:34.899Z",
+  "at": "2026-12-05T08:00:47.383Z",
   "step": null,
   "reasons": [
     "rp-1071-t-texel-skills-check",
@@ -757,7 +757,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-05T03:19:52.000Z",
       "counters": {
-        "observations": 195,
+        "observations": 201,
         "failedAttempts": 12,
         "consecutive": 2,
         "sameCause": 2,
@@ -779,7 +779,7 @@
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 15
+        "seen": 21
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -805,7 +805,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-05T06:22:33.000Z",
       "counters": {
-        "observations": 7,
+        "observations": 13,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 2,
@@ -827,7 +827,7 @@
         "id": "f992d9543",
         "check": "fail",
         "field": null,
-        "seen": 7
+        "seen": 13
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -840,18 +840,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, forge.fizzl.eu, agents.204-168-199-108.sslip.io, api.agentstools.dev, http--forest-gas-station-main…",
-      "firstFailureAt": "2026-12-05T04:42:21.239Z",
-      "lastObservedAt": "2026-12-05T04:42:21.239Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu, agents.204-168-199-108.sslip.io, code.halowerk.com, http--forest-gas-station-mainnet--lcjl27p8lmjs.code.…",
+      "firstFailureAt": "2026-12-05T07:59:32.028Z",
+      "lastObservedAt": "2026-12-05T07:59:32.028Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -860,8 +860,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T04:42:21.239Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T04:42:21.239Z",
+      "lastTryAt": "2026-12-05T07:59:32.028Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T07:59:32.028Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -880,6 +880,13 @@
       "play": "pay-outside",
       "at": "2026-12-05T04:42:21.239Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, forge.fizzl.eu, agents.204-168-199-108.sslip.io, api.agentstools.dev, http--forest-gas-station-main…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T07:59:32.028Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu, agents.204-168-199-108.sslip.io, code.halowerk.com, http--forest-gas-station-mainnet--lcjl27p8lmjs.code.…",
       "filter": "hb141:no-fit"
     }
   ],
