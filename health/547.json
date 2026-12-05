@@ -1,12 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T10:25:04.549Z",
+  "at": "2026-12-05T10:41:19.620Z",
   "step": null,
   "reasons": [
-    "rp-547-t-opp-547-1233-nomad-release-checker"
+    "rp-547-t-opp-547-1233-nomad-release-checker",
+    "failing: opp-547-1233-nomad-release-checker x2"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -629,7 +630,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 66,
+        "observations": 67,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -834,21 +835,21 @@
       "id": "rp-547-t-opp-547-1233-nomad-release-checker",
       "artifact": "opp-547-1233-nomad-release-checker",
       "kind": "selfTest",
-      "state": "REGRESSED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '')",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T09:20:59.000Z",
-      "lastObservedAt": "2026-12-05T09:20:59.000Z",
+      "lastObservedAt": "2026-12-05T10:10:22.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 2,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -856,8 +857,8 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-05T09:20:59.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-547-1233-nomad-release-checker/. It stays parked until its files change. Latest cause: FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '')\n- 2026-12-05T09:20:59.000Z failed (not yet delivered): FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47503753705]\n- 2026-12-05T10:10:22.000Z failed (not yet delivered): FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47507945672]",
+      "lastTryAt": "2026-12-05T10:10:22.000Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -869,7 +870,7 @@
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
