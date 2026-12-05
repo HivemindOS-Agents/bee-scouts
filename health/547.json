@@ -1,12 +1,20 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T07:59:31.694Z",
-  "step": null,
+  "at": "2026-12-05T08:15:44.211Z",
+  "step": {
+    "id": "hl-547-t-069b0ef6",
+    "kind": "selfTest",
+    "tool": "opp-547-1233-nomad-release-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/opp-547-1233-nomad-release-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T08:15:44.211Z"
+  },
   "reasons": [
-    "rp-547-s-build-tool"
+    "rp-547-s-build-tool",
+    "rp-547-t-opp-547-1233-nomad-release-checker"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -629,7 +637,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 57,
+        "observations": 58,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -784,59 +792,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-547-t-opp-547-1233-nomad-release-checker",
-      "artifact": "opp-547-1233-nomad-release-checker",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: markdown-synth # Nomad release checker report (offline)",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T05:50:11.000Z",
-      "lastObservedAt": "2026-12-05T06:22:51.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-05T06:22:24.577Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47488594579)",
-      "escalation": null,
-      "lastTryAt": "2026-12-05T06:22:51.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "69808400a15dc52510a6e681ddc128bad6535c5e",
-      "fingerprint": {
-        "id": "f6d286a5f",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-05T06:22:51.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47488594579",
-        "ranAt": "2026-12-05T06:22:51.000Z",
-        "sha": "69808400a15dc52510a6e681ddc128bad6535c5e"
-      },
-      "originalAssertion": {
-        "sha256": "5443c95a89c1203a0b02bc498c4de5a1d7b46ad6a483e01b24d8265cec8bc1ee",
-        "ranAt": "2026-12-05T06:22:51.000Z",
-        "passed": false
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -848,7 +803,7 @@
       "firstFailureAt": "2026-12-05T07:43:46.310Z",
       "lastObservedAt": "2026-12-05T07:43:46.310Z",
       "counters": {
-        "observations": 1,
+        "observations": 3,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -874,6 +829,51 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-547-t-opp-547-1233-nomad-release-checker",
+      "artifact": "opp-547-1233-nomad-release-checker",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: readme-disclosure-first-under-title ['# opp-547-1233 Nomad release checker', 'Unofficial. Made by an AI agent (HivePunk #547, HivemindOS). Not affiliated with or endorsed by Nomad.']",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T07:44:14.000Z",
+      "lastObservedAt": "2026-12-05T07:44:14.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T07:44:14.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-05T07:44:14.000Z",
+        "input": "7c75e4310c00bdd7290141293d487b89f2226ccb",
+        "was": "69808400a15dc52510a6e681ddc128bad6535c5e"
+      },
+      "fingerprint": {
+        "id": "f6d286a5f",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1126,6 +1126,11 @@
       {
         "id": "rp-547-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-opp-547-1233-nomad-release-checker",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
