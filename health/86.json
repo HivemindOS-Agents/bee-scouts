@@ -1,8 +1,15 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-05T01:01:36.702Z",
-  "step": null,
+  "at": "2026-12-05T03:05:15.264Z",
+  "step": {
+    "id": "hl-86-t-d3e58efd",
+    "kind": "selfTest",
+    "tool": "hf-space-mcp-config",
+    "play": "build",
+    "action": "Make the check of tools/hf-space-mcp-config/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-05T03:05:15.264Z"
+  },
   "reasons": [],
   "failures": 0,
   "ignored": 0,
@@ -263,7 +270,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-04T02:41:28.230Z",
       "counters": {
-        "observations": 60,
+        "observations": 64,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -363,12 +370,17 @@
       "lastTryAt": "2026-12-05T00:30:57.410Z",
       "receiver": null,
       "suspended": null,
+      "originalAssertion": {
+        "sha256": "3ee9ac65215fa94bc1d7746d4a48617bdc739e515ab6bb1ef38aada3a6085e48",
+        "ranAt": "2026-12-05T02:04:37.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-05T00:30:15.974Z",
         "receipts": [
           "rp-86-t-hf-space-mcp-config--e1"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-05T02:34:40.436Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
