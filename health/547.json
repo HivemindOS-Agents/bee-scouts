@@ -1,59 +1,17 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T22:22:36.238Z",
+  "at": "2026-12-05T22:42:26.713Z",
   "step": null,
   "reasons": [
-    "rp-547-t-opp-547-1233-nomad-release-checker",
     "rp-547-t-opp-547-2002-artifact-link-lint",
-    "failing: opp-547-2002-artifact-link-lint x4",
-    "failing: opp-547-1233-nomad-release-checker x2"
+    "failing: opp-547-2002-artifact-link-lint x4"
   ],
   "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-hf-publish-check-fixtures-cases",
-      "artifact": "hf-publish-check-fixtures-cases",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: render() does not match cases.csv:",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-15T07:33:46.000Z",
-      "lastObservedAt": "2026-11-15T08:06:39.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-15T08:06:20.833Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43692949993)",
-      "escalation": null,
-      "lastTryAt": "2026-11-15T08:06:39.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-15T08:06:39.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43692949993",
-        "ranAt": "2026-11-15T08:06:39.000Z"
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-547-t-fixtures-index-preflight",
       "artifact": "fixtures-index-preflight",
@@ -850,17 +808,17 @@
       "id": "rp-547-t-opp-547-1233-nomad-release-checker",
       "artifact": "opp-547-1233-nomad-release-checker",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '')",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T09:20:59.000Z",
-      "lastObservedAt": "2026-12-05T10:10:22.000Z",
+      "lastObservedAt": "2026-12-05T22:23:09.000Z",
       "counters": {
         "observations": 48,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -871,11 +829,12 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47576562603)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-547-1233-nomad-release-checker/. It stays parked until its files change. Latest cause: FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '')\n- 2026-12-05T09:20:59.000Z failed (not yet delivered): FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47503753705]\n- 2026-12-05T10:10:22.000Z failed (not yet delivered): FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47507945672]",
-      "lastTryAt": "2026-12-05T10:10:22.000Z",
+      "lastTryAt": "2026-12-05T22:23:09.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "cba26cc4c3dd5815dc04a549b1bdbef07081a92c",
       "regressed": {
         "at": "2026-12-05T09:20:59.000Z",
         "input": "df8e55d95657f852ba5adb9a244e8483dc6316d2",
@@ -886,6 +845,18 @@
         "check": "fail",
         "field": null,
         "seen": 48
+      },
+      "closedAt": "2026-12-05T22:23:09.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47576562603",
+        "ranAt": "2026-12-05T22:23:09.000Z",
+        "sha": "cba26cc4c3dd5815dc04a549b1bdbef07081a92c"
+      },
+      "originalAssertion": {
+        "sha256": "83663313d102c3cbd5822ce00b0e62da07b698a38329a4bbdb797a6583c5963d",
+        "ranAt": "2026-12-05T22:23:09.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -903,7 +874,7 @@
       "firstFailureAt": "2026-12-05T15:13:59.705Z",
       "lastObservedAt": "2026-12-05T21:16:44.858Z",
       "counters": {
-        "observations": 29,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -937,7 +908,7 @@
       "firstFailureAt": "2026-12-05T19:55:07.000Z",
       "lastObservedAt": "2026-12-05T21:50:32.000Z",
       "counters": {
-        "observations": 5,
+        "observations": 8,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 2,
@@ -959,7 +930,7 @@
         "id": "f1d515a36",
         "check": "fail",
         "field": null,
-        "seen": 5
+        "seen": 8
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -977,7 +948,7 @@
       "firstFailureAt": "2026-12-05T21:16:44.858Z",
       "lastObservedAt": "2026-12-05T21:16:44.858Z",
       "counters": {
-        "observations": 4,
+        "observations": 7,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1247,11 +1218,6 @@
         "id": "rp-547-s-publish-dataset",
         "cause_code": "service-unavailable",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-547-t-opp-547-1233-nomad-release-checker",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-547-l-opp-547-1233-nomad-release-checker",
