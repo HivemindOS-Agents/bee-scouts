@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T12:20:33.885Z",
+  "at": "2026-12-05T14:25:01.043Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-38-gfx950-mi355x-summary",
@@ -632,7 +632,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-05T11:50:25.000Z",
       "counters": {
-        "observations": 74,
+        "observations": 79,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -845,7 +845,7 @@
       "firstFailureAt": "2026-12-05T09:20:59.000Z",
       "lastObservedAt": "2026-12-05T10:10:22.000Z",
       "counters": {
-        "observations": 11,
+        "observations": 16,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -872,7 +872,7 @@
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
-        "seen": 11
+        "seen": 16
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -960,44 +960,6 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 6 episodes in 14 days (episodes 2, 3, 4, 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-11-29T10:59:32.905Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-09T03:55:15.330Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
