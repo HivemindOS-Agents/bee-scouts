@@ -1,10 +1,11 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-05T14:58:14.794Z",
+  "at": "2026-12-05T15:00:03.337Z",
   "step": null,
   "reasons": [
     "rp-310-t-qwen-backlog-check",
+    "failing: qwen-backlog-check x2",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -153,21 +154,21 @@
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "live_check=UNKNOWN",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
-      "lastObservedAt": "2026-12-05T12:23:44.000Z",
+      "lastObservedAt": "2026-12-05T14:42:39.000Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 5,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -175,15 +176,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-05T14:42:09.137Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/qwen-backlog-check/. It stays parked until its files change. Latest cause: live_check=UNKNOWN\n- 2026-12-05T12:23:44.000Z failed (not yet delivered): live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47519386561]\n- 2026-12-05T14:42:39.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532021659]",
+      "lastTryAt": "2026-12-05T14:42:39.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 4
+        "seen": 5
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -196,18 +197,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agents.204-168-199-108.sslip.io).",
-      "firstFailureAt": "2026-12-04T10:40:53.768Z",
-      "lastObservedAt": "2026-12-04T10:40:53.768Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-05T14:58:46.649Z",
+      "lastObservedAt": "2026-12-05T14:58:46.649Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -216,8 +217,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T10:40:53.768Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T10:40:53.768Z",
+      "lastTryAt": "2026-12-05T14:58:46.649Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T14:58:46.649Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -229,6 +230,13 @@
       "play": "pay-outside",
       "at": "2026-12-04T10:40:53.768Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev, agents.204-168-199-108.sslip.io).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T14:58:46.649Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
