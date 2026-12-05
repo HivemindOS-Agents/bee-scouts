@@ -1,56 +1,14 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-05T06:37:41.738Z",
+  "status": "ok",
+  "at": "2026-12-05T06:39:44.946Z",
   "step": null,
-  "reasons": [
-    "rp-547-t-opp-547-1233-nomad-release-checker"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-hf-publish-check",
-      "artifact": "hf-publish-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": "assertion_failure",
-      "cause": "FAIL: good folder: expected ok, got ['README.md front matter: ok (keys: description)', 'referenced paths: 1 missing: data/rows.csv']",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-14T15:33:46.000Z",
-      "lastObservedAt": "2026-11-15T01:27:46.000Z",
-      "counters": {
-        "observations": 40,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-15T00:20:17.059Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43663175140)",
-      "escalation": null,
-      "lastTryAt": "2026-11-15T01:27:46.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-15T01:27:46.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43663175140",
-        "ranAt": "2026-11-15T01:27:46.000Z"
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-547-t-hf-publish-check-fixtures-cases",
       "artifact": "hf-publish-check-fixtures-cases",
@@ -669,7 +627,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 51,
+        "observations": 52,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -874,17 +832,17 @@
       "id": "rp-547-t-opp-547-1233-nomad-release-checker",
       "artifact": "opp-547-1233-nomad-release-checker",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: markdown-synth # Nomad release checker report (offline)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T05:50:11.000Z",
-      "lastObservedAt": "2026-12-05T05:50:11.000Z",
+      "lastObservedAt": "2026-12-05T06:22:51.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -895,16 +853,29 @@
         "at": "2026-12-05T06:22:24.577Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47488594579)",
       "escalation": null,
-      "lastTryAt": "2026-12-05T06:22:24.577Z",
+      "lastTryAt": "2026-12-05T06:22:51.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "69808400a15dc52510a6e681ddc128bad6535c5e",
       "fingerprint": {
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-05T06:22:51.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47488594579",
+        "ranAt": "2026-12-05T06:22:51.000Z",
+        "sha": "69808400a15dc52510a6e681ddc128bad6535c5e"
+      },
+      "originalAssertion": {
+        "sha256": "5443c95a89c1203a0b02bc498c4de5a1d7b46ad6a483e01b24d8265cec8bc1ee",
+        "ranAt": "2026-12-05T06:22:51.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -917,18 +888,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev).",
-      "firstFailureAt": "2026-12-04T16:38:31.015Z",
-      "lastObservedAt": "2026-12-04T16:38:31.015Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, lookups.mtfit-mcp.workers.dev, api.sitecheck-api.workers.dev, lookupkit.dev, c…",
+      "firstFailureAt": "2026-12-05T06:38:25.912Z",
+      "lastObservedAt": "2026-12-05T06:38:25.912Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -937,8 +908,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T16:38:31.015Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T16:38:31.015Z",
+      "lastTryAt": "2026-12-05T06:38:25.912Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T06:38:25.912Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -950,6 +921,13 @@
       "play": "pay-outside",
       "at": "2026-12-04T16:38:31.015Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T06:38:25.912Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, lookups.mtfit-mcp.workers.dev, api.sitecheck-api.workers.dev, lookupkit.dev, c…",
       "filter": "hb141:no-fit"
     },
     {
@@ -1150,11 +1128,6 @@
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "service-unavailable",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-547-t-opp-547-1233-nomad-release-checker",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
