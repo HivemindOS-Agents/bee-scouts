@@ -1,14 +1,15 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-05T15:00:03.337Z",
+  "at": "2026-12-05T18:29:23.617Z",
   "step": null,
   "reasons": [
     "rp-310-t-qwen-backlog-check",
+    "rp-310-l-qwen-backlog-check",
     "failing: qwen-backlog-check x2",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -162,7 +163,7 @@
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
       "lastObservedAt": "2026-12-05T14:42:39.000Z",
       "counters": {
-        "observations": 5,
+        "observations": 19,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -184,11 +185,45 @@
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 5
+        "seen": 19
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-310-l-qwen-backlog-check",
+      "artifact": "qwen-backlog-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool qwen-backlog-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T18:13:34.071Z",
+      "lastObservedAt": "2026-12-05T18:13:34.071Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T18:13:34.071Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -294,7 +329,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-05T12:04:45.446Z",
+  "computersAt": "2026-12-05T18:13:33.541Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
@@ -370,6 +405,11 @@
       {
         "id": "rp-310-t-qwen-backlog-check",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-l-qwen-backlog-check",
+        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
