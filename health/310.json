@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-05T02:58:20.963Z",
+  "at": "2026-12-05T03:30:47.336Z",
   "step": null,
   "reasons": [
     "rp-310-s-build-tool"
@@ -71,7 +71,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-04T03:26:59.616Z",
       "counters": {
-        "observations": 108,
+        "observations": 110,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -105,7 +105,7 @@
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
       "lastObservedAt": "2026-12-05T02:42:18.890Z",
       "counters": {
-        "observations": 1,
+        "observations": 7,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -143,14 +143,14 @@
       "firstFailureAt": "2026-12-04T10:40:53.768Z",
       "lastObservedAt": "2026-12-04T10:40:53.768Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -167,13 +167,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-310-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-03T03:30:34.116Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev). agent-data-tools.revmesh2074.workers.dev gave no price that matches its listi…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-310-s-pay-outside",
       "play": "pay-outside",
@@ -292,6 +285,7 @@
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
+      "qwen-backlog-check",
       "research-receipt-lint",
       "two-source-check"
     ],
