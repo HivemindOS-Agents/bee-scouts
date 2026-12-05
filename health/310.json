@@ -1,15 +1,15 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-05T18:29:23.617Z",
+  "at": "2026-12-05T21:27:39.271Z",
   "step": null,
   "reasons": [
     "rp-310-t-qwen-backlog-check",
     "rp-310-l-qwen-backlog-check",
     "failing: qwen-backlog-check x2",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -163,7 +163,7 @@
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
       "lastObservedAt": "2026-12-05T14:42:39.000Z",
       "counters": {
-        "observations": 19,
+        "observations": 32,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -185,7 +185,7 @@
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 19
+        "seen": 32
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -203,7 +203,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-05T18:13:34.071Z",
       "counters": {
-        "observations": 1,
+        "observations": 14,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -295,44 +295,17 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
   "computersAt": "2026-12-05T18:13:33.541Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      },
       {
         "host": "huggingface.co",
         "today": 0,
