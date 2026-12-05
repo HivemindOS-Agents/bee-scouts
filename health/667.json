@@ -1,9 +1,10 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-04T06:00:20.055Z",
+  "at": "2026-12-05T06:00:19.751Z",
   "step": null,
   "reasons": [
+    "rp-667-s-propose",
     "rp-667-s-agents"
   ],
   "failures": 0,
@@ -98,14 +99,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
+      "cause": "It did not act on huggingface/datasets: it could not tell from \"Agent-generated issues and pull requests are held to the same standards as human-written ones: they need a real use case, a runnable re…",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-04T01:35:48.847Z",
+      "lastObservedAt": "2026-12-05T02:39:20.023Z",
       "counters": {
-        "observations": 1213,
-        "failedAttempts": 8,
-        "consecutive": 1,
+        "observations": 1220,
+        "failedAttempts": 9,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -118,7 +119,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T01:35:48.847Z",
+      "lastTryAt": "2026-12-05T02:39:20.023Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -235,7 +236,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47261003600",
-        "ranAt": "2026-12-04T03:41:25.000Z"
+        "ranAt": "2026-12-04T03:41:25.000Z",
+        "sha": "b6ac84f9a09ac5d2dd0f3b92e6801a329b11fdb0"
       },
       "originalAssertion": {
         "sha256": "d61a67c44287fd6d8941718284f22eec8b3723d649a887ee169d893954401524",
@@ -274,7 +276,7 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-04T04:43:44.907Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T04:43:44.907Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T04:43:44.907Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -291,18 +293,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-04T00:33:29.013Z",
+    "at": "2026-12-05T00:33:23.524Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 7 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 8 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 16,
-    "elapsedMs": 2692,
+    "requests": 21,
+    "elapsedMs": 3300,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -355,17 +357,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-04T02:35:53.722Z",
+  "computersAt": "2026-12-05T03:41:07.777Z",
   "focus": {
-    "line": "Focus 2026-12-03: red · build + live ship 39%, under 50% · 38 commits",
+    "line": "Focus 2026-12-04: red · build + live ship 38%, under 50% · 110 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-27",
-        "verdict": "AMBER",
-        "commits": 15,
-        "buildShip": null
-      },
       {
         "day": "2026-11-28",
         "verdict": "RED",
@@ -401,30 +397,38 @@
         "verdict": "RED",
         "commits": 38,
         "buildShip": 0.39473684210526316
+      },
+      {
+        "day": "2026-12-04",
+        "verdict": "RED",
+        "commits": 110,
+        "buildShip": 0.38181818181818183
       }
     ],
-    "cost": "Last 7 days: 50 steps, $0.00 known, 50 with no cost read."
+    "cost": "Last 7 days: 54 steps, $0.00 known, 54 with no cost read."
   },
   "repo": {
-    "at": "2026-12-04T06:00:21.267Z",
-    "files": 436,
-    "bytes": 1720885,
-    "code_files": 5,
-    "code_test_files": 2,
-    "code_bytes": 26913,
-    "docs_files": 307,
-    "logs_data_files": 119,
+    "at": "2026-12-05T06:00:20.971Z",
+    "files": 492,
+    "bytes": 1876135,
+    "code_files": 11,
+    "code_test_files": 4,
+    "code_bytes": 43755,
+    "docs_files": 331,
+    "logs_data_files": 143,
     "media_files": 3,
     "media_bytes": 365206,
-    "other_files": 2,
-    "code_file_share": 0.0115,
-    "code_nonmedia_byte_share": 0.0199,
-    "tools": 2,
+    "other_files": 4,
+    "code_file_share": 0.0224,
+    "code_nonmedia_byte_share": 0.029,
+    "tools": 4,
     "problems": []
   },
   "publishable": {
     "tools": [
       "cardkeys",
+      "kyber-poseidon-troy",
+      "lifecycle-hooks-2057",
       "parquet-close-check"
     ],
     "rejectedPlans": 0
@@ -441,8 +445,8 @@
     "shown": [
       {
         "id": "rp-667-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-667-s-agents",
