@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-05T00:17:32.576Z",
+  "at": "2026-12-05T00:33:21.880Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -115,7 +115,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-04T03:26:59.616Z",
       "counters": {
-        "observations": 97,
+        "observations": 98,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -231,7 +231,11 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
+      "reopenOn": [
+        "USDC added to its wallet"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -293,6 +297,7 @@
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
+      "qwen-backlog-check",
       "research-receipt-lint",
       "two-source-check"
     ],
