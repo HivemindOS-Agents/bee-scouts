@@ -1,60 +1,16 @@
 {
   "agent": "310",
-  "status": "ok",
-  "at": "2026-12-05T00:33:21.880Z",
+  "status": "repairing",
+  "at": "2026-12-05T02:58:20.963Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-310-s-build-tool"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-310-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T03:10:26.182Z",
-      "lastObservedAt": "2026-12-04T03:28:43.858Z",
-      "counters": {
-        "observations": 11,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:27); its judge passed (its self-test runner)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T03:28:43.858Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:27@steps-2026-11-30",
-      "regressed": {
-        "at": "2026-12-04T03:10:26.182Z",
-        "input": "steps-2026-11-30",
-        "was": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:14@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-04T03:28:43.858Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "cd901660",
-        "ranAt": "2026-12-04T03:28:43.858Z"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
     {
       "id": "rp-310-t-dcode-evaluation-request",
       "artifact": "dcode-evaluation-request",
@@ -115,7 +71,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-04T03:26:59.616Z",
       "counters": {
-        "observations": 98,
+        "observations": 108,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -133,6 +89,45 @@
       "lastTryAt": "2026-12-03T00:54:55.200Z",
       "receiver": null,
       "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-310-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T02:42:18.890Z",
+      "lastObservedAt": "2026-12-05T02:42:18.890Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T02:42:18.890Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-05T02:42:18.890Z",
+        "input": "steps-2026-11-30",
+        "was": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:27@steps-2026-11-30"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -297,7 +292,6 @@
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
-      "qwen-backlog-check",
       "research-receipt-lint",
       "two-source-check"
     ],
@@ -317,6 +311,11 @@
         "id": "rp-310-s-research",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
