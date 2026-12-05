@@ -1,10 +1,9 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T14:41:08.616Z",
+  "at": "2026-12-05T14:57:38.483Z",
   "step": null,
   "reasons": [
-    "rp-547-t-opp-547-38-gfx950-mi355x-summary",
     "rp-547-t-opp-547-1233-nomad-release-checker",
     "failing: opp-547-1233-nomad-release-checker x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -624,17 +623,17 @@
       "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
       "artifact": "opp-547-38-gfx950-mi355x-summary",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "no_test",
       "cause": "claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
-      "lastObservedAt": "2026-12-05T11:50:25.000Z",
+      "lastObservedAt": "2026-12-05T14:25:48.000Z",
       "counters": {
         "observations": 79,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -645,11 +644,24 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47530454247)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-547-38-gfx950-mi355x-summary/. It stays parked until its files change. Latest cause: claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22)\n- 2026-12-04T18:50:50.000Z failed (not yet delivered): claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47401999527:gates]\n- 2026-12-05T11:50:25.000Z failed (not yet delivered): claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47516472319:gates]",
-      "lastTryAt": "2026-12-05T11:50:25.000Z",
+      "lastTryAt": "2026-12-05T14:25:48.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "a119615f51b173703a5b10f14645ce43dfdf3a39",
+      "closedAt": "2026-12-05T14:25:48.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47530454247",
+        "ranAt": "2026-12-05T14:25:48.000Z",
+        "sha": "a119615f51b173703a5b10f14645ce43dfdf3a39"
+      },
+      "originalAssertion": {
+        "sha256": null,
+        "ranAt": "2026-12-05T14:25:48.000Z",
+        "passed": false
+      },
       "cause_code": "selftest-missing-input",
       "cause_class": "defect",
       "cause_line": "A self-test could not find a file or input it needs."
@@ -845,7 +857,7 @@
       "firstFailureAt": "2026-12-05T09:20:59.000Z",
       "lastObservedAt": "2026-12-05T10:10:22.000Z",
       "counters": {
-        "observations": 17,
+        "observations": 18,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -872,7 +884,7 @@
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
-        "seen": 17
+        "seen": 18
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -1120,11 +1132,6 @@
         "id": "rp-547-s-publish-dataset",
         "cause_code": "service-unavailable",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
-        "cause_code": "selftest-missing-input",
-        "cause_class": "defect"
       },
       {
         "id": "rp-547-t-opp-547-1233-nomad-release-checker",
