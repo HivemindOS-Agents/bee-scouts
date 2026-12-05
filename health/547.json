@@ -1,15 +1,8 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T21:16:46.909Z",
-  "step": {
-    "id": "hl-547-t-c5dd00f0",
-    "kind": "selfTest",
-    "tool": "opp-547-2002-artifact-link-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/opp-547-2002-artifact-link-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-05T20:59:42.592Z"
-  },
+  "at": "2026-12-05T21:33:14.099Z",
+  "step": null,
   "reasons": [
     "rp-547-t-opp-547-1233-nomad-release-checker",
     "rp-547-t-opp-547-2002-artifact-link-lint",
@@ -865,7 +858,7 @@
       "firstFailureAt": "2026-12-05T09:20:59.000Z",
       "lastObservedAt": "2026-12-05T10:10:22.000Z",
       "counters": {
-        "observations": 44,
+        "observations": 45,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -892,7 +885,7 @@
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
-        "seen": 44
+        "seen": 45
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -908,9 +901,9 @@
       "cause": "HiveOS Evidence Lab: the tool opp-547-1233-nomad-release-checker is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-05T15:13:59.705Z",
-      "lastObservedAt": "2026-12-05T15:13:59.705Z",
+      "lastObservedAt": "2026-12-05T21:16:44.858Z",
       "counters": {
-        "observations": 25,
+        "observations": 26,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -971,6 +964,40 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-547-l-opp-547-2002-artifact-link-lint",
+      "artifact": "opp-547-2002-artifact-link-lint",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool opp-547-2002-artifact-link-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#864), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-05T21:16:44.858Z",
+      "lastObservedAt": "2026-12-05T21:16:44.858Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T21:16:44.858Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1061,6 +1088,44 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 6 episodes in 14 days (episodes 2, 3, 4, 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-11-29T10:59:32.905Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-09T03:55:15.330Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
@@ -1197,6 +1262,11 @@
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-l-opp-547-2002-artifact-link-lint",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
