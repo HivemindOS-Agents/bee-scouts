@@ -1,11 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-05T06:00:19.751Z",
+  "status": "ok",
+  "at": "2026-12-05T06:33:10.330Z",
   "step": null,
-  "reasons": [
-    "rp-310-s-build-tool"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -105,17 +103,17 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-05T02:42:18.890Z",
+      "lastObservedAt": "2026-12-05T06:01:55.822Z",
       "counters": {
-        "observations": 43,
+        "observations": 52,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -126,15 +124,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:49); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47486805551)",
       "escalation": null,
-      "lastTryAt": "2026-12-05T02:42:18.890Z",
+      "lastTryAt": "2026-12-05T06:01:55.822Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:49@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-05T02:42:18.890Z",
         "input": "steps-2026-11-30",
         "was": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:27@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-05T06:01:55.822Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47486805551",
+        "ranAt": "2026-12-05T06:01:55.822Z",
+        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:49"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -241,7 +247,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-05T00:00:55.144Z",
+  "computersAt": "2026-12-05T06:01:16.969Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
@@ -252,6 +258,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-05T06:00:21.193Z",
+    "files": 210,
+    "bytes": 690586,
+    "code_files": 19,
+    "code_test_files": 6,
+    "code_bytes": 129988,
+    "docs_files": 95,
+    "logs_data_files": 94,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0905,
+    "code_nonmedia_byte_share": 0.1882,
+    "tools": 6,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-04: red · build + live ship 44%, under 50% · 259 commits",
@@ -275,25 +298,7 @@
         "commits": 259,
         "buildShip": 0.44015444015444016
       }
-    ],
-    "cost": "Last 7 days: 51 steps, $0.00 known, 51 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-05T06:00:21.193Z",
-    "files": 210,
-    "bytes": 690586,
-    "code_files": 19,
-    "code_test_files": 6,
-    "code_bytes": 129988,
-    "docs_files": 95,
-    "logs_data_files": 94,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0905,
-    "code_nonmedia_byte_share": 0.1882,
-    "tools": 6,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -315,13 +320,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-310-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
