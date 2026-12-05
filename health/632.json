@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-04T23:21:42.873Z",
+  "at": "2026-12-05T01:18:38.551Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -765,7 +765,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-04T03:25:37.095Z",
       "counters": {
-        "observations": 190,
+        "observations": 199,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -926,7 +926,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-04T22:50:42.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 10,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -948,7 +948,7 @@
         "id": "f8893ac99",
         "check": "fail t_bad_snapshot_three_problems",
         "field": null,
-        "seen": 1
+        "seen": 10
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -965,14 +965,14 @@
       "firstFailureAt": "2026-12-04T11:29:06.463Z",
       "lastObservedAt": "2026-12-04T11:29:06.463Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -992,13 +992,6 @@
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-03T01:10:36.036Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-03T10:07:53.059Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.sitecheck-api.workers.dev).",
       "filter": "hb141:no-fit"
@@ -1013,18 +1006,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-04T00:13:27.144Z",
+    "at": "2026-12-05T00:12:00.148Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 15 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 5323,
+    "requests": 24,
+    "elapsedMs": 4220,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1077,7 +1070,7 @@
   "computers": [],
   "computersAt": "2026-12-04T20:40:32.011Z",
   "rateLimits": {
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "hosts": [
       {
         "host": "huggingface.co",
