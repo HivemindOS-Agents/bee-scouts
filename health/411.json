@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "ok",
-  "at": "2026-12-05T06:35:29.374Z",
+  "at": "2026-12-05T06:37:15.264Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -191,13 +191,13 @@
       "id": "rp-411-t-hf-trending-audit",
       "artifact": "hf-trending-audit",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL row_count mismatch exits 2",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T05:32:29.000Z",
-      "lastObservedAt": "2026-12-05T06:05:27.000Z",
+      "lastObservedAt": "2026-12-05T06:35:32.960Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -208,37 +208,26 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-05T06:04:58.481Z"
+        "state": "delivered",
+        "at": "2026-12-05T06:35:46.175Z"
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47487078406)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T06:05:27.000Z",
+      "lastTryAt": "2026-12-05T06:35:46.175Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "8a9b45cc5a1b6d92a633bc5f0edbff81157964bd",
-      "fingerprint": {
-        "id": "ffa63776b",
-        "check": "fail row_count mismatch exits #",
-        "field": "row_count",
-        "seen": 1
+      "testEditHold": {
+        "since": "2026-12-05T06:35:32.960Z",
+        "receipts": [
+          "rp-411-t-hf-trending-audit--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
-      "closedAt": "2026-12-05T06:05:27.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47487078406",
-        "ranAt": "2026-12-05T06:05:27.000Z",
-        "sha": "8a9b45cc5a1b6d92a633bc5f0edbff81157964bd"
-      },
-      "originalAssertion": {
-        "sha256": "7bf0f0567ac02099bbb0b572430d17f94756b6833191fbcbc34cd4cd431d2946",
-        "ranAt": "2026-12-05T06:05:27.000Z",
-        "passed": false
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -417,7 +406,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-411-t-hf-trending-audit",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      }
+    ],
     "needsFunding": false
   }
 }
