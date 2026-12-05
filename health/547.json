@@ -1,14 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T15:29:22.854Z",
+  "at": "2026-12-05T18:49:28.954Z",
   "step": null,
   "reasons": [
     "rp-547-t-opp-547-1233-nomad-release-checker",
-    "failing: opp-547-1233-nomad-release-checker x2",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: opp-547-1233-nomad-release-checker x2"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -857,7 +856,7 @@
       "firstFailureAt": "2026-12-05T09:20:59.000Z",
       "lastObservedAt": "2026-12-05T10:10:22.000Z",
       "counters": {
-        "observations": 20,
+        "observations": 35,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -884,7 +883,7 @@
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
-        "seen": 20
+        "seen": 35
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -902,7 +901,7 @@
       "firstFailureAt": "2026-12-05T15:13:59.705Z",
       "lastObservedAt": "2026-12-05T15:13:59.705Z",
       "counters": {
-        "observations": 1,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -931,18 +930,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, lookups.mtfit-mcp.workers.dev, api.sitecheck-api.workers.dev, lookupkit.dev, c…",
-      "firstFailureAt": "2026-12-05T06:38:25.912Z",
-      "lastObservedAt": "2026-12-05T06:38:25.912Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, x402.opendata.best, agensi.opendata.best). x402.opendata.best gave no price that…",
+      "firstFailureAt": "2026-12-05T18:48:08.476Z",
+      "lastObservedAt": "2026-12-05T18:48:08.476Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -951,8 +950,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T06:38:25.912Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T06:38:25.912Z",
+      "lastTryAt": "2026-12-05T18:48:08.476Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T18:48:08.476Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -971,6 +970,13 @@
       "play": "pay-outside",
       "at": "2026-12-05T06:38:25.912Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, lookups.mtfit-mcp.workers.dev, api.sitecheck-api.workers.dev, lookupkit.dev, c…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T18:48:08.476Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, x402.opendata.best, agensi.opendata.best). x402.opendata.best gave no price that…",
       "filter": "hb141:no-fit"
     },
     {
@@ -1141,12 +1147,12 @@
     "tools": [
       "aerodrome-fee-watch-2026-11-22",
       "agent-memory-viewer-readback-log",
-      "duckophila-stated-facts",
       "fixprotocol-modifyliquidities-nonreentrant",
       "gfx950-mi355x-publish-note",
       "gfx950-step-headings-check",
       "microduck-stated-facts",
       "opp-547-1227-x402-quote-guard",
+      "opp-547-2001-hf-manifest-lint",
       "opp-547-824-uniswap-v4-upgrade-watch",
       "uniswap-v4-upgrade-watch"
     ],
