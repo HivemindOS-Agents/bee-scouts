@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-05T12:17:02.266Z",
+  "at": "2026-12-05T12:33:26.092Z",
   "step": null,
   "reasons": [
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -187,7 +187,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-05T04:06:18.839Z",
       "counters": {
-        "observations": 793,
+        "observations": 796,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -221,7 +221,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-04T19:33:08.524Z",
       "counters": {
-        "observations": 459,
+        "observations": 461,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -396,14 +396,14 @@
       "firstFailureAt": "2026-12-05T06:35:27.719Z",
       "lastObservedAt": "2026-12-05T06:35:27.719Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -420,13 +420,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-03T12:23:34.556Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -575,6 +568,7 @@
       "card-claim-check",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
