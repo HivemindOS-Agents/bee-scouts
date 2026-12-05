@@ -1,13 +1,15 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-05T06:00:19.751Z",
+  "at": "2026-12-05T15:44:12.003Z",
   "step": null,
   "reasons": [
     "rp-667-s-propose",
-    "rp-667-s-agents"
+    "rp-667-s-agents",
+    "rp-667-s-build-tool",
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 0,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -104,7 +106,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-05T02:39:20.023Z",
       "counters": {
-        "observations": 1220,
+        "observations": 1234,
         "failedAttempts": 9,
         "consecutive": 2,
         "sameCause": 1,
@@ -161,47 +163,6 @@
       "cause_line": "A step of this play failed."
     },
     {
-      "id": "rp-667-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "the host left out SELFTEST_OUTPUT.md, ARTIFACTS.md, which it writes itself, so no file of it was committed",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T00:34:26.961Z",
-      "lastObservedAt": "2026-12-04T03:41:02.615Z",
-      "counters": {
-        "observations": 7,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:a693b742-f702-40e6-ac8d-b3f0aa677821:109); its judge passed (its self-test runner)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T03:41:02.615Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "build:a693b742-f702-40e6-ac8d-b3f0aa677821:109@steps-2026-11-30",
-      "closedAt": "2026-12-04T03:41:02.615Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "a693b742",
-        "ranAt": "2026-12-04T03:41:02.615Z"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-667-t-parquet-close-check",
       "artifact": "parquet-close-check",
       "kind": "selfTest",
@@ -247,6 +208,45 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-667-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "MISSING_INPUT",
+      "runner": null,
+      "cause": "Restored missing cardkeys self_test.py covering overlap, verifier, recorder, finish_fetch and app fixture; no publish claimed.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T14:43:09.934Z",
+      "lastObservedAt": "2026-12-05T14:43:09.934Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T14:43:09.934Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-05T14:43:09.934Z",
+        "input": "steps-2026-11-30",
+        "was": "build:a693b742-f702-40e6-ac8d-b3f0aa677821:109@steps-2026-11-30"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-667-s-pay-outside",
@@ -357,7 +357,35 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-05T03:41:07.777Z",
+  "computersAt": "2026-12-05T09:54:31.005Z",
+  "rateLimits": {
+    "day": "2026-12-05",
+    "hosts": [
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-05T06:00:20.971Z",
+    "files": 492,
+    "bytes": 1876135,
+    "code_files": 11,
+    "code_test_files": 4,
+    "code_bytes": 43755,
+    "docs_files": 331,
+    "logs_data_files": 143,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 4,
+    "code_file_share": 0.0224,
+    "code_nonmedia_byte_share": 0.029,
+    "tools": 4,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-04: red · build + live ship 38%, under 50% · 110 commits",
     "flagged": true,
@@ -404,25 +432,7 @@
         "commits": 110,
         "buildShip": 0.38181818181818183
       }
-    ],
-    "cost": "Last 7 days: 54 steps, $0.00 known, 54 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-05T06:00:20.971Z",
-    "files": 492,
-    "bytes": 1876135,
-    "code_files": 11,
-    "code_test_files": 4,
-    "code_bytes": 43755,
-    "docs_files": 331,
-    "logs_data_files": 143,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 4,
-    "code_file_share": 0.0224,
-    "code_nonmedia_byte_share": 0.029,
-    "tools": 4,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -450,6 +460,11 @@
       },
       {
         "id": "rp-667-s-agents",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-667-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
       }
