@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-05T14:49:13.260Z",
+  "at": "2026-12-05T18:55:39.353Z",
   "step": null,
   "reasons": [
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -207,7 +207,7 @@
       "firstFailureAt": "2026-12-05T14:33:09.272Z",
       "lastObservedAt": "2026-12-05T14:33:09.272Z",
       "counters": {
-        "observations": 1,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -233,72 +233,8 @@
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
-    },
-    {
-      "id": "rp-411-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: 1gateway.dev). 1gateway.dev gave no price that matches its listing. Nothing was paid.",
-      "firstFailureAt": "2026-12-05T06:37:33.362Z",
-      "lastObservedAt": "2026-12-05T06:37:33.362Z",
-      "counters": {
-        "observations": 4,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 4
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-05T06:37:33.362Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T06:37:33.362Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-04T00:01:47.943Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-04T05:20:46.505Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-04T15:36:02.585Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, beggar-bot-demand.beggarbot.workers.dev, agent-data-tools.revmesh2074.workers.dev). horizonpulse.dev…",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-05T06:37:33.362Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: 1gateway.dev). 1gateway.dev gave no price that matches its listing. Nothing was paid.",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-05T00:07:03.082Z",
     "version": "watchdog-v1",
@@ -352,7 +288,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-05T10:59:03.157Z",
+  "computersAt": "2026-12-05T17:14:52.895Z",
   "repo": {
     "at": "2026-12-05T06:00:22.759Z",
     "files": 302,
