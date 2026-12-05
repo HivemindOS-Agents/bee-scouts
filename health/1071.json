@@ -1,9 +1,10 @@
 {
   "agent": "1071",
-  "status": "ok",
-  "at": "2026-12-05T15:31:14.514Z",
+  "status": "repairing",
+  "at": "2026-12-05T16:18:29.173Z",
   "step": null,
   "reasons": [
+    "rp-1071-s-build-tool",
     "failing: oak-release-check x6",
     "failing: texel-skills-check x2"
   ],
@@ -756,7 +757,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-05T14:43:20.000Z",
       "counters": {
-        "observations": 221,
+        "observations": 224,
         "failedAttempts": 16,
         "consecutive": 6,
         "sameCause": 2,
@@ -778,7 +779,7 @@
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 41
+        "seen": 44
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -804,7 +805,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-05T15:00:13.000Z",
       "counters": {
-        "observations": 26,
+        "observations": 28,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 2,
@@ -826,7 +827,7 @@
         "id": "f992d9543",
         "check": "fail",
         "field": null,
-        "seen": 26
+        "seen": 28
       },
       "testEditHold": {
         "since": "2026-12-05T11:15:51.000Z",
@@ -837,6 +838,40 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: .gitattributes (file kind .gitattributes is not committed by the host).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T16:03:13.358Z",
+      "lastObservedAt": "2026-12-05T16:03:13.358Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T16:03:13.358Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1114,6 +1149,11 @@
         "id": "rp-1071-t-texel-skills-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
