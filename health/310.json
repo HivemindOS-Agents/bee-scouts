@@ -1,12 +1,19 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-05T21:43:55.757Z",
-  "step": null,
+  "at": "2026-12-05T22:00:02.294Z",
+  "step": {
+    "id": "hl-310-t-0caa4678",
+    "kind": "selfTest",
+    "tool": "qwen-backlog-check",
+    "play": "build",
+    "action": "Make the self-test of tools/qwen-backlog-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T22:00:02.294Z"
+  },
   "reasons": [
     "rp-310-t-qwen-backlog-check",
     "rp-310-l-qwen-backlog-check",
-    "failing: qwen-backlog-check x2",
+    "failing: qwen-backlog-check x3",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -155,21 +162,21 @@
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "selfTest",
-      "state": "PARKED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "live_check=UNKNOWN",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
-      "lastObservedAt": "2026-12-05T14:42:39.000Z",
+      "lastObservedAt": "2026-12-05T21:28:29.000Z",
       "counters": {
-        "observations": 32,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
-        "acknowledgedFailed": 1,
+        "observations": 33,
+        "failedAttempts": 3,
+        "consecutive": 3,
+        "sameCause": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 3
       },
       "delivery": {
         "state": "acknowledged",
@@ -178,14 +185,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/qwen-backlog-check/. It stays parked until its files change. Latest cause: live_check=UNKNOWN\n- 2026-12-05T12:23:44.000Z failed (not yet delivered): live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47519386561]\n- 2026-12-05T14:42:39.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532021659]",
-      "lastTryAt": "2026-12-05T14:42:39.000Z",
+      "lastTryAt": "2026-12-05T21:28:29.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 32
+        "seen": 33
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -203,7 +210,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-05T18:13:34.071Z",
       "counters": {
-        "observations": 15,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
