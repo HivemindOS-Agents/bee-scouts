@@ -1,10 +1,10 @@
 {
   "agent": "864",
   "status": "ok",
-  "at": "2026-12-05T20:54:37.383Z",
+  "at": "2026-12-05T21:12:05.025Z",
   "step": null,
   "reasons": [],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -174,6 +174,52 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-864-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T13:10:08.120Z",
+      "lastObservedAt": "2026-12-02T19:23:46.794Z",
+      "counters": {
+        "observations": 21,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: data; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com). denk.halowerk.com gave no price that matches its listing.…",
+      "escalation": null,
+      "lastTryAt": "2026-12-02T13:10:08.120Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261202T192337Z",
+      "regressed": {
+        "at": "2026-12-02T13:10:08.120Z",
+        "input": "steps-2026-11-30",
+        "was": "own-outside-20261201T193521Z@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-02T19:23:46.794Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261202T192337Z",
+        "ranAt": "2026-12-02T19:23:46.794Z"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-864-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
@@ -185,7 +231,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-05T04:06:18.839Z",
       "counters": {
-        "observations": 979,
+        "observations": 985,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -219,7 +265,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-05T20:53:18.782Z",
       "counters": {
-        "observations": 584,
+        "observations": 588,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 2,
@@ -382,72 +428,8 @@
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
-    },
-    {
-      "id": "rp-864-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, api.macaroonnetwork.com, agensi.opendata.best, tanod.dev, denk.halowerk.com, huggingface.kopachelli.…",
-      "firstFailureAt": "2026-12-05T18:42:47.359Z",
-      "lastObservedAt": "2026-12-05T18:42:47.359Z",
-      "counters": {
-        "observations": 4,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 4
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-05T18:42:47.359Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T18:42:47.359Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-04T12:27:53.738Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-04T20:09:34.897Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-05T06:35:27.719Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-05T18:42:47.359Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, api.macaroonnetwork.com, agensi.opendata.best, tanod.dev, denk.halowerk.com, huggingface.kopachelli.…",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-05T00:00:21.772Z",
     "version": "watchdog-v1",
