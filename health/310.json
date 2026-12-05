@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-05T00:00:57.516Z",
+  "at": "2026-12-05T00:17:32.576Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -115,7 +115,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-04T03:26:59.616Z",
       "counters": {
-        "observations": 96,
+        "observations": 97,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -207,6 +207,39 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-05T00:00:55.144Z",
   "rateLimits": {
@@ -260,7 +293,6 @@
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
-      "qwen-backlog-check",
       "research-receipt-lint",
       "two-source-check"
     ],
