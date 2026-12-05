@@ -1,12 +1,10 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-05T16:50:31.103Z",
+  "status": "ok",
+  "at": "2026-12-05T17:06:14.479Z",
   "step": null,
   "reasons": [
-    "rp-1071-s-build-tool",
-    "failing: oak-release-check x6",
-    "failing: texel-skills-check x3"
+    "failing: oak-release-check x6"
   ],
   "failures": 6,
   "ignored": 0,
@@ -757,7 +755,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-05T14:43:20.000Z",
       "counters": {
-        "observations": 226,
+        "observations": 227,
         "failedAttempts": 16,
         "consecutive": 6,
         "sameCause": 2,
@@ -779,7 +777,7 @@
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 46
+        "seen": 47
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -829,6 +827,11 @@
         "field": null,
         "seen": 29
       },
+      "originalAssertion": {
+        "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
+        "ranAt": "2026-12-05T16:35:53.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-05T11:15:51.000Z",
         "receipts": [],
@@ -843,17 +846,17 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: .gitattributes (file kind .gitattributes is not committed by the host).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T16:03:13.358Z",
-      "lastObservedAt": "2026-12-05T16:03:13.358Z",
+      "lastObservedAt": "2026-12-05T16:35:32.452Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -864,11 +867,19 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:764); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47542923762)",
       "escalation": null,
-      "lastTryAt": "2026-12-05T16:03:13.358Z",
+      "lastTryAt": "2026-12-05T16:35:32.452Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:764@steps-2026-11-30",
+      "closedAt": "2026-12-05T16:35:32.452Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47542923762",
+        "ranAt": "2026-12-05T16:35:32.452Z",
+        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:764"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -1149,11 +1160,6 @@
         "id": "rp-1071-t-texel-skills-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
