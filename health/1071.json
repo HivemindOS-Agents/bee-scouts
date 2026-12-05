@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-04T22:43:46.009Z",
+  "at": "2026-12-05T00:05:47.799Z",
   "step": {
     "id": "hl-1071-t-29733efe",
     "kind": "selfTest",
@@ -623,7 +623,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-03T17:24:12.000Z",
       "counters": {
-        "observations": 174,
+        "observations": 180,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -734,13 +734,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-04T22:42:13.195Z"
+        "state": "acknowledged",
+        "at": "2026-12-04T23:50:25.514Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T22:42:13.195Z",
+      "lastTryAt": "2026-12-04T23:50:25.514Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -752,7 +752,7 @@
       "testEditHold": {
         "since": "2026-12-04T21:38:54.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-04T23:49:45.826Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
@@ -804,18 +804,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-04T00:07:31.736Z",
+    "at": "2026-12-05T00:05:35.107Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 8,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 16 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 5467,
+    "elapsedMs": 2812,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -882,14 +882,8 @@
   ],
   "computersAt": "2026-12-04T20:13:30.900Z",
   "rateLimits": {
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "hosts": [
-      {
-        "host": "insights4vc.substack.com",
-        "today": 1,
-        "week": 1,
-        "rising": false
-      },
       {
         "host": "api.cdp.coinbase.com",
         "today": 0,
@@ -900,6 +894,12 @@
         "host": "github.com",
         "today": 0,
         "week": 2,
+        "rising": false
+      },
+      {
+        "host": "insights4vc.substack.com",
+        "today": 0,
+        "week": 1,
         "rising": false
       },
       {
