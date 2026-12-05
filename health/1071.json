@@ -1,14 +1,12 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-05T11:30:33.769Z",
+  "status": "ok",
+  "at": "2026-12-05T11:47:31.244Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-texel-skills-check",
-    "failing: texel-skills-check x8",
     "failing: oak-release-check x4"
   ],
-  "failures": 8,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -757,7 +755,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-05T09:39:00.000Z",
       "counters": {
-        "observations": 212,
+        "observations": 213,
         "failedAttempts": 14,
         "consecutive": 4,
         "sameCause": 2,
@@ -779,7 +777,7 @@
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 32
+        "seen": 33
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -829,9 +827,15 @@
         "field": null,
         "seen": 24
       },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "testEditHold": {
+        "since": "2026-12-05T11:15:51.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1107,8 +1111,8 @@
       },
       {
         "id": "rp-1071-t-texel-skills-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
