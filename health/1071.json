@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T04:42:04.560Z",
+  "at": "2026-12-05T04:43:41.184Z",
   "step": {
     "id": "hl-1071-t-bab4b0af",
     "kind": "selfTest",
@@ -764,7 +764,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-05T03:19:52.000Z",
       "counters": {
-        "observations": 186,
+        "observations": 187,
         "failedAttempts": 12,
         "consecutive": 2,
         "sameCause": 2,
@@ -786,7 +786,7 @@
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 6
+        "seen": 7
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -812,7 +812,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-05T04:25:38.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -821,20 +821,20 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-05T04:42:08.925Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T04:25:38.000Z",
+      "lastTryAt": "2026-12-05T04:42:08.925Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f992d9543",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -847,18 +847,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, tanod.dev).",
-      "firstFailureAt": "2026-12-03T22:49:31.532Z",
-      "lastObservedAt": "2026-12-03T22:49:31.532Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, forge.fizzl.eu, agents.204-168-199-108.sslip.io, api.agentstools.dev, http--forest-gas-station-main…",
+      "firstFailureAt": "2026-12-05T04:42:21.239Z",
+      "lastObservedAt": "2026-12-05T04:42:21.239Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -867,8 +867,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-03T22:49:31.532Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-05T22:49:31.532Z",
+      "lastTryAt": "2026-12-05T04:42:21.239Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T04:42:21.239Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -880,6 +880,13 @@
       "play": "pay-outside",
       "at": "2026-12-03T22:49:31.532Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T04:42:21.239Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, forge.fizzl.eu, agents.204-168-199-108.sslip.io, api.agentstools.dev, http--forest-gas-station-main…",
       "filter": "hb141:no-fit"
     }
   ],
