@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "ok",
-  "at": "2026-12-05T06:00:19.751Z",
+  "at": "2026-12-05T06:36:43.473Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -185,7 +185,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-05T04:06:18.839Z",
       "counters": {
-        "observations": 697,
+        "observations": 717,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -219,7 +219,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-04T19:33:08.524Z",
       "counters": {
-        "observations": 401,
+        "observations": 411,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -348,7 +348,7 @@
       "firstFailureAt": "2026-12-05T04:56:21.281Z",
       "lastObservedAt": "2026-12-05T04:56:21.281Z",
       "counters": {
-        "observations": 7,
+        "observations": 17,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -383,17 +383,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
-      "firstFailureAt": "2026-12-04T20:09:34.897Z",
-      "lastObservedAt": "2026-12-04T20:09:34.897Z",
+      "firstFailureAt": "2026-12-05T06:35:27.719Z",
+      "lastObservedAt": "2026-12-05T06:35:27.719Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -402,8 +402,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T20:09:34.897Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T20:09:34.897Z",
+      "lastTryAt": "2026-12-05T06:35:27.719Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T06:35:27.719Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -428,6 +428,13 @@
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
       "at": "2026-12-04T20:09:34.897Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T06:35:27.719Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
       "filter": "hb141:no-fit"
     }
@@ -500,6 +507,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-05T06:00:21.066Z",
+    "files": 323,
+    "bytes": 1106389,
+    "code_files": 14,
+    "code_test_files": 7,
+    "code_bytes": 107701,
+    "docs_files": 137,
+    "logs_data_files": 170,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0433,
+    "code_nonmedia_byte_share": 0.0973,
+    "tools": 7,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-04: red · build + live ship 39%, under 50% · 186 commits",
     "flagged": true,
@@ -534,25 +558,7 @@
         "commits": 186,
         "buildShip": 0.3924731182795699
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-05T06:00:21.066Z",
-    "files": 323,
-    "bytes": 1106389,
-    "code_files": 14,
-    "code_test_files": 7,
-    "code_bytes": 107701,
-    "docs_files": 137,
-    "logs_data_files": 170,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0433,
-    "code_nonmedia_byte_share": 0.0973,
-    "tools": 7,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
