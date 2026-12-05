@@ -1,12 +1,19 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T08:00:47.383Z",
-  "step": null,
+  "at": "2026-12-05T09:37:43.218Z",
+  "step": {
+    "id": "hl-1071-t-3982acc9",
+    "kind": "selfTest",
+    "tool": "oak-release-check",
+    "play": "build",
+    "action": "Make the self-test of tools/oak-release-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T09:37:43.218Z"
+  },
   "reasons": [
     "rp-1071-t-texel-skills-check",
     "failing: texel-skills-check x7",
-    "failing: oak-release-check x2"
+    "failing: oak-release-check x3"
   ],
   "failures": 7,
   "ignored": 0,
@@ -749,21 +756,21 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "PARKED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: shipped agent-app.json is exactly thirdParty Oak",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-05T03:19:52.000Z",
+      "lastObservedAt": "2026-12-05T09:06:06.000Z",
       "counters": {
-        "observations": 201,
-        "failedAttempts": 12,
-        "consecutive": 2,
-        "sameCause": 2,
-        "acknowledgedFailed": 2,
+        "observations": 206,
+        "failedAttempts": 13,
+        "consecutive": 3,
+        "sameCause": 1,
+        "acknowledgedFailed": 3,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 3
       },
       "delivery": {
         "state": "acknowledged",
@@ -772,14 +779,14 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (12 in all, 2 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: FAIL: shipped agent-app.json is exactly thirdParty Oak\n- 2026-12-03T17:24:12.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47161899534:gates]\n- 2026-12-03T17:24:12.000Z failed (not yet delivered): Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Oak\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #1071, [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47161899534:disclosure]\n- 2026-12-05T00:07:01.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47451944019]\n- 2026-12-05T02:47:53.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47469584248]\n- 2026-12-05T03:19:52.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47472593280]",
-      "lastTryAt": "2026-12-05T03:19:52.000Z",
+      "lastTryAt": "2026-12-05T09:06:06.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 21
+        "seen": 26
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -805,7 +812,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-05T06:22:33.000Z",
       "counters": {
-        "observations": 13,
+        "observations": 19,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 2,
@@ -827,7 +834,7 @@
         "id": "f992d9543",
         "check": "fail",
         "field": null,
-        "seen": 13
+        "seen": 19
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -971,7 +978,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-05T02:14:18.806Z",
+  "computersAt": "2026-12-05T08:16:51.081Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
