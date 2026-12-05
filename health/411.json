@@ -1,12 +1,10 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-05T06:20:11.023Z",
+  "status": "ok",
+  "at": "2026-12-05T06:35:29.374Z",
   "step": null,
-  "reasons": [
-    "rp-411-t-hf-trending-audit"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -193,17 +191,17 @@
       "id": "rp-411-t-hf-trending-audit",
       "artifact": "hf-trending-audit",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL row_count mismatch exits 2",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T05:32:29.000Z",
-      "lastObservedAt": "2026-12-05T05:32:29.000Z",
+      "lastObservedAt": "2026-12-05T06:05:27.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -214,16 +212,29 @@
         "at": "2026-12-05T06:04:58.481Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47487078406)",
       "escalation": null,
-      "lastTryAt": "2026-12-05T06:04:58.481Z",
+      "lastTryAt": "2026-12-05T06:05:27.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "8a9b45cc5a1b6d92a633bc5f0edbff81157964bd",
       "fingerprint": {
         "id": "ffa63776b",
         "check": "fail row_count mismatch exits #",
         "field": "row_count",
         "seen": 1
+      },
+      "closedAt": "2026-12-05T06:05:27.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47487078406",
+        "ranAt": "2026-12-05T06:05:27.000Z",
+        "sha": "8a9b45cc5a1b6d92a633bc5f0edbff81157964bd"
+      },
+      "originalAssertion": {
+        "sha256": "7bf0f0567ac02099bbb0b572430d17f94756b6833191fbcbc34cd4cd431d2946",
+        "ranAt": "2026-12-05T06:05:27.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -406,13 +417,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-411-t-hf-trending-audit",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
