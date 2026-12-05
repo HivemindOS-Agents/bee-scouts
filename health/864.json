@@ -1,10 +1,12 @@
 {
   "agent": "864",
-  "status": "ok",
-  "at": "2026-12-05T08:12:42.461Z",
+  "status": "degraded",
+  "at": "2026-12-05T11:44:51.548Z",
   "step": null,
-  "reasons": [],
-  "failures": 0,
+  "reasons": [
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+  ],
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -185,7 +187,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-05T04:06:18.839Z",
       "counters": {
-        "observations": 739,
+        "observations": 787,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -219,7 +221,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-04T19:33:08.524Z",
       "counters": {
-        "observations": 423,
+        "observations": 455,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -578,7 +580,7 @@
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
     ],
-    "rejectedPlans": 1
+    "rejectedPlans": 0
   },
   "checkedServices": {
     "listRead": true,
