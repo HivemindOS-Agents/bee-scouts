@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-05T11:05:43.179Z",
+  "at": "2026-12-05T11:39:49.742Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -966,18 +966,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com).",
-      "firstFailureAt": "2026-12-05T05:20:00.239Z",
-      "lastObservedAt": "2026-12-05T05:20:00.239Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz).",
+      "firstFailureAt": "2026-12-05T11:38:33.710Z",
+      "lastObservedAt": "2026-12-05T11:38:33.710Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -986,8 +986,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T05:20:00.239Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T05:20:00.239Z",
+      "lastTryAt": "2026-12-05T11:38:33.710Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T11:38:33.710Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1006,6 +1006,13 @@
       "play": "pay-outside",
       "at": "2026-12-05T05:20:00.239Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T11:38:33.710Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz).",
       "filter": "hb141:no-fit"
     }
   ],
