@@ -1,12 +1,12 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-05T14:54:39.728Z",
+  "at": "2026-12-05T18:44:06.804Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -187,7 +187,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-05T04:06:18.839Z",
       "counters": {
-        "observations": 817,
+        "observations": 871,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -221,7 +221,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-04T19:33:08.524Z",
       "counters": {
-        "observations": 475,
+        "observations": 511,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -392,18 +392,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
-      "firstFailureAt": "2026-12-05T06:35:27.719Z",
-      "lastObservedAt": "2026-12-05T06:35:27.719Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, api.macaroonnetwork.com, agensi.opendata.best, tanod.dev, denk.halowerk.com, huggingface.kopachelli.…",
+      "firstFailureAt": "2026-12-05T18:42:47.359Z",
+      "lastObservedAt": "2026-12-05T18:42:47.359Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -412,8 +412,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T06:35:27.719Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T06:35:27.719Z",
+      "lastTryAt": "2026-12-05T18:42:47.359Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T18:42:47.359Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -439,6 +439,13 @@
       "play": "pay-outside",
       "at": "2026-12-05T06:35:27.719Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T18:42:47.359Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, api.macaroonnetwork.com, agensi.opendata.best, tanod.dev, denk.halowerk.com, huggingface.kopachelli.…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -568,6 +575,7 @@
       "card-claim-check",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
