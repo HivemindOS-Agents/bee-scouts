@@ -1,9 +1,11 @@
 {
   "agent": "547",
-  "status": "ok",
-  "at": "2026-12-05T06:39:44.946Z",
+  "status": "repairing",
+  "at": "2026-12-05T07:59:31.694Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-547-s-build-tool"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -627,7 +629,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 52,
+        "observations": 57,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -782,53 +784,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-547-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: input.txt (it was empty).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T16:17:39.039Z",
-      "lastObservedAt": "2026-12-04T17:45:01.911Z",
-      "counters": {
-        "observations": 11,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 2,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:966); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47390352306)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T17:45:01.911Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:966@steps-2026-11-30",
-      "regressed": {
-        "at": "2026-12-04T16:17:39.039Z",
-        "input": "steps-2026-11-30",
-        "was": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:851@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-04T17:45:01.911Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47390352306",
-        "ranAt": "2026-12-04T17:45:01.911Z",
-        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:966"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-547-t-opp-547-1233-nomad-release-checker",
       "artifact": "opp-547-1233-nomad-release-checker",
       "kind": "selfTest",
@@ -880,6 +835,45 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-547-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all); agent-app.json (the host commits at most 4 files a step).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T07:43:46.310Z",
+      "lastObservedAt": "2026-12-05T07:43:46.310Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 3,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T07:43:46.310Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-05T07:43:46.310Z",
+        "input": "steps-2026-11-30",
+        "was": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:966@steps-2026-11-30"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1128,6 +1122,11 @@
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-547-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
