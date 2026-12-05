@@ -1,17 +1,16 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T00:21:50.465Z",
+  "at": "2026-12-05T00:38:20.237Z",
   "step": {
-    "id": "hl-1071-t-9c4bcfd4",
+    "id": "hl-1071-t-5e3e3810",
     "kind": "selfTest",
-    "tool": "oak-pinned-dataset-builder",
+    "tool": "x402-robinhood-claims-register",
     "play": "build",
-    "action": "Build tools/oak-pinned-dataset-builder/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
-    "openedAt": "2026-12-05T00:21:48.791Z"
+    "action": "Build tools/x402-robinhood-claims-register/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
+    "openedAt": "2026-12-05T00:38:20.237Z"
   },
   "reasons": [
-    "rp-1071-t-oak-release-check",
     "rp-1071-t-oak-pinned-dataset-builder",
     "rp-1071-t-x402-robinhood-claims-register"
   ],
@@ -615,17 +614,17 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Oak\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #1071, HivemindOS). Not affiliated with or endorsed by Oak.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-03T17:24:12.000Z",
+      "lastObservedAt": "2026-12-05T00:07:01.000Z",
       "counters": {
         "observations": 180,
         "failedAttempts": 10,
-        "consecutive": 10,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -636,11 +635,24 @@
         "at": "2026-12-05T00:06:34.574Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47451944019)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (8 in all, 0 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)\n- 2026-12-03T02:56:54.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47023734940:gates]\n- 2026-12-03T04:50:44.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47038158725:gates]\n- 2026-12-03T07:18:00.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47056759603:gates]\n- 2026-12-03T08:23:26.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47066032510:gates]\n- 2026-12-03T10:51:20.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47090124559:gates]",
-      "lastTryAt": "2026-12-05T00:06:34.574Z",
+      "lastTryAt": "2026-12-05T00:07:01.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "70a4b69ce2d61238094fe267c80bcdea290442f1",
+      "closedAt": "2026-12-05T00:07:01.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47451944019",
+        "ranAt": "2026-12-05T00:07:01.000Z",
+        "sha": "70a4b69ce2d61238094fe267c80bcdea290442f1"
+      },
+      "originalAssertion": {
+        "sha256": "d4addef142dbd6ac8032eb6c26e3844cb1a7eaaeb98ce0d5988dc3100e1533e0",
+        "ranAt": "2026-12-05T00:07:01.000Z",
+        "passed": false
+      },
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
       "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
@@ -725,7 +737,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-04T23:51:02.000Z",
       "counters": {
-        "observations": 10,
+        "observations": 11,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -747,7 +759,7 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 10
+        "seen": 11
       },
       "testEditHold": {
         "since": "2026-12-04T21:38:54.000Z",
@@ -819,6 +831,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [
+        "wd-1071-D2-undelivered:oak-release-check",
         "wd-1071-D22-tools/cursor-restore-wrap/cursor_restore_wrap.py",
         "wd-1071-D22-tools/cursor-restore-check/cursor_restore_check.py"
       ],
@@ -987,7 +1000,6 @@
       "json-file-check",
       "line-length-check",
       "markdown-link-check",
-      "table-check",
       "text-encoding-check",
       "trailing-whitespace-check"
     ],
@@ -1007,11 +1019,6 @@
         "id": "rp-1071-s-publish-dataset",
         "cause_code": "publish-parked",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-1071-t-oak-release-check",
-        "cause_code": "disclosure-missing",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-t-oak-pinned-dataset-builder",
