@@ -1,14 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T00:38:20.237Z",
+  "at": "2026-12-05T00:54:22.953Z",
   "step": {
-    "id": "hl-1071-t-5e3e3810",
+    "id": "hl-1071-t-e3a01ed5",
     "kind": "selfTest",
-    "tool": "x402-robinhood-claims-register",
+    "tool": "oak-pinned-dataset-builder",
     "play": "build",
-    "action": "Build tools/x402-robinhood-claims-register/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
-    "openedAt": "2026-12-05T00:38:20.237Z"
+    "action": "Make the self-test of tools/oak-pinned-dataset-builder/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T00:54:22.953Z"
   },
   "reasons": [
     "rp-1071-t-oak-pinned-dataset-builder",
@@ -348,7 +348,7 @@
       "state": "ESCALATED",
       "failureClass": "MISSING_INPUT",
       "runner": null,
-      "cause": "The publish pre-check refused it: it names tools/x402-robinhood-claims-register/, which is missing from its branch.",
+      "cause": "The publish pre-check refused it: it names tools/x402-robinhood-claims-register/, whose self-test has not passed since its last commit.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
       "lastObservedAt": "2026-12-04T18:20:27.141Z",
@@ -383,7 +383,7 @@
       },
       "namedFolder": {
         "tool": "x402-robinhood-claims-register",
-        "onBranch": false,
+        "onBranch": true,
         "at": "2026-12-04T18:20:27.141Z"
       },
       "parkedExternal": {
@@ -611,71 +611,24 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-1071-t-oak-release-check",
-      "artifact": "oak-release-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Oak\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #1071, HivemindOS). Not affiliated with or endorsed by Oak.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-05T00:07:01.000Z",
-      "counters": {
-        "observations": 180,
-        "failedAttempts": 10,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-05T00:06:34.574Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47451944019)",
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (8 in all, 0 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)\n- 2026-12-03T02:56:54.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47023734940:gates]\n- 2026-12-03T04:50:44.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47038158725:gates]\n- 2026-12-03T07:18:00.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47056759603:gates]\n- 2026-12-03T08:23:26.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47066032510:gates]\n- 2026-12-03T10:51:20.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47090124559:gates]",
-      "lastTryAt": "2026-12-05T00:07:01.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "70a4b69ce2d61238094fe267c80bcdea290442f1",
-      "closedAt": "2026-12-05T00:07:01.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47451944019",
-        "ranAt": "2026-12-05T00:07:01.000Z",
-        "sha": "70a4b69ce2d61238094fe267c80bcdea290442f1"
-      },
-      "originalAssertion": {
-        "sha256": "d4addef142dbd6ac8032eb6c26e3844cb1a7eaaeb98ce0d5988dc3100e1533e0",
-        "ranAt": "2026-12-05T00:07:01.000Z",
-        "passed": false
-      },
-      "cause_code": "disclosure-missing",
-      "cause_class": "defect",
-      "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
-    },
-    {
       "id": "rp-1071-t-oak-pinned-dataset-builder",
       "artifact": "oak-pinned-dataset-builder",
       "kind": "selfTest",
-      "state": "OPEN",
-      "failureClass": "MISSING_INPUT",
-      "runner": "no_test",
-      "cause": "The publish pre-check refused it: it names tools/oak-pinned-dataset-builder/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded.",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "TypeError: object is not iterable",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T01:11:09.030Z",
-      "lastObservedAt": "2026-12-04T01:11:09.030Z",
+      "lastObservedAt": "2026-12-05T00:23:08.000Z",
       "counters": {
         "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "acknowledgedFailed": 0,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 0
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "acknowledged",
@@ -684,12 +637,18 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T07:43:54.777Z",
+      "lastTryAt": "2026-12-05T00:23:08.000Z",
       "receiver": null,
       "suspended": null,
-      "cause_code": "named-folder-missing",
+      "fingerprint": {
+        "id": "ff2db8852",
+        "check": "typeerror",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
-      "cause_line": "The publish pre-check names a tools folder that is not on the branch."
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-t-x402-robinhood-claims-register",
@@ -712,13 +671,13 @@
         "sameCauseRun": 0
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-05T00:39:14.429Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": null,
+      "lastTryAt": "2026-12-05T00:39:14.429Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "named-folder-missing",
@@ -737,7 +696,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-04T23:51:02.000Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -759,12 +718,54 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 11
+        "seen": 12
       },
       "testEditHold": {
         "since": "2026-12-04T21:38:54.000Z",
         "receipts": [],
         "requeuedAt": "2026-12-04T23:49:45.826Z",
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-1071-t-oak-release-check",
+      "artifact": "oak-release-check",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T21:47:04.000Z",
+      "lastObservedAt": "2026-12-05T00:38:23.916Z",
+      "counters": {
+        "observations": 180,
+        "failedAttempts": 10,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "delivered",
+        "at": "2026-12-05T00:38:44.416Z"
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T00:38:44.416Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-05T00:38:23.916Z",
+        "receipts": [
+          "rp-1071-t-oak-release-check--e1"
+        ],
+        "requeuedAt": null,
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
@@ -831,7 +832,6 @@
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-1071-D2-undelivered:oak-release-check",
         "wd-1071-D22-tools/cursor-restore-wrap/cursor_restore_wrap.py",
         "wd-1071-D22-tools/cursor-restore-check/cursor_restore_check.py"
       ],
@@ -1000,8 +1000,7 @@
       "json-file-check",
       "line-length-check",
       "markdown-link-check",
-      "text-encoding-check",
-      "trailing-whitespace-check"
+      "text-encoding-check"
     ],
     "rejectedPlans": 0
   },
@@ -1022,7 +1021,7 @@
       },
       {
         "id": "rp-1071-t-oak-pinned-dataset-builder",
-        "cause_code": "named-folder-missing",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
@@ -1032,6 +1031,11 @@
       },
       {
         "id": "rp-1071-t-skill-pin-checker",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-oak-release-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
