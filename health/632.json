@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-05T07:31:40.041Z",
+  "at": "2026-12-05T07:47:36.344Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -14,7 +14,7 @@
     "rp-632-s-publish-dataset",
     "rp-632-t-attribution-docs"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -917,21 +917,21 @@
       "id": "rp-632-t-opp-632-364",
       "artifact": "opp-632-364",
       "kind": "selfTest",
-      "state": "OPEN",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Its runner passed only on a check this same change edited (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47481919283); the base check failed on it.",
+      "cause": "FAIL t_bad_snapshot_four_problems: AssertionError([\"aeon.yml schedule 0: bad cron 'not a cron'\", 'aeon.yml schedule 1: duplicate name dup', 'skills/demo-skill/SKILL.md: unclosed front matter'])",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
-      "lastObservedAt": "2026-12-05T05:05:00.000Z",
+      "lastObservedAt": "2026-12-05T07:17:03.000Z",
       "counters": {
-        "observations": 23,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 0,
+        "observations": 24,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "acknowledged",
@@ -940,9 +940,15 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T07:16:30.445Z",
+      "lastTryAt": "2026-12-05T07:17:03.000Z",
       "receiver": null,
       "suspended": null,
+      "fingerprint": {
+        "id": "f93cb55b5",
+        "check": "fail t_bad_snapshot_four_problems",
+        "field": null,
+        "seen": 1
+      },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
         "receipts": [],
