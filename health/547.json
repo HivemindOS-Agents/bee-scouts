@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-05T01:27:57.705Z",
+  "at": "2026-12-05T01:43:30.797Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -667,7 +667,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 30,
+        "observations": 31,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -945,6 +945,44 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 6 episodes in 14 days (episodes 2, 3, 4, 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-11-29T10:59:32.905Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-09T03:55:15.330Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-04T20:47:06.090Z",
   "rateLimits": {
@@ -1044,7 +1082,6 @@
       "fixprotocol-modifyliquidities-nonreentrant",
       "gfx950-mi355x-publish-note",
       "gfx950-step-headings-check",
-      "kinematics-check",
       "microduck-stated-facts",
       "opp-547-1227-x402-quote-guard",
       "opp-547-824-uniswap-v4-upgrade-watch",
