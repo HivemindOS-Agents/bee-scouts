@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-04T20:31:21.271Z",
+  "at": "2026-12-05T01:27:57.705Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -667,7 +667,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 8,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -730,7 +730,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46691171339",
-        "ranAt": "2026-12-01T16:26:52.000Z"
+        "ranAt": "2026-12-01T16:26:52.000Z",
+        "sha": "7d94361507fea3d490f67faefe5bd89f30b3ced3"
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -771,7 +772,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46865712927",
-        "ranAt": "2026-12-02T10:53:43.000Z"
+        "ranAt": "2026-12-02T10:53:43.000Z",
+        "sha": "26945b1018583e2d1ba26405dd0f48c7a6977753"
       },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -812,7 +814,8 @@
       "closedRecord": {
         "kind": "base-check",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46927061435",
-        "ranAt": "2026-12-02T16:36:41.000Z"
+        "ranAt": "2026-12-02T16:36:41.000Z",
+        "sha": "7568fcd63049ad9972eba69b5d65adcbe005ebd3"
       },
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -858,7 +861,8 @@
       "closedRecord": {
         "kind": "judge",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47390352306",
-        "ranAt": "2026-12-04T17:45:01.911Z"
+        "ranAt": "2026-12-04T17:45:01.911Z",
+        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:966"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -892,7 +896,7 @@
       "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-04T16:38:31.015Z",
-      "hb062": "no vetted service under the cap fits: a policy skip, never a failure, shown until 2026-12-06T16:38:31.015Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T16:38:31.015Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -923,61 +927,28 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-04T00:14:26.749Z",
+    "at": "2026-12-05T00:06:11.256Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 14 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of publish-dataset has 16 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 22,
-    "elapsedMs": 3657,
+    "requests": 23,
+    "elapsedMs": 4016,
     "intake": {
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
-  "computersAt": "2026-12-04T14:37:12.146Z",
+  "computersAt": "2026-12-04T20:47:06.090Z",
   "rateLimits": {
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "hosts": [
       {
         "host": "github.com",
@@ -1069,13 +1040,13 @@
     "tools": [
       "aerodrome-fee-watch-2026-11-22",
       "agent-memory-viewer-readback-log",
-      "dataset-card-licence",
       "duckophila-stated-facts",
       "fixprotocol-modifyliquidities-nonreentrant",
       "gfx950-mi355x-publish-note",
       "gfx950-step-headings-check",
       "kinematics-check",
       "microduck-stated-facts",
+      "opp-547-1227-x402-quote-guard",
       "opp-547-824-uniswap-v4-upgrade-watch",
       "uniswap-v4-upgrade-watch"
     ],
