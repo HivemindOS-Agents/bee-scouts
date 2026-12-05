@@ -1,21 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T00:05:47.799Z",
+  "at": "2026-12-05T00:21:50.465Z",
   "step": {
-    "id": "hl-1071-t-29733efe",
+    "id": "hl-1071-t-9c4bcfd4",
     "kind": "selfTest",
-    "tool": "oak-release-check",
+    "tool": "oak-pinned-dataset-builder",
     "play": "build",
-    "action": "In tools/oak-release-check/: Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Oak\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #1071, HivemindOS). Not affiliated with or endorsed by Oak. Change nothing else; the runner re-runs it.",
-    "openedAt": "2026-12-04T16:10:44.303Z"
+    "action": "Build tools/oak-pinned-dataset-builder/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
+    "openedAt": "2026-12-05T00:21:48.791Z"
   },
   "reasons": [
     "rp-1071-t-oak-release-check",
     "rp-1071-t-oak-pinned-dataset-builder",
     "rp-1071-t-x402-robinhood-claims-register"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -632,13 +632,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-05T00:06:34.574Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (8 in all, 0 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22)\n- 2026-12-03T02:56:54.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47023734940:gates]\n- 2026-12-03T04:50:44.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47038158725:gates]\n- 2026-12-03T07:18:00.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47056759603:gates]\n- 2026-12-03T08:23:26.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47066032510:gates]\n- 2026-12-03T10:51:20.000Z failed (not yet delivered): claimed but never committed: tools/oak-release-check/ARTIFACTS.md (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47090124559:gates]",
-      "lastTryAt": "2026-12-03T17:24:12.000Z",
+      "lastTryAt": "2026-12-05T00:06:34.574Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "disclosure-missing",
@@ -720,16 +720,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: clean folder: ok is True",
+      "cause": "FAIL: clean-pin folder: ok is False while npm_hooks is UNKNOWN",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
-      "lastObservedAt": "2026-12-04T19:27:14.000Z",
+      "lastObservedAt": "2026-12-04T23:51:02.000Z",
       "counters": {
-        "observations": 9,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 10,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -740,14 +740,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T23:50:25.514Z",
+      "lastTryAt": "2026-12-04T23:51:02.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 9
+        "seen": 10
       },
       "testEditHold": {
         "since": "2026-12-04T21:38:54.000Z",
@@ -818,7 +818,10 @@
     "elapsedMs": 2812,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-1071-D22-tools/cursor-restore-wrap/cursor_restore_wrap.py",
+        "wd-1071-D22-tools/cursor-restore-check/cursor_restore_check.py"
+      ],
       "contradictions": []
     }
   },
