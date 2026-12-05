@@ -1,9 +1,17 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2026-12-05T12:20:51.578Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-05T12:56:11.921Z",
+  "step": {
+    "id": "hl-310-t-0caa4678",
+    "kind": "selfTest",
+    "tool": "qwen-backlog-check",
+    "play": "build",
+    "action": "Make the self-test of tools/qwen-backlog-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T12:56:11.921Z"
+  },
   "reasons": [
+    "rp-310-t-qwen-backlog-check",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -147,6 +155,46 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-310-t-qwen-backlog-check",
+      "artifact": "qwen-backlog-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "live_check=UNKNOWN",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T12:23:44.000Z",
+      "lastObservedAt": "2026-12-05T12:23:44.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T12:23:44.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fb60ef515",
+        "check": "live_check=unknown",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -307,7 +355,6 @@
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
-      "qwen-backlog-check",
       "research-receipt-lint",
       "two-source-check"
     ],
@@ -322,7 +369,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-310-t-qwen-backlog-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
