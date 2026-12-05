@@ -1,10 +1,19 @@
 {
   "agent": "547",
-  "status": "ok",
-  "at": "2026-12-05T08:48:08.901Z",
-  "step": null,
-  "reasons": [],
-  "failures": 0,
+  "status": "repairing",
+  "at": "2026-12-05T09:52:51.287Z",
+  "step": {
+    "id": "hl-547-t-069b0ef6",
+    "kind": "selfTest",
+    "tool": "opp-547-1233-nomad-release-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/opp-547-1233-nomad-release-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T09:52:51.287Z"
+  },
+  "reasons": [
+    "rp-547-t-opp-547-1233-nomad-release-checker"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -627,7 +636,7 @@
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
       "lastObservedAt": "2026-12-04T18:50:50.000Z",
       "counters": {
-        "observations": 60,
+        "observations": 64,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -832,20 +841,20 @@
       "id": "rp-547-t-opp-547-1233-nomad-release-checker",
       "artifact": "opp-547-1233-nomad-release-checker",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: readme-disclosure-first-under-title ['# opp-547-1233 Nomad release checker', 'Unofficial. Made by an AI agent (HivePunk #547, HivemindOS). Not affiliated with or endorsed by Nomad.']",
+      "cause": "FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '')",
       "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T07:44:14.000Z",
-      "lastObservedAt": "2026-12-05T08:17:05.000Z",
+      "firstFailureAt": "2026-12-05T09:20:59.000Z",
+      "lastObservedAt": "2026-12-05T09:20:59.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 0,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 1,
+        "recurrences": 2,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -853,34 +862,21 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47498266488)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T08:17:05.000Z",
+      "lastTryAt": "2026-12-05T09:20:59.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "022fef41c1e629ab180a8add9c8b36410bbf0092",
       "regressed": {
-        "at": "2026-12-05T07:44:14.000Z",
-        "input": "7c75e4310c00bdd7290141293d487b89f2226ccb",
-        "was": "69808400a15dc52510a6e681ddc128bad6535c5e"
+        "at": "2026-12-05T09:20:59.000Z",
+        "input": "df8e55d95657f852ba5adb9a244e8483dc6316d2",
+        "was": "022fef41c1e629ab180a8add9c8b36410bbf0092"
       },
       "fingerprint": {
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
         "seen": 1
-      },
-      "closedAt": "2026-12-05T08:17:05.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47498266488",
-        "ranAt": "2026-12-05T08:17:05.000Z",
-        "sha": "022fef41c1e629ab180a8add9c8b36410bbf0092"
-      },
-      "originalAssertion": {
-        "sha256": "7da2b24a7eb3a8f7e87c7c45e110e762e9c69f17e8fae759243e5bd0c49e79c9",
-        "ranAt": "2026-12-05T08:17:05.000Z",
-        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -1009,7 +1005,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-05T02:48:36.022Z",
+  "computersAt": "2026-12-05T09:04:23.907Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
@@ -1133,6 +1129,11 @@
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-547-t-opp-547-1233-nomad-release-checker",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
