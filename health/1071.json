@@ -1,14 +1,14 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-05T13:38:15.695Z",
+  "at": "2026-12-05T14:25:12.047Z",
   "step": {
-    "id": "hl-1071-t-90e0b72a",
+    "id": "hl-1071-t-3982acc9",
     "kind": "selfTest",
-    "tool": "texel-skills-check",
+    "tool": "oak-release-check",
     "play": "build",
-    "action": "Make the check of tools/texel-skills-check/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-05T13:38:15.510Z"
+    "action": "Make the self-test of tools/oak-release-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T14:25:08.643Z"
   },
   "reasons": [
     "failing: oak-release-check x5"
@@ -762,7 +762,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-05T12:22:47.000Z",
       "counters": {
-        "observations": 216,
+        "observations": 218,
         "failedAttempts": 15,
         "consecutive": 5,
         "sameCause": 1,
@@ -784,7 +784,7 @@
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 36
+        "seen": 38
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -924,44 +924,6 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 3 episodes in 14 days (episodes 2, 4, 3, the latest 2026-11-29T20:28Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-11-29T20:28:37.190Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-09T15:46:22.342Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [
     {
       "name": "issue-watch",
@@ -982,7 +944,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-05T08:16:51.081Z",
+  "computersAt": "2026-12-05T14:25:09.315Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
