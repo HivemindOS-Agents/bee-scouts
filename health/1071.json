@@ -1,18 +1,17 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T00:54:22.953Z",
+  "at": "2026-12-05T01:10:16.031Z",
   "step": {
-    "id": "hl-1071-t-e3a01ed5",
+    "id": "hl-1071-t-f8e328e9",
     "kind": "selfTest",
-    "tool": "oak-pinned-dataset-builder",
+    "tool": "skill-pin-checker",
     "play": "build",
-    "action": "Make the self-test of tools/oak-pinned-dataset-builder/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-05T00:54:22.953Z"
+    "action": "Make the self-test of tools/skill-pin-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T01:10:16.031Z"
   },
   "reasons": [
-    "rp-1071-t-oak-pinned-dataset-builder",
-    "rp-1071-t-x402-robinhood-claims-register"
+    "rp-1071-t-oak-pinned-dataset-builder"
   ],
   "failures": 1,
   "ignored": 0,
@@ -654,13 +653,13 @@
       "id": "rp-1071-t-x402-robinhood-claims-register",
       "artifact": "x402-robinhood-claims-register",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "no_test",
       "cause": "The publish pre-check refused it: it names tools/x402-robinhood-claims-register/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T18:20:27.141Z",
-      "lastObservedAt": "2026-12-04T18:20:27.141Z",
+      "lastObservedAt": "2026-12-05T00:39:41.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 0,
@@ -675,11 +674,19 @@
         "at": "2026-12-05T00:39:14.429Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47455945786)",
       "escalation": null,
-      "lastTryAt": "2026-12-05T00:39:14.429Z",
+      "lastTryAt": "2026-12-05T00:39:41.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "62ab1bade613f3161ed926aa22b4b9bf90082d6d",
+      "closedAt": "2026-12-05T00:39:41.000Z",
+      "closedRecord": {
+        "kind": "runner",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47455945786",
+        "ranAt": "2026-12-05T00:39:41.000Z",
+        "sha": "62ab1bade613f3161ed926aa22b4b9bf90082d6d"
+      },
       "cause_code": "named-folder-missing",
       "cause_class": "defect",
       "cause_line": "The publish pre-check names a tools folder that is not on the branch."
@@ -696,7 +703,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-04T23:51:02.000Z",
       "counters": {
-        "observations": 12,
+        "observations": 13,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -718,7 +725,7 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 12
+        "seen": 13
       },
       "testEditHold": {
         "since": "2026-12-04T21:38:54.000Z",
@@ -1000,7 +1007,8 @@
       "json-file-check",
       "line-length-check",
       "markdown-link-check",
-      "text-encoding-check"
+      "text-encoding-check",
+      "x402-robinhood-claims-register"
     ],
     "rejectedPlans": 0
   },
@@ -1022,11 +1030,6 @@
       {
         "id": "rp-1071-t-oak-pinned-dataset-builder",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-t-x402-robinhood-claims-register",
-        "cause_code": "named-folder-missing",
         "cause_class": "defect"
       },
       {
