@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-05T11:39:49.742Z",
+  "at": "2026-12-05T15:15:47.282Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -12,9 +12,10 @@
   },
   "reasons": [
     "rp-632-s-publish-dataset",
-    "rp-632-t-attribution-docs"
+    "rp-632-t-attribution-docs",
+    "rp-632-t-aeon-skill-schedule-checker"
   ],
-  "failures": 0,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -833,53 +834,6 @@
       "cause_line": "A step of this play failed."
     },
     {
-      "id": "rp-632-t-aeon-skill-schedule-checker",
-      "artifact": "aeon-skill-schedule-checker",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:13:00.000Z",
-      "lastObservedAt": "2026-12-04T12:51:01.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47338024089)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T12:51:01.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "e0b5e5aee870c6746d970be05f7f45aa7c436b80",
-      "regressed": {
-        "at": "2026-12-04T11:13:00.000Z",
-        "input": "d4d97ba23e3538a39ae42c4dd6dada71331ea2b3",
-        "was": "ed5aca4d6ca29b556ffd7720f1b937bc3d8d0c5e"
-      },
-      "closedAt": "2026-12-04T12:51:01.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47338024089",
-        "ranAt": "2026-12-04T12:51:01.000Z",
-        "sha": "e0b5e5aee870c6746d970be05f7f45aa7c436b80"
-      },
-      "cause_code": "disclosure-missing",
-      "cause_class": "defect",
-      "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
-    },
-    {
       "id": "rp-632-t-attribution-docs",
       "artifact": "attribution-docs-",
       "kind": "selfTest",
@@ -960,6 +914,51 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-632-t-aeon-skill-schedule-checker",
+      "artifact": "aeon-skill-schedule-checker",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T14:44:12.000Z",
+      "lastObservedAt": "2026-12-05T14:44:12.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-05T14:44:12.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-05T14:44:12.000Z",
+        "input": "a471ccbaddef2c86211c82db9ffb5f83fa013c31",
+        "was": "e0b5e5aee870c6746d970be05f7f45aa7c436b80"
+      },
+      "fingerprint": {
+        "id": "ff310671b",
+        "check": "target-class disclosure missing",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "disclosure-missing",
+      "cause_class": "defect",
+      "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
+    },
+    {
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1033,12 +1032,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-632-D22-tools/aeon-skill-schedule-checker/SKILL.md",
-          "released": "rp-632-t-aeon-skill-schedule-checker"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -1080,7 +1074,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-05T09:09:27.035Z",
+  "computersAt": "2026-12-05T15:15:46.625Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
@@ -1175,7 +1169,6 @@
   },
   "publishable": {
     "tools": [
-      "aeon-skill-schedule-checker",
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
       "bankr-skill-checker",
@@ -1218,6 +1211,11 @@
         "id": "rp-632-t-opp-632-364",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-aeon-skill-schedule-checker",
+        "cause_code": "disclosure-missing",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
