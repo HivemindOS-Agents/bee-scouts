@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-05T00:30:12.836Z",
+  "at": "2026-12-05T01:01:36.702Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -263,7 +263,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-04T02:41:28.230Z",
       "counters": {
-        "observations": 59,
+        "observations": 60,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -337,13 +337,13 @@
       "id": "rp-86-t-hf-space-mcp-config",
       "artifact": "hf-space-mcp-config",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL 41. --dry-run (file) exits 0, prints plan, writes nothing hf_space_mcp_config: batch: row 1: malformed JSON (Expecting value: line 1 column 1 (char 0))",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:26:11.000Z",
-      "lastObservedAt": "2026-12-04T23:28:25.000Z",
+      "lastObservedAt": "2026-12-05T00:30:15.974Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -355,36 +355,25 @@
       },
       "delivery": {
         "state": "acknowledged",
-        "at": "2026-12-04T23:27:55.068Z"
+        "at": "2026-12-05T00:30:57.410Z"
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47446966200)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T23:28:25.000Z",
+      "lastTryAt": "2026-12-05T00:30:57.410Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "41b36f207410ed1cfc870444e4725bbc1f421f1e",
-      "fingerprint": {
-        "id": "f95ee261e",
-        "check": "fail #. --dry-run (file) exits #, prints plan, writes nothing hf_space_mcp_conf",
-        "field": null,
-        "seen": 1
+      "testEditHold": {
+        "since": "2026-12-05T00:30:15.974Z",
+        "receipts": [
+          "rp-86-t-hf-space-mcp-config--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
-      "closedAt": "2026-12-04T23:28:25.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47446966200",
-        "ranAt": "2026-12-04T23:28:25.000Z",
-        "sha": "41b36f207410ed1cfc870444e4725bbc1f421f1e"
-      },
-      "originalAssertion": {
-        "sha256": "3ee9ac65215fa94bc1d7746d4a48617bdc739e515ab6bb1ef38aada3a6085e48",
-        "ranAt": "2026-12-04T23:28:25.000Z",
-        "passed": false
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -495,7 +484,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-04T18:46:16.723Z",
+  "computersAt": "2026-12-05T01:01:34.373Z",
   "repo": {
     "at": "2026-12-04T06:00:21.472Z",
     "files": 533,
@@ -589,6 +578,11 @@
       {
         "id": "rp-86-s-propose",
         "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-hf-space-mcp-config",
+        "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
     ],
