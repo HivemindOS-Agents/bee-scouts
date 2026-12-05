@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-05T12:56:11.921Z",
+  "at": "2026-12-05T14:41:10.012Z",
   "step": {
     "id": "hl-310-t-0caa4678",
     "kind": "selfTest",
@@ -168,7 +168,7 @@
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
       "lastObservedAt": "2026-12-05T12:23:44.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -190,7 +190,7 @@
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 1
+        "seen": 4
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -283,11 +283,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
-      "reopenOn": [
-        "USDC added to its wallet"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
