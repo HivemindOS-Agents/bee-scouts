@@ -1,7 +1,7 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-05T17:10:54.529Z",
+  "status": "paused",
+  "at": "2026-12-05T18:32:57.466Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -11,14 +11,12 @@
     "openedAt": "2026-12-04T18:27:36.822Z"
   },
   "reasons": [
-    "rp-632-s-publish-dataset",
-    "rp-632-t-attribution-docs",
-    "rp-632-t-aeon-skill-schedule-checker",
+    "its step on attribution-docs- has been open 24 h",
     "failing: aeon-skill-schedule-checker x2"
   ],
   "failures": 2,
   "ignored": 0,
-  "pausedAt": null,
+  "pausedAt": "2026-12-05T18:32:57.466Z",
   "ticket": null,
   "repairs": [
     {
@@ -926,7 +924,7 @@
       "firstFailureAt": "2026-12-05T14:44:12.000Z",
       "lastObservedAt": "2026-12-05T16:40:13.000Z",
       "counters": {
-        "observations": 8,
+        "observations": 14,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -953,7 +951,7 @@
         "id": "ff310671b",
         "check": "target-class disclosure missing",
         "field": null,
-        "seen": 8
+        "seen": 14
       },
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
@@ -1190,8 +1188,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "paused",
+        "why": "it is paused"
+      }
+    ],
     "shown": [
       {
         "id": "rp-632-s-publish-dataset",
