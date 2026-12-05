@@ -1,13 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-05T10:41:19.620Z",
+  "at": "2026-12-05T12:20:33.885Z",
   "step": null,
   "reasons": [
+    "rp-547-t-opp-547-38-gfx950-mi355x-summary",
     "rp-547-t-opp-547-1233-nomad-release-checker",
-    "failing: opp-547-1233-nomad-release-checker x2"
+    "failing: opp-547-1233-nomad-release-checker x2",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -622,21 +624,21 @@
       "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
       "artifact": "opp-547-38-gfx950-mi355x-summary",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "no_test",
       "cause": "claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22)",
-      "causeOf": "provider",
+      "causeOf": "agent",
       "firstFailureAt": "2026-12-01T13:44:39.127Z",
-      "lastObservedAt": "2026-12-04T18:50:50.000Z",
+      "lastObservedAt": "2026-12-05T11:50:25.000Z",
       "counters": {
-        "observations": 67,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 74,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -644,13 +646,13 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-04T18:50:50.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-547-38-gfx950-mi355x-summary/. It stays parked until its files change. Latest cause: claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22)\n- 2026-12-04T18:50:50.000Z failed (not yet delivered): claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47401999527:gates]\n- 2026-12-05T11:50:25.000Z failed (not yet delivered): claimed but never committed: tools/opp-547-38-gfx950-mi355x-summary/check_summary.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47516472319:gates]",
+      "lastTryAt": "2026-12-05T11:50:25.000Z",
       "receiver": null,
       "suspended": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
     },
     {
       "id": "rp-547-t-gfx950-mi355x-publish-note",
@@ -843,7 +845,7 @@
       "firstFailureAt": "2026-12-05T09:20:59.000Z",
       "lastObservedAt": "2026-12-05T10:10:22.000Z",
       "counters": {
-        "observations": 3,
+        "observations": 11,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -870,7 +872,7 @@
         "id": "f6d286a5f",
         "check": "fail",
         "field": null,
-        "seen": 3
+        "seen": 11
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -1121,8 +1123,8 @@
       },
       {
         "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
+        "cause_code": "selftest-missing-input",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-t-opp-547-1233-nomad-release-checker",
