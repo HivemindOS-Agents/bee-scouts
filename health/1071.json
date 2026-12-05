@@ -1,14 +1,14 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-05T14:41:45.078Z",
+  "at": "2026-12-05T14:58:42.124Z",
   "step": {
-    "id": "hl-1071-t-3982acc9",
+    "id": "hl-1071-t-bab4b0af",
     "kind": "selfTest",
-    "tool": "oak-release-check",
+    "tool": "texel-skills-check",
     "play": "build",
-    "action": "Make the self-test of tools/oak-release-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-05T14:25:08.643Z"
+    "action": "Make the self-test of tools/texel-skills-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T14:58:42.124Z"
   },
   "reasons": [
     "failing: oak-release-check x5"
@@ -805,18 +805,18 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline",
+      "cause": "FAIL: shipped agent-app.json is exactly thirdParty Texel, no trailing newline",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
-      "lastObservedAt": "2026-12-05T10:42:57.000Z",
+      "lastObservedAt": "2026-12-05T14:27:01.000Z",
       "counters": {
-        "observations": 24,
-        "failedAttempts": 5,
-        "consecutive": 5,
+        "observations": 25,
+        "failedAttempts": 6,
+        "consecutive": 6,
         "sameCause": 1,
-        "acknowledgedFailed": 4,
+        "acknowledgedFailed": 5,
         "recurrences": 0,
-        "sameCauseRun": 5
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "acknowledged",
@@ -825,14 +825,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 3 after it was delivered) on the self-test of tools/texel-skills-check/. It stays parked until its files change. Latest cause: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline\n- 2026-12-05T04:25:38.000Z failed (not yet delivered): FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47478554100]\n- 2026-12-05T04:44:37.000Z failed: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47480222782]\n- 2026-12-05T05:50:02.000Z failed: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47485794810]\n- 2026-12-05T06:22:33.000Z failed: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47488569610]",
-      "lastTryAt": "2026-12-05T10:42:57.000Z",
+      "lastTryAt": "2026-12-05T14:27:01.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f992d9543",
         "check": "fail",
         "field": null,
-        "seen": 24
+        "seen": 25
       },
       "testEditHold": {
         "since": "2026-12-05T11:15:51.000Z",
