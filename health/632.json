@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-05T02:21:58.987Z",
+  "at": "2026-12-05T05:21:17.336Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -12,11 +12,9 @@
   },
   "reasons": [
     "rp-632-s-publish-dataset",
-    "rp-632-t-attribution-docs",
-    "rp-632-t-opp-632-364",
-    "failing: opp-632-364 x2"
+    "rp-632-t-attribution-docs"
   ],
-  "failures": 2,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -764,11 +762,11 @@
       "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-04T03:25:37.095Z",
+      "lastObservedAt": "2026-12-05T02:55:12.213Z",
       "counters": {
-        "observations": 203,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 214,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -781,7 +779,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T03:25:37.095Z",
+      "lastTryAt": "2026-12-05T02:55:12.213Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -919,17 +917,17 @@
       "id": "rp-632-t-opp-632-364",
       "artifact": "opp-632-364",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "OPEN",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "FAIL t_bad_snapshot_three_problems: AssertionError([\"aeon.yml schedule 0: bad cron 'not a cron'\", 'aeon.yml schedule 0: unknown skill demo-skill', 'aeon.yml schedule 1: duplicate name dup', 'aeon.yml",
+      "cause": "Its runner passed only on a check this same change edited (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47481919283); the base check failed on it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
-      "lastObservedAt": "2026-12-05T01:51:52.000Z",
+      "lastObservedAt": "2026-12-05T05:05:00.000Z",
       "counters": {
-        "observations": 13,
+        "observations": 23,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -939,21 +937,21 @@
         "state": "unknown",
         "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-632-364/. It stays parked until its files change. Latest cause: FAIL t_bad_snapshot_three_problems: AssertionError([\"aeon.yml schedule 0: bad cron 'not a cron'\", 'aeon.yml schedule 0: unknown skill demo-skill', 'aeon.yml schedule 1: duplicate name dup', 'aeon.yml\n- 2026-12-04T22:50:42.000Z failed (not yet delivered): FAIL t_bad_snapshot_three_problems: AssertionError([\"aeon.yml schedule 0: bad cron 'not a cron'\", 'aeon.yml schedule 0: unknown skill demo-skill', 'aeon.yml schedule 1: duplicate name dup', 'aeon.yml [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47441700318]\n- 2026-12-05T01:51:52.000Z failed (not yet delivered): FAIL t_bad_snapshot_three_problems: AssertionError([\"aeon.yml schedule 0: bad cron 'not a cron'\", 'aeon.yml schedule 0: unknown skill demo-skill', 'aeon.yml schedule 1: duplicate name dup', 'aeon.yml [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47464005753]",
+      "escalation": null,
       "lastTryAt": "2026-12-05T01:51:52.000Z",
       "receiver": null,
       "suspended": null,
-      "fingerprint": {
-        "id": "f8893ac99",
-        "check": "fail t_bad_snapshot_three_problems",
-        "field": null,
-        "seen": 13
+      "testEditHold": {
+        "since": "2026-12-05T05:05:00.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -962,18 +960,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
-      "firstFailureAt": "2026-12-04T11:29:06.463Z",
-      "lastObservedAt": "2026-12-04T11:29:06.463Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com).",
+      "firstFailureAt": "2026-12-05T05:20:00.239Z",
+      "lastObservedAt": "2026-12-05T05:20:00.239Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -982,8 +980,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-04T11:29:06.463Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T11:29:06.463Z",
+      "lastTryAt": "2026-12-05T05:20:00.239Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T05:20:00.239Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1002,6 +1000,13 @@
       "play": "pay-outside",
       "at": "2026-12-04T11:29:06.463Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-05T05:20:00.239Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1069,7 +1074,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-04T20:40:32.011Z",
+  "computersAt": "2026-12-05T02:53:59.799Z",
   "rateLimits": {
     "day": "2026-12-05",
     "hosts": [
@@ -1205,8 +1210,8 @@
       },
       {
         "id": "rp-632-t-opp-632-364",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
