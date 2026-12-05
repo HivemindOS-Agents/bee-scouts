@@ -1,14 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T10:09:46.260Z",
-  "step": null,
+  "at": "2026-12-05T11:14:39.496Z",
+  "step": {
+    "id": "hl-1071-t-bab4b0af",
+    "kind": "selfTest",
+    "tool": "texel-skills-check",
+    "play": "build",
+    "action": "Make the self-test of tools/texel-skills-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-05T11:14:39.496Z"
+  },
   "reasons": [
     "rp-1071-t-texel-skills-check",
-    "failing: texel-skills-check x7",
+    "failing: texel-skills-check x8",
     "failing: oak-release-check x4"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -757,7 +764,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-05T09:39:00.000Z",
       "counters": {
-        "observations": 207,
+        "observations": 211,
         "failedAttempts": 14,
         "consecutive": 4,
         "sameCause": 2,
@@ -779,7 +786,7 @@
         "id": "f7e78d101",
         "check": "fail",
         "field": null,
-        "seen": 27
+        "seen": 31
       },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
@@ -797,21 +804,21 @@
       "id": "rp-1071-t-texel-skills-check",
       "artifact": "texel-skills-check",
       "kind": "selfTest",
-      "state": "PARKED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
-      "lastObservedAt": "2026-12-05T06:22:33.000Z",
+      "lastObservedAt": "2026-12-05T10:42:57.000Z",
       "counters": {
-        "observations": 21,
-        "failedAttempts": 4,
-        "consecutive": 4,
-        "sameCause": 2,
-        "acknowledgedFailed": 3,
+        "observations": 24,
+        "failedAttempts": 5,
+        "consecutive": 5,
+        "sameCause": 1,
+        "acknowledgedFailed": 4,
         "recurrences": 0,
-        "sameCauseRun": 4
+        "sameCauseRun": 5
       },
       "delivery": {
         "state": "acknowledged",
@@ -820,14 +827,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 3 after it was delivered) on the self-test of tools/texel-skills-check/. It stays parked until its files change. Latest cause: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline\n- 2026-12-05T04:25:38.000Z failed (not yet delivered): FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47478554100]\n- 2026-12-05T04:44:37.000Z failed: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47480222782]\n- 2026-12-05T05:50:02.000Z failed: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47485794810]\n- 2026-12-05T06:22:33.000Z failed: FAIL: shipped agent-app.json exactly thirdParty Texel, no trailing newline [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47488569610]",
-      "lastTryAt": "2026-12-05T06:22:33.000Z",
+      "lastTryAt": "2026-12-05T10:42:57.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f992d9543",
         "check": "fail",
         "field": null,
-        "seen": 21
+        "seen": 24
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
