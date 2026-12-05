@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-05T06:00:19.751Z",
+  "at": "2026-12-05T06:11:23.863Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -934,13 +934,13 @@
         "sameCauseRun": 2
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-05T06:09:18.911Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T01:51:52.000Z",
+      "lastTryAt": "2026-12-05T06:09:18.911Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -1098,6 +1098,27 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-05T06:00:21.081Z",
+    "files": 1969,
+    "bytes": 12842725,
+    "code_files": 109,
+    "code_test_files": 43,
+    "code_bytes": 551605,
+    "docs_files": 1095,
+    "logs_data_files": 706,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 5,
+    "code_file_share": 0.0554,
+    "code_nonmedia_byte_share": 0.0854,
+    "tools": 40,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-04: red · build + live ship 46%, under 50% · 301 commits",
     "flagged": true,
@@ -1144,28 +1165,6 @@
         "commits": 301,
         "buildShip": 0.45514950166112955
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read."
-  },
-  "repo": {
-    "at": "2026-12-05T06:00:21.081Z",
-    "files": 1969,
-    "bytes": 12842725,
-    "code_files": 109,
-    "code_test_files": 43,
-    "code_bytes": 551605,
-    "docs_files": 1095,
-    "logs_data_files": 706,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 5,
-    "code_file_share": 0.0554,
-    "code_nonmedia_byte_share": 0.0854,
-    "tools": 40,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
