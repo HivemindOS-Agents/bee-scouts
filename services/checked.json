@@ -1,17 +1,20 @@
 {
   "version": 1,
-  "at": "2026-12-04T18:30:19.727Z",
+  "at": "2026-12-05T06:30:19.703Z",
   "writer": "host",
-  "rule": "Written only by HivemindOS's host job. A service enters as candidate after unpaid quote reads; only a paid host trial with its receipt makes it checked. Exact push transfers on Base only; market, price, swap and prediction-market services never enter.",
+  "rule": "Written only by HivemindOS's host job. A service enters as candidate after unpaid quote reads; only a paid host trial (the host test wallet, never an agent's) with its receipt makes it checked, and only an entry whose hostSig verifies with the Evidence Lab key is read as checked. Exact push transfers on Base only, at most $0.99 a quote; market, price, swap and prediction-market services never enter.",
   "entries": [
     {
       "host": "agensi.opendata.best",
       "url": "https://agensi.opendata.best/s/huggingface-co/v1/search",
       "payee": "0x5aDEcdcD11abD13Ab021B611C67929816C398d04",
-      "capability": "code",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [],
@@ -19,17 +22,30 @@
       "recheck_by": "2026-12-10T18:30:19.713Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-11T18:30:19.727Z"
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "cDiFdXJ+SmIE9a0NeORlzEkyAkh6z7b69nnisodO91ERGVx9Vtnoj3jUJils0qeJrQLqwPDuk+v4rtlafB9/Cw=="
       }
     },
     {
       "host": "api.aiskills402.com",
       "url": "https://api.aiskills402.com/v1/run/mojibake-repair",
       "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
-      "capability": "code",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
       "quote_usd": 0.004,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -46,16 +62,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-10T06:30:19.781Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "lULiV54HsxWx9MfU6X3qqTO5P0miYGSX8fnJ5fXRkwZazo5+IT9KAfHK+6fLgztWEo3dk4X6pvQjaDclJYdyAg=="
+      }
     },
     {
       "host": "api.sitecheck-api.workers.dev",
       "url": "https://api.sitecheck-api.workers.dev/api/audit",
       "payee": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
-      "capability": "code",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
       "quote_usd": 0.02,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [
@@ -73,20 +102,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.02,
           "hash": "fd4706ef94d4d64b519b00f63c3139cc973a8b600d8c81cafa1dda747dd8f0ce"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.02,
+          "hash": "fd4706ef94d4d64b519b00f63c3139cc973a8b600d8c81cafa1dda747dd8f0ce"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "xw9iEOPdyCawruBiUQcrjsHrZJzN4HHqgndbYj+gfeB8wOAQUdC8v/FxQe/af6odEX2tMLqiK78NJxpizlkABg=="
+      }
     },
     {
       "host": "chain.cyberwarex.com",
       "url": "https://chain.cyberwarex.com/token",
       "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
-      "capability": "code",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
       "quote_usd": 0.004,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -95,16 +142,29 @@
       "rejected": {
         "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
         "until": "2026-12-11T06:30:20.130Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "fPSuEY/cFAVNaqtXpTxMBWaN9lvsBuCmRHg5PUS9L7w8ET5xcX9PKVcOTOjEnqh8xu5cavuqrpzFz3zXDU1aAA=="
       }
     },
     {
       "host": "forge.fizzl.eu",
       "url": "https://forge.fizzl.eu/p/postcode-world",
       "payee": "0x1f6f7a67336F4bC31556475999417def2b311680",
-      "capability": "code",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
       "quote_usd": 0.001,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-04T18:30:19.727Z",
       "probes": [
@@ -112,20 +172,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.001,
           "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.001,
+          "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "DLAOvm6HJk8rRSEZLippaz8JU57GFvwJrlvqj8mglgJ9PtIiIAxJg1IhZ1IwRYxnT0wd0yDWC89ssT36dDawCQ=="
+      }
     },
     {
       "host": "horizonpulse.dev",
       "url": "https://horizonpulse.dev/api/vuln/lockfile",
       "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
-      "capability": "code",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -133,17 +211,30 @@
       "recheck_by": "2026-12-09T19:49:45.147Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-11T18:30:19.727Z"
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "zHib0fkJx4iiRueOZBqEuHj4255Z2m1faYNB08HIHvVSEG7cDcYr8MNBj99ltsbfphqNfz9BvKmhSxiQctp0AA=="
       }
     },
     {
       "host": "lvlltd.com",
       "url": "https://lvlltd.com/api/pay/agent-auditor-compliance-specialist",
       "payee": "0x8E51309870394f79574452A52A3c916622f0c4d1",
-      "capability": "code",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-03T06:30:19.781Z",
       "probes": [],
@@ -152,16 +243,60 @@
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
         "until": "2026-12-10T06:30:19.781Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "uNvTzbRGxPIosEjNC4Co/vmcerLF+GWIx6g/0brT2PDdxlaYcL92/WUStD63qqsNv9nEWroHuvgwoAQOqSVLBQ=="
+      }
+    },
+    {
+      "host": "ontarioprotocol.com",
+      "url": "https://ontarioprotocol.com/api/x402/list-service",
+      "payee": "0xa2d72aBF2C5e939fdDCA4156B74dE482e03CA3ec",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
+      "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-05T06:30:19.703Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "Eu2w0TSr86QJmAmp80Hwh7Za7LfEULu4hpqT7EjiNECLDO6YSnRbQ458jOJ9d37+l9jOpLuaINaY2uB2F7GIDA=="
       }
     },
     {
       "host": "agent-data-tools.revmesh2074.workers.dev",
       "url": "https://agent-data-tools.revmesh2074.workers.dev/ai/extract-json",
       "payee": "0x6293ded2684F1A76E26bEcef87c137D691Fbf800",
-      "capability": "data",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
       "quote_usd": 0.01,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -189,20 +324,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.01,
           "hash": "93b01e13f329716dcc26712f0029ee3a2f22a6f9b2ad68a76ccb2814f5abd55f"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.01,
+          "hash": "93b01e13f329716dcc26712f0029ee3a2f22a6f9b2ad68a76ccb2814f5abd55f"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "G4fXZUyU1OXXXI8d8pgvwrh18WMXDyIyKRHab8r9ikGWqGVBqHUaasZeqZw8pWaUNWEJVwmuglixZSM0u0h9Cw=="
+      }
     },
     {
       "host": "api.aiskills402.com",
       "url": "https://api.aiskills402.com/v1/run/csv-repair",
       "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
-      "capability": "data",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
       "quote_usd": 0.004,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -219,16 +372,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-10T06:30:19.781Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "stg9T3yzh606MDjcnAan37h8Pp6g9pTomtq5kROdYpEQSRdFLo5EkOP6aQ1yP4+EzqA3yP8wtBRZSsGdWYTqCw=="
+      }
     },
     {
       "host": "api.sitecheck-api.workers.dev",
       "url": "https://api.sitecheck-api.workers.dev/api/uptime",
       "payee": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
-      "capability": "data",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
       "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [
@@ -246,20 +412,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.002,
           "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.002,
+          "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "dSeqkXXfObtSN64qJEZkc343LgBdENvt4eWVHMxdw7yKW1oU7kb4796SnaxOaCEDlMBo6z9GvtqRExhAN8tHDw=="
+      }
     },
     {
       "host": "chain.cyberwarex.com",
       "url": "https://chain.cyberwarex.com/price",
       "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
-      "capability": "data",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
       "quote_usd": 0.001,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -268,16 +452,29 @@
       "rejected": {
         "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
         "until": "2026-12-11T06:30:20.130Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "tMtqR4Hvj37C9lJqPdAXyGnnk6+mJ30KN9TzfBfxa7XmzTuBwdOGVh+UZ7lcatqf+J2I+eC95GC7VMwxcSXrDg=="
       }
     },
     {
       "host": "horizonpulse.dev",
       "url": "https://horizonpulse.dev/api/http",
       "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
-      "capability": "data",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
       "quote_usd": 0.01,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -305,20 +502,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.01,
           "hash": "6eee6d129298522b30a12f37c44cdaddcb3b238ccf868f2b27b6917dd1440d29"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.01,
+          "hash": "6eee6d129298522b30a12f37c44cdaddcb3b238ccf868f2b27b6917dd1440d29"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "tR0Yd8gi5k/KkK4Yflrd8ypi160NZSoI0DFytapCGRiGRNjDXOjt2Of+l454bXJjSeCDcIeKBC9UUJ6j3QI+BQ=="
+      }
     },
     {
       "host": "lvlltd.com",
       "url": "https://lvlltd.com/api/pay/wallet-onboarding-noncrypto-buyers",
       "payee": "0x8E51309870394f79574452A52A3c916622f0c4d1",
-      "capability": "data",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-03T06:30:19.781Z",
       "probes": [],
@@ -327,16 +542,29 @@
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
         "until": "2026-12-10T06:30:19.781Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "2/v9uvyd7UeyHb/OvrliccqVov0VWsObDCChxFOXNdhKzTdL7/CcOUxlyCLem7Mb/D5Tjj+QJavGlkPIvdUqCQ=="
       }
     },
     {
       "host": "agent-data-tools.revmesh2074.workers.dev",
       "url": "https://agent-data-tools.revmesh2074.workers.dev/page/publish",
       "payee": "0x6293ded2684F1A76E26bEcef87c137D691Fbf800",
-      "capability": "media",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
       "quote_usd": 0.01,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -364,20 +592,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.01,
           "hash": "93b01e13f329716dcc26712f0029ee3a2f22a6f9b2ad68a76ccb2814f5abd55f"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.01,
+          "hash": "93b01e13f329716dcc26712f0029ee3a2f22a6f9b2ad68a76ccb2814f5abd55f"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "cgSARulC4u7P+mCwEUphiwm1frHsFAnrXb3EhYBiiwAo/HasNhfGYAXMZMBjOQ89rlRi5LGz0GJ97TDkDxAJDA=="
+      }
     },
     {
       "host": "api.aiskills402.com",
       "url": "https://api.aiskills402.com/v1/run/web-to-markdown",
       "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
-      "capability": "media",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
       "quote_usd": 0.005,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -394,16 +640,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-10T06:30:19.781Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "uM41FnU/ZvxFlYX2qAGAIGZ2+jyLLCNoAZ7QR3/IbBbvKX/uiOntSdkzQLvRIa5hO+jEUj1oUxsZFwlTPzYrDQ=="
+      }
     },
     {
       "host": "api.sitecheck-api.workers.dev",
       "url": "https://api.sitecheck-api.workers.dev/api/markdown",
       "payee": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
-      "capability": "media",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
       "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [
@@ -421,20 +680,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.002,
           "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.002,
+          "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "UjS0cxRvZ93FEiuyOfCbQn8ziVWvjRN2Al1yjZ9+PgGYshYqEhBp/Kl0Ve0m7OIhg/N4rBw1omba89ttKa6ECg=="
+      }
     },
     {
       "host": "denk.halowerk.com",
       "url": "https://denk.halowerk.com/v1/exfil-link-detect",
       "payee": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
-      "capability": "media",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -442,17 +719,30 @@
       "recheck_by": "2026-12-09T19:49:45.147Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-11T18:30:19.727Z"
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "MXyVqJF9fXQyi6ZA7abn3axPMftAkg1kOAFB2h5VhluW7m3O6WO9rKi3aloqJ7TyyWr05LCBR+pTdyvqmed/Cw=="
       }
     },
     {
       "host": "horizonpulse.dev",
       "url": "https://horizonpulse.dev/api/extract",
       "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
-      "capability": "media",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
       "quote_usd": 0.015,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -480,20 +770,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.015,
           "hash": "cc28eeb020c6da5c2d6da90cf888af0e90279a49b732c05696d3d6223edd57cb"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.015,
+          "hash": "cc28eeb020c6da5c2d6da90cf888af0e90279a49b732c05696d3d6223edd57cb"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "+5OsLbdKJdvvpXO+lyDEhRKuqeNsP+5p7zjD6i7QcAFLn2/uLvCCh/RJBoEM45eiPdRZMsidhAWzSOGPZdJXCw=="
+      }
     },
     {
       "host": "lvlltd.com",
       "url": "https://lvlltd.com/api/pay/music-video-release-dominator",
       "payee": "0x8E51309870394f79574452A52A3c916622f0c4d1",
-      "capability": "media",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-03T06:30:19.781Z",
       "probes": [],
@@ -502,16 +810,29 @@
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
         "until": "2026-12-10T06:30:19.781Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "0DvS+SiZwV6nQLsQ1XD4cq5M7CZ7hVmV0yO/ASFMXD4u92iRtFUlgbiu8pwczu10N90eJtw05ihgG9gA0sRVAA=="
       }
     },
     {
       "host": "tanod.dev",
       "url": "https://tanod.dev/v1/render",
       "payee": "0x593857A4a4F619543ea12394137C3004ce841720",
-      "capability": "media",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
       "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-04T18:30:19.727Z",
       "probes": [
@@ -523,16 +844,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "dK3obfdCj7BXmZAem+2QRpTQatQZDhE6T0l/ewGQwDaSmxJwBigmQ9vDyaXEcgX+eYxXaI74hF0LXUla3ymPAA=="
+      }
     },
     {
       "host": "agent402.tools",
       "url": "https://agent402.tools/api/bestsellers",
       "payee": "0xaBF4FAbd7c416fB67202E5f9002389Fc75e2a9D0",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0.005,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -559,16 +893,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-11T06:30:20.130Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "HUYxxxtYQwb/YZXc0Zw+LSJDg4h6cfpwIw6mmuBV9vficsQa7wqa6MUDn2PWslqQ4VquuzfRtapMn6EnZfi7Aw=="
+      }
     },
     {
       "host": "api.compatify.io",
       "url": "https://api.compatify.io/v1/compatibility",
       "payee": "0x13273fE5CfEe0C289EE30DAC40ea58D4Fb823c36",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0.05,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -580,16 +927,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-09T19:49:45.147Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "5I7oD9GsvtMt+PWFsG2U57IS+dh+7Cw4nKp1wJLdHp3y4jct7c4dGFUVPEqza8CAgDeCv4f0etti45aip9xvCw=="
+      }
     },
     {
       "host": "api.sitecheck-api.workers.dev",
       "url": "https://api.sitecheck-api.workers.dev/api/sitemap",
       "payee": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [
@@ -607,20 +967,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.002,
           "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.002,
+          "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "t1j7zwhhBE8dZp3mIj63U+JvQE6xRQJ2tjNqL9YOAAWxksgv8llYa1fjErJWstXzraV0GVYOFnAviIVdPBWqCg=="
+      }
     },
     {
       "host": "chain.cyberwarex.com",
       "url": "https://chain.cyberwarex.com/block",
       "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -629,16 +1007,29 @@
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
         "until": "2026-12-11T06:30:20.130Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "rjKyprAkYjyxYyBiNdetsz/t5XKgaT1QsWEcPx2lM8/lxVqSr8JjFa4iRMFYYYpXgqUy9i/brgPzqi4EZggqAQ=="
       }
     },
     {
       "host": "denk.halowerk.com",
       "url": "https://denk.halowerk.com/v1/contamination-check",
       "payee": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -646,17 +1037,30 @@
       "recheck_by": "2026-12-09T19:49:45.147Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-11T18:30:19.727Z"
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "9Coc0cgJaO445MOypdD1kMrRRz8V3KGobRx+4JVVmDLw/be8P78e75nWHXYS9EEN0aSAZe7Hx48foBvt3V/BDg=="
       }
     },
     {
       "host": "forge.fizzl.eu",
       "url": "https://forge.fizzl.eu/p/postcode-nl",
       "payee": "0x1f6f7a67336F4bC31556475999417def2b311680",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0.001,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-04T18:30:19.727Z",
       "probes": [
@@ -664,20 +1068,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.001,
           "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.001,
+          "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "5bLf+8GTpu/T/+Ky2LKy+9I1C6KtR2IxJiz50aWN/LMjoluBSuSav3vFHUyDCc7IGULMr0X5aIYEoXAgaUgPAg=="
+      }
     },
     {
       "host": "horizonpulse.dev",
       "url": "https://horizonpulse.dev/api/domain/ssl",
       "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0.005,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -705,20 +1127,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.005,
           "hash": "edddc9eceb686ea5aafaddbbde7b4b311cd2c3f6f157989b491f0f8f2d268995"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.005,
+          "hash": "edddc9eceb686ea5aafaddbbde7b4b311cd2c3f6f157989b491f0f8f2d268995"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "jyuhQMIhteLiPIWaK7XA6kUKOeZtqP5wEcaCJ8hy+G4q480VOMFXik6+7O/oH0arxIrPxTM1Qf0Ro9x3ucTwCQ=="
+      }
     },
     {
       "host": "lvlltd.com",
       "url": "https://lvlltd.com/api/pay/buyer-agent",
       "payee": "0x8E51309870394f79574452A52A3c916622f0c4d1",
-      "capability": "other",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -727,16 +1167,29 @@
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
         "until": "2026-12-10T06:30:19.781Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "KNYenJlxlz8zhLyOujFtvAS99+E0C0f5l943HPDYRibu7tLOWCsp83Nj2H2kPXIlCoon1FTFWu0SVJSTmXuQBg=="
       }
     },
     {
       "host": "agensi.opendata.best",
       "url": "https://agensi.opendata.best/s/google-maps-scraper/v1/search",
       "payee": "0x5aDEcdcD11abD13Ab021B611C67929816C398d04",
-      "capability": "search",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [],
@@ -744,17 +1197,30 @@
       "recheck_by": "2026-12-10T18:30:19.713Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-11T18:30:19.727Z"
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "fisOLbqmzXAR8o9KeWMKz96ByhdoFC0tGyJn2HxGx22p4Jkm1DwQ6qz0hXwCopq8z1BGRn7TLkOr+evHz6H0Cw=="
       }
     },
     {
       "host": "api.aiskills402.com",
       "url": "https://api.aiskills402.com/v1/run/site-visibility-check",
       "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
-      "capability": "search",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
       "quote_usd": 0.01,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -771,16 +1237,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-10T06:30:19.781Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "UUZU3UVrOxhdVRtfT1TzhcirD50XwvVPwbRQA0qmRwGXW4XPOCTXXOU7RY53yfnVDjehZoGOFj2M4pH/nZQ4BQ=="
+      }
     },
     {
       "host": "api.compatify.io",
       "url": "https://api.compatify.io/v1/query",
       "payee": "0x13273fE5CfEe0C289EE30DAC40ea58D4Fb823c36",
-      "capability": "search",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
       "quote_usd": 0.05,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -792,16 +1271,29 @@
       ],
       "trial_receipt": null,
       "recheck_by": "2026-12-09T19:49:45.147Z",
-      "rejected": null
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "oywLprWc5ditsIPofU6oa1fvrze2r/NJyuylWz5g/X+Dvw6s4N6UYcOe11Xfl07LxtxnmXSLNL8ZdxZ7BEWDBw=="
+      }
     },
     {
       "host": "api.sitecheck-api.workers.dev",
       "url": "https://api.sitecheck-api.workers.dev/api/tables",
       "payee": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
-      "capability": "search",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
       "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [
@@ -819,20 +1311,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.002,
           "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.002,
+          "hash": "b3903c077b503bd2a6f6ff7fdf8356551b5f4a1f9a0b7087f298b5746a8ddc7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "WJxZ/vj8fNA+WqG4Hkqhk7CEu//vGsu3NzldV1utGvtwUVmoUDTkVSLVObp3kr4OvrnG58vD0eeJObv90oTaDA=="
+      }
     },
     {
       "host": "chain.cyberwarex.com",
       "url": "https://chain.cyberwarex.com/gas-compare",
       "payee": "0x058D0Cc5CC97e61e8A9f38D6d6365bce525921B2",
-      "capability": "search",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
       "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -841,16 +1351,29 @@
       "rejected": {
         "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
         "until": "2026-12-11T06:30:20.130Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "6VpoyxfcfWipStMZ3cNG/RyBTfgAZrNJgfLA3W6BxFxYnWXcYBQ8zgXoArWE2TqK5uyFjjihSUH0gpS5WMOzBw=="
       }
     },
     {
       "host": "forge.fizzl.eu",
       "url": "https://forge.fizzl.eu/p/robots-check",
       "payee": "0x1f6f7a67336F4bC31556475999417def2b311680",
-      "capability": "search",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
       "quote_usd": 0.001,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-04T18:30:19.727Z",
       "probes": [
@@ -858,20 +1381,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.001,
           "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.001,
+          "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "52o3hd6jq4A/PnVamF0ttkransTolyWHHXt+IIu4zf3/PWgTN4ANgfWx1YRFjy58OhvN+JEA9BC+7rVkQlqNDA=="
+      }
     },
     {
       "host": "horizonpulse.dev",
       "url": "https://horizonpulse.dev/api/watch",
       "payee": "0x5b32c973596078a967562ca652761404f19be0e9",
-      "capability": "search",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -879,17 +1420,30 @@
       "recheck_by": "2026-12-09T19:49:45.147Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-11T18:30:19.727Z"
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "8Jq+vRCJWZu12K2YovqMLqxfHKRy3ahbxj68lM8zgk2jvT0SJ9Rb1Xq8mgrgCR+W/aYH1djc8siVqPAGDfasCQ=="
       }
     },
     {
       "host": "agent-data-tools.revmesh2074.workers.dev",
       "url": "https://agent-data-tools.revmesh2074.workers.dev/memory/list",
       "payee": "0x6293ded2684F1A76E26bEcef87c137D691Fbf800",
-      "capability": "text",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "text",
+        "source": "host"
+      },
       "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
@@ -917,20 +1471,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.002,
           "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.002,
+          "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "Rhb3KPARQzhFoCiAo39XEsi9kCZk0yK+oVDDGreFHoo2xQ3qxso9hMYwK8elnQgLyKeoE2+NztWXmNhH5BXZCw=="
+      }
     },
     {
       "host": "api.aiskills402.com",
       "url": "https://api.aiskills402.com/v1/skills/srt-translate/file",
       "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
-      "capability": "text",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "text",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -939,16 +1511,29 @@
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
         "until": "2026-12-09T19:49:45.147Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "Mb06SshUwQ6QFZ6Qlaw2f3oUB753GXdiIseOC2Wcj5RTxjQ5wB3b78K7H6YxOvooN8X7xSzpt4CdNCbx5NY1BA=="
       }
     },
     {
       "host": "api.sitecheck-api.workers.dev",
       "url": "https://api.sitecheck-api.workers.dev/api/links",
       "payee": "0xb8491F953e6860D3b5840b73c60883Ff099ceAfA",
-      "capability": "text",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "text",
+        "source": "host"
+      },
       "quote_usd": 0.003,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-03T18:30:19.713Z",
       "probes": [
@@ -966,20 +1551,38 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.003,
           "hash": "8d4c39ca68974840e3320943d76dbc1ca4fb5705737e85dd452708165c3ee68b"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.003,
+          "hash": "8d4c39ca68974840e3320943d76dbc1ca4fb5705737e85dd452708165c3ee68b"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "9nDtTPelNWZXTjAtMKPCUDuHJbpvgjnmw+dMzF6Zb1myQABpQHWFexwsc2j6dlvJURTqhqMilJ13X3kCkA+jCw=="
+      }
     },
     {
       "host": "denk.halowerk.com",
       "url": "https://denk.halowerk.com/v1/human-approval-link",
       "payee": "0x2880EdfFF13100677Bf97A3CBdF3Bc34771C4E5E",
-      "capability": "text",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "text",
+        "source": "host"
+      },
       "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "removed",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [],
@@ -987,17 +1590,30 @@
       "recheck_by": "2026-12-09T19:49:45.147Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-11T18:30:19.727Z"
+        "until": "2026-12-12T06:30:19.703Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "5UGzP9Uw33K0zFT94rb8qCrtJP9A4nStWM4KnhNH6IYtSW0eRLU5WvEKRMu/Tt278Y5U0BplLl4uB18sVA2UDA=="
       }
     },
     {
       "host": "forge.fizzl.eu",
       "url": "https://forge.fizzl.eu/p/keyphrase-yake",
       "payee": "0x1f6f7a67336F4bC31556475999417def2b311680",
-      "capability": "text",
-      "capability.source": "host",
-      "scheme": "push-transfer",
+      "capability": {
+        "name": "text",
+        "source": "host"
+      },
       "quote_usd": 0.001,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-04T18:30:19.727Z",
       "probes": [
@@ -1005,11 +1621,26 @@
           "at": "2026-12-04T18:30:19.727Z",
           "quoteUsd": 0.001,
           "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
+        },
+        {
+          "at": "2026-12-05T06:30:19.703Z",
+          "quoteUsd": 0.001,
+          "hash": "4535c5431becb5737d23cd0efa80995f5f17c33d92258fadcdc48c2a3c1f5d7d"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-11T18:30:19.727Z",
-      "rejected": null
+      "recheck_by": "2026-12-12T06:30:19.703Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-05T06:30:19.703Z",
+        "startedAt": "2026-12-05T06:30:19.703Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "whpbMdX9byfuqahNRawcbut4dzw/7KmYIpjTml7EZmieEcr4+WpW3Vpp7ykZqgzWjL6Z8EakuikX7UPN8S1jCA=="
+      }
     }
   ]
 }
