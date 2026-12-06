@@ -1,12 +1,12 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-06T18:43:18.127Z",
+  "at": "2026-12-06T21:09:42.869Z",
   "step": null,
   "reasons": [
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -187,7 +187,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-06T04:14:59.749Z",
       "counters": {
-        "observations": 1268,
+        "observations": 1298,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -213,7 +213,7 @@
       "id": "rp-864-s-tell-agents",
       "artifact": "tell-agents",
       "kind": "step:tell-agents",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none.",
@@ -221,7 +221,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-05T20:53:18.782Z",
       "counters": {
-        "observations": 776,
+        "observations": 796,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 2,
@@ -235,9 +235,15 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]",
+      "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]\nEscalated 2026-12-06T21:09:42.869Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-05T20:53:18.782Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: its step record",
+        "by": "rule",
+        "at": "2026-12-06T21:09:42.869Z",
+        "returned": "No reason was recorded for these failures: the record is the gap, not the agent's work. It closes on this play's next done step.",
+        "returnedAt": "2026-12-06T21:09:42.869Z"
+      },
       "suspended": null,
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
@@ -342,20 +348,20 @@
       "id": "rp-864-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T04:56:21.281Z",
-      "lastObservedAt": "2026-12-05T07:41:25.969Z",
+      "firstFailureAt": "2026-12-06T20:53:35.844Z",
+      "lastObservedAt": "2026-12-06T20:53:35.844Z",
       "counters": {
-        "observations": 29,
+        "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 0,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 1,
+        "recurrences": 2,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -363,23 +369,15 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:87); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47495312703)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T07:41:25.969Z",
+      "lastTryAt": "2026-12-06T20:53:35.844Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:87@steps-2026-11-30",
       "regressed": {
-        "at": "2026-12-05T04:56:21.281Z",
+        "at": "2026-12-06T20:53:35.844Z",
         "input": "steps-2026-11-30",
-        "was": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:68@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-05T07:41:25.969Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47495312703",
-        "ranAt": "2026-12-05T07:41:25.969Z",
-        "judgeId": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:87"
+        "was": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:87@steps-2026-11-30"
       },
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
@@ -496,7 +494,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T13:49:35.962Z",
+  "computersAt": "2026-12-06T20:02:32.053Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
@@ -596,6 +594,11 @@
       },
       {
         "id": "rp-864-s-tell-agents",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-s-build-tool",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
