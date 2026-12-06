@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-05T20:48:13.453Z",
+  "at": "2026-12-06T03:19:01.056Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -186,7 +186,7 @@
       },
       "originalAssertion": {
         "sha256": "7bf0f0567ac02099bbb0b572430d17f94756b6833191fbcbc34cd4cd431d2946",
-        "ranAt": "2026-12-05T20:17:15.000Z",
+        "ranAt": "2026-12-05T23:00:16.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -247,13 +247,56 @@
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+    },
+    {
+      "id": "rp-411-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.bittuitive.ai). api.bittuitive.ai gave no price that matches its listing. Nothing was paid.",
+      "firstFailureAt": "2026-12-06T03:17:44.789Z",
+      "lastObservedAt": "2026-12-06T03:17:44.789Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-06T03:17:44.789Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T03:17:44.789Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T03:17:44.789Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.bittuitive.ai). api.bittuitive.ai gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
-    "at": "2026-12-05T00:07:03.082Z",
+    "at": "2026-12-06T00:02:20.960Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 7,
     "top": {
       "check": "D22",
       "subject": "tools/harness-submission-fixtures/export.py",
@@ -261,10 +304,14 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3291,
+    "elapsedMs": 4751,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-411-D22-tools/harness-submission-fixtures/export.py",
+        "wd-411-D22-tools/audited-dataset-manifest/manifest.py",
+        "wd-411-D22-tools/hf-trending-summary/summarize.py"
+      ],
       "contradictions": []
     }
   },
@@ -302,7 +349,18 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-05T17:14:52.895Z",
+  "computersAt": "2026-12-05T23:14:54.468Z",
+  "rateLimits": {
+    "day": "2026-12-06",
+    "hosts": [
+      {
+        "host": "api.bittuitive.ai",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      }
+    ]
+  },
   "repo": {
     "at": "2026-12-05T06:00:22.759Z",
     "files": 302,
