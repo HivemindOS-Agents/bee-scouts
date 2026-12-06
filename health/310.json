@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-06T00:44:48.826Z",
+  "at": "2026-12-06T01:19:33.232Z",
   "step": null,
   "reasons": [
     "rp-310-t-qwen-backlog-check",
@@ -162,7 +162,7 @@
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
       "lastObservedAt": "2026-12-06T00:12:29.000Z",
       "counters": {
-        "observations": 44,
+        "observations": 48,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 2,
@@ -184,7 +184,7 @@
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 44
+        "seen": 48
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -237,18 +237,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
-      "firstFailureAt": "2026-12-05T14:58:46.649Z",
-      "lastObservedAt": "2026-12-05T14:58:46.649Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
+      "firstFailureAt": "2026-12-06T01:18:20.109Z",
+      "lastObservedAt": "2026-12-06T01:18:20.109Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -257,8 +257,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T14:58:46.649Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T14:58:46.649Z",
+      "lastTryAt": "2026-12-06T01:18:20.109Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T01:18:20.109Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -277,6 +277,13 @@
       "play": "pay-outside",
       "at": "2026-12-05T14:58:46.649Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T01:18:20.109Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agensi.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
       "filter": "hb141:no-fit"
     }
   ],
