@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-06T18:31:46.552Z",
+  "at": "2026-12-06T18:33:50.236Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -917,18 +917,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: aptu.dev, code.halowerk.com).",
-      "firstFailureAt": "2026-12-06T06:35:08.724Z",
-      "lastObservedAt": "2026-12-06T06:35:08.724Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent.pocket.network, code.halowerk.com).",
+      "firstFailureAt": "2026-12-06T18:32:25.631Z",
+      "lastObservedAt": "2026-12-06T18:32:25.631Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -937,8 +937,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T06:35:08.724Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T06:35:08.724Z",
+      "lastTryAt": "2026-12-06T18:32:25.631Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T18:32:25.631Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -964,6 +964,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T06:35:08.724Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: aptu.dev, code.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T18:32:25.631Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent.pocket.network, code.halowerk.com).",
       "filter": "hb141:no-fit"
     },
     {
