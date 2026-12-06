@@ -1,15 +1,8 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-06T06:00:19.957Z",
-  "step": {
-    "id": "hl-310-t-0caa4678",
-    "kind": "selfTest",
-    "tool": "qwen-backlog-check",
-    "play": "build",
-    "action": "Make the self-test of tools/qwen-backlog-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-06T03:46:27.913Z"
-  },
+  "at": "2026-12-06T06:43:57.659Z",
+  "step": null,
   "reasons": [
     "rp-310-t-qwen-backlog-check",
     "failing: qwen-backlog-check x5",
@@ -169,7 +162,7 @@
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
       "lastObservedAt": "2026-12-06T03:15:01.000Z",
       "counters": {
-        "observations": 67,
+        "observations": 69,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -191,7 +184,7 @@
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 67
+        "seen": 69
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -348,7 +341,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T00:28:00.490Z",
+  "computersAt": "2026-12-06T06:28:14.533Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
@@ -365,6 +358,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-06T06:00:21.763Z",
+    "files": 254,
+    "bytes": 863690,
+    "code_files": 21,
+    "code_test_files": 7,
+    "code_bytes": 134382,
+    "docs_files": 110,
+    "logs_data_files": 121,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0827,
+    "code_nonmedia_byte_share": 0.1556,
+    "tools": 6,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-05: red · build + live ship 25%, under 50% · 118 commits",
@@ -394,26 +404,7 @@
         "commits": 118,
         "buildShip": 0.2457627118644068
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 12, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:21.763Z",
-    "files": 254,
-    "bytes": 863690,
-    "code_files": 21,
-    "code_test_files": 7,
-    "code_bytes": 134382,
-    "docs_files": 110,
-    "logs_data_files": 121,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0827,
-    "code_nonmedia_byte_share": 0.1556,
-    "tools": 6,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
