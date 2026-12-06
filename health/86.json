@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-06T03:37:53.293Z",
+  "at": "2026-12-06T06:00:19.957Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -263,7 +263,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-06T01:04:18.810Z",
       "counters": {
-        "observations": 87,
+        "observations": 91,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -447,33 +447,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-06T00:00:21.621Z",
-  "repo": {
-    "at": "2026-12-05T06:00:21.091Z",
-    "files": 615,
-    "bytes": 3379216,
-    "code_files": 31,
-    "code_test_files": 13,
-    "code_bytes": 168680,
-    "docs_files": 328,
-    "logs_data_files": 239,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 3,
-    "code_file_share": 0.0504,
-    "code_nonmedia_byte_share": 0.0856,
-    "tools": 12,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-04: red · build + live ship 46%, under 50% · 154 commits",
+    "line": "Focus 2026-12-05: red · build + live ship 21%, under 50% · 52 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-28",
-        "verdict": "AMBER",
-        "commits": 18,
-        "buildShip": null
-      },
       {
         "day": "2026-11-29",
         "verdict": "AMBER",
@@ -509,8 +486,33 @@
         "verdict": "RED",
         "commits": 154,
         "buildShip": 0.461038961038961
+      },
+      {
+        "day": "2026-12-05",
+        "verdict": "RED",
+        "commits": 52,
+        "buildShip": 0.21153846153846154
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 23, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-06T06:00:21.945Z",
+    "files": 648,
+    "bytes": 3472735,
+    "code_files": 35,
+    "code_test_files": 15,
+    "code_bytes": 192673,
+    "docs_files": 343,
+    "logs_data_files": 253,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 3,
+    "code_file_share": 0.054,
+    "code_nonmedia_byte_share": 0.0934,
+    "tools": 14,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -523,7 +525,8 @@
       "run-and-record",
       "run-log-index",
       "run-log-index-fixture-check",
-      "self-test-run-index"
+      "self-test-run-index",
+      "space-urls-to-manifest"
     ],
     "rejectedPlans": 0
   },
