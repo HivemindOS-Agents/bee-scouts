@@ -1,11 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-06T18:58:20.615Z",
+  "status": "degraded",
+  "at": "2026-12-06T19:14:25.536Z",
   "step": null,
   "reasons": [
-    "rp-310-t-qwen-backlog-check",
-    "failing: qwen-backlog-check x6",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -154,17 +152,17 @@
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "live_check=UNKNOWN",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
-      "lastObservedAt": "2026-12-06T06:29:24.000Z",
+      "lastObservedAt": "2026-12-06T18:42:49.000Z",
       "counters": {
         "observations": 123,
         "failedAttempts": 6,
-        "consecutive": 6,
+        "consecutive": 0,
         "sameCause": 2,
         "acknowledgedFailed": 5,
         "recurrences": 0,
@@ -175,16 +173,29 @@
         "at": "2026-12-05T14:42:09.137Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47686906395)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (6 in all, 5 after it was delivered) on the self-test of tools/qwen-backlog-check/. It stays parked until its files change. Latest cause: live_check=UNKNOWN\n- 2026-12-05T14:42:39.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532021659]\n- 2026-12-05T21:28:29.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47571344885]\n- 2026-12-06T00:12:29.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47586484393]\n- 2026-12-06T03:15:01.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47602232008]\n- 2026-12-06T06:29:24.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47618118369]",
-      "lastTryAt": "2026-12-06T06:29:24.000Z",
+      "lastTryAt": "2026-12-06T18:42:49.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "97958844cef50edead2f34821931d166fce389d5",
       "fingerprint": {
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
         "seen": 123
+      },
+      "closedAt": "2026-12-06T18:42:49.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47686906395",
+        "ranAt": "2026-12-06T18:42:49.000Z",
+        "sha": "97958844cef50edead2f34821931d166fce389d5"
+      },
+      "originalAssertion": {
+        "sha256": "aec32c47c7a383c4904e8b54b73c0b6d3e275ff7dbf7ffd6b77c317910abba92",
+        "ranAt": "2026-12-06T18:42:49.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -397,7 +408,12 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": []
+      "contradictions": [
+        {
+          "finding": "wd-310-D22-tools/qwen-backlog-check/app.json",
+          "released": "rp-310-t-qwen-backlog-check"
+        }
+      ]
     }
   },
   "plays": {
@@ -519,13 +535,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-310-t-qwen-backlog-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
