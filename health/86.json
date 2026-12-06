@@ -1,10 +1,12 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-06T06:00:19.957Z",
+  "status": "repairing",
+  "at": "2026-12-06T07:47:44.030Z",
   "step": null,
-  "reasons": [],
-  "failures": 1,
+  "reasons": [
+    "rp-86-s-pay-outside"
+  ],
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -263,7 +265,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-06T01:04:18.810Z",
       "counters": {
-        "observations": 91,
+        "observations": 96,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -379,6 +381,40 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service was used or paid, and the report does not name the services compared or the checked-list result for x402.freeq.one.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T07:46:24.414Z",
+      "lastObservedAt": "2026-12-06T07:46:24.414Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-06T07:46:24.414Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -446,7 +482,35 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-06T00:00:21.621Z",
+  "computersAt": "2026-12-06T06:12:46.224Z",
+  "rateLimits": {
+    "day": "2026-12-06",
+    "hosts": [
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-06T06:00:21.945Z",
+    "files": 648,
+    "bytes": 3472735,
+    "code_files": 35,
+    "code_test_files": 15,
+    "code_bytes": 192673,
+    "docs_files": 343,
+    "logs_data_files": 253,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 3,
+    "code_file_share": 0.054,
+    "code_nonmedia_byte_share": 0.0934,
+    "tools": 14,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-05: red · build + live ship 21%, under 50% · 52 commits",
     "flagged": true,
@@ -493,34 +557,15 @@
         "commits": 52,
         "buildShip": 0.21153846153846154
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 23, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:21.945Z",
-    "files": 648,
-    "bytes": 3472735,
-    "code_files": 35,
-    "code_test_files": 15,
-    "code_bytes": 192673,
-    "docs_files": 343,
-    "logs_data_files": 253,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 3,
-    "code_file_share": 0.054,
-    "code_nonmedia_byte_share": 0.0934,
-    "tools": 14,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
       "caption-motion-check",
-      "card-claims-check",
       "harness-submission-entry",
       "issue-triage-selftest-check",
       "manifest-check",
+      "manifest-pipeline",
       "noscript-audit",
       "run-and-record",
       "run-log-index",
@@ -549,6 +594,11 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
