@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-06T19:12:23.914Z",
+  "at": "2026-12-06T19:43:12.522Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -263,7 +263,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-06T01:04:18.810Z",
       "counters": {
-        "observations": 120,
+        "observations": 121,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -381,6 +381,48 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-86-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service was used or paid, and the report does not name the services compared or the checked-list result for x402.freeq.one.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T07:46:24.414Z",
+      "lastObservedAt": "2026-12-06T09:51:34.168Z",
+      "counters": {
+        "observations": 6,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "step: a pay-outside step ended done (own-outside-20261206T095107Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-86/blob/main/work/own-outside-20261206T095107Z.judgement.json)",
+      "escalation": null,
+      "lastTryAt": "2026-12-06T09:51:34.168Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "own-outside-20261206T095107Z@steps-2026-11-30",
+      "closedAt": "2026-12-06T09:51:34.168Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-86/blob/main/work/own-outside-20261206T095107Z.judgement.json",
+        "ranAt": "2026-12-06T09:51:34.168Z",
+        "judgeId": "own-outside-20261206T095107Z"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-86-t-live-check-ledger",
       "artifact": "live-check-ledger",
       "kind": "selfTest",
@@ -437,51 +479,8 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-86-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: x402.freeq.one).",
-      "firstFailureAt": "2026-12-06T12:59:37.741Z",
-      "lastObservedAt": "2026-12-06T12:59:37.741Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-06T12:59:37.741Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T12:59:37.741Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-86-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T12:59:37.741Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: x402.freeq.one).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-06T00:00:11.704Z",
     "version": "watchdog-v1",
