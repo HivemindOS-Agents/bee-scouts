@@ -1,9 +1,18 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-06T10:21:53.117Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-06T11:54:55.700Z",
+  "step": {
+    "id": "hl-86-t-f56aad3a",
+    "kind": "selfTest",
+    "tool": "live-check-ledger",
+    "play": "build",
+    "action": "Make the self-test of tools/live-check-ledger/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-06T11:54:55.700Z"
+  },
+  "reasons": [
+    "rp-86-t-live-check-ledger"
+  ],
   "failures": 2,
   "ignored": 0,
   "pausedAt": null,
@@ -263,7 +272,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-06T01:04:18.810Z",
       "counters": {
-        "observations": 101,
+        "observations": 104,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -421,6 +430,46 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-t-live-check-ledger",
+      "artifact": "live-check-ledger",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "ValueError: line 1: invalid JSON: Extra data: line 1 column 72 (char 71)",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T10:54:15.000Z",
+      "lastObservedAt": "2026-12-06T10:54:15.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-06T10:54:15.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fd0877ecd",
+        "check": "valueerror",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -574,7 +623,6 @@
       "manifest-pipeline",
       "noscript-audit",
       "run-and-record",
-      "run-log-index",
       "run-log-index-fixture-check",
       "space-urls-to-manifest",
       "status-post"
@@ -600,6 +648,11 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-live-check-ledger",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
