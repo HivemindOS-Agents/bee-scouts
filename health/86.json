@@ -1,11 +1,9 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-06T18:41:54.160Z",
+  "status": "ok",
+  "at": "2026-12-06T19:12:23.914Z",
   "step": null,
-  "reasons": [
-    "rp-86-t-live-check-ledger"
-  ],
+  "reasons": [],
   "failures": 2,
   "ignored": 0,
   "pausedAt": null,
@@ -265,7 +263,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-06T01:04:18.810Z",
       "counters": {
-        "observations": 119,
+        "observations": 120,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -386,17 +384,17 @@
       "id": "rp-86-t-live-check-ledger",
       "artifact": "live-check-ledger",
       "kind": "selfTest",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "TypeError: run_merge() takes 1 positional argument but 2 were given",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T17:09:28.000Z",
-      "lastObservedAt": "2026-12-06T17:09:28.000Z",
+      "lastObservedAt": "2026-12-06T18:11:11.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -407,11 +405,12 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47683624513)",
       "escalation": null,
-      "lastTryAt": "2026-12-06T17:09:28.000Z",
+      "lastTryAt": "2026-12-06T18:11:11.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "39e79518540da03aab99cdf5d03e704d512c08a1",
       "regressed": {
         "at": "2026-12-06T17:09:28.000Z",
         "input": "1a9ca089307fe2d813df89c1e8dac25180f846de",
@@ -422,6 +421,18 @@
         "check": "typeerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-06T18:11:11.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47683624513",
+        "ranAt": "2026-12-06T18:11:11.000Z",
+        "sha": "39e79518540da03aab99cdf5d03e704d512c08a1"
+      },
+      "originalAssertion": {
+        "sha256": "5add11ffba5d4706100633d174b829118b0f25feac479fa8060c7480727eefbb",
+        "ranAt": "2026-12-06T18:11:11.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -647,11 +658,6 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-t-live-check-ledger",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
