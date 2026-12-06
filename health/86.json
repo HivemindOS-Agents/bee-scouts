@@ -1,9 +1,18 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-06T13:00:58.900Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-06T18:09:58.017Z",
+  "step": {
+    "id": "hl-86-t-f56aad3a",
+    "kind": "selfTest",
+    "tool": "live-check-ledger",
+    "play": "build",
+    "action": "Make the self-test of tools/live-check-ledger/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-06T18:09:58.017Z"
+  },
+  "reasons": [
+    "rp-86-t-live-check-ledger"
+  ],
   "failures": 2,
   "ignored": 0,
   "pausedAt": null,
@@ -263,7 +272,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-06T01:04:18.810Z",
       "counters": {
-        "observations": 108,
+        "observations": 118,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -384,50 +393,42 @@
       "id": "rp-86-t-live-check-ledger",
       "artifact": "live-check-ledger",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "ValueError: line 1: invalid JSON: Extra data: line 1 column 72 (char 71)",
+      "cause": "TypeError: run_merge() takes 1 positional argument but 2 were given",
       "causeOf": "agent",
-      "firstFailureAt": "2026-12-06T10:54:15.000Z",
-      "lastObservedAt": "2026-12-06T11:56:12.000Z",
+      "firstFailureAt": "2026-12-06T17:09:28.000Z",
+      "lastObservedAt": "2026-12-06T17:09:28.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 0,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-06T11:55:43.021Z"
+        "state": "unknown",
+        "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47646414718)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T11:56:12.000Z",
+      "lastTryAt": "2026-12-06T17:09:28.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "408b05afa77ce1b16ba1a1a108ba3241ae942562",
+      "regressed": {
+        "at": "2026-12-06T17:09:28.000Z",
+        "input": "1a9ca089307fe2d813df89c1e8dac25180f846de",
+        "was": "408b05afa77ce1b16ba1a1a108ba3241ae942562"
+      },
       "fingerprint": {
-        "id": "fd0877ecd",
-        "check": "valueerror",
+        "id": "febff56e6",
+        "check": "typeerror",
         "field": null,
         "seen": 1
-      },
-      "closedAt": "2026-12-06T11:56:12.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47646414718",
-        "ranAt": "2026-12-06T11:56:12.000Z",
-        "sha": "408b05afa77ce1b16ba1a1a108ba3241ae942562"
-      },
-      "originalAssertion": {
-        "sha256": "271481442e55407b6aa713832f61fdc5abb9095e82094939bdcfc1a2f85f19ee",
-        "ranAt": "2026-12-06T11:56:12.000Z",
-        "passed": true
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -622,14 +623,13 @@
   "publishable": {
     "tools": [
       "caption-motion-check",
+      "check-output-to-ledger",
       "harness-submission-entry",
       "issue-triage-selftest-check",
-      "live-check-ledger",
+      "ledger-diff",
       "manifest-check",
       "manifest-pipeline",
-      "noscript-audit",
       "run-and-record",
-      "run-log-index-fixture-check",
       "space-urls-to-manifest",
       "status-post"
     ],
@@ -654,6 +654,11 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-live-check-ledger",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
