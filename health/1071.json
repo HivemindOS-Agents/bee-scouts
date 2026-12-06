@@ -1,10 +1,10 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-06T14:55:05.368Z",
+  "at": "2026-12-06T18:41:59.484Z",
   "step": null,
   "reasons": [],
-  "failures": 2,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -783,6 +783,11 @@
         "field": null,
         "seen": 49
       },
+      "originalAssertion": {
+        "sha256": "a5b2636bf6a7bae7dbf0a9f445ebedd03165759b652c5487ffd98bf6caac3e6f",
+        "ranAt": "2026-12-06T17:36:56.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-05T00:38:23.916Z",
         "receipts": [
@@ -953,18 +958,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
-      "firstFailureAt": "2026-12-06T08:59:11.159Z",
-      "lastObservedAt": "2026-12-06T08:59:11.159Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
+      "firstFailureAt": "2026-12-06T18:40:46.116Z",
+      "lastObservedAt": "2026-12-06T18:40:46.116Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -973,8 +978,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T08:59:11.159Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T08:59:11.159Z",
+      "lastTryAt": "2026-12-06T18:40:46.116Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T18:40:46.116Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1007,6 +1012,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T08:59:11.159Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T18:40:46.116Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
       "filter": "hb141:no-fit"
     }
   ],
