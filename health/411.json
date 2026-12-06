@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-06T14:51:22.615Z",
+  "at": "2026-12-06T18:41:17.828Z",
   "step": null,
   "reasons": [
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -255,18 +255,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: crosscheckapi.com, mpp-tools.fmf-x402.workers.dev).",
-      "firstFailureAt": "2026-12-06T07:25:35.054Z",
-      "lastObservedAt": "2026-12-06T07:25:35.054Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: other; compared: hivemindos-paid-agent-gateway.hivemindos.workers.dev).",
+      "firstFailureAt": "2026-12-06T18:39:58.969Z",
+      "lastObservedAt": "2026-12-06T18:39:58.969Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -275,8 +275,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T07:25:35.054Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T07:25:35.054Z",
+      "lastTryAt": "2026-12-06T18:39:58.969Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T18:39:58.969Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -295,6 +295,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T07:25:35.054Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: crosscheckapi.com, mpp-tools.fmf-x402.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T18:39:58.969Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: other; compared: hivemindos-paid-agent-gateway.hivemindos.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -356,7 +363,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T11:31:35.573Z",
+  "computersAt": "2026-12-06T17:34:04.745Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
