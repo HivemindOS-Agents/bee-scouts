@@ -1,12 +1,11 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-06T00:28:02.931Z",
+  "at": "2026-12-06T00:44:48.826Z",
   "step": null,
   "reasons": [
     "rp-310-t-qwen-backlog-check",
-    "rp-310-l-qwen-backlog-check",
-    "failing: qwen-backlog-check x3",
+    "failing: qwen-backlog-check x4",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 7,
@@ -155,21 +154,21 @@
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "live_check=UNKNOWN",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
-      "lastObservedAt": "2026-12-05T21:28:29.000Z",
+      "lastObservedAt": "2026-12-06T00:12:29.000Z",
       "counters": {
-        "observations": 43,
-        "failedAttempts": 3,
-        "consecutive": 3,
-        "sameCause": 1,
-        "acknowledgedFailed": 2,
+        "observations": 44,
+        "failedAttempts": 4,
+        "consecutive": 4,
+        "sameCause": 2,
+        "acknowledgedFailed": 3,
         "recurrences": 0,
-        "sameCauseRun": 3
+        "sameCauseRun": 4
       },
       "delivery": {
         "state": "acknowledged",
@@ -177,15 +176,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/qwen-backlog-check/. It stays parked until its files change. Latest cause: live_check=UNKNOWN\n- 2026-12-05T12:23:44.000Z failed (not yet delivered): live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47519386561]\n- 2026-12-05T14:42:39.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532021659]",
-      "lastTryAt": "2026-12-05T21:28:29.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 3 after it was delivered) on the self-test of tools/qwen-backlog-check/. It stays parked until its files change. Latest cause: live_check=UNKNOWN\n- 2026-12-05T12:23:44.000Z failed (not yet delivered): live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47519386561]\n- 2026-12-05T14:42:39.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532021659]\n- 2026-12-05T21:28:29.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47571344885]\n- 2026-12-06T00:12:29.000Z failed: live_check=UNKNOWN [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47586484393]",
+      "lastTryAt": "2026-12-06T00:12:29.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 43
+        "seen": 44
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -195,17 +194,17 @@
       "id": "rp-310-l-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool qwen-backlog-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
-      "lastObservedAt": "2026-12-05T18:13:34.071Z",
+      "lastObservedAt": "2026-12-06T00:28:01.297Z",
       "counters": {
         "observations": 27,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -216,11 +215,17 @@
         "at": "2026-12-06T00:12:01.881Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-06T00:12:01.881Z",
+      "lastTryAt": "2026-12-06T00:28:01.297Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-06T00:28:01.297Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-06T00:28:01.297Z"
+      },
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -411,11 +416,6 @@
       {
         "id": "rp-310-t-qwen-backlog-check",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-l-qwen-backlog-check",
-        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
