@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-06T03:01:59.753Z",
+  "at": "2026-12-06T03:34:23.613Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -9,86 +9,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-fixtures-index-preflight",
-      "artifact": "fixtures-index-preflight",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: __pycache__ not excluded",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-16T06:08:52.000Z",
-      "lastObservedAt": "2026-11-16T06:41:04.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-16T06:40:45.086Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43818422930)",
-      "escalation": null,
-      "lastTryAt": "2026-11-16T06:41:04.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-16T06:41:04.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43818422930",
-        "ranAt": "2026-11-16T06:41:04.000Z"
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-547-t-fixtures-index-v4-card-check",
-      "artifact": "fixtures-index-v4-card-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: inline tags card failed: [\"unparseable frontmatter line: '[fixtures, inventory]'\", 'frontmatter tags is empty']",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-17T01:24:05.000Z",
-      "lastObservedAt": "2026-11-17T02:28:15.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-17T01:55:49.871Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44003186303)",
-      "escalation": null,
-      "lastTryAt": "2026-11-17T02:28:15.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-17T02:28:15.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44003186303",
-        "ranAt": "2026-11-17T02:28:15.000Z"
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-547-s-research",
       "artifact": "research",
@@ -863,17 +783,17 @@
       "id": "rp-547-l-opp-547-1233-nomad-release-checker",
       "artifact": "opp-547-1233-nomad-release-checker",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool opp-547-1233-nomad-release-checker is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-05T15:13:59.705Z",
-      "lastObservedAt": "2026-12-05T21:16:44.858Z",
+      "lastObservedAt": "2026-12-06T03:18:12.727Z",
       "counters": {
-        "observations": 48,
+        "observations": 49,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -884,11 +804,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #864 came back REPRODUCED at 1a5cd97",
       "escalation": null,
-      "lastTryAt": "2026-12-05T15:13:59.705Z",
+      "lastTryAt": "2026-12-06T03:18:12.727Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-06T03:18:12.727Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "1a5cd97",
+        "ranAt": "2026-12-06T03:18:12.727Z"
+      },
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
@@ -931,7 +857,7 @@
       },
       "originalAssertion": {
         "sha256": "079bc520ba6a5db6ee8a27e4dbdf3360c0df69ad7db47a221b40a046b436be32",
-        "ranAt": "2026-12-06T01:41:45.000Z",
+        "ranAt": "2026-12-06T02:47:16.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -948,17 +874,17 @@
       "id": "rp-547-l-opp-547-2002-artifact-link-lint",
       "artifact": "opp-547-2002-artifact-link-lint",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool opp-547-2002-artifact-link-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#864), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-05T21:16:44.858Z",
-      "lastObservedAt": "2026-12-05T21:16:44.858Z",
+      "lastObservedAt": "2026-12-06T03:18:12.727Z",
       "counters": {
-        "observations": 23,
+        "observations": 24,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -969,11 +895,17 @@
         "at": "2026-12-05T21:50:07.511Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-05T21:50:07.511Z",
+      "lastTryAt": "2026-12-06T03:18:12.727Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-06T03:18:12.727Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-06T03:18:12.727Z"
+      },
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
@@ -1108,7 +1040,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-05T21:16:44.075Z",
+  "computersAt": "2026-12-06T03:18:12.221Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
@@ -1222,19 +1154,9 @@
         "cause_class": "external"
       },
       {
-        "id": "rp-547-l-opp-547-1233-nomad-release-checker",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
-      },
-      {
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-l-opp-547-2002-artifact-link-lint",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
       }
     ],
     "needsFunding": false
