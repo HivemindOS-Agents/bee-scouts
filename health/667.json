@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-05T23:55:02.140Z",
+  "at": "2026-12-06T00:58:09.769Z",
   "step": null,
   "reasons": [
     "rp-667-s-propose",
@@ -105,7 +105,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-05T02:39:20.023Z",
       "counters": {
-        "observations": 1244,
+        "observations": 1246,
         "failedAttempts": 9,
         "consecutive": 2,
         "sameCause": 1,
@@ -254,64 +254,21 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
-    },
-    {
-      "id": "rp-667-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agent-data-tools.revmesh2074.workers.dev, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
-      "firstFailureAt": "2026-12-04T04:43:44.907Z",
-      "lastObservedAt": "2026-12-04T04:43:44.907Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-04T04:43:44.907Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-06T04:43:44.907Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-667-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-04T04:43:44.907Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best, agent-data-tools.revmesh2074.workers.dev, agensi.opendata.best, denk.halowerk.com, tanod.dev).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
-    "at": "2026-12-05T00:33:23.524Z",
+    "at": "2026-12-06T00:58:01.212Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 8 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 9 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 21,
-    "elapsedMs": 3300,
+    "elapsedMs": 2974,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -366,11 +323,11 @@
   "computers": [],
   "computersAt": "2026-12-05T22:52:24.639Z",
   "rateLimits": {
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
-        "today": 1,
+        "today": 0,
         "week": 1,
         "rising": false
       }
