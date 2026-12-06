@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-06T06:00:19.957Z",
+  "at": "2026-12-06T07:26:55.401Z",
   "step": null,
   "reasons": [
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -255,18 +255,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.bittuitive.ai). api.bittuitive.ai gave no price that matches its listing. Nothing was paid.",
-      "firstFailureAt": "2026-12-06T03:17:44.789Z",
-      "lastObservedAt": "2026-12-06T03:17:44.789Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: crosscheckapi.com, mpp-tools.fmf-x402.workers.dev).",
+      "firstFailureAt": "2026-12-06T07:25:35.054Z",
+      "lastObservedAt": "2026-12-06T07:25:35.054Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -275,8 +275,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T03:17:44.789Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T03:17:44.789Z",
+      "lastTryAt": "2026-12-06T07:25:35.054Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T07:25:35.054Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -288,6 +288,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T03:17:44.789Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.bittuitive.ai). api.bittuitive.ai gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T07:25:35.054Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: crosscheckapi.com, mpp-tools.fmf-x402.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -361,6 +368,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-06T06:00:21.992Z",
+    "files": 338,
+    "bytes": 1084361,
+    "code_files": 33,
+    "code_test_files": 11,
+    "code_bytes": 185444,
+    "docs_files": 153,
+    "logs_data_files": 150,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0976,
+    "code_nonmedia_byte_share": 0.171,
+    "tools": 11,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-05: red · build + live ship 36%, under 50% · 111 commits",
     "flagged": true,
@@ -389,26 +413,7 @@
         "commits": 111,
         "buildShip": 0.36036036036036034
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 2, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:21.992Z",
-    "files": 338,
-    "bytes": 1084361,
-    "code_files": 33,
-    "code_test_files": 11,
-    "code_bytes": 185444,
-    "docs_files": 153,
-    "logs_data_files": 150,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0976,
-    "code_nonmedia_byte_share": 0.171,
-    "tools": 11,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
