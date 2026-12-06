@@ -1,12 +1,12 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-06T06:00:19.957Z",
+  "at": "2026-12-06T06:36:53.877Z",
   "step": null,
   "reasons": [
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -187,7 +187,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-06T04:14:59.749Z",
       "counters": {
-        "observations": 1097,
+        "observations": 1112,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -221,7 +221,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-05T20:53:18.782Z",
       "counters": {
-        "observations": 662,
+        "observations": 672,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 2,
@@ -392,18 +392,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-artifact-eta.vercel.app, x402.opendata.best, agensi.opendata.best, denk.halowerk.com).",
-      "firstFailureAt": "2026-12-06T00:12:12.086Z",
-      "lastObservedAt": "2026-12-06T00:12:12.086Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev, daten.…",
+      "firstFailureAt": "2026-12-06T06:35:32.051Z",
+      "lastObservedAt": "2026-12-06T06:35:32.051Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -412,8 +412,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T00:12:12.086Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T00:12:12.086Z",
+      "lastTryAt": "2026-12-06T06:35:32.051Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T06:35:32.051Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -425,6 +425,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T00:12:12.086Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-artifact-eta.vercel.app, x402.opendata.best, agensi.opendata.best, denk.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T06:35:32.051Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev, daten.…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -494,6 +501,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-06T06:00:21.819Z",
+    "files": 358,
+    "bytes": 1259911,
+    "code_files": 15,
+    "code_test_files": 7,
+    "code_bytes": 107905,
+    "docs_files": 151,
+    "logs_data_files": 190,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0419,
+    "code_nonmedia_byte_share": 0.0856,
+    "tools": 7,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-05: red · build + live ship 35%, under 50% · 134 commits",
     "flagged": true,
@@ -534,26 +558,7 @@
         "commits": 134,
         "buildShip": 0.35074626865671643
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 3, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:21.819Z",
-    "files": 358,
-    "bytes": 1259911,
-    "code_files": 15,
-    "code_test_files": 7,
-    "code_bytes": 107905,
-    "docs_files": 151,
-    "logs_data_files": 190,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0419,
-    "code_nonmedia_byte_share": 0.0856,
-    "tools": 7,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
