@@ -1,13 +1,10 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-06T00:51:58.027Z",
+  "status": "ok",
+  "at": "2026-12-06T01:08:15.268Z",
   "step": null,
-  "reasons": [
-    "rp-547-t-opp-547-2002-artifact-link-lint",
-    "failing: opp-547-2002-artifact-link-lint x6"
-  ],
-  "failures": 6,
+  "reasons": [],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -874,7 +871,7 @@
       "firstFailureAt": "2026-12-05T15:13:59.705Z",
       "lastObservedAt": "2026-12-05T21:16:44.858Z",
       "counters": {
-        "observations": 40,
+        "observations": 41,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -932,9 +929,15 @@
         "field": null,
         "seen": 13
       },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "testEditHold": {
+        "since": "2026-12-06T00:37:15.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-547-l-opp-547-2002-artifact-link-lint",
@@ -948,7 +951,7 @@
       "firstFailureAt": "2026-12-05T21:16:44.858Z",
       "lastObservedAt": "2026-12-05T21:16:44.858Z",
       "counters": {
-        "observations": 15,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1220,8 +1223,8 @@
       },
       {
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-l-opp-547-2002-artifact-link-lint",
