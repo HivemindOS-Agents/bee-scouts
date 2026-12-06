@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "paused",
-  "at": "2026-12-06T09:28:22.169Z",
+  "at": "2026-12-06T11:41:16.804Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -11,10 +11,10 @@
     "openedAt": "2026-12-04T18:27:36.822Z"
   },
   "reasons": [
-    "its step on attribution-docs- has been open 39 h",
-    "3 tries at it failed"
+    "its step on attribution-docs- has been open 41 h",
+    "11 tries at it failed"
   ],
-  "failures": 3,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": "2026-12-05T18:32:57.466Z",
   "ticket": null,
@@ -1021,14 +1021,14 @@
       "firstFailureAt": "2026-12-05T11:38:33.710Z",
       "lastObservedAt": "2026-12-05T11:38:33.710Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1045,13 +1045,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-04T11:29:06.463Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -1225,6 +1218,7 @@
     "tools": [
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
+      "attribution-docs-check",
       "attribution-docs-check-fixtures-run-lines",
       "bankr-skill-checker",
       "hf-card-lint-action",
