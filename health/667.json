@@ -1,14 +1,13 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-06T00:58:09.769Z",
+  "at": "2026-12-06T06:00:19.957Z",
   "step": null,
   "reasons": [
-    "rp-667-s-propose",
     "rp-667-s-agents",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -100,14 +99,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "It did not act on huggingface/datasets: it could not tell from \"Agent-generated issues and pull requests are held to the same standards as human-written ones: they need a real use case, a runnable re…",
+      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-05T02:39:20.023Z",
+      "lastObservedAt": "2026-12-06T03:00:26.765Z",
       "counters": {
-        "observations": 1246,
-        "failedAttempts": 9,
-        "consecutive": 2,
+        "observations": 1251,
+        "failedAttempts": 10,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -120,7 +119,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T02:39:20.023Z",
+      "lastTryAt": "2026-12-06T03:00:26.765Z",
       "receiver": null,
       "suspended": null,
       "cause_code": "step-failed",
@@ -321,7 +320,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-05T22:52:24.639Z",
+  "computersAt": "2026-12-06T05:02:13.385Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
@@ -333,33 +332,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-05T06:00:20.971Z",
-    "files": 492,
-    "bytes": 1876135,
-    "code_files": 11,
-    "code_test_files": 4,
-    "code_bytes": 43755,
-    "docs_files": 331,
-    "logs_data_files": 143,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 4,
-    "code_file_share": 0.0224,
-    "code_nonmedia_byte_share": 0.029,
-    "tools": 4,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-04: red · build + live ship 38%, under 50% · 110 commits",
+    "line": "Focus 2026-12-05: red · build + live ship 30%, under 50% · 79 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-28",
-        "verdict": "RED",
-        "commits": 21,
-        "buildShip": null
-      },
       {
         "day": "2026-11-29",
         "verdict": "AMBER",
@@ -395,8 +371,33 @@
         "verdict": "RED",
         "commits": 110,
         "buildShip": 0.38181818181818183
+      },
+      {
+        "day": "2026-12-05",
+        "verdict": "RED",
+        "commits": 79,
+        "buildShip": 0.3037974683544304
       }
-    ]
+    ],
+    "cost": "Last 7 days: 57 steps, $0.00 known, 57 with no cost read.",
+    "noop": "No-op steps 27, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-06T06:00:21.936Z",
+    "files": 530,
+    "bytes": 1973050,
+    "code_files": 15,
+    "code_test_files": 4,
+    "code_bytes": 60563,
+    "docs_files": 350,
+    "logs_data_files": 158,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 4,
+    "code_file_share": 0.0283,
+    "code_nonmedia_byte_share": 0.0377,
+    "tools": 4,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -419,8 +420,8 @@
     "shown": [
       {
         "id": "rp-667-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-667-s-agents",
