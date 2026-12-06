@@ -1,11 +1,10 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-06T15:10:47.688Z",
+  "at": "2026-12-06T15:27:20.101Z",
   "step": null,
   "reasons": [
     "rp-310-t-qwen-backlog-check",
-    "rp-310-t-receipt-lint",
     "rp-310-l-receipt-lint",
     "failing: qwen-backlog-check x6",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -164,7 +163,7 @@
       "firstFailureAt": "2026-12-05T12:23:44.000Z",
       "lastObservedAt": "2026-12-06T06:29:24.000Z",
       "counters": {
-        "observations": 108,
+        "observations": 109,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 2,
@@ -186,7 +185,7 @@
         "id": "fb60ef515",
         "check": "live_check=unknown",
         "field": null,
-        "seen": 108
+        "seen": 109
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -236,17 +235,17 @@
       "id": "rp-310-t-receipt-lint",
       "artifact": "receipt-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "json.decoder.JSONDecodeError: Expecting ',' delimiter: line 9 column 13 (char 446)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T11:54:57.000Z",
-      "lastObservedAt": "2026-12-06T11:54:57.000Z",
+      "lastObservedAt": "2026-12-06T14:55:18.000Z",
       "counters": {
         "observations": 13,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -257,16 +256,29 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47663677605)",
       "escalation": null,
-      "lastTryAt": "2026-12-06T11:54:57.000Z",
+      "lastTryAt": "2026-12-06T14:55:18.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "c3208c78edd9f5a947280bb5b6c77577b31d348f",
       "fingerprint": {
         "id": "feed65c5d",
         "check": "json.decoder.jsondecodeerror",
         "field": null,
         "seen": 13
+      },
+      "closedAt": "2026-12-06T14:55:18.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47663677605",
+        "ranAt": "2026-12-06T14:55:18.000Z",
+        "sha": "c3208c78edd9f5a947280bb5b6c77577b31d348f"
+      },
+      "originalAssertion": {
+        "sha256": "a650adf28d84361f3d495e29fc4e9a2294f53b5f9488c1cbbd66b345fc9c8956",
+        "ranAt": "2026-12-06T14:55:18.000Z",
+        "passed": true
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -284,7 +296,7 @@
       "firstFailureAt": "2026-12-06T12:41:56.284Z",
       "lastObservedAt": "2026-12-06T12:41:56.284Z",
       "counters": {
-        "observations": 12,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -487,6 +499,7 @@
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
+      "receipt-lint",
       "research-receipt-lint",
       "two-source-check"
     ],
@@ -504,11 +517,6 @@
     "shown": [
       {
         "id": "rp-310-t-qwen-backlog-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-t-receipt-lint",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
