@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-06T06:00:19.957Z",
+  "at": "2026-12-06T09:00:27.774Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -942,18 +942,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
-      "firstFailureAt": "2026-12-05T22:04:11.560Z",
-      "lastObservedAt": "2026-12-05T22:04:11.560Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-06T08:59:11.159Z",
+      "lastObservedAt": "2026-12-06T08:59:11.159Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -962,8 +962,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T22:04:11.560Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-07T22:04:11.560Z",
+      "lastTryAt": "2026-12-06T08:59:11.159Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T08:59:11.159Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -989,6 +989,13 @@
       "play": "pay-outside",
       "at": "2026-12-05T22:04:11.560Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T08:59:11.159Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1075,7 +1082,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-06T02:41:14.945Z",
+  "computersAt": "2026-12-06T08:41:35.700Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
@@ -1098,6 +1105,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-06T06:00:21.899Z",
+    "files": 1929,
+    "bytes": 9200322,
+    "code_files": 122,
+    "code_test_files": 55,
+    "code_bytes": 630581,
+    "docs_files": 1081,
+    "logs_data_files": 698,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 3,
+    "code_file_share": 0.0632,
+    "code_nonmedia_byte_share": 0.1011,
+    "tools": 54,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-05: red · build + live ship 16%, under 50% · 249 commits",
@@ -1145,26 +1169,7 @@
         "commits": 249,
         "buildShip": 0.1566265060240964
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 9, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:21.899Z",
-    "files": 1929,
-    "bytes": 9200322,
-    "code_files": 122,
-    "code_test_files": 55,
-    "code_bytes": 630581,
-    "docs_files": 1081,
-    "logs_data_files": 698,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 3,
-    "code_file_share": 0.0632,
-    "code_nonmedia_byte_share": 0.1011,
-    "tools": 54,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
