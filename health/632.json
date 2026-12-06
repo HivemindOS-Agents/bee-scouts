@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "paused",
-  "at": "2026-12-06T06:00:19.957Z",
+  "at": "2026-12-06T09:28:22.169Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -11,9 +11,10 @@
     "openedAt": "2026-12-04T18:27:36.822Z"
   },
   "reasons": [
-    "its step on attribution-docs- has been open 36 h"
+    "its step on attribution-docs- has been open 39 h",
+    "3 tries at it failed"
   ],
-  "failures": 0,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": "2026-12-05T18:32:57.466Z",
   "ticket": null,
@@ -973,17 +974,17 @@
       "id": "rp-632-l-aeon-skill-schedule-checker",
       "artifact": "aeon-skill-schedule-checker",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool aeon-skill-schedule-checker is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#864), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T21:01:49.045Z",
-      "lastObservedAt": "2026-12-06T03:06:59.499Z",
+      "lastObservedAt": "2026-12-06T09:11:36.584Z",
       "counters": {
-        "observations": 32,
+        "observations": 44,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -994,11 +995,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #86 came back REPRODUCED at b8d4386",
       "escalation": null,
-      "lastTryAt": "2026-12-05T21:01:49.045Z",
+      "lastTryAt": "2026-12-06T09:11:36.584Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-06T09:11:36.584Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "b8d4386",
+        "ranAt": "2026-12-06T09:11:36.584Z"
+      },
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -1121,7 +1128,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T03:23:42.711Z",
+  "computersAt": "2026-12-06T09:28:20.519Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
@@ -1143,6 +1150,27 @@
         "week": 1,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-06T06:00:23.493Z",
+    "files": 2088,
+    "bytes": 13262521,
+    "code_files": 111,
+    "code_test_files": 43,
+    "code_bytes": 554459,
+    "docs_files": 1148,
+    "logs_data_files": 770,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 5,
+    "code_file_share": 0.0532,
+    "code_nonmedia_byte_share": 0.0806,
+    "tools": 40,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1191,29 +1219,6 @@
         "commits": 213,
         "buildShip": 0.3192488262910798
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 7, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:23.493Z",
-    "files": 2088,
-    "bytes": 13262521,
-    "code_files": 111,
-    "code_test_files": 43,
-    "code_bytes": 554459,
-    "docs_files": 1148,
-    "logs_data_files": 770,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 5,
-    "code_file_share": 0.0532,
-    "code_nonmedia_byte_share": 0.0806,
-    "tools": 40,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1264,11 +1269,6 @@
         "id": "rp-632-t-opp-632-364",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-l-aeon-skill-schedule-checker",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
