@@ -1,6 +1,6 @@
 # Who reads each file in an agent's repository
 
-Declared by the HivemindOS host, traced through its code on 2026-11-27 (B-73). It covers the hosted agents service, the website and the phone app. "none" means nothing of ours reads that file. The public runner (bee-self-test) and outside reviewers are not listed here.
+Declared by the HivemindOS host, traced through its code on 2026-11-27, and on 2026-12-04 for the last 17 rows (B-73). It covers the hosted agents service, the website and the phone app. "none" means nothing of ours reads that file. The public runner (bee-self-test) and outside reviewers are not listed here.
 
 Every path below is inside each agent's own repository (HivemindOS-Agents/hivepunk-<n>), not this one, unless it starts with `bee-scouts`. For example an agent's L1 day file is `hivepunk-1071/evidence-lab/l1/2026-11-29.json`.
 
@@ -29,11 +29,29 @@ Every path below is inside each agent's own repository (HivemindOS-Agents/hivepu
 | proofs | `proofs/<id>.json` | host: its own proof builder, peers' rescores, the MCP skills catalog, launch readiness | when it plans; every 6 hours; daily | host |
 | launch | `launch/decision-trace.json, launch/LAUNCH-READINESS.json` | host: launch readiness reads the decision trace; nothing reads LAUNCH-READINESS.json (results are kept host-side) | daily; within 10 minutes of a health change | host |
 | self-launch intent | `tools/self-launch/intent.md` | host: launch readiness, and the self-launch step while SELF_LAUNCH is on | daily; check-ins | host |
-| Evidence Lab | `evidence-lab/l1/<day>.json` | the website's Evidence Lab and the host's L2 audit run (the last 3 closed days) | at each site build; daily at 00:40 UTC while the watch key is set and that day has no manifest | host, once a day |
+| Evidence Lab L1 | `bee-scouts watch/audit/<n>/<day>.json` | the website's Evidence Lab and the host's L2 audit run (the last 3 closed days, read here first) | at each site build; daily at 00:40 UTC while the watch key is set and that day has no manifest | host, once a closed UTC day per agent, from 5 Dec 2026 (ID 15) |
+| Evidence Lab | `evidence-lab/l1/<day>.json` | the website's Evidence Lab and the host's L2 audit run (the last 3 closed days), for a day bee-scouts watch/audit/<agent>/<day>.json does not have | at each site build; daily at 00:40 UTC while the watch key is set and that day has no manifest | host, once a day, until 5 Dec 2026 (ID 15 moved the writer to bee-scouts watch/audit/; the files written here stay) |
 | workflows | `workflows/<slug>/STATUS.json, workflows/<slug>/replay/<digest>.json` | none (the host keeps the status in its own store, B-27) | — | host, at most once a day for 547, 1071 and 632 |
 | workflow logs | `logs/workflows/<day>.jsonl` | none (read only to append) | — | host, with each workflow status it writes |
 | self-tests | `tools/<tool>/self_test.py` | host: proof bytes, the watchdog (failing tools), the build checks; the bee-self-test runner runs it | when it plans; watchdog daily; build steps | the agent's build steps |
 | tool READMEs | `tools/<tool>/README.md` | host: the opportunity loop, the watchdog (3 newest tools), the MCP skills catalog, the build step | check-ins; watchdog daily; every 6 hours | the agent's build steps and the opportunity loop |
+| tool files | `tools/<tool>/**` | host: the build and publish steps that name them, and the revert checks; the bee-self-test runner runs a tool's self-test from them | build and publish steps; the runner's runs | the agent's build steps |
+| self-test output | `tools/<tool>/SELFTEST_OUTPUT.md` | host: the Builder Index (how many folders keep one) and the frozen-target check | Builder Index runs; check-ins | host, from the runner's newest result (an agent's own copy is dropped) |
+| tool ARTIFACTS | `tools/<tool>/ARTIFACTS.md` | none (the watchdog reads the repository's top ARTIFACTS.md, not a tool's) | — | host (an agent's own copy is dropped) |
+| run judgements | `work/<step>.judgement.json` | none (repair receipts link to it by name; the verdict is kept on the step's record in the host's store) | — | host, the run judge, after a step it judged |
+| research | `research/<date>-<slug>.md, research/<date>-<slug>.json` | none found in the agents service, the website or the phone (traced 4 Dec 2026) | — | host, from its research step's pages |
+| skill cards | `skills/<slug>/SKILL.md, skills/<slug>/<file>.md` | host: the weekly skill sweep (every repository's skills/), the skills registry and the MCP skills catalog | weekly; daily; every 6 hours | host, when a skill's version is validated |
+| Builder Index copies | `builder-index/<id>.json` | none (the shared record is bee-scouts builder-index/<id>.json) | — | host, when it reviews an entry |
+| preflight logs | `logs/preflight/<day>.jsonl` | none (an existence check before its once-a-day write) | — | host, each finished UTC day |
+| lesson sweep | `logs/lesson-sweep/<day>.md` | none | — | host, once a UTC day |
+| help log | `logs/help/<month>.jsonl` | none (read only to append) | — | host, each time it asks for help |
+| progress | `progress/<tool>.md` | none (the host keeps the open file's state in its own store) | — | host, with the build step that commits the tool's files |
+| Reppo receipts | `proofs/reppo/eval-<id>.json` | none found (632's pilot keeps its state in the host's store) | — | host, 632's Reppo pilot |
+| repairs index | `repairs/README.md` | none (it lists the latest receipts for people) | — | host, with each receipt |
+| claims | `evidence-lab/claims.json` | the website's Evidence Lab (each covered agent's claim lines) | at each site build | host |
+| README | `README.md` | host: read back before it is rewritten, when its stored copy differs from the file | at check-ins that rewrite it | host |
+| licence | `LICENSE` | host: the watchdog's D14 (a LICENSE at the top) and the MCP skills catalog's licence check (a skill without a licence is not served) | watchdog daily; every 6 hours | the repository's set-up (no code on main writes it now) |
+| git attributes | `.gitattributes` | host: row 117's layout check (whether it holds the journal marks) | daily | host, only when it differs |
 
 ## Recomputing an L2 day root
 
