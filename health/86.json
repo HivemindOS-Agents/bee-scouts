@@ -1,11 +1,9 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-06T07:47:44.030Z",
+  "status": "ok",
+  "at": "2026-12-06T10:21:53.117Z",
   "step": null,
-  "reasons": [
-    "rp-86-s-pay-outside"
-  ],
+  "reasons": [],
   "failures": 2,
   "ignored": 0,
   "pausedAt": null,
@@ -265,7 +263,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-06T01:04:18.810Z",
       "counters": {
-        "observations": 96,
+        "observations": 101,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -386,17 +384,17 @@
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "No vetted service was used or paid, and the report does not name the services compared or the checked-list result for x402.freeq.one.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T07:46:24.414Z",
-      "lastObservedAt": "2026-12-06T07:46:24.414Z",
+      "lastObservedAt": "2026-12-06T09:51:34.168Z",
       "counters": {
-        "observations": 1,
+        "observations": 6,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -407,11 +405,19 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a pay-outside step ended done (own-outside-20261206T095107Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-86/blob/main/work/own-outside-20261206T095107Z.judgement.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-06T07:46:24.414Z",
+      "lastTryAt": "2026-12-06T09:51:34.168Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "own-outside-20261206T095107Z@steps-2026-11-30",
+      "closedAt": "2026-12-06T09:51:34.168Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-86/blob/main/work/own-outside-20261206T095107Z.judgement.json",
+        "ranAt": "2026-12-06T09:51:34.168Z",
+        "judgeId": "own-outside-20261206T095107Z"
+      },
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -570,8 +576,8 @@
       "run-and-record",
       "run-log-index",
       "run-log-index-fixture-check",
-      "self-test-run-index",
-      "space-urls-to-manifest"
+      "space-urls-to-manifest",
+      "status-post"
     ],
     "rejectedPlans": 0
   },
@@ -594,11 +600,6 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-s-pay-outside",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
