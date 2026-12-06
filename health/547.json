@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-06T06:00:19.957Z",
+  "at": "2026-12-06T06:17:49.937Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -1001,44 +1001,6 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 6 episodes in 14 days (episodes 2, 3, 4, 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-11-29T10:59:32.905Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-09T03:55:15.330Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
   "computersAt": "2026-12-06T03:18:12.221Z",
   "rateLimits": {
@@ -1050,6 +1012,30 @@
         "week": 1,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-06T06:00:21.754Z",
+    "files": 2336,
+    "bytes": 12067709,
+    "code_files": 136,
+    "code_test_files": 52,
+    "code_bytes": 688141,
+    "docs_files": 1323,
+    "logs_data_files": 840,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 3,
+    "code_file_share": 0.0582,
+    "code_nonmedia_byte_share": 0.0811,
+    "tools": 58,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1098,32 +1084,6 @@
         "commits": 235,
         "buildShip": 0.33191489361702126
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 8, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:21.754Z",
-    "files": 2336,
-    "bytes": 12067709,
-    "code_files": 136,
-    "code_test_files": 52,
-    "code_bytes": 688141,
-    "docs_files": 1323,
-    "logs_data_files": 840,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 3,
-    "code_file_share": 0.0582,
-    "code_nonmedia_byte_share": 0.0811,
-    "tools": 58,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
