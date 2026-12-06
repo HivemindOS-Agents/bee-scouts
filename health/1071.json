@@ -1,9 +1,18 @@
 {
   "agent": "1071",
-  "status": "ok",
-  "at": "2026-12-06T18:41:59.484Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-06T20:18:38.850Z",
+  "step": {
+    "id": "hl-1071-t-b8e55751",
+    "kind": "selfTest",
+    "tool": "artifacts-check",
+    "play": "build",
+    "action": "Make the self-test of tools/artifacts-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-06T20:18:38.850Z"
+  },
+  "reasons": [
+    "rp-1071-t-artifacts-check"
+  ],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -952,6 +961,46 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-1071-t-artifacts-check",
+      "artifact": "artifacts-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "SyntaxError: '(' was never closed",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T19:46:51.000Z",
+      "lastObservedAt": "2026-12-06T19:46:51.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-06T19:46:51.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f7b0ec6ae",
+        "check": "syntaxerror",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1203,7 +1252,6 @@
       "json-file-check",
       "markdown-link-check",
       "oak-pinned-dataset-builder",
-      "text-encoding-check",
       "x402-robinhood-claims-register"
     ],
     "rejectedPlans": 0
@@ -1237,6 +1285,11 @@
         "id": "rp-1071-t-texel-skills-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-artifacts-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
