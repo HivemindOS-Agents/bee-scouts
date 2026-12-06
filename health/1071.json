@@ -1,11 +1,9 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-06T20:35:12.567Z",
+  "status": "ok",
+  "at": "2026-12-06T20:51:09.118Z",
   "step": null,
-  "reasons": [
-    "rp-1071-t-artifacts-check"
-  ],
+  "reasons": [],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -957,17 +955,17 @@
       "id": "rp-1071-t-artifacts-check",
       "artifact": "artifacts-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "SyntaxError: '(' was never closed",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T19:46:51.000Z",
-      "lastObservedAt": "2026-12-06T19:46:51.000Z",
+      "lastObservedAt": "2026-12-06T20:19:40.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -978,16 +976,29 @@
         "at": "2026-12-06T20:19:16.972Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47696902416)",
       "escalation": null,
-      "lastTryAt": "2026-12-06T20:19:16.972Z",
+      "lastTryAt": "2026-12-06T20:19:40.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "d039af171211f89d2d4fb7a0d8be3233d2e3a8b8",
       "fingerprint": {
         "id": "f7b0ec6ae",
         "check": "syntaxerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-06T20:19:40.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47696902416",
+        "ranAt": "2026-12-06T20:19:40.000Z",
+        "sha": "d039af171211f89d2d4fb7a0d8be3233d2e3a8b8"
+      },
+      "originalAssertion": {
+        "sha256": "39b9e50989a5ca7cfb6769d61adecaf310bddd2f3e890a3e5d557605fa00f878",
+        "ranAt": "2026-12-06T20:19:40.000Z",
+        "passed": true
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -1239,6 +1250,7 @@
   "publishable": {
     "tools": [
       "agent-app-lint",
+      "artifacts-check",
       "csv-schema-check",
       "cursor-restore-retry",
       "file-hash-check",
@@ -1278,11 +1290,6 @@
         "id": "rp-1071-t-texel-skills-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-t-artifacts-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
