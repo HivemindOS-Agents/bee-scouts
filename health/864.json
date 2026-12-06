@@ -1,12 +1,12 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-06T06:36:53.877Z",
+  "at": "2026-12-06T18:43:18.127Z",
   "step": null,
   "reasons": [
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -187,7 +187,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-06T04:14:59.749Z",
       "counters": {
-        "observations": 1112,
+        "observations": 1268,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -221,7 +221,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-05T20:53:18.782Z",
       "counters": {
-        "observations": 672,
+        "observations": 776,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 2,
@@ -392,18 +392,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev, daten.…",
-      "firstFailureAt": "2026-12-06T06:35:32.051Z",
-      "lastObservedAt": "2026-12-06T06:35:32.051Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
+      "firstFailureAt": "2026-12-06T18:42:00.623Z",
+      "lastObservedAt": "2026-12-06T18:42:00.623Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -412,8 +412,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T06:35:32.051Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T06:35:32.051Z",
+      "lastTryAt": "2026-12-06T18:42:00.623Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T18:42:00.623Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -432,6 +432,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T06:35:32.051Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev, daten.…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-06T18:42:00.623Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -489,7 +496,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T01:32:44.247Z",
+  "computersAt": "2026-12-06T13:49:35.962Z",
   "rateLimits": {
     "day": "2026-12-06",
     "hosts": [
