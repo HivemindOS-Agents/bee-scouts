@@ -1,15 +1,8 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-05T23:43:18.902Z",
-  "step": {
-    "id": "hl-1071-t-8af42345",
-    "kind": "selfTest",
-    "tool": "agent-app-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/agent-app-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-05T23:43:18.902Z"
-  },
+  "at": "2026-12-06T00:00:28.521Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-agent-app-lint"
   ],
@@ -912,13 +905,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-05T23:44:04.183Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T23:11:08.000Z",
+      "lastTryAt": "2026-12-05T23:44:04.183Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -990,10 +983,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-05T00:05:35.107Z",
+    "at": "2026-12-06T00:00:14.443Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
@@ -1001,13 +994,10 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2812,
+    "elapsedMs": 3170,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-1071-D22-tools/cursor-restore-wrap/cursor_restore_wrap.py",
-        "wd-1071-D22-tools/cursor-restore-check/cursor_restore_check.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1071,18 +1061,12 @@
   ],
   "computersAt": "2026-12-05T20:25:26.914Z",
   "rateLimits": {
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
         "today": 0,
-        "week": 2,
-        "rising": false
-      },
-      {
-        "host": "github.com",
-        "today": 0,
-        "week": 2,
+        "week": 1,
         "rising": false
       },
       {
