@@ -1,12 +1,12 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2026-12-07T06:46:30.154Z",
+  "at": "2026-12-07T18:42:16.488Z",
   "step": null,
   "reasons": [
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -811,8 +811,8 @@
         "seen": 1
       },
       "originalAssertion": {
-        "sha256": "079bc520ba6a5db6ee8a27e4dbdf3360c0df69ad7db47a221b40a046b436be32",
-        "ranAt": "2026-12-07T05:42:31.000Z",
+        "sha256": "58fcb2123bec24dd23e8a32751731606eb330dc02f4b26d84553f12e5562d3d0",
+        "ranAt": "2026-12-07T17:36:16.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -919,18 +919,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent.pocket.network, code.halowerk.com).",
-      "firstFailureAt": "2026-12-06T18:32:25.631Z",
-      "lastObservedAt": "2026-12-06T18:32:25.631Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-artifact-eta.vercel.app, agensi.opendata.best, x402.opendata.best, agent402.tools, agent-data-tools.revmesh2074.wo…",
+      "firstFailureAt": "2026-12-07T18:40:51.571Z",
+      "lastObservedAt": "2026-12-07T18:40:51.571Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -939,8 +939,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T18:32:25.631Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T18:32:25.631Z",
+      "lastTryAt": "2026-12-07T18:40:51.571Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T18:40:51.571Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -966,6 +966,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T18:32:25.631Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent.pocket.network, code.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-07T18:40:51.571Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-artifact-eta.vercel.app, agensi.opendata.best, x402.opendata.best, agent402.tools, agent-data-tools.revmesh2074.wo…",
       "filter": "hb141:no-fit"
     },
     {
@@ -1006,7 +1013,7 @@
   "plays": {
     "publish-dataset": {
       "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 6 episodes in 14 days (episodes 2, 3, 4, 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
+      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 3, 4, 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
       "since": "2026-11-29T10:59:32.905Z",
       "reopenOn": [
         "fewer than 3 episodes in 14 days (2026-12-09T03:55:15.330Z)"
@@ -1042,7 +1049,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T04:04:51.064Z",
+  "computersAt": "2026-12-07T16:29:26.698Z",
   "rateLimits": {
     "day": "2026-12-07",
     "hosts": [
