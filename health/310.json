@@ -1,8 +1,15 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-07T13:57:43.423Z",
-  "step": null,
+  "at": "2026-12-07T15:34:13.582Z",
+  "step": {
+    "id": "hl-310-t-64e168e1",
+    "kind": "selfTest",
+    "tool": "qwen-backlog-check",
+    "play": "build",
+    "action": "Make the check of tools/qwen-backlog-check/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-07T15:34:13.582Z"
+  },
   "reasons": [
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -311,12 +318,17 @@
       "lastTryAt": "2026-12-07T13:56:33.249Z",
       "receiver": null,
       "suspended": null,
+      "originalAssertion": {
+        "sha256": "ebddab938ce92865fbb4fd9e423fa0ce16498be7d139e33b420496cd4fd0df2d",
+        "ranAt": "2026-12-07T15:02:34.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-07T13:23:49.562Z",
         "receipts": [
           "rp-310-t-qwen-backlog-check--e2"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-07T15:34:12.988Z",
         "peerAskedAt": null
       },
       "cause_code": "test-edit-green",
