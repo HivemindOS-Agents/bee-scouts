@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-07T16:49:19.626Z",
+  "at": "2026-12-07T17:05:30.262Z",
   "step": null,
   "reasons": [
     "rp-411-l-hf-agent-task-inventory",
@@ -250,59 +250,6 @@
       "cause_line": "A step of this play failed."
     },
     {
-      "id": "rp-411-t-hf-agent-task-inventory",
-      "artifact": "hf-agent-task-inventory",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL README commands match real CLI flags",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T05:28:15.000Z",
-      "lastObservedAt": "2026-12-07T16:17:45.000Z",
-      "counters": {
-        "observations": 39,
-        "failedAttempts": 5,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 4,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-07T05:59:40.172Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192)",
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/hf-agent-task-inventory/. It stays parked until its files change. Latest cause: FAIL README documents sort-by\n- 2026-12-07T05:28:15.000Z failed (not yet delivered): FAIL README documents filter-task [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47756465735]\n- 2026-12-07T06:00:12.000Z failed: FAIL README documents sort-by [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47760348609]\n- 2026-12-07T06:33:27.000Z failed: FAIL README documents sort-by [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47764644752]",
-      "lastTryAt": "2026-12-07T16:17:45.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "1c345a0493ada65829cd1455929a2c70b58fad21",
-      "fingerprint": {
-        "id": "f698494c8",
-        "check": "fail readme commands match real cli flags",
-        "field": null,
-        "seen": 12
-      },
-      "closedAt": "2026-12-07T16:17:45.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192",
-        "ranAt": "2026-12-07T16:17:45.000Z",
-        "sha": "1c345a0493ada65829cd1455929a2c70b58fad21"
-      },
-      "originalAssertion": {
-        "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
-        "ranAt": "2026-12-07T16:17:45.000Z",
-        "passed": false
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-411-l-hf-agent-task-inventory",
       "artifact": "hf-agent-task-inventory",
       "kind": "lab",
@@ -314,7 +261,7 @@
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
       "lastObservedAt": "2026-12-07T12:12:45.858Z",
       "counters": {
-        "observations": 18,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -335,6 +282,48 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-411-t-hf-agent-task-inventory",
+      "artifact": "hf-agent-task-inventory",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T05:28:15.000Z",
+      "lastObservedAt": "2026-12-07T16:49:24.052Z",
+      "counters": {
+        "observations": 39,
+        "failedAttempts": 5,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 4,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-07T16:17:45.000Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-07T16:49:24.052Z",
+        "receipts": [
+          "rp-411-t-hf-agent-task-inventory--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -554,6 +543,11 @@
         "id": "rp-411-l-hf-agent-task-inventory",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-t-hf-agent-task-inventory",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
