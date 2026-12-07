@@ -1,12 +1,11 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-07T06:41:18.023Z",
+  "at": "2026-12-07T06:57:30.111Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
     "rp-864-s-tell-agents",
-    "rp-864-t-herdr-5799-repro-checklist",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -190,7 +189,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-07T04:28:44.273Z",
       "counters": {
-        "observations": 1433,
+        "observations": 1437,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -224,7 +223,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-06T21:10:06.552Z",
       "counters": {
-        "observations": 922,
+        "observations": 925,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -304,17 +303,17 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL preflight ready",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:36:57.000Z",
-      "lastObservedAt": "2026-12-07T05:36:57.000Z",
+      "lastObservedAt": "2026-12-07T06:26:33.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -325,11 +324,12 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47763724383)",
       "escalation": null,
-      "lastTryAt": "2026-12-07T05:36:57.000Z",
+      "lastTryAt": "2026-12-07T06:26:33.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "d64e23cf56bcfc64288cce70fa01789eb601e29f",
       "regressed": {
         "at": "2026-12-07T05:36:57.000Z",
         "input": "7fc61de1c145f4594cf739fff58004ac85a4282f",
@@ -341,6 +341,18 @@
         "field": null,
         "seen": 2
       },
+      "closedAt": "2026-12-07T06:26:33.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47763724383",
+        "ranAt": "2026-12-07T06:26:33.000Z",
+        "sha": "d64e23cf56bcfc64288cce70fa01789eb601e29f"
+      },
+      "originalAssertion": {
+        "sha256": "f8b9d193a213b933ca0d3871ed0e091bebec68776b5e2f2ba39190fbc4bd45b1",
+        "ranAt": "2026-12-07T06:26:33.000Z",
+        "passed": true
+      },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -349,17 +361,17 @@
       "id": "rp-864-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T06:09:48.673Z",
-      "lastObservedAt": "2026-12-07T06:09:48.673Z",
+      "lastObservedAt": "2026-12-07T06:26:08.214Z",
       "counters": {
-        "observations": 5,
+        "observations": 9,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 3,
@@ -370,15 +382,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:112); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47763724383)",
       "escalation": null,
-      "lastTryAt": "2026-12-07T06:09:48.673Z",
+      "lastTryAt": "2026-12-07T06:26:08.214Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:112@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-07T06:09:48.673Z",
         "input": "steps-2026-11-30",
         "was": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:107@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-07T06:26:08.214Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47763724383",
+        "ranAt": "2026-12-07T06:26:08.214Z",
+        "judgeId": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:112"
       },
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
@@ -458,7 +478,12 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": []
+      "contradictions": [
+        {
+          "finding": "wd-864-D22-tools/herdr-5799-repro-checklist/render_checklist.py",
+          "released": "rp-864-l-herdr-5799-repro-checklist"
+        }
+      ]
     }
   },
   "plays": {
@@ -577,6 +602,7 @@
       "card-claim-check",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
@@ -590,13 +616,8 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "rp-864-t-herdr-5799-repro-checklist",
-        "why": "an open money, security or identity repair (selftest-assert-failed)"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-864-s-propose",
@@ -607,11 +628,6 @@
         "id": "rp-864-s-tell-agents",
         "cause_code": "step-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-864-s-build-tool",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
