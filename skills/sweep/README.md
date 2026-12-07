@@ -1,11 +1,11 @@
-# Skill sweep, 2026-W49
+# Skill sweep, 2026-W50
 
-Every installed skill with its source, pin and hash (row 131, rule R24, guard 295), swept 2026-11-30 06:10 UTC by agents service. Nothing was installed or run.
+Every installed skill with its source, pin and hash (row 131, rule R24, guard 295), swept 2026-12-07 06:10 UTC by agents service. Nothing was installed or run.
 
-- Skills: 146. Pinned to a commit: 146. With a SHA-256: 77 (read again and matching: 77; no longer matching: 0).
-- Shipping a native binary: 0. Failing: 0. To report: 69. Clean: 77.
-- Host library: 47 skills.
-- Agents' repositories: 99 skills (24 repositories).
+- Skills: 147. Pinned to a commit: 147. With a SHA-256: 78 (read again and matching: 78; no longer matching: 0).
+- Shipping a native binary: 0. Failing: 0. To report: 69. Clean: 78.
+- Host library: 48 skills.
+- Agents' repositories: 99 skills (28 repositories).
 
 | Verdict | Where | Whose | Skill | Pinned | SHA-256 | Why |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -108,6 +108,7 @@ Every installed skill with its source, pin and hash (row 131, rule R24, guard 29
 | ok | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/huggingface-community-evals/SKILL.md | fabc634a893f | a97f1c703f55 (matches) |  |
 | ok | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/huggingface-datasets/SKILL.md | fabc634a893f | eeca50adf211 (matches) |  |
 | ok | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/tx-explain/SKILL.md | b2f58a34a724 | eafd1ae43bdf (matches) |  |
+| ok | Host library | host | aeon/aeon-doctor | b2f58a34a724 | 4d6a31d5f739 (matches) |  |
 | ok | Host library | host | aeon/competitor-monitor | b2f58a34a724 | 61d91b1f9d39 (matches) |  |
 | ok | Host library | host | aeon/github-trending | b2f58a34a724 | b70f7eb03731 (matches) |  |
 | ok | Host library | host | aeon/glim-mcp | b2f58a34a724 | 18e73b58b373 (matches) |  |
