@@ -21,9 +21,9 @@
       "label": "IndexFactory"
     }
   ],
-  "status": "Shipping",
-  "shipped30d": 5,
-  "rawCommits30d": 14,
+  "status": "Active",
+  "shipped30d": 4,
+  "rawCommits30d": 11,
   "lastShip": "2026-11-27",
   "ships": [
     {
@@ -85,12 +85,6 @@
       "at": "2026-09-08T16:23:47.000Z",
       "ref": "BankrBot/skills, week of 2026-09-07 (newest real commit d2868b6)",
       "source": "https://github.com/BankrBot/skills/commit/d2868b65873eea6be61bcafbf254ca3b49af8c3e"
-    },
-    {
-      "kind": "commits",
-      "at": "2026-09-05T16:19:34.000Z",
-      "ref": "BankrBot/skills, week of 2026-08-31 (newest real commit 11a1408)",
-      "source": "https://github.com/BankrBot/skills/commit/11a1408914e21e79777814db5c57cd643089b438"
     }
   ],
   "contractVerified": true,
@@ -101,7 +95,7 @@
     "unlockDate": null,
     "flags": null
   },
-  "liquidityUsd": 1263492,
+  "liquidityUsd": null,
   "tokenOwnershipConfirmed": "yes",
   "agentIdentity": null,
   "signals": {
@@ -115,7 +109,7 @@
       "label": "UNKNOWN",
       "text": "Whether 0x22af33fe49fd1fa80c7149773dde5890d3c76f3b is a contract on Base",
       "check": "chain",
-      "missing": "Base's node answered 429.",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
@@ -123,7 +117,7 @@
       "label": "UNKNOWN",
       "text": "Whether 0x49a3a6d33110425099a9f070d22f576f592b46eb is a contract on Base",
       "check": "chain",
-      "missing": "Base's node answered 429.",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
@@ -144,12 +138,11 @@
     },
     {
       "id": "c5",
-      "label": "FACT",
-      "text": "DexScreener's Base pairs hold $1,263,492 of liquidity.",
+      "label": "UNKNOWN",
+      "text": "Its liquidity on Base",
       "check": "market",
-      "source": "https://api.dexscreener.com/tokens/v1/base/0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
-      "field": "liquidityUsd",
-      "context": true
+      "missing": "Neither DexScreener nor GeckoTerminal lists a Base pool for it.",
+      "field": "liquidityUsd"
     },
     {
       "id": "c6",
@@ -162,7 +155,7 @@
     {
       "id": "c7",
       "label": "FACT",
-      "text": "BankrBot/skills has 9 raw commits in the last 30 days (context, not a rank).",
+      "text": "BankrBot/skills has 6 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/BankrBot/skills/commits/main",
       "field": "rawCommits30d",
@@ -283,16 +276,8 @@
     },
     {
       "id": "c22",
-      "label": "FACT",
-      "text": "Real commits: BankrBot/skills, week of 2026-08-31 (newest real commit 11a1408), on 2026-09-05.",
-      "check": "shipping",
-      "source": "https://github.com/BankrBot/skills/commit/11a1408914e21e79777814db5c57cd643089b438",
-      "field": "ship"
-    },
-    {
-      "id": "c23",
       "label": "DERIVED",
-      "text": "5 real-work ships in the last 30 UTC days.",
+      "text": "4 real-work ships in the last 30 UTC days.",
       "check": "shipping",
       "field": "shipped30d",
       "source": "https://hivemindos.app/builders/#rules",
@@ -306,15 +291,14 @@
         "c18",
         "c19",
         "c20",
-        "c21",
-        "c22"
+        "c21"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-01"
+      "math": "count of the cited ships dated on or after 2026-11-08"
     },
     {
-      "id": "c24",
+      "id": "c23",
       "label": "DERIVED",
-      "text": "Status: Shipping.",
+      "text": "Status: Active.",
       "check": "shipping",
       "field": "status",
       "source": "https://hivemindos.app/builders/#rules",
@@ -328,20 +312,21 @@
         "c18",
         "c19",
         "c20",
-        "c21",
-        "c22"
+        "c21"
       ],
-      "math": "11 counted ships in 90 days, the newest 2 days ago → Shipping: 1+ ship in the last 7 days."
+      "math": "10 counted ships in 90 days, the newest 9 days ago → Active: not Shipping, and 1+ ship in the last 30 days, or 2+ in the last 90 days with the newest in the last 45."
     }
   ],
-  "researchedBy": "1071",
-  "reviewedBy": "632",
-  "receiptHash": "0x3bada731ba50c09a4717417ebc59b9e11ded594bd48ffeb7775164cf9355abdb",
-  "lastChecked": "2026-11-30T00:57:20.251Z",
-  "nextCheck": "2026-12-07T00:57:20.251Z",
+  "researchedBy": "411",
+  "reviewedBy": "547",
+  "receiptHash": "0x64ae82b1a54e45e5565721faf38be5f684fc17774a27799931b0ae2a9bc4a73d",
+  "lastChecked": "2026-12-07T00:57:19.835Z",
+  "nextCheck": "2026-12-14T00:57:19.835Z",
   "receipt": {
-    "agent": "632",
-    "lineAt": 1796000542026,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-632/blob/main/builder-index/bankr.json"
+    "agent": "547",
+    "lineAt": 1796614525992,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/bankr.json",
+    "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
+    "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
 }
