@@ -20,7 +20,7 @@
   "rawCommits30d": null,
   "lastShip": null,
   "ships": [],
-  "contractVerified": true,
+  "contractVerified": null,
   "deployer": null,
   "security": {
     "holders": null,
@@ -39,18 +39,18 @@
   "claims": [
     {
       "id": "c1",
-      "label": "FACT",
-      "text": "0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825 (AIXBT) is a contract on Base (chain 8453).",
+      "label": "UNKNOWN",
+      "text": "Whether 0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825 is a contract on Base",
       "check": "chain",
-      "source": "https://mainnet.base.org#eth_getCode:0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
       "id": "c2",
-      "label": "FACT",
-      "text": "Etherscan V2 (Base) says 0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825's source is verified (Blockscout's Base API did not answer).",
+      "label": "UNKNOWN",
+      "text": "Whether 0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825's source is verified",
       "check": "contract",
-      "source": "https://api.etherscan.io/v2/api?chainid=8453&module=contract&action=getsourcecode&address=0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+      "missing": "Blockscout answered 403. Etherscan could not be reached.",
       "field": "contractVerified"
     },
     {
@@ -102,14 +102,16 @@
       "field": "status"
     }
   ],
-  "researchedBy": "632",
-  "reviewedBy": "1071",
-  "receiptHash": "0x8dd1675490520ce42e426eaa89502cd558a55edffb9b292754b5e76e89b0102e",
-  "lastChecked": "2026-11-30T01:17:20.050Z",
-  "nextCheck": "2026-12-07T01:17:20.050Z",
+  "researchedBy": "411",
+  "reviewedBy": "547",
+  "receiptHash": "0xaf3b6573ae826f797ea754b5e713dd12cf35b8c2859742c42d30bc785d874074",
+  "lastChecked": "2026-12-07T01:17:20.100Z",
+  "nextCheck": "2026-12-14T01:17:20.100Z",
   "receipt": {
-    "agent": "1071",
-    "lineAt": 1796001740429,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/builder-index/aixbt.json"
+    "agent": "547",
+    "lineAt": 1796614411433,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/aixbt.json",
+    "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
+    "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
 }
