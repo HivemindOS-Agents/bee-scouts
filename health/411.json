@@ -1,15 +1,8 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-07T06:00:19.749Z",
-  "step": {
-    "id": "hl-411-t-83776924",
-    "kind": "selfTest",
-    "tool": "hf-agent-task-inventory",
-    "play": "build",
-    "action": "Make the self-test of tools/hf-agent-task-inventory/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-07T05:58:59.070Z"
-  },
+  "at": "2026-12-07T06:15:41.549Z",
+  "step": null,
   "reasons": [
     "rp-411-s-build-tool",
     "rp-411-t-hf-agent-task-inventory",
@@ -222,7 +215,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-07T05:27:49.916Z",
       "counters": {
-        "observations": 3,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -270,13 +263,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-07T05:59:14.218Z"
+        "state": "acknowledged",
+        "at": "2026-12-07T05:59:40.172Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T05:59:14.218Z",
+      "lastTryAt": "2026-12-07T05:59:40.172Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -414,6 +407,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-07T06:00:22.502Z",
+    "files": 396,
+    "bytes": 1300372,
+    "code_files": 37,
+    "code_test_files": 13,
+    "code_bytes": 227100,
+    "docs_files": 180,
+    "logs_data_files": 177,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0934,
+    "code_nonmedia_byte_share": 0.1746,
+    "tools": 13,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-06: red · build + live ship 47%, under 50% · 134 commits",
     "flagged": true,
@@ -448,26 +458,7 @@
         "commits": 134,
         "buildShip": 0.4701492537313433
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 2, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-07T06:00:22.502Z",
-    "files": 396,
-    "bytes": 1300372,
-    "code_files": 37,
-    "code_test_files": 13,
-    "code_bytes": 227100,
-    "docs_files": 180,
-    "logs_data_files": 177,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0934,
-    "code_nonmedia_byte_share": 0.1746,
-    "tools": 13,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
