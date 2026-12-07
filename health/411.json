@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-07T21:47:45.862Z",
+  "at": "2026-12-07T22:52:09.350Z",
   "step": null,
   "reasons": [
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -318,6 +318,11 @@
       "lastTryAt": "2026-12-07T19:19:57.464Z",
       "receiver": null,
       "suspended": null,
+      "originalAssertion": {
+        "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
+        "ranAt": "2026-12-07T21:32:07.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-07T16:49:24.052Z",
         "receipts": [
@@ -329,65 +334,8 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
-      "id": "rp-411-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: other; compared: hivemindos-paid-agent-gateway.hivemindos.workers.dev).",
-      "firstFailureAt": "2026-12-06T18:39:58.969Z",
-      "lastObservedAt": "2026-12-06T18:39:58.969Z",
-      "counters": {
-        "observations": 3,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 3
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-06T18:39:58.969Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T18:39:58.969Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T03:17:44.789Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.bittuitive.ai). api.bittuitive.ai gave no price that matches its listing. Nothing was paid.",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T07:25:35.054Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: crosscheckapi.com, mpp-tools.fmf-x402.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T18:39:58.969Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: other; compared: hivemindos-paid-agent-gateway.hivemindos.workers.dev).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-07T00:00:51.815Z",
     "version": "watchdog-v1",
