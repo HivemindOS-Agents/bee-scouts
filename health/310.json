@@ -1,10 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-07T13:07:42.896Z",
+  "status": "degraded",
+  "at": "2026-12-07T13:23:46.023Z",
   "step": null,
   "reasons": [
-    "rp-310-t-qwen-backlog-check",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -286,17 +285,17 @@
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "selfTest",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "- ARTIFACTS.md present",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T11:47:23.000Z",
-      "lastObservedAt": "2026-12-07T11:47:23.000Z",
+      "lastObservedAt": "2026-12-07T12:52:04.000Z",
       "counters": {
         "observations": 3,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -307,11 +306,12 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47824426109)",
       "escalation": null,
-      "lastTryAt": "2026-12-07T11:47:23.000Z",
+      "lastTryAt": "2026-12-07T12:52:04.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "2eaf00f316b18977eb6fb3d682ce2a1a600c9508",
       "regressed": {
         "at": "2026-12-07T11:47:23.000Z",
         "input": "22c9508481ea42292326f335b48b993091bf4206",
@@ -322,6 +322,18 @@
         "check": "- artifacts.md present",
         "field": null,
         "seen": 3
+      },
+      "closedAt": "2026-12-07T12:52:04.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47824426109",
+        "ranAt": "2026-12-07T12:52:04.000Z",
+        "sha": "2eaf00f316b18977eb6fb3d682ce2a1a600c9508"
+      },
+      "originalAssertion": {
+        "sha256": "ebddab938ce92865fbb4fd9e423fa0ce16498be7d139e33b420496cd4fd0df2d",
+        "ranAt": "2026-12-07T12:52:04.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -517,13 +529,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-310-t-qwen-backlog-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
