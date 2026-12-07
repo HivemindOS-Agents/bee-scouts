@@ -1,12 +1,12 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-07T00:11:45.200Z",
+  "status": "degraded",
+  "at": "2026-12-07T01:51:21.448Z",
   "step": null,
   "reasons": [
-    "rp-547-s-build-tool"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -812,7 +812,7 @@
       },
       "originalAssertion": {
         "sha256": "079bc520ba6a5db6ee8a27e4dbdf3360c0df69ad7db47a221b40a046b436be32",
-        "ranAt": "2026-12-06T22:52:30.000Z",
+        "ranAt": "2026-12-07T01:19:33.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -869,17 +869,17 @@
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-06T23:56:19.043Z",
+      "lastObservedAt": "2026-12-07T01:19:10.830Z",
       "counters": {
-        "observations": 1,
+        "observations": 22,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -890,15 +890,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1025); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47728254885)",
       "escalation": null,
-      "lastTryAt": "2026-12-06T23:56:19.043Z",
+      "lastTryAt": "2026-12-07T01:19:10.830Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1025@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-06T23:56:19.043Z",
         "input": "steps-2026-11-30",
         "was": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1017@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-07T01:19:10.830Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47728254885",
+        "ranAt": "2026-12-07T01:19:10.830Z",
+        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1025"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1158,11 +1166,6 @@
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
