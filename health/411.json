@@ -1,13 +1,10 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-07T16:32:23.118Z",
+  "at": "2026-12-07T16:49:19.626Z",
   "step": null,
   "reasons": [
-    "rp-411-s-build-tool",
-    "rp-411-t-hf-agent-task-inventory",
     "rp-411-l-hf-agent-task-inventory",
-    "failing: hf-agent-task-inventory x5",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -209,17 +206,17 @@
       "id": "rp-411-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-07T05:27:49.916Z",
+      "lastObservedAt": "2026-12-07T13:02:30.898Z",
       "counters": {
-        "observations": 89,
+        "observations": 91,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -230,15 +227,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:113); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192)",
       "escalation": null,
-      "lastTryAt": "2026-12-07T05:27:49.916Z",
+      "lastTryAt": "2026-12-07T13:02:30.898Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:113@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-07T05:27:49.916Z",
         "input": "steps-2026-11-30",
         "was": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:83@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-07T13:02:30.898Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192",
+        "ranAt": "2026-12-07T13:02:30.898Z",
+        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:113"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -248,17 +253,17 @@
       "id": "rp-411-t-hf-agent-task-inventory",
       "artifact": "hf-agent-task-inventory",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL README commands match real CLI flags",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
-      "lastObservedAt": "2026-12-07T13:03:00.000Z",
+      "lastObservedAt": "2026-12-07T16:17:45.000Z",
       "counters": {
         "observations": 39,
         "failedAttempts": 5,
-        "consecutive": 5,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 4,
         "recurrences": 0,
@@ -269,16 +274,29 @@
         "at": "2026-12-07T05:59:40.172Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/hf-agent-task-inventory/. It stays parked until its files change. Latest cause: FAIL README documents sort-by\n- 2026-12-07T05:28:15.000Z failed (not yet delivered): FAIL README documents filter-task [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47756465735]\n- 2026-12-07T06:00:12.000Z failed: FAIL README documents sort-by [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47760348609]\n- 2026-12-07T06:33:27.000Z failed: FAIL README documents sort-by [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47764644752]",
-      "lastTryAt": "2026-12-07T13:03:00.000Z",
+      "lastTryAt": "2026-12-07T16:17:45.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "1c345a0493ada65829cd1455929a2c70b58fad21",
       "fingerprint": {
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
         "seen": 12
+      },
+      "closedAt": "2026-12-07T16:17:45.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192",
+        "ranAt": "2026-12-07T16:17:45.000Z",
+        "sha": "1c345a0493ada65829cd1455929a2c70b58fad21"
+      },
+      "originalAssertion": {
+        "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
+        "ranAt": "2026-12-07T16:17:45.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -296,7 +314,7 @@
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
       "lastObservedAt": "2026-12-07T12:12:45.858Z",
       "counters": {
-        "observations": 17,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -531,16 +549,6 @@
         "id": "rp-411-t-hf-trending-audit",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-411-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-t-hf-agent-task-inventory",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-411-l-hf-agent-task-inventory",
