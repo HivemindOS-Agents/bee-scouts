@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-07T18:29:34.054Z",
+  "at": "2026-12-07T18:47:16.874Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -190,7 +190,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-07T04:28:44.273Z",
       "counters": {
-        "observations": 1621,
+        "observations": 1627,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -224,7 +224,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-06T21:10:06.552Z",
       "counters": {
-        "observations": 1062,
+        "observations": 1066,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -332,7 +332,7 @@
       "suspended": null,
       "originalAssertion": {
         "sha256": "746084312afec304f390fb4fdfc8bf082f6eb750a63c10f2818a8f35debdcc7e",
-        "ranAt": "2026-12-07T16:05:46.000Z",
+        "ranAt": "2026-12-07T18:14:49.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -359,7 +359,7 @@
       "firstFailureAt": "2026-12-07T18:14:28.442Z",
       "lastObservedAt": "2026-12-07T18:14:28.442Z",
       "counters": {
-        "observations": 1,
+        "observations": 9,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -393,18 +393,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
-      "firstFailureAt": "2026-12-06T18:42:00.623Z",
-      "lastObservedAt": "2026-12-06T18:42:00.623Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: other; compared: text.halowerk.com, buero.halowerk.com, mcp-x402.onrender.com, research.halowerk.com, tasksai-agent-commerce-live-104377…",
+      "firstFailureAt": "2026-12-07T18:46:05.723Z",
+      "lastObservedAt": "2026-12-07T18:46:05.723Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -413,8 +413,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T18:42:00.623Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-08T18:42:00.623Z",
+      "lastTryAt": "2026-12-07T18:46:05.723Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T18:46:05.723Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -440,6 +440,13 @@
       "play": "pay-outside",
       "at": "2026-12-06T18:42:00.623Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-07T18:46:05.723Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: other; compared: text.halowerk.com, buero.halowerk.com, mcp-x402.onrender.com, research.halowerk.com, tasksai-agent-commerce-live-104377…",
       "filter": "hb141:no-fit"
     }
   ],
