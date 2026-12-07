@@ -1,13 +1,12 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-06T14:34:47.609Z",
+  "at": "2026-12-07T00:01:43.581Z",
   "step": null,
   "reasons": [
-    "rp-667-s-agents",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-667-s-agents"
   ],
-  "failures": 3,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -104,7 +103,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-06T03:00:26.765Z",
       "counters": {
-        "observations": 1266,
+        "observations": 1276,
         "failedAttempts": 10,
         "consecutive": 3,
         "sameCause": 1,
@@ -256,28 +255,73 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-06T00:58:01.212Z",
+    "at": "2026-12-07T00:00:24.105Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 9 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 21,
-    "elapsedMs": 2974,
+    "elapsedMs": 3357,
     "intake": {
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-12-03T00:07:24.210Z",
+    "balance": 601840,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 20,
+    "refusals": 1,
+    "resumedAt": "2026-12-03T20:24:41.188Z",
+    "unit": "micro-USDC"
+  },
   "computers": [],
-  "computersAt": "2026-12-06T11:13:18.632Z",
+  "computersAt": "2026-12-07T00:00:31.302Z",
   "rateLimits": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
