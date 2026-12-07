@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-07T11:44:41.059Z",
+  "at": "2026-12-07T12:49:38.634Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -9,46 +9,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-1071-t-provenance-row",
-      "artifact": "provenance-row",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "Traceback (most recent call last):",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-10-30T00:40:40.000Z",
-      "lastObservedAt": "2026-11-12T09:28:44.000Z",
-      "counters": {
-        "observations": 23,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-12T09:28:24.946Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43191777633)",
-      "escalation": null,
-      "lastTryAt": "2026-11-12T09:28:44.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-12T09:28:44.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43191777633",
-        "ranAt": "2026-11-12T09:28:44.000Z"
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-1071-f-provenance-row",
       "artifact": "provenance-row",
@@ -1061,17 +1021,17 @@
       "id": "rp-1071-t-goal-check",
       "artifact": "goal-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: two current and six tasks flagged",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T10:41:33.000Z",
-      "lastObservedAt": "2026-12-07T10:41:33.000Z",
+      "lastObservedAt": "2026-12-07T12:17:48.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1082,26 +1042,33 @@
         "at": "2026-12-07T11:13:06.448Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47818525785)",
       "escalation": null,
-      "lastTryAt": "2026-12-07T11:13:06.448Z",
+      "lastTryAt": "2026-12-07T12:17:48.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "65bdd2f24834736d29a3776cd69af0ca311fbd00",
       "fingerprint": {
         "id": "f70ec3eb1",
         "check": "fail",
         "field": null,
         "seen": 1
       },
-      "testEditHold": {
-        "since": "2026-12-07T11:13:47.000Z",
-        "receipts": [],
-        "requeuedAt": null,
-        "peerAskedAt": null
+      "closedAt": "2026-12-07T12:17:48.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47818525785",
+        "ranAt": "2026-12-07T12:17:48.000Z",
+        "sha": "65bdd2f24834736d29a3776cd69af0ca311fbd00"
       },
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "originalAssertion": {
+        "sha256": "7c2cc64506716b18f884d4bdc1e48706c69d96816a682eb2d239c9d5307c446e",
+        "ranAt": "2026-12-07T12:17:48.000Z",
+        "passed": true
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1337,6 +1304,7 @@
       "agent-app-lint",
       "artifacts-check",
       "cursor-restore-retry",
+      "goal-check",
       "json-file-check",
       "markdown-link-check",
       "oak-pinned-dataset-builder",
@@ -1372,11 +1340,6 @@
       },
       {
         "id": "rp-1071-t-texel-skills-check",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-t-goal-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
