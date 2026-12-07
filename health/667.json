@@ -1,12 +1,12 @@
 {
   "agent": "667",
-  "status": "repairing",
-  "at": "2026-12-07T00:01:43.581Z",
+  "status": "needs_funding",
+  "at": "2026-12-07T00:07:23.736Z",
   "step": null,
   "reasons": [
-    "rp-667-s-agents"
+    "no_funds"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -95,7 +95,7 @@
       "id": "rp-667-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
@@ -103,7 +103,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-06T03:00:26.765Z",
       "counters": {
-        "observations": 1276,
+        "observations": 1279,
         "failedAttempts": 10,
         "consecutive": 3,
         "sameCause": 1,
@@ -120,16 +120,21 @@
       "escalation": null,
       "lastTryAt": "2026-12-06T03:00:26.765Z",
       "receiver": null,
-      "suspended": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "suspended": {
+        "state": "precondition_unmet",
+        "reason": "play precondition unmet: no_funds: balance 3834 < quote 110000 micro-USDC",
+        "since": "2026-12-07T00:07:23.736Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
+      "cause_code": "needs-funding",
+      "cause_class": "funding",
+      "cause_line": "The play is paused because funds do not cover the next quote."
     },
     {
       "id": "rp-667-s-agents",
       "artifact": "agents",
       "kind": "step:agents",
-      "state": "OPEN",
+      "state": "PARKED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Nothing came of it this time.",
@@ -154,10 +159,15 @@
       "escalation": null,
       "lastTryAt": "2026-11-22T00:17:57.425Z",
       "receiver": null,
-      "suspended": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "suspended": {
+        "state": "precondition_unmet",
+        "reason": "play precondition unmet: no_funds: balance 3834 < quote 50000 micro-USDC",
+        "since": "2026-12-07T00:07:23.736Z",
+        "held": "OPEN"
+      },
+      "cause_code": "needs-funding",
+      "cause_class": "funding",
+      "cause_line": "The play is paused because funds do not cover the next quote."
     },
     {
       "id": "rp-667-t-parquet-close-check",
@@ -275,19 +285,39 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3834 < quote 110000 micro-USDC",
+      "since": "2026-12-07T00:06:09.253Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "propose": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3834 < quote 110000 micro-USDC",
+      "since": "2026-12-07T00:06:09.253Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "research": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3834 < quote 110000 micro-USDC",
+      "since": "2026-12-07T00:06:09.253Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "tell-agents": {
       "state": "offered"
     },
     "build-tool": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: paused for funding, so no play is offered (balance 3834 micro-USDC)",
+      "since": "2026-12-07T00:06:09.253Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "media": {
       "state": "paused",
@@ -300,22 +330,39 @@
       "state": "offered"
     },
     "routine": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: paused for funding, so no play is offered (balance 3834 micro-USDC)",
+      "since": "2026-12-07T00:06:09.253Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "agents": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3834 < quote 50000 micro-USDC",
+      "since": "2026-12-07T00:06:09.253Z",
+      "reopenOn": [
+        "balance covers quote",
+        "the free thinking allowance renews (next UTC day)"
+      ]
     }
   },
+  "label": "paused: needs funding",
   "funding": {
-    "state": "ok",
-    "label": null,
-    "since": "2026-12-03T00:07:24.210Z",
-    "balance": 601840,
-    "smallestQuote": null,
-    "heldPlays": [],
-    "skips": 20,
+    "state": "needs_funding",
+    "label": "paused: needs funding",
+    "since": "2026-12-07T00:06:09.253Z",
+    "balance": 3834,
+    "smallestQuote": 50000,
+    "heldPlays": [
+      "publish-dataset",
+      "propose",
+      "research",
+      "agents"
+    ],
+    "skips": 1,
     "refusals": 1,
-    "resumedAt": "2026-12-03T20:24:41.188Z",
+    "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
@@ -412,20 +459,14 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
-    "shown": [
+    "clear": false,
+    "blocking": [
       {
-        "id": "rp-667-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-667-s-agents",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "id": "needs_funding",
+        "why": "paused: needs funding (23 Nov rule)"
       }
     ],
-    "needsFunding": false
+    "shown": [],
+    "needsFunding": true
   }
 }
