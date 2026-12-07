@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-07T15:51:13.117Z",
+  "at": "2026-12-07T18:51:00.340Z",
   "step": null,
   "reasons": [
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -313,7 +313,7 @@
       "suspended": null,
       "originalAssertion": {
         "sha256": "ebddab938ce92865fbb4fd9e423fa0ce16498be7d139e33b420496cd4fd0df2d",
-        "ranAt": "2026-12-07T15:02:34.000Z",
+        "ranAt": "2026-12-07T15:35:44.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -335,18 +335,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best). agensi.opendata.best gave no price that matches its listing. Nothing was paid.",
-      "firstFailureAt": "2026-12-07T07:55:43.298Z",
-      "lastObservedAt": "2026-12-07T07:55:43.298Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
+      "firstFailureAt": "2026-12-07T18:49:49.990Z",
+      "lastObservedAt": "2026-12-07T18:49:49.990Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -355,8 +355,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T07:55:43.298Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T07:55:43.298Z",
+      "lastTryAt": "2026-12-07T18:49:49.990Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T18:49:49.990Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -368,6 +368,13 @@
       "play": "pay-outside",
       "at": "2026-12-07T07:55:43.298Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best). agensi.opendata.best gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-07T18:49:49.990Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -500,6 +507,7 @@
     "tools": [
       "dataset-card-check",
       "dcode-evaluation-request",
+      "hf-dataset-publish-check",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
       "receipt-index",
