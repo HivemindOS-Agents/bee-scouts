@@ -1,8 +1,15 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-07T18:47:20.598Z",
-  "step": null,
+  "at": "2026-12-07T20:23:43.833Z",
+  "step": {
+    "id": "hl-1071-t-3982acc9",
+    "kind": "selfTest",
+    "tool": "oak-release-check",
+    "play": "build",
+    "action": "Make the self-test of tools/oak-release-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-07T20:23:43.833Z"
+  },
   "reasons": [],
   "failures": 1,
   "ignored": 0,
@@ -705,21 +712,21 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: shipped agent-app.json is exactly thirdParty Oak",
+      "cause": "disclosure: fail (the top of the README lacks the exact disclosure for Oak)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-05T14:43:20.000Z",
+      "lastObservedAt": "2026-12-07T19:55:01.000Z",
       "counters": {
-        "observations": 229,
-        "failedAttempts": 16,
-        "consecutive": 6,
-        "sameCause": 2,
-        "acknowledgedFailed": 6,
+        "observations": 230,
+        "failedAttempts": 17,
+        "consecutive": 7,
+        "sameCause": 1,
+        "acknowledgedFailed": 7,
         "recurrences": 0,
-        "sameCauseRun": 6
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "acknowledged",
@@ -728,7 +735,7 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (16 in all, 6 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: FAIL: shipped agent-app.json is exactly thirdParty Oak\n- 2026-12-05T03:19:52.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47472593280]\n- 2026-12-05T09:06:06.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47502438372]\n- 2026-12-05T09:39:00.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47505292865]\n- 2026-12-05T12:22:47.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47519293683]\n- 2026-12-05T14:43:20.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532075010]\nEscalated 2026-12-06T14:55:01.831Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-05T14:43:20.000Z",
+      "lastTryAt": "2026-12-07T19:55:01.000Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -738,10 +745,10 @@
       },
       "suspended": null,
       "fingerprint": {
-        "id": "f7e78d101",
-        "check": "fail",
+        "id": "fea9047ec",
+        "check": "disclosure",
         "field": null,
-        "seen": 49
+        "seen": 1
       },
       "originalAssertion": {
         "sha256": "a5b2636bf6a7bae7dbf0a9f445ebedd03165759b652c5487ffd98bf6caac3e6f",
