@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "paused",
-  "at": "2026-12-07T11:47:27.786Z",
+  "at": "2026-12-07T23:16:23.188Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -11,10 +11,10 @@
     "openedAt": "2026-12-04T18:27:36.822Z"
   },
   "reasons": [
-    "its step on attribution-docs- has been open 65 h",
-    "50 tries at it failed"
+    "its step on attribution-docs- has been open 77 h",
+    "64 tries at it failed"
   ],
-  "failures": 50,
+  "failures": 64,
   "ignored": 0,
   "pausedAt": "2026-12-05T18:32:57.466Z",
   "ticket": null,
@@ -1009,6 +1009,46 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-632-t-attribution-docs-check",
+      "artifact": "attribution-docs-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL t_no_network_tokens_in_tool: AssertionError('urllib')",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:44:12.000Z",
+      "lastObservedAt": "2026-12-07T22:44:12.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-07T22:44:12.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f1d357e42",
+        "check": "fail t_no_network_tokens_in_tool",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1069,7 +1109,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T09:50:50.691Z",
+  "computersAt": "2026-12-07T22:10:07.861Z",
   "rateLimits": {
     "day": "2026-12-07",
     "hosts": [
@@ -1160,8 +1200,6 @@
     "tools": [
       "asterdrive-718-migration-stack",
       "asterdrive-release-timeline",
-      "attribution-docs-check",
-      "attribution-docs-check-fixtures-run-lines",
       "bankr-skill-checker",
       "hf-card-lint-action",
       "hf-dataset-card-lint",
@@ -1205,6 +1243,11 @@
         "id": "rp-632-t-opp-632-364",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-attribution-docs-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
