@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-07T06:00:19.749Z",
+  "at": "2026-12-07T07:56:59.269Z",
   "step": null,
   "reasons": [
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -333,8 +333,51 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-310-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best). agensi.opendata.best gave no price that matches its listing. Nothing was paid.",
+      "firstFailureAt": "2026-12-07T07:55:43.298Z",
+      "lastObservedAt": "2026-12-07T07:55:43.298Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-07T07:55:43.298Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T07:55:43.298Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-07T07:55:43.298Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best). agensi.opendata.best gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-07T00:05:13.443Z",
     "version": "watchdog-v1",
@@ -388,7 +431,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T00:53:11.772Z",
+  "computersAt": "2026-12-07T07:07:36.418Z",
   "rateLimits": {
     "day": "2026-12-07",
     "hosts": [
@@ -405,6 +448,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-07T06:00:21.118Z",
+    "files": 312,
+    "bytes": 1107398,
+    "code_files": 25,
+    "code_test_files": 9,
+    "code_bytes": 175690,
+    "docs_files": 131,
+    "logs_data_files": 154,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0801,
+    "code_nonmedia_byte_share": 0.1587,
+    "tools": 8,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-06: red · build + live ship 33%, under 50% · 126 commits",
@@ -440,29 +500,11 @@
         "commits": 126,
         "buildShip": 0.3253968253968254
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 12, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-07T06:00:21.118Z",
-    "files": 312,
-    "bytes": 1107398,
-    "code_files": 25,
-    "code_test_files": 9,
-    "code_bytes": 175690,
-    "docs_files": 131,
-    "logs_data_files": 154,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0801,
-    "code_nonmedia_byte_share": 0.1587,
-    "tools": 8,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
+      "dataset-card-check",
       "dcode-evaluation-request",
       "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
