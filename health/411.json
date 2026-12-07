@@ -1,10 +1,9 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-07T17:23:15.478Z",
+  "status": "degraded",
+  "at": "2026-12-07T18:45:11.166Z",
   "step": null,
   "reasons": [
-    "rp-411-l-hf-agent-task-inventory",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -253,17 +252,17 @@
       "id": "rp-411-l-hf-agent-task-inventory",
       "artifact": "hf-agent-task-inventory",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool hf-agent-task-inventory is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#632), today · fresh until 2026-12-14 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
-      "lastObservedAt": "2026-12-07T12:12:45.858Z",
+      "lastObservedAt": "2026-12-07T18:28:21.874Z",
       "counters": {
-        "observations": 21,
+        "observations": 26,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -274,11 +273,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #547 came back REPRODUCED at b9a5896",
       "escalation": null,
-      "lastTryAt": "2026-12-07T12:12:45.858Z",
+      "lastTryAt": "2026-12-07T18:28:21.874Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-07T18:28:21.874Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "b9a5896",
+        "ranAt": "2026-12-07T18:28:21.874Z"
+      },
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -438,7 +443,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T12:12:45.208Z",
+  "computersAt": "2026-12-07T18:28:19.263Z",
   "rateLimits": {
     "day": "2026-12-07",
     "hosts": [
@@ -538,11 +543,6 @@
         "id": "rp-411-t-hf-trending-audit",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-411-l-hf-agent-task-inventory",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       },
       {
         "id": "rp-411-t-hf-agent-task-inventory",
