@@ -1,10 +1,10 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-06T19:43:12.522Z",
+  "at": "2026-12-07T06:00:19.749Z",
   "step": null,
   "reasons": [],
-  "failures": 2,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -261,11 +261,11 @@
       "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-06T01:04:18.810Z",
+      "lastObservedAt": "2026-12-07T01:25:56.299Z",
       "counters": {
-        "observations": 121,
-        "failedAttempts": 3,
-        "consecutive": 3,
+        "observations": 123,
+        "failedAttempts": 4,
+        "consecutive": 4,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -278,7 +278,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T01:04:18.810Z",
+      "lastTryAt": "2026-12-07T01:25:56.299Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -482,18 +482,18 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-06T00:00:11.704Z",
+    "at": "2026-12-07T00:23:28.687Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 2 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 3 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3572,
+    "elapsedMs": 3192,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -546,45 +546,22 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-06T18:41:51.718Z",
+  "computersAt": "2026-12-07T00:54:23.243Z",
   "rateLimits": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
-        "today": 1,
+        "today": 0,
         "week": 1,
         "rising": false
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-06T06:00:21.945Z",
-    "files": 648,
-    "bytes": 3472735,
-    "code_files": 35,
-    "code_test_files": 15,
-    "code_bytes": 192673,
-    "docs_files": 343,
-    "logs_data_files": 253,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 3,
-    "code_file_share": 0.054,
-    "code_nonmedia_byte_share": 0.0934,
-    "tools": 14,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-05: red · build + live ship 21%, under 50% · 52 commits",
+    "line": "Focus 2026-12-06: red · build + live ship 42%, under 50% · 186 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-29",
-        "verdict": "AMBER",
-        "commits": 15,
-        "buildShip": null
-      },
       {
         "day": "2026-11-30",
         "verdict": "RED",
@@ -620,8 +597,33 @@
         "verdict": "RED",
         "commits": 52,
         "buildShip": 0.21153846153846154
+      },
+      {
+        "day": "2026-12-06",
+        "verdict": "RED",
+        "commits": 186,
+        "buildShip": 0.41935483870967744
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 15, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-07T06:00:21.230Z",
+    "files": 735,
+    "bytes": 3731808,
+    "code_files": 49,
+    "code_test_files": 20,
+    "code_bytes": 264334,
+    "docs_files": 383,
+    "logs_data_files": 286,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 3,
+    "code_file_share": 0.0667,
+    "code_nonmedia_byte_share": 0.1138,
+    "tools": 19,
+    "problems": []
   },
   "publishable": {
     "tools": [
