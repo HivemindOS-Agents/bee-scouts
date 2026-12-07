@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "paused",
-  "at": "2026-12-07T23:16:23.188Z",
+  "at": "2026-12-07T23:50:01.513Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -12,53 +12,13 @@
   },
   "reasons": [
     "its step on attribution-docs- has been open 77 h",
-    "64 tries at it failed"
+    "65 tries at it failed"
   ],
-  "failures": 64,
+  "failures": 65,
   "ignored": 0,
   "pausedAt": "2026-12-05T18:32:57.466Z",
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-632-f-attribution-docs-check-fixtures",
-      "artifact": "attribution-docs-check-fixtures",
-      "kind": "frozen",
-      "state": "RELEASED",
-      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
-      "runner": null,
-      "cause": "Its frozen target is not clean yet.",
-      "causeOf": "policy",
-      "firstFailureAt": "2026-11-12T09:50:03.006Z",
-      "lastObservedAt": "2026-11-12T10:05:17.691Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 0
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-12T09:50:10.235Z"
-      },
-      "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": "publication: the frozen gate read its public page back clean",
-      "escalation": null,
-      "lastTryAt": "2026-11-12T10:05:17.691Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-12T10:05:17.691Z",
-      "closedRecord": {
-        "kind": "publication",
-        "ref": null,
-        "ranAt": "2026-11-12T10:05:17.691Z"
-      },
-      "cause_code": "frozen-not-clean",
-      "cause_class": "defect",
-      "cause_line": "Its frozen target's public page is not clean yet."
-    },
     {
       "id": "rp-632-t-fixture-card-web",
       "artifact": "fixture-card-web",
@@ -1014,17 +974,17 @@
       "id": "rp-632-t-attribution-docs-check",
       "artifact": "attribution-docs-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL t_no_network_tokens_in_tool: AssertionError('urllib')",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
-      "lastObservedAt": "2026-12-07T22:44:12.000Z",
+      "lastObservedAt": "2026-12-07T23:17:49.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1035,16 +995,29 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47942880553)",
       "escalation": null,
-      "lastTryAt": "2026-12-07T22:44:12.000Z",
+      "lastTryAt": "2026-12-07T23:17:49.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "50bf02e13087f70b6d9f73de7594a55b8183987a",
       "fingerprint": {
         "id": "f1d357e42",
         "check": "fail t_no_network_tokens_in_tool",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-07T23:17:49.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47942880553",
+        "ranAt": "2026-12-07T23:17:49.000Z",
+        "sha": "50bf02e13087f70b6d9f73de7594a55b8183987a"
+      },
+      "originalAssertion": {
+        "sha256": "cebee96477d0f10c1450f6c1ef90e890aa5319e9d5cf10b8fe7a42a908566799",
+        "ranAt": "2026-12-07T23:17:49.000Z",
+        "passed": false
       },
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
@@ -1243,11 +1216,6 @@
         "id": "rp-632-t-opp-632-364",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-t-attribution-docs-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
