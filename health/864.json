@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-07T13:55:36.744Z",
+  "at": "2026-12-07T14:11:57.514Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -189,7 +189,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-07T04:28:44.273Z",
       "counters": {
-        "observations": 1557,
+        "observations": 1561,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -223,7 +223,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-06T21:10:06.552Z",
       "counters": {
-        "observations": 1015,
+        "observations": 1018,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -350,13 +350,13 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL export bad status open 1",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e10). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
-      "lastObservedAt": "2026-12-07T13:24:46.000Z",
+      "lastObservedAt": "2026-12-07T13:55:40.354Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -370,39 +370,23 @@
         "state": "unknown",
         "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47830191122)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-07T13:24:46.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "5ab1a85a19faf3c57296c9ca1adf567416d3f38c",
-      "regressed": {
-        "at": "2026-12-07T12:53:12.000Z",
-        "input": "5228ea2ec539e7a0ddbcf1062f92bcefa3686e84",
-        "was": "d64e23cf56bcfc64288cce70fa01789eb601e29f"
+      "testEditHold": {
+        "since": "2026-12-07T13:55:40.354Z",
+        "receipts": [
+          "rp-864-t-herdr-5799-repro-checklist--e10"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
-      "fingerprint": {
-        "id": "ff3899cc5",
-        "check": "fail export bad status open #",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-07T13:24:46.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47830191122",
-        "ranAt": "2026-12-07T13:24:46.000Z",
-        "sha": "5ab1a85a19faf3c57296c9ca1adf567416d3f38c"
-      },
-      "originalAssertion": {
-        "sha256": "746084312afec304f390fb4fdfc8bf082f6eb750a63c10f2818a8f35debdcc7e",
-        "ranAt": "2026-12-07T13:24:46.000Z",
-        "passed": false
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -478,12 +462,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-864-D22-tools/herdr-5799-repro-checklist/render_checklist.py",
-          "released": "rp-864-l-herdr-5799-repro-checklist"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -627,6 +606,11 @@
         "id": "rp-864-s-tell-agents",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-herdr-5799-repro-checklist",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
