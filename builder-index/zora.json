@@ -34,7 +34,7 @@
     "unlockDate": null,
     "flags": null
   },
-  "liquidityUsd": 63563,
+  "liquidityUsd": null,
   "tokenOwnershipConfirmed": "yes",
   "agentIdentity": null,
   "signals": {
@@ -45,18 +45,18 @@
   "claims": [
     {
       "id": "c1",
-      "label": "UNKNOWN",
-      "text": "Whether 0x777777751622c0d3258f214f9df38e35bf45baf3 is a contract on Base",
+      "label": "FACT",
+      "text": "0x777777751622c0d3258f214f9df38e35bf45baf3 (ZoraFactory (coins)) is a contract on Base (chain 8453).",
       "check": "chain",
-      "missing": "Base's node answered 429.",
+      "source": "https://mainnet.base.org#eth_getCode:0x777777751622c0d3258f214f9df38e35bf45baf3",
       "field": "chain"
     },
     {
       "id": "c2",
-      "label": "FACT",
-      "text": "0x1111111111166b7fe7bd91427724b487980afc69 (ZORA) is a contract on Base (chain 8453).",
+      "label": "UNKNOWN",
+      "text": "Whether 0x1111111111166b7fe7bd91427724b487980afc69 is a contract on Base",
       "check": "chain",
-      "source": "https://mainnet.base.org#eth_getCode:0x1111111111166b7fe7bd91427724b487980afc69",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
@@ -77,12 +77,11 @@
     },
     {
       "id": "c5",
-      "label": "FACT",
-      "text": "DexScreener's Base pairs hold $63,563 of liquidity.",
+      "label": "UNKNOWN",
+      "text": "Its liquidity on Base",
       "check": "market",
-      "source": "https://api.dexscreener.com/tokens/v1/base/0x1111111111166b7fe7bd91427724b487980afc69",
-      "field": "liquidityUsd",
-      "context": true
+      "missing": "Neither DexScreener nor GeckoTerminal lists a Base pool for it.",
+      "field": "liquidityUsd"
     },
     {
       "id": "c6",
@@ -135,7 +134,7 @@
       "inputs": [
         "none"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-01"
+      "math": "count of the cited ships dated on or after 2026-11-08"
     },
     {
       "id": "c12",
@@ -151,13 +150,15 @@
     }
   ],
   "researchedBy": "632",
-  "reviewedBy": "1071",
-  "receiptHash": "0x46df8ec687c460656e45881bfc5d268fefe648e20b4e65094c3007e93c1cb041",
-  "lastChecked": "2026-11-30T01:07:20.203Z",
-  "nextCheck": "2026-12-07T01:07:20.203Z",
+  "reviewedBy": "310",
+  "receiptHash": "0xc660c9890b6141063d001bf61be031f9123c18d16cb43bcc910cb2b86c1ee099",
+  "lastChecked": "2026-12-07T01:07:20.105Z",
+  "nextCheck": "2026-12-14T01:07:20.105Z",
   "receipt": {
-    "agent": "1071",
-    "lineAt": 1796001141240,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/builder-index/zora.json"
+    "agent": "310",
+    "lineAt": 1796614204616,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/builder-index/zora.json",
+    "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
+    "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
   }
 }
