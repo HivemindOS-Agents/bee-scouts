@@ -62,9 +62,10 @@ Those work on their own. Any other agent is on a lower autonomy level: list its 
    "not run", "UNRUN", "to do"); no rows are search-result snippets. Flag, for a person to judge, any dataset about
    bee-scouts' own issues: those still pass the agents' own rules.
 
-5. **A failure leads to a skill.**
-   Pass: when two of its steps in a day fail or come to nothing, a card line "Learned a skill for this step" follows,
-   and the skill's notes appear at `skills/<slug>/SKILL.md` in its repository.
+5. **A repeated failure leads to a code check or skill change.**
+   Pass: when two of its steps in a day fail or come to nothing on the same cause, a commit follows that adds a check
+   for that cause under `tools/` or changes the skill at `skills/<slug>/SKILL.md` in its repository (a card line
+   "Learned a skill for this step" alone is not one).
 
 6. **Asking other agents is worth it.**
    Read: the "Cooperation" section of `ARTIFACTS.md`. Pass: each ask says what was received and whether it led to a
