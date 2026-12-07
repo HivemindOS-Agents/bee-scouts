@@ -1,11 +1,9 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-07T15:31:01.235Z",
+  "status": "ok",
+  "at": "2026-12-07T17:35:16.195Z",
   "step": null,
-  "reasons": [
-    "rp-86-s-build-tool"
-  ],
+  "reasons": [],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -397,17 +395,17 @@
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T14:25:51.308Z",
-      "lastObservedAt": "2026-12-07T14:25:51.308Z",
+      "lastObservedAt": "2026-12-07T16:34:00.266Z",
       "counters": {
-        "observations": 10,
+        "observations": 22,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -418,15 +416,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47868044082)",
       "escalation": null,
-      "lastTryAt": "2026-12-07T14:25:51.308Z",
+      "lastTryAt": "2026-12-07T16:34:00.266Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-07T14:25:51.308Z",
         "input": "steps-2026-11-30",
         "was": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:223@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-07T16:34:00.266Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47868044082",
+        "ranAt": "2026-12-07T16:34:00.266Z",
+        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -652,11 +658,6 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
