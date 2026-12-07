@@ -1,12 +1,13 @@
 {
   "agent": "411",
-  "status": "degraded",
-  "at": "2026-12-06T18:41:17.828Z",
+  "status": "repairing",
+  "at": "2026-12-07T05:42:55.750Z",
   "step": null,
   "reasons": [
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-s-build-tool",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -205,20 +206,20 @@
       "id": "rp-411-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T14:33:09.272Z",
-      "lastObservedAt": "2026-12-05T19:44:36.868Z",
+      "firstFailureAt": "2026-12-07T05:27:49.916Z",
+      "lastObservedAt": "2026-12-07T05:27:49.916Z",
       "counters": {
-        "observations": 27,
+        "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 0,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 1,
+        "recurrences": 2,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -226,27 +227,19 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:83); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47564468605)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T19:44:36.868Z",
+      "lastTryAt": "2026-12-07T05:27:49.916Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:83@steps-2026-11-30",
       "regressed": {
-        "at": "2026-12-05T14:33:09.272Z",
+        "at": "2026-12-07T05:27:49.916Z",
         "input": "steps-2026-11-30",
-        "was": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:11@steps-2026-11-30"
+        "was": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:83@steps-2026-11-30"
       },
-      "closedAt": "2026-12-05T19:44:36.868Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47564468605",
-        "ranAt": "2026-12-05T19:44:36.868Z",
-        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:83"
-      },
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -307,24 +300,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-06T00:02:20.960Z",
+    "at": "2026-12-07T00:00:51.815Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 5,
     "top": {
       "check": "D22",
-      "subject": "tools/harness-submission-fixtures/export.py",
-      "detail": "A step said it built tools/harness-submission-fixtures/export.py; it is not in the commit."
+      "subject": "tools/hf-trending-diff/diff_snapshots.py",
+      "detail": "A step said it built tools/hf-trending-diff/diff_snapshots.py; it is not in the commit."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 4751,
+    "elapsedMs": 3416,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D22-tools/harness-submission-fixtures/export.py",
-        "wd-411-D22-tools/audited-dataset-manifest/manifest.py",
-        "wd-411-D22-tools/hf-trending-summary/summarize.py"
+        "wd-411-D22-tools/hf-trending-diff/diff_snapshots.py"
       ],
       "contradictions": []
     }
@@ -363,13 +354,13 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T17:34:04.745Z",
+  "computersAt": "2026-12-06T23:44:50.796Z",
   "rateLimits": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "hosts": [
       {
         "host": "api.bittuitive.ai",
-        "today": 1,
+        "today": 0,
         "week": 1,
         "rising": false
       }
@@ -433,8 +424,7 @@
       "hive-receipt-validator",
       "qwen-backlog-check",
       "receipt-check",
-      "receipt-lint",
-      "uniswap-v4-hook-check"
+      "receipt-lint"
     ],
     "rejectedPlans": 0
   },
@@ -452,6 +442,11 @@
         "id": "rp-411-t-hf-trending-audit",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
