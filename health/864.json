@@ -1,11 +1,19 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-07T06:57:30.111Z",
-  "step": null,
+  "at": "2026-12-07T13:23:09.797Z",
+  "step": {
+    "id": "hl-864-t-52cdcfb2",
+    "kind": "selfTest",
+    "tool": "herdr-5799-repro-checklist",
+    "play": "build",
+    "action": "Make the self-test of tools/herdr-5799-repro-checklist/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-07T13:23:09.797Z"
+  },
   "reasons": [
     "rp-864-s-propose",
     "rp-864-s-tell-agents",
+    "rp-864-t-herdr-5799-repro-checklist",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -189,7 +197,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-07T04:28:44.273Z",
       "counters": {
-        "observations": 1437,
+        "observations": 1549,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -223,7 +231,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-06T21:10:06.552Z",
       "counters": {
-        "observations": 925,
+        "observations": 1009,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -300,64 +308,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-864-t-herdr-5799-repro-checklist",
-      "artifact": "herdr-5799-repro-checklist",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL preflight ready",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T05:36:57.000Z",
-      "lastObservedAt": "2026-12-07T06:26:33.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 2,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47763724383)",
-      "escalation": null,
-      "lastTryAt": "2026-12-07T06:26:33.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "d64e23cf56bcfc64288cce70fa01789eb601e29f",
-      "regressed": {
-        "at": "2026-12-07T05:36:57.000Z",
-        "input": "7fc61de1c145f4594cf739fff58004ac85a4282f",
-        "was": "fd53ac37ef23577ea599ab2561f2bc571b5dae46"
-      },
-      "fingerprint": {
-        "id": "fe33acd85",
-        "check": "fail preflight ready",
-        "field": null,
-        "seen": 2
-      },
-      "closedAt": "2026-12-07T06:26:33.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47763724383",
-        "ranAt": "2026-12-07T06:26:33.000Z",
-        "sha": "d64e23cf56bcfc64288cce70fa01789eb601e29f"
-      },
-      "originalAssertion": {
-        "sha256": "f8b9d193a213b933ca0d3871ed0e091bebec68776b5e2f2ba39190fbc4bd45b1",
-        "ranAt": "2026-12-07T06:26:33.000Z",
-        "passed": true
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-864-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -403,6 +353,51 @@
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+    },
+    {
+      "id": "rp-864-t-herdr-5799-repro-checklist",
+      "artifact": "herdr-5799-repro-checklist",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL export bad status open 1",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T12:53:12.000Z",
+      "lastObservedAt": "2026-12-07T12:53:12.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 3,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-07T12:53:12.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-07T12:53:12.000Z",
+        "input": "5228ea2ec539e7a0ddbcf1062f92bcefa3686e84",
+        "was": "d64e23cf56bcfc64288cce70fa01789eb601e29f"
+      },
+      "fingerprint": {
+        "id": "ff3899cc5",
+        "check": "fail export bad status open #",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -478,12 +473,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-864-D22-tools/herdr-5799-repro-checklist/render_checklist.py",
-          "released": "rp-864-l-herdr-5799-repro-checklist"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -520,7 +510,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T02:04:38.629Z",
+  "computersAt": "2026-12-07T08:19:30.029Z",
   "rateLimits": {
     "day": "2026-12-07",
     "hosts": [
@@ -602,7 +592,6 @@
       "card-claim-check",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
-      "herdr-5799-repro-checklist",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
@@ -627,6 +616,11 @@
       {
         "id": "rp-864-s-tell-agents",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-herdr-5799-repro-checklist",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
