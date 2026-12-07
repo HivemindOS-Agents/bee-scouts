@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2026-12-07T06:00:19.749Z",
+  "at": "2026-12-07T06:46:30.154Z",
   "step": null,
   "reasons": [
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -812,7 +812,7 @@
       },
       "originalAssertion": {
         "sha256": "079bc520ba6a5db6ee8a27e4dbdf3360c0df69ad7db47a221b40a046b436be32",
-        "ranAt": "2026-12-07T03:33:34.000Z",
+        "ranAt": "2026-12-07T05:42:31.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -923,14 +923,14 @@
       "firstFailureAt": "2026-12-06T18:32:25.631Z",
       "lastObservedAt": "2026-12-06T18:32:25.631Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -947,13 +947,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-05T06:38:25.912Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, lookups.mtfit-mcp.workers.dev, api.sitecheck-api.workers.dev, lookupkit.dev, c…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1061,6 +1054,30 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-07T06:00:21.468Z",
+    "files": 2393,
+    "bytes": 12332954,
+    "code_files": 136,
+    "code_test_files": 52,
+    "code_bytes": 695463,
+    "docs_files": 1348,
+    "logs_data_files": 872,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 3,
+    "code_file_share": 0.0568,
+    "code_nonmedia_byte_share": 0.0795,
+    "tools": 58,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-06: red · build + live ship 42%, under 50% · 185 commits",
     "flagged": true,
@@ -1107,32 +1124,6 @@
         "commits": 185,
         "buildShip": 0.41621621621621624
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 6, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-07T06:00:21.468Z",
-    "files": 2393,
-    "bytes": 12332954,
-    "code_files": 136,
-    "code_test_files": 52,
-    "code_bytes": 695463,
-    "docs_files": 1348,
-    "logs_data_files": 872,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 3,
-    "code_file_share": 0.0568,
-    "code_nonmedia_byte_share": 0.0795,
-    "tools": 58,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
