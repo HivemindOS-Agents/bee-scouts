@@ -1,13 +1,20 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-07T13:18:22.205Z",
-  "step": null,
+  "at": "2026-12-07T13:34:45.160Z",
+  "step": {
+    "id": "hl-411-t-83776924",
+    "kind": "selfTest",
+    "tool": "hf-agent-task-inventory",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-agent-task-inventory/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-07T13:34:45.160Z"
+  },
   "reasons": [
     "rp-411-s-build-tool",
     "rp-411-t-hf-agent-task-inventory",
     "rp-411-l-hf-agent-task-inventory",
-    "failing: hf-agent-task-inventory x4",
+    "failing: hf-agent-task-inventory x5",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -217,7 +224,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-07T05:27:49.916Z",
       "counters": {
-        "observations": 63,
+        "observations": 65,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -249,18 +256,18 @@
       "artifact": "hf-agent-task-inventory",
       "kind": "selfTest",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "MISSING_INPUT",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL empty row missing_fields lists data fields",
+      "cause": "FAIL README commands match real CLI flags",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
-      "lastObservedAt": "2026-12-07T09:47:09.000Z",
+      "lastObservedAt": "2026-12-07T13:03:00.000Z",
       "counters": {
-        "observations": 27,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 28,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
-        "acknowledgedFailed": 3,
+        "acknowledgedFailed": 4,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -271,18 +278,18 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/hf-agent-task-inventory/. It stays parked until its files change. Latest cause: FAIL README documents sort-by\n- 2026-12-07T05:28:15.000Z failed (not yet delivered): FAIL README documents filter-task [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47756465735]\n- 2026-12-07T06:00:12.000Z failed: FAIL README documents sort-by [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47760348609]\n- 2026-12-07T06:33:27.000Z failed: FAIL README documents sort-by [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47764644752]",
-      "lastTryAt": "2026-12-07T09:47:09.000Z",
+      "lastTryAt": "2026-12-07T13:03:00.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f336cfb09",
-        "check": "fail empty row missing_fields lists data fields",
+        "id": "f698494c8",
+        "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 13
+        "seen": 1
       },
-      "cause_code": "selftest-missing-input",
+      "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
-      "cause_line": "A self-test could not find a file or input it needs."
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-l-hf-agent-task-inventory",
@@ -296,7 +303,7 @@
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
       "lastObservedAt": "2026-12-07T12:12:45.858Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -533,7 +540,7 @@
       },
       {
         "id": "rp-411-t-hf-agent-task-inventory",
-        "cause_code": "selftest-missing-input",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
