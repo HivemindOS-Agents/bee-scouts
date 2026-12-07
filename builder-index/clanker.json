@@ -21,11 +21,23 @@
       "label": "Clanker v5 hook"
     }
   ],
-  "status": "Active",
+  "status": "Shipping",
   "shipped30d": 4,
-  "rawCommits30d": 169,
-  "lastShip": "2026-11-08",
+  "rawCommits30d": 69,
+  "lastShip": "2026-11-30",
   "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-11-30T11:46:03.000Z",
+      "ref": "clanker-devco/DOCS, week of 2026-11-30 (newest real commit 3c12f33)",
+      "source": "https://github.com/clanker-devco/DOCS/commit/3c12f334ed317cc671270f2e370de513667203db"
+    },
+    {
+      "kind": "commits",
+      "at": "2026-11-30T11:46:02.000Z",
+      "ref": "clanker-devco/clanker-sdk, week of 2026-11-30 (newest real commit 267b9e4)",
+      "source": "https://github.com/clanker-devco/clanker-sdk/commit/267b9e494f6d3d5763a13fcaaaa2bc375300d837"
+    },
     {
       "kind": "release",
       "at": "2026-11-08T07:05:54.000Z",
@@ -85,15 +97,15 @@
       "label": "UNKNOWN",
       "text": "Whether 0x572e88d3cd7f23e4241eb6cedd96667271bf09a0 is a contract on Base",
       "check": "chain",
-      "missing": "Base's node answered 429.",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
       "id": "c2",
-      "label": "UNKNOWN",
-      "text": "Whether 0x5e320ea6278107968c119942e57d876c5f922acc is a contract on Base",
+      "label": "FACT",
+      "text": "0x5e320ea6278107968c119942e57d876c5f922acc (Clanker v5 hook) is a contract on Base (chain 8453).",
       "check": "chain",
-      "missing": "Base's node answered 429.",
+      "source": "https://mainnet.base.org#eth_getCode:0x5e320ea6278107968c119942e57d876c5f922acc",
       "field": "chain"
     },
     {
@@ -115,7 +127,7 @@
     {
       "id": "c5",
       "label": "FACT",
-      "text": "clanker-devco/clanker-sdk has 10 raw commits in the last 30 days (context, not a rank).",
+      "text": "clanker-devco/clanker-sdk has 7 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/clanker-devco/clanker-sdk/commits/main",
       "field": "rawCommits30d",
@@ -124,7 +136,7 @@
     {
       "id": "c6",
       "label": "FACT",
-      "text": "clanker-devco/DOCS has 159 raw commits in the last 30 days (context, not a rank).",
+      "text": "clanker-devco/DOCS has 62 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/clanker-devco/DOCS/commits/main",
       "field": "rawCommits30d",
@@ -157,13 +169,29 @@
     {
       "id": "c10",
       "label": "FACT",
+      "text": "Real commits: clanker-devco/DOCS, week of 2026-11-30 (newest real commit 3c12f33), on 2026-11-30.",
+      "check": "shipping",
+      "source": "https://github.com/clanker-devco/DOCS/commit/3c12f334ed317cc671270f2e370de513667203db",
+      "field": "ship"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "Real commits: clanker-devco/clanker-sdk, week of 2026-11-30 (newest real commit 267b9e4), on 2026-11-30.",
+      "check": "shipping",
+      "source": "https://github.com/clanker-devco/clanker-sdk/commit/267b9e494f6d3d5763a13fcaaaa2bc375300d837",
+      "field": "ship"
+    },
+    {
+      "id": "c12",
+      "label": "FACT",
       "text": "Release: clanker-devco/clanker-sdk v5.1.0, on 2026-11-08.",
       "check": "shipping",
       "source": "https://github.com/clanker-devco/clanker-sdk/releases/tag/v5.1.0",
       "field": "ship"
     },
     {
-      "id": "c11",
+      "id": "c13",
       "label": "FACT",
       "text": "Real commits: clanker-devco/clanker-sdk, week of 2026-11-02 (newest real commit 4d02c76), on 2026-11-08.",
       "check": "shipping",
@@ -171,7 +199,7 @@
       "field": "ship"
     },
     {
-      "id": "c12",
+      "id": "c14",
       "label": "FACT",
       "text": "Release: clanker-devco/clanker-sdk v5.0.1, on 2026-11-07.",
       "check": "shipping",
@@ -179,7 +207,7 @@
       "field": "ship"
     },
     {
-      "id": "c13",
+      "id": "c15",
       "label": "FACT",
       "text": "Release: clanker-devco/clanker-sdk v5.0.0, on 2026-11-06.",
       "check": "shipping",
@@ -187,7 +215,7 @@
       "field": "ship"
     },
     {
-      "id": "c14",
+      "id": "c16",
       "label": "FACT",
       "text": "Real commits: clanker-devco/clanker-sdk, week of 2026-10-19 (newest real commit 6cf82d2), on 2026-10-23.",
       "check": "shipping",
@@ -195,7 +223,7 @@
       "field": "ship"
     },
     {
-      "id": "c15",
+      "id": "c17",
       "label": "FACT",
       "text": "Real commits: clanker-devco/DOCS, week of 2026-10-19 (newest real commit 3394aad), on 2026-10-21.",
       "check": "shipping",
@@ -203,7 +231,7 @@
       "field": "ship"
     },
     {
-      "id": "c16",
+      "id": "c18",
       "label": "DERIVED",
       "text": "4 real-work ships in the last 30 UTC days.",
       "check": "shipping",
@@ -215,14 +243,16 @@
         "c12",
         "c13",
         "c14",
-        "c15"
+        "c15",
+        "c16",
+        "c17"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-01"
+      "math": "count of the cited ships dated on or after 2026-11-08"
     },
     {
-      "id": "c17",
+      "id": "c19",
       "label": "DERIVED",
-      "text": "Status: Active.",
+      "text": "Status: Shipping.",
       "check": "shipping",
       "field": "status",
       "source": "https://hivemindos.app/builders/#rules",
@@ -232,19 +262,23 @@
         "c12",
         "c13",
         "c14",
-        "c15"
+        "c15",
+        "c16",
+        "c17"
       ],
-      "math": "6 counted ships in 90 days, the newest 21 days ago → Active: not Shipping, and 1+ ship in the last 30 days, or 2+ in the last 90 days with the newest in the last 45."
+      "math": "8 counted ships in 90 days, the newest 6 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
   "researchedBy": "547",
-  "reviewedBy": "632",
-  "receiptHash": "0x18a85a98a5fde634888b2b5dd71241aed06ce995eb13dfca6938e962833ab921",
-  "lastChecked": "2026-11-30T01:02:20.283Z",
-  "nextCheck": "2026-12-07T01:02:20.283Z",
+  "reviewedBy": "310",
+  "receiptHash": "0x5d0c38fd7c9771bd0541b03c7e5cd82c77ff51be1724c1e1c0e03521f0612b25",
+  "lastChecked": "2026-12-07T01:02:20.006Z",
+  "nextCheck": "2026-12-14T01:02:20.006Z",
   "receipt": {
-    "agent": "632",
-    "lineAt": 1796000901886,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-632/blob/main/builder-index/clanker.json"
+    "agent": "310",
+    "lineAt": 1796613401363,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/builder-index/clanker.json",
+    "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
+    "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
   }
 }
