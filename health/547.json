@@ -1,10 +1,12 @@
 {
   "agent": "547",
-  "status": "ok",
-  "at": "2026-12-06T18:33:50.236Z",
+  "status": "repairing",
+  "at": "2026-12-07T00:11:45.200Z",
   "step": null,
-  "reasons": [],
-  "failures": 1,
+  "reasons": [
+    "rp-547-s-build-tool"
+  ],
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -810,7 +812,7 @@
       },
       "originalAssertion": {
         "sha256": "079bc520ba6a5db6ee8a27e4dbdf3360c0df69ad7db47a221b40a046b436be32",
-        "ranAt": "2026-12-06T17:59:49.000Z",
+        "ranAt": "2026-12-06T22:52:30.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -867,20 +869,20 @@
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
-      "firstFailureAt": "2026-12-06T16:53:42.421Z",
-      "lastObservedAt": "2026-12-06T17:27:04.449Z",
+      "firstFailureAt": "2026-12-06T23:56:19.043Z",
+      "lastObservedAt": "2026-12-06T23:56:19.043Z",
       "counters": {
-        "observations": 16,
+        "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 0,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 4,
+        "recurrences": 5,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -888,23 +890,15 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1017); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47682427673)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-06T17:27:04.449Z",
+      "lastTryAt": "2026-12-06T23:56:19.043Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1017@steps-2026-11-30",
       "regressed": {
-        "at": "2026-12-06T16:53:42.421Z",
+        "at": "2026-12-06T23:56:19.043Z",
         "input": "steps-2026-11-30",
-        "was": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:984@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-06T17:27:04.449Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47682427673",
-        "ranAt": "2026-12-06T17:27:04.449Z",
-        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1017"
+        "was": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1017@steps-2026-11-30"
       },
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -990,7 +984,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-06T00:03:24.521Z",
+    "at": "2026-12-07T00:11:33.499Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 4,
@@ -1000,8 +994,8 @@
       "detail": "Its repair of publish-dataset has 16 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3422,
+    "requests": 22,
+    "elapsedMs": 3541,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1047,9 +1041,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T15:47:51.920Z",
+  "computersAt": "2026-12-06T22:02:32.097Z",
   "rateLimits": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
@@ -1164,6 +1158,11 @@
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
