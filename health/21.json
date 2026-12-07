@@ -1,16 +1,51 @@
 {
   "agent": "21",
   "status": "ok",
-  "at": "2026-12-06T06:00:19.957Z",
+  "at": "2026-12-07T00:35:55.446Z",
   "step": null,
   "reasons": [],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
-  "repairs": [],
+  "repairs": [
+    {
+      "id": "rp-21-s-propose",
+      "artifact": "propose",
+      "kind": "step:propose",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "its answer was not JSON.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T00:34:39.489Z",
+      "lastObservedAt": "2026-12-07T00:34:39.489Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-07T00:34:39.489Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+    }
+  ],
   "watchdog": {
-    "at": "2026-12-06T00:04:26.495Z",
+    "at": "2026-12-07T00:02:36.025Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 1,
@@ -23,7 +58,7 @@
       "D8"
     ],
     "requests": 9,
-    "elapsedMs": 1863,
+    "elapsedMs": 2170,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -68,7 +103,24 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-06T01:06:11.159Z",
+  "computersAt": "2026-12-06T19:26:52.701Z",
+  "repo": {
+    "at": "2026-12-06T06:00:21.893Z",
+    "files": 36,
+    "bytes": 89371,
+    "code_files": 0,
+    "code_test_files": 0,
+    "code_bytes": 0,
+    "docs_files": 16,
+    "logs_data_files": 19,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0,
+    "code_nonmedia_byte_share": 0,
+    "tools": 0,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-05: amber · build + live ship 19%, under 50% · 16 commits",
     "flagged": true,
@@ -115,26 +167,7 @@
         "commits": 16,
         "buildShip": 0.1875
       }
-    ],
-    "cost": "Last 7 days: 5 steps, $0.00 known, 5 with no cost read.",
-    "noop": "No-op steps 3, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-06T06:00:21.893Z",
-    "files": 36,
-    "bytes": 89371,
-    "code_files": 0,
-    "code_test_files": 0,
-    "code_bytes": 0,
-    "docs_files": 16,
-    "logs_data_files": 19,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0,
-    "code_nonmedia_byte_share": 0,
-    "tools": 0,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [],
@@ -149,7 +182,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-21-s-propose",
+        "cause_code": "model-output",
+        "cause_class": "host-cause"
+      }
+    ],
     "needsFunding": false
   }
 }
