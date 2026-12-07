@@ -1,10 +1,12 @@
 {
   "agent": "1071",
-  "status": "ok",
-  "at": "2026-12-07T22:17:51.236Z",
+  "status": "repairing",
+  "at": "2026-12-07T22:49:56.072Z",
   "step": null,
-  "reasons": [],
-  "failures": 1,
+  "reasons": [
+    "rp-1071-s-build-tool"
+  ],
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -865,53 +867,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-06T10:05:11.868Z",
-      "lastObservedAt": "2026-12-06T11:10:05.442Z",
-      "counters": {
-        "observations": 11,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:779); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47642343150)",
-      "escalation": null,
-      "lastTryAt": "2026-12-06T11:10:05.442Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:779@steps-2026-11-30",
-      "regressed": {
-        "at": "2026-12-06T10:05:11.868Z",
-        "input": "steps-2026-11-30",
-        "was": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:764@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-06T11:10:05.442Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47642343150",
-        "ranAt": "2026-12-06T11:10:05.442Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:779"
-      },
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-artifacts-check",
       "artifact": "artifacts-check",
       "kind": "selfTest",
@@ -1069,6 +1024,45 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-07T22:34:55.382Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-07T22:34:55.382Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-07T22:34:55.382Z",
+        "input": "steps-2026-11-30",
+        "was": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:779@steps-2026-11-30"
+      },
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1342,6 +1336,11 @@
         "id": "rp-1071-t-texel-skills-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
