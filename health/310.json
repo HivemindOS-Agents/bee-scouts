@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-07T13:23:46.023Z",
+  "at": "2026-12-07T13:39:50.926Z",
   "step": null,
   "reasons": [
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -285,13 +285,13 @@
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "- ARTIFACTS.md present",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e2). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T11:47:23.000Z",
-      "lastObservedAt": "2026-12-07T12:52:04.000Z",
+      "lastObservedAt": "2026-12-07T13:23:49.562Z",
       "counters": {
         "observations": 3,
         "failedAttempts": 1,
@@ -305,39 +305,23 @@
         "state": "unknown",
         "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47824426109)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-07T12:52:04.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "2eaf00f316b18977eb6fb3d682ce2a1a600c9508",
-      "regressed": {
-        "at": "2026-12-07T11:47:23.000Z",
-        "input": "22c9508481ea42292326f335b48b993091bf4206",
-        "was": "97958844cef50edead2f34821931d166fce389d5"
+      "testEditHold": {
+        "since": "2026-12-07T13:23:49.562Z",
+        "receipts": [
+          "rp-310-t-qwen-backlog-check--e2"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
-      "fingerprint": {
-        "id": "f25657c67",
-        "check": "- artifacts.md present",
-        "field": null,
-        "seen": 3
-      },
-      "closedAt": "2026-12-07T12:52:04.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47824426109",
-        "ranAt": "2026-12-07T12:52:04.000Z",
-        "sha": "2eaf00f316b18977eb6fb3d682ce2a1a600c9508"
-      },
-      "originalAssertion": {
-        "sha256": "ebddab938ce92865fbb4fd9e423fa0ce16498be7d139e33b420496cd4fd0df2d",
-        "ranAt": "2026-12-07T12:52:04.000Z",
-        "passed": false
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -529,7 +513,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-310-t-qwen-backlog-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      }
+    ],
     "needsFunding": false
   }
 }
