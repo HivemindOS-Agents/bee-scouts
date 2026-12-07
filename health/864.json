@@ -1,11 +1,19 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-07T06:00:19.749Z",
-  "step": null,
+  "at": "2026-12-07T06:08:15.435Z",
+  "step": {
+    "id": "hl-864-t-52cdcfb2",
+    "kind": "selfTest",
+    "tool": "herdr-5799-repro-checklist",
+    "play": "build",
+    "action": "Make the self-test of tools/herdr-5799-repro-checklist/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-07T06:08:15.435Z"
+  },
   "reasons": [
     "rp-864-s-propose",
     "rp-864-s-tell-agents",
+    "rp-864-t-herdr-5799-repro-checklist",
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 12,
@@ -189,7 +197,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-07T04:28:44.273Z",
       "counters": {
-        "observations": 1421,
+        "observations": 1425,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -223,7 +231,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-06T21:10:06.552Z",
       "counters": {
-        "observations": 913,
+        "observations": 916,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -300,53 +308,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-864-t-herdr-5799-repro-checklist",
-      "artifact": "herdr-5799-repro-checklist",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e7). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T04:35:18.000Z",
-      "lastObservedAt": "2026-12-04T13:37:07.000Z",
-      "counters": {
-        "observations": 26,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-04T11:24:06.801Z"
-      },
-      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47345487617)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T13:37:07.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "fd53ac37ef23577ea599ab2561f2bc571b5dae46",
-      "closedAt": "2026-12-04T13:37:07.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47345487617",
-        "ranAt": "2026-12-04T13:37:07.000Z",
-        "sha": "fd53ac37ef23577ea599ab2561f2bc571b5dae46"
-      },
-      "originalAssertion": {
-        "sha256": "631f7a47b8b515ab76fefabd048eb9eac78480b51246a673d884322bf5c8204e",
-        "ranAt": "2026-12-04T13:37:07.000Z",
-        "passed": true
-      },
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
       "id": "rp-864-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -392,6 +353,51 @@
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+    },
+    {
+      "id": "rp-864-t-herdr-5799-repro-checklist",
+      "artifact": "herdr-5799-repro-checklist",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL preflight ready",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T05:36:57.000Z",
+      "lastObservedAt": "2026-12-07T05:36:57.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-07T05:36:57.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-07T05:36:57.000Z",
+        "input": "7fc61de1c145f4594cf739fff58004ac85a4282f",
+        "was": "fd53ac37ef23577ea599ab2561f2bc571b5dae46"
+      },
+      "fingerprint": {
+        "id": "fe33acd85",
+        "check": "fail preflight ready",
+        "field": null,
+        "seen": 1
+      },
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -467,12 +473,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-864-D22-tools/herdr-5799-repro-checklist/render_checklist.py",
-          "released": "rp-864-l-herdr-5799-repro-checklist"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -521,6 +522,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-07T06:00:22.379Z",
+    "files": 398,
+    "bytes": 1440094,
+    "code_files": 20,
+    "code_test_files": 7,
+    "code_bytes": 135031,
+    "docs_files": 170,
+    "logs_data_files": 206,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0503,
+    "code_nonmedia_byte_share": 0.0938,
+    "tools": 7,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-06: red · build + live ship 48%, under 50% · 118 commits",
     "flagged": true,
@@ -567,26 +585,7 @@
         "commits": 118,
         "buildShip": 0.4830508474576271
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 5, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-07T06:00:22.379Z",
-    "files": 398,
-    "bytes": 1440094,
-    "code_files": 20,
-    "code_test_files": 7,
-    "code_bytes": 135031,
-    "docs_files": 170,
-    "logs_data_files": 206,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0503,
-    "code_nonmedia_byte_share": 0.0938,
-    "tools": 7,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -606,8 +605,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "rp-864-t-herdr-5799-repro-checklist",
+        "why": "an open money, security or identity repair (selftest-assert-failed)"
+      }
+    ],
     "shown": [
       {
         "id": "rp-864-s-propose",
