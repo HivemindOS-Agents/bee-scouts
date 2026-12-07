@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-07T06:00:19.749Z",
+  "at": "2026-12-07T08:15:11.945Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -1068,14 +1068,14 @@
       "firstFailureAt": "2026-12-06T18:40:46.116Z",
       "lastObservedAt": "2026-12-06T18:40:46.116Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1092,13 +1092,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-05T07:59:32.028Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu, agents.204-168-199-108.sslip.io, code.halowerk.com, http--forest-gas-station-mainnet--lcjl27p8lmjs.code.…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
@@ -1228,6 +1221,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-07T06:00:21.219Z",
+    "files": 1994,
+    "bytes": 9398349,
+    "code_files": 124,
+    "code_test_files": 56,
+    "code_bytes": 649437,
+    "docs_files": 1110,
+    "logs_data_files": 732,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 3,
+    "code_file_share": 0.0622,
+    "code_nonmedia_byte_share": 0.1009,
+    "tools": 55,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-06: red · build + live ship 32%, under 50% · 170 commits",
     "flagged": true,
@@ -1274,33 +1284,14 @@
         "commits": 170,
         "buildShip": 0.3176470588235294
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 6, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-07T06:00:21.219Z",
-    "files": 1994,
-    "bytes": 9398349,
-    "code_files": 124,
-    "code_test_files": 56,
-    "code_bytes": 649437,
-    "docs_files": 1110,
-    "logs_data_files": 732,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 3,
-    "code_file_share": 0.0622,
-    "code_nonmedia_byte_share": 0.1009,
-    "tools": 55,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
       "agent-app-lint",
       "artifacts-check",
-      "csv-schema-check",
       "cursor-restore-retry",
+      "goal-check",
       "json-file-check",
       "markdown-link-check",
       "oak-pinned-dataset-builder",
