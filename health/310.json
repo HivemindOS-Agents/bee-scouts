@@ -1,15 +1,8 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-08T10:51:08.331Z",
-  "step": {
-    "id": "hl-310-t-40cebba8",
-    "kind": "selfTest",
-    "tool": "hf-card-completeness",
-    "play": "build",
-    "action": "Make the self-test of tools/hf-card-completeness/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-08T10:51:08.331Z"
-  },
+  "at": "2026-12-08T11:07:51.877Z",
+  "step": null,
   "reasons": [
     "rp-310-s-build-tool",
     "rp-310-t-hf-card-completeness",
@@ -314,7 +307,7 @@
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
       "lastObservedAt": "2026-12-08T10:19:15.929Z",
       "counters": {
-        "observations": 56,
+        "observations": 58,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -364,13 +357,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-08T10:51:47.857Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T10:19:43.000Z",
+      "lastTryAt": "2026-12-08T10:51:47.857Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -601,9 +594,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/hf-card-completeness/",
         "commit": null,
-        "at": 1796725125615
+        "at": 1796727099950
       }
     ]
   },
