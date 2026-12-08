@@ -1,13 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T11:34:32.653Z",
+  "at": "2026-12-08T14:31:26.526Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-s-build-tool",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1061,55 +1062,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: test_empty_link.py (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-08T11:03:23.650Z",
-      "counters": {
-        "observations": 64,
-        "failedAttempts": 3,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 3,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:825); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48045916495)",
-      "escalation": null,
-      "lastTryAt": "2026-12-08T11:03:23.650Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:909c2daecb0f94a494f24ec1ac0b540a69909f5e1ad4313911a2a19e71663104",
-      "regressed": {
-        "at": "2026-12-08T08:53:27.837Z",
-        "input": "sha:04b6873cf9486a3075e52ad20564b32fc5408b1e9a5b945ea58d65552226ab2c",
-        "was": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:815@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-08T11:03:23.650Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48045916495",
-        "ranAt": "2026-12-08T11:03:23.650Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:825"
-      },
-      "recurredAt": "2026-12-08T08:53:27.837Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-md-local-link-check",
       "artifact": "md-local-link-check",
       "kind": "selfTest",
@@ -1121,7 +1073,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 9,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1143,6 +1095,47 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: input.txt (it was empty).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-08T14:15:32.306Z",
+      "counters": {
+        "observations": 66,
+        "failedAttempts": 4,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 4,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T14:15:32.306Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-08T14:15:32.306Z",
+        "input": "sha:e1bbdaea1d733bbc00059559933623f8082ecc1eda4e37ed1a981031e383ded9",
+        "was": "sha:909c2daecb0f94a494f24ec1ac0b540a69909f5e1ad4313911a2a19e71663104"
+      },
+      "recurredAt": "2026-12-08T14:15:32.306Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1368,7 +1361,6 @@
     "tools": [
       "agent-app-lint",
       "artifacts-check",
-      "cursor-restore-retry",
       "goal-check",
       "md-fence-language-check",
       "oak-pinned-dataset-builder",
@@ -1388,11 +1380,11 @@
         "day": "2026-12-08",
         "eligible": true,
         "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/cursor-restore-retry/ in the last 7 days has its files (one new app a week)",
+        "state": "wrapped",
+        "tool": "md-trailing-whitespace-check",
+        "reason": null,
         "commit": null,
-        "at": 1796727774555
+        "at": 1796739332306
       }
     ]
   },
@@ -1424,6 +1416,11 @@
       {
         "id": "rp-1071-t-md-local-link-check",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
