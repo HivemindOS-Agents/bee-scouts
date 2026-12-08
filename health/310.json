@@ -1,11 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-08T11:07:51.877Z",
+  "status": "degraded",
+  "at": "2026-12-08T11:23:57.940Z",
   "step": null,
   "reasons": [
-    "rp-310-s-build-tool",
-    "rp-310-t-hf-card-completeness",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -299,17 +297,17 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-08T10:19:15.929Z",
+      "lastObservedAt": "2026-12-08T10:51:51.778Z",
       "counters": {
-        "observations": 58,
+        "observations": 60,
         "failedAttempts": 2,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 3,
@@ -320,15 +318,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:91); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T10:19:15.929Z",
+      "lastTryAt": "2026-12-08T10:51:51.778Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:2244e31ce5e8c2cc079d55c634f8b91d23c6419d728e9853fa74971e66a9cd20",
       "regressed": {
         "at": "2026-12-08T10:19:15.929Z",
         "input": "sha:f50877c81f7ceec0fbaae1c4573489e2e4272ce4a5923cf97353c9174416c394",
         "was": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:49@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-08T10:51:51.778Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735",
+        "ranAt": "2026-12-08T10:51:51.778Z",
+        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:91"
       },
       "recurredAt": "2026-12-08T10:19:15.929Z",
       "reopenOn": null,
@@ -340,17 +346,17 @@
       "id": "rp-310-t-hf-card-completeness",
       "artifact": "hf-card-completeness",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "- README.md documents the jsonl fixture",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T10:19:43.000Z",
-      "lastObservedAt": "2026-12-08T10:19:43.000Z",
+      "lastObservedAt": "2026-12-08T10:52:17.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -361,16 +367,35 @@
         "at": "2026-12-08T10:51:47.857Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T10:51:47.857Z",
+      "lastTryAt": "2026-12-08T10:52:17.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "23892f31ac60065ac91307d1243f19c7a752aeb0",
       "fingerprint": {
         "id": "f146279b3",
         "check": "- readme.md documents the jsonl fixture",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-08T10:52:17.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735",
+        "ranAt": "2026-12-08T10:52:17.000Z",
+        "sha": "23892f31ac60065ac91307d1243f19c7a752aeb0"
+      },
+      "originalAssertion": {
+        "sha256": "8cf7a075959daa75c24b4c2ae0606a8f996c9420e1191b3e0580d53cf972bbb0",
+        "ranAt": "2026-12-08T10:52:17.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-08T10:52:17.000Z",
+        "input": "23892f31ac60065ac91307d1243f19c7a752aeb0",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -609,16 +634,6 @@
         "id": "rp-310-t-qwen-backlog-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-t-hf-card-completeness",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
