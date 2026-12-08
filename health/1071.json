@@ -1,12 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T21:36:23.271Z",
-  "step": null,
+  "at": "2026-12-08T21:52:38.336Z",
+  "step": {
+    "id": "hl-1071-f-7b0b5581",
+    "kind": "frozen",
+    "tool": "provenance-row",
+    "play": "build",
+    "action": "None, released: the gate read https://github.com/HivemindOS-Agents/hivepunk-1071/tree/main/tools/provenance-row clean at 2026-11-13 05:28 UTC. Keep tools/provenance-row/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.",
+    "openedAt": "2026-12-08T21:52:38.336Z"
+  },
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
     "rp-1071-s-build-tool",
+    "rp-1071-t-provenance-row",
+    "rp-1071-f-provenance-row",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -1033,7 +1042,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 49,
+        "observations": 50,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1128,7 +1137,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-08T18:35:33.607Z",
       "counters": {
-        "observations": 152,
+        "observations": 153,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1165,7 +1174,7 @@
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
       "lastObservedAt": "2026-12-08T19:42:10.264Z",
       "counters": {
-        "observations": 135,
+        "observations": 141,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1195,41 +1204,78 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-1071-t-provenance-row",
+      "artifact": "provenance-row",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "ValueError: Issue cell is not repo/issues#N: example-repo/issues#58",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-08T21:20:51.000Z",
+      "lastObservedAt": "2026-12-08T21:20:51.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T21:20:51.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fd1208338",
+        "check": "valueerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-1071-f-provenance-row",
       "artifact": "provenance-row",
       "kind": "frozen",
-      "state": "RELEASED",
+      "state": "RECURRENCE_DETECTED",
       "failureClass": "PERMISSION_OR_POLICY_BLOCK",
       "runner": null,
       "cause": "Its frozen target is not clean yet.",
       "causeOf": "policy",
       "firstFailureAt": "2026-12-08T21:19:47.749Z",
-      "lastObservedAt": "2026-12-08T21:36:22.862Z",
+      "lastObservedAt": "2026-12-08T21:52:37.922Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 0
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-08T21:20:21.127Z"
+        "state": "unknown",
+        "at": null
       },
       "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": "publication: the frozen gate read its public page back clean",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-08T21:36:22.862Z",
       "receiver": null,
       "suspended": null,
-      "closedAt": "2026-12-08T21:36:22.862Z",
-      "closedRecord": {
-        "kind": "publication",
-        "ref": null,
-        "ranAt": "2026-12-08T21:36:22.862Z"
-      },
+      "loggingGap": true,
+      "recurredAt": "2026-12-08T21:52:37.922Z",
       "reopenOn": null,
       "cause_code": "frozen-not-clean",
       "cause_class": "defect",
@@ -1490,6 +1536,16 @@
       {
         "id": "rp-1071-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-provenance-row",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-f-provenance-row",
+        "cause_code": "frozen-not-clean",
         "cause_class": "defect"
       }
     ],
