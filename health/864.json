@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-08T08:13:55.723Z",
+  "at": "2026-12-08T09:52:14.617Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1756,
+        "observations": 1772,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-07T21:11:01.275Z",
       "counters": {
-        "observations": 1194,
+        "observations": 1210,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 10,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -420,18 +420,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: other; compared: text.halowerk.com, buero.halowerk.com, mcp-x402.onrender.com, research.halowerk.com, tasksai-agent-commerce-live-104377…",
-      "firstFailureAt": "2026-12-07T18:46:05.723Z",
-      "lastObservedAt": "2026-12-07T18:46:05.723Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-08T09:50:52.711Z",
+      "lastObservedAt": "2026-12-08T09:50:52.711Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -440,8 +440,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T18:46:05.723Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T18:46:05.723Z",
+      "lastTryAt": "2026-12-08T09:50:52.711Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T09:50:52.711Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -460,6 +460,13 @@
       "play": "pay-outside",
       "at": "2026-12-07T18:46:05.723Z",
       "reason": "No vetted outside service under $1 fits this step (capability: other; compared: text.halowerk.com, buero.halowerk.com, mcp-x402.onrender.com, research.halowerk.com, tasksai-agent-commerce-live-104377…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T09:50:52.711Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -517,7 +524,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T02:47:19.063Z",
+  "computersAt": "2026-12-08T08:47:40.471Z",
   "repo": {
     "at": "2026-12-08T06:00:21.308Z",
     "files": 449,
