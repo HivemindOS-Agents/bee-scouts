@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-07T18:51:00.340Z",
+  "at": "2026-12-08T02:39:39.066Z",
   "step": null,
   "reasons": [
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -55,6 +55,13 @@
         "ranAt": "2026-12-04T04:01:37.000Z",
         "sha": "692158d7e531eb1e4be4e1b0d3d6a72da7759fad"
       },
+      "rejudged": {
+        "at": "2026-12-04T04:01:37.000Z",
+        "input": "692158d7e531eb1e4be4e1b0d3d6a72da7759fad",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47263411841",
+        "verdict": "closed"
+      },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -66,7 +73,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its research play: its judge, its notes and its step record gave none.",
+      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-05T03:32:20.454Z",
@@ -97,6 +104,7 @@
         "ranAt": "2026-12-05T03:32:20.454Z",
         "judgeId": "research-20792:cd901660-8c49-49be-a27d-a8f49a8f4751:48:1796441380003:ae6b5c89-ff51-46e2-a419-adca41d85d42"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -144,6 +152,7 @@
         "ranAt": "2026-12-05T06:01:55.822Z",
         "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:49"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -184,6 +193,7 @@
         "ref": null,
         "ranAt": "2026-12-06T00:28:01.297Z"
       },
+      "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -237,6 +247,7 @@
         "ranAt": "2026-12-06T14:55:18.000Z",
         "passed": true
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -277,6 +288,7 @@
         "ref": "2d7ccd9",
         "ranAt": "2026-12-06T18:42:11.701Z"
       },
+      "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -324,6 +336,7 @@
         "requeuedAt": "2026-12-07T15:34:12.988Z",
         "peerAskedAt": null
       },
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -380,18 +393,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-07T00:05:13.443Z",
+    "at": "2026-12-08T00:13:38.464Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 6,
     "top": {
-      "check": "D14",
-      "subject": "LICENSE",
-      "detail": "GitHub names no licence for its repository."
+      "check": "D22",
+      "subject": "tools/receipt-index/receipts_index.csv",
+      "detail": "A step said it built tools/receipt-index/receipts_index.csv; it is not in the commit."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2975,
+    "elapsedMs": 2963,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -432,20 +445,20 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T13:07:40.288Z",
+  "computersAt": "2026-12-08T01:33:54.088Z",
   "rateLimits": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "hosts": [
-      {
-        "host": "api.cdp.coinbase.com",
-        "today": 1,
-        "week": 2,
-        "rising": false
-      },
       {
         "host": "huggingface.co",
         "today": 0,
         "week": 4,
+        "rising": false
+      },
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 0,
+        "week": 2,
         "rising": false
       }
     ]
@@ -521,6 +534,20 @@
     "listRead": true,
     "checked": 0,
     "byCapability": {}
+  },
+  "appWrap": {
+    "days": [
+      {
+        "day": "2026-12-08",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796696619458
+      }
+    ]
   },
   "launchHealth": {
     "rule": "hb130",
