@@ -1,19 +1,20 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-08T23:12:01.107Z",
+  "at": "2026-12-08T23:28:53.144Z",
   "step": {
-    "id": "hl-547-t-0f8c6a09",
+    "id": "hl-547-t-fddb5028",
     "kind": "selfTest",
-    "tool": "offline-word-frequency",
+    "tool": "fixed-string-search",
     "play": "build",
-    "action": "Make the check of tools/offline-word-frequency/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-08T23:11:58.336Z"
+    "action": "Make the self-test of tools/fixed-string-search/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-08T23:28:53.144Z"
   },
   "reasons": [
-    "rp-547-f-agent-memory-lint-fixtures"
+    "rp-547-f-agent-memory-lint-fixtures",
+    "rp-547-t-fixed-string-search"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -957,13 +958,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-08T20:59:34.273Z"
+        "state": "acknowledged",
+        "at": "2026-12-08T23:12:46.654Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T20:59:34.273Z",
+      "lastTryAt": "2026-12-08T23:12:46.654Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -1015,6 +1016,47 @@
       "cause_code": "frozen-not-clean",
       "cause_class": "defect",
       "cause_line": "Its frozen target's public page is not clean yet."
+    },
+    {
+      "id": "rp-547-t-fixed-string-search",
+      "artifact": "fixed-string-search",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: overlap-count [{'file': 'a.md', 'line': 1, 'column': 2, 'text': 'banana'}, {'file': 'a.md', 'line': 1, 'column': 4, 'text': 'banana'}, {'file': 'b.txt', 'line': 2, 'column': 1, 'text': 'ana agai",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-08T22:56:19.000Z",
+      "lastObservedAt": "2026-12-08T22:56:19.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T22:56:19.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f27db36c0",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1243,7 +1285,7 @@
         "tool": "local-exact-search",
         "reason": null,
         "commit": null,
-        "at": 1796770544220
+        "at": 1796771557192
       }
     ]
   },
@@ -1270,6 +1312,11 @@
       {
         "id": "rp-547-f-agent-memory-lint-fixtures",
         "cause_code": "frozen-not-clean",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-fixed-string-search",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
