@@ -1,10 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T09:09:27.144Z",
+  "at": "2026-12-08T09:25:31.049Z",
   "step": null,
   "reasons": [
     "rp-1071-s-build-tool",
+    "rp-1071-t-md-local-link-check",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -1072,7 +1073,7 @@
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
       "lastObservedAt": "2026-12-08T08:53:27.837Z",
       "counters": {
-        "observations": 28,
+        "observations": 32,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1100,6 +1101,41 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-t-md-local-link-check",
+      "artifact": "md-local-link-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "claimed but never committed: tools/md-local-link-check/test_empty_link.py (D22)",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-08T08:53:47.000Z",
+      "lastObservedAt": "2026-12-08T08:53:47.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T08:53:47.000Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1381,6 +1417,11 @@
       {
         "id": "rp-1071-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-md-local-link-check",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
