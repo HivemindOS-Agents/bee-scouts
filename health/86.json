@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-08T02:19:29.646Z",
+  "at": "2026-12-08T03:21:48.140Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -535,7 +535,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "limit_used: its on-chain daily limit is used for today",
+      "reopenOn": [
+        "next UTC day",
+        "daily limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -642,7 +647,6 @@
       "ledger-diff",
       "manifest-check",
       "manifest-pipeline",
-      "run-and-record",
       "space-probe",
       "space-urls-to-manifest",
       "status-post"
@@ -664,7 +668,7 @@
         "tool": null,
         "reason": "the app it started in tools/harness-submission-entry/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796692616128
+        "at": 1796698272201
       }
     ]
   },
