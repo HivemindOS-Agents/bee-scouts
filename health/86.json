@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-08T00:44:26.465Z",
+  "at": "2026-12-08T01:15:15.949Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -511,6 +511,51 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-22T00:16:58.208Z",
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
+    "refusals": 5,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
+    "unit": "micro-USDC"
+  },
   "computers": [],
   "computersAt": "2026-12-07T19:37:03.844Z",
   "rateLimits": {
@@ -594,7 +639,6 @@
       "caption-motion-check",
       "check-output-to-ledger",
       "harness-submission-entry",
-      "issue-triage-selftest-check",
       "ledger-diff",
       "manifest-check",
       "manifest-pipeline",
@@ -608,6 +652,20 @@
     "listRead": true,
     "checked": 0,
     "byCapability": {}
+  },
+  "appWrap": {
+    "days": [
+      {
+        "day": "2026-12-08",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/harness-submission-entry/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796690675063
+      }
+    ]
   },
   "launchHealth": {
     "rule": "hb130",
