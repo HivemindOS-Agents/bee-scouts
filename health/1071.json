@@ -1,12 +1,20 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-07T22:49:56.072Z",
-  "step": null,
+  "at": "2026-12-08T00:11:15.467Z",
+  "step": {
+    "id": "hl-1071-t-3982acc9",
+    "kind": "selfTest",
+    "tool": "oak-release-check",
+    "play": "build",
+    "action": "Make the self-test of tools/oak-release-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-08T00:11:07.005Z"
+  },
   "reasons": [
-    "rp-1071-s-build-tool"
+    "rp-1071-s-build-tool",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -710,16 +718,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "disclosure: fail (the top of the README lacks the exact disclosure for Oak)",
+      "cause": "FAIL: summary on ok file is total_entries 3, zero codes",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-07T19:55:01.000Z",
+      "lastObservedAt": "2026-12-07T23:39:04.000Z",
       "counters": {
-        "observations": 230,
-        "failedAttempts": 17,
-        "consecutive": 7,
+        "observations": 231,
+        "failedAttempts": 18,
+        "consecutive": 8,
         "sameCause": 1,
-        "acknowledgedFailed": 7,
+        "acknowledgedFailed": 8,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -730,7 +738,7 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (16 in all, 6 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: FAIL: shipped agent-app.json is exactly thirdParty Oak\n- 2026-12-05T03:19:52.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47472593280]\n- 2026-12-05T09:06:06.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47502438372]\n- 2026-12-05T09:39:00.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47505292865]\n- 2026-12-05T12:22:47.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47519293683]\n- 2026-12-05T14:43:20.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532075010]\nEscalated 2026-12-06T14:55:01.831Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-07T19:55:01.000Z",
+      "lastTryAt": "2026-12-07T23:39:04.000Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -740,8 +748,8 @@
       },
       "suspended": null,
       "fingerprint": {
-        "id": "fea9047ec",
-        "check": "disclosure",
+        "id": "f7e78d101",
+        "check": "fail",
         "field": null,
         "seen": 1
       },
@@ -1032,14 +1040,14 @@
       "state": "REGRESSED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
-      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-07T23:38:45.679Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 18,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -1052,7 +1060,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T22:34:55.382Z",
+      "lastTryAt": "2026-12-07T23:38:45.679Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1123,27 +1131,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-07T00:05:12.667Z",
+    "at": "2026-12-08T00:10:57.033Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 8,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
       "detail": "Its repair of publish-dataset has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3344,
+    "requests": 24,
+    "elapsedMs": 3931,
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-1071-D22-tools/agent-app-lint/agent-app.json",
-          "released": "rp-1071-t-agent-app-lint"
-        }
-      ]
+      "contradictions": []
     }
   },
   "plays": {
@@ -1206,14 +1209,8 @@
   ],
   "computersAt": "2026-12-07T22:01:51.391Z",
   "rateLimits": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "hosts": [
-      {
-        "host": "api.cdp.coinbase.com",
-        "today": 0,
-        "week": 1,
-        "rising": false
-      },
       {
         "host": "insights4vc.substack.com",
         "today": 0,
