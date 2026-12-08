@@ -1,9 +1,18 @@
 {
   "agent": "632",
-  "status": "ok",
-  "at": "2026-12-08T21:00:11.709Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-08T21:17:55.017Z",
+  "step": {
+    "id": "hl-632-f-26e8034d",
+    "kind": "frozen",
+    "tool": "attribution-docs-check-fixtures",
+    "play": "build",
+    "action": "None, released: the gate read https://huggingface.co/datasets/hivepunk-632-4934c76e/attribution-docs-check-fixtures clean at 2026-11-13 05:17 UTC. Keep tools/attribution-docs-check-fixtures/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.",
+    "openedAt": "2026-12-08T21:17:55.017Z"
+  },
   "reasons": [
+    "rp-632-f-attribution-docs-check-fixtures",
+    "rp-632-s-build-tool",
     "failing: attribution-docs-check x2"
   ],
   "failures": 2,
@@ -740,53 +749,6 @@
       "cause_line": "A step of this play failed."
     },
     {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-04T12:50:37.507Z",
-      "counters": {
-        "observations": 37,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:789); its judge passed (its self-test runner)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T12:50:37.507Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:789@steps-2026-11-30",
-      "regressed": {
-        "at": "2026-12-04T11:12:33.777Z",
-        "input": "steps-2026-11-30",
-        "was": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:777@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-04T12:50:37.507Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "b26d7421",
-        "ranAt": "2026-12-04T12:50:37.507Z"
-      },
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-632-t-attribution-docs",
       "artifact": "attribution-docs-",
       "kind": "selfTest",
@@ -992,7 +954,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 9,
+        "observations": 10,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -1014,7 +976,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 8
+        "seen": 9
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1085,6 +1047,82 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-632-f-attribution-docs-check-fixtures",
+      "artifact": "attribution-docs-check-fixtures",
+      "kind": "frozen",
+      "state": "OPEN",
+      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
+      "runner": null,
+      "cause": "Its frozen target is not clean yet.",
+      "causeOf": "policy",
+      "firstFailureAt": "2026-12-08T21:17:54.538Z",
+      "lastObservedAt": "2026-12-08T21:17:54.538Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 0
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": null,
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "frozen-not-clean",
+      "cause_class": "defect",
+      "cause_line": "Its frozen target's public page is not clean yet."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-08T21:01:46.369Z",
+      "counters": {
+        "observations": 39,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T21:01:46.369Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-08T21:01:46.369Z",
+        "input": "sha:24f94e8ce404bd25f2448e7253062c598e96f68d37f2febd3532baac7a3bc389",
+        "was": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:789@steps-2026-11-30"
+      },
+      "recurredAt": "2026-12-08T21:01:46.369Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1294,6 +1332,7 @@
       "mt-json-lint",
       "mt-py-lint",
       "mt-readme-lint",
+      "mt-search-code-632",
       "mt-toml-lint"
     ],
     "rejectedPlans": 0
@@ -1313,7 +1352,7 @@
         "tool": "mt-json-lint",
         "reason": null,
         "commit": null,
-        "at": 1796762652579
+        "at": 1796763655576
       }
     ]
   },
@@ -1341,6 +1380,16 @@
         "id": "rp-632-t-mt-yaml-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-f-attribution-docs-check-fixtures",
+        "cause_code": "frozen-not-clean",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
