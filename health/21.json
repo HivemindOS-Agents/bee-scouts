@@ -1,7 +1,7 @@
 {
   "agent": "21",
   "status": "ok",
-  "at": "2026-12-08T02:05:08.128Z",
+  "at": "2026-12-08T02:35:59.583Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -21,7 +21,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 53,
+        "observations": 54,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -56,7 +56,7 @@
       "firstFailureAt": "2026-12-08T00:02:08.794Z",
       "lastObservedAt": "2026-12-08T00:02:08.794Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -99,6 +99,43 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "precondition_unmet",
+      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
+      "reopenOn": [
+        "USDC added to its wallet"
+      ]
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
