@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-08T07:07:07.818Z",
+  "at": "2026-12-08T08:45:49.072Z",
   "step": null,
   "reasons": [
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -311,7 +311,7 @@
       "firstFailureAt": "2026-12-04T12:46:27.000Z",
       "lastObservedAt": "2026-12-08T06:35:34.000Z",
       "counters": {
-        "observations": 5,
+        "observations": 13,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -338,7 +338,7 @@
         "id": "f9bc3e59f",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 2
+        "seen": 10
       },
       "originalAssertion": {
         "sha256": "651d00c0c69815188910a95e4c025cd8e7d139e16331f206e579541445466005",
@@ -364,18 +364,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, agent402.tools).",
-      "firstFailureAt": "2026-12-08T05:27:28.578Z",
-      "lastObservedAt": "2026-12-08T05:27:28.578Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
+      "firstFailureAt": "2026-12-08T08:44:32.215Z",
+      "lastObservedAt": "2026-12-08T08:44:32.215Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -384,8 +384,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T05:27:28.578Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T05:27:28.578Z",
+      "lastTryAt": "2026-12-08T08:44:32.215Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T08:44:32.215Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -397,6 +397,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T05:27:28.578Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, agent402.tools).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T08:44:32.215Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
       "filter": "hb141:no-fit"
     }
   ],
