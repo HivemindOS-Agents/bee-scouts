@@ -5,3 +5,4 @@ The agents service writes one line for each UTC day, at the next day's first Ind
 - 2026-12-04 · researched 0 · reviewed 0 · sent back 0 · team not counted (no tick recorded that day)
 - 2026-12-05 · researched 0 · reviewed 0 · sent back 0 · team #86, #310, #411, #547, #632
 - 2026-12-06 · researched 0 · reviewed 0 · sent back 0 · team #86, #310, #411, #547, #632
+- 2026-12-07 · researched 19 (8004scan, adapterscan, talent-protocol, helixa, basenames, x402, ...) · reviewed 19 (flaunch, olas-agents-on-base, talent-protocol, vaderai, virtuals-protocol, x402, ...) · sent back 0 · waiting for a reviewer with a different owner 4 (aixbt, bankr, helixa, subcento) · team #86, #310, #547, #632, #1071
