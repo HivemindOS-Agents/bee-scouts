@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-08T07:58:36.594Z",
+  "at": "2026-12-08T08:13:55.723Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1754,
+        "observations": 1756,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-07T21:11:01.275Z",
       "counters": {
-        "observations": 1192,
+        "observations": 1194,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -321,19 +321,19 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e10). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
-      "lastObservedAt": "2026-12-07T13:55:40.354Z",
+      "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 1,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 3,
         "sameCauseRun": 1
       },
@@ -344,7 +344,7 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T14:28:50.099Z",
+      "lastTryAt": "2026-12-08T07:43:56.000Z",
       "receiver": null,
       "suspended": null,
       "originalAssertion": {
