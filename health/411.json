@@ -1,13 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-08T21:53:24.145Z",
+  "at": "2026-12-08T22:59:08.782Z",
   "step": null,
   "reasons": [
     "rp-411-l-hive-receipt-validator",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-s-build-tool",
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -317,55 +318,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-411-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run step build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:128.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-08T12:04:26.328Z",
-      "counters": {
-        "observations": 126,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 3,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:129); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48055912706)",
-      "escalation": null,
-      "lastTryAt": "2026-12-08T12:04:26.328Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:9f58de9f5e167dc27a316cf04b24bcf735696c7f04fb1b557eb4cad816338910",
-      "regressed": {
-        "at": "2026-12-08T09:52:54.154Z",
-        "input": "steps-2026-11-30",
-        "was": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:113@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-08T12:04:26.328Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48055912706",
-        "ranAt": "2026-12-08T12:04:26.328Z",
-        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:129"
-      },
-      "recurredAt": "2026-12-08T09:52:54.154Z",
-      "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
-    },
-    {
       "id": "rp-411-l-hive-receipt-validator",
       "artifact": "hive-receipt-validator",
       "kind": "lab",
@@ -377,7 +329,7 @@
       "firstFailureAt": "2026-12-08T12:36:12.221Z",
       "lastObservedAt": "2026-12-08T18:49:57.952Z",
       "counters": {
-        "observations": 42,
+        "observations": 46,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -399,6 +351,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-411-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: 2026-12-08-2110-announcement-hive-receipt-validator-make-submission-generator.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots…",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T05:27:49.916Z",
+      "lastObservedAt": "2026-12-08T22:43:11.383Z",
+      "counters": {
+        "observations": 128,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 4,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T22:43:11.383Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-08T22:43:11.383Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:9f58de9f5e167dc27a316cf04b24bcf735696c7f04fb1b557eb4cad816338910"
+      },
+      "recurredAt": "2026-12-08T22:43:11.383Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -621,7 +614,7 @@
         "tool": null,
         "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796758740546
+        "at": 1796769716114
       }
     ]
   },
@@ -648,6 +641,11 @@
       {
         "id": "rp-411-l-hive-receipt-validator",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
