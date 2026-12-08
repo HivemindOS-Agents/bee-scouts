@@ -1,57 +1,14 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-08T11:16:57.408Z",
+  "status": "ok",
+  "at": "2026-12-08T11:34:40.115Z",
   "step": null,
-  "reasons": [
-    "rp-632-s-publish-dataset"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-632-t-fixture-card-web",
-      "artifact": "fixture-card-web",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL fixture_card.py exited 1",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-12T12:18:00.000Z",
-      "lastObservedAt": "2026-11-12T18:06:14.000Z",
-      "counters": {
-        "observations": 22,
-        "failedAttempts": 4,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 3,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-12T12:51:28.127Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43276291798)",
-      "escalation": "Parked after 3 acknowledged failed attempts on the self-test of tools/fixture-card-web/. Latest cause: FAIL sample data/ directory not found at /home/runner/work/bee-self-test/bee-self-test/work/tools/fixture-card-web/fixture_card_test_fixtures/out/data\n- 2026-11-12T12:18:00.000Z failed (not yet delivered): FAIL verify command not found [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43216592478]\n- 2026-11-12T12:51:50.000Z failed: FAIL sample data/ directory not found at /home/runner/work/bee-self-test/bee-self-test/work/tools/fixture-card-web/fixture_card_test_fixtures/out/data [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43221778879]\n- 2026-11-12T13:32:12.000Z failed: FAIL sample data/ directory not found at /home/runner/work/bee-self-test/bee-self-test/work/tools/fixture-card-web/fixture_card_test_fixtures/out/data [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43228200342]\n- 2026-11-12T14:07:48.000Z failed: FAIL fixture_card.py exited 1 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43233960617]",
-      "lastTryAt": "2026-11-12T18:06:14.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-12T18:06:14.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43276291798",
-        "ranAt": "2026-11-12T18:06:14.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-632-t-run-record-lint",
       "artifact": "run-record-lint",
@@ -560,7 +517,7 @@
       "id": "rp-632-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "ESCALATED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": null,
       "cause": "The publish pre-check refused it: it names tools/attribution-docs-/, which is missing from its branch.",
@@ -570,7 +527,7 @@
       "counters": {
         "observations": 375,
         "failedAttempts": 20,
-        "consecutive": 19,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -581,7 +538,7 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "host: it names tools/attribution-docs-/, which is not a folder on its branch (cut off or never built); a repair names a folder only by its full existing slug (7 Dec 2026, P-03)",
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (3 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data.\n- 2026-11-28T22:30:44.155Z failed (not yet delivered): It cited a source it had not read. [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795904928275:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-28T22:32:29.442Z passed (not yet delivered):  [step:dataset:b26d7421-cb40-483b-bbc4-8f392121ca26:674:1795905105352:8847484b-318d-4c0e-b2d8-21107c43b359]\n- 2026-11-30T02:53:03.344Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796007183344]\n- 2026-11-30T18:11:23.745Z failed (not yet delivered): uniswap-v4-core-release-watch cannot be published as a dataset: tool_no_data. [note:1796062283745]\nEscalated 2026-12-01T18:17:08.190Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-04T18:26:19.189Z",
       "receiver": {
@@ -596,12 +553,18 @@
         "at": "2026-11-30T17:07:06.850Z",
         "why": "reopened: judge failed (row 140, 30 Nov 2026)"
       },
+      "closedAt": "2026-12-08T11:34:39.782Z",
+      "closedRecord": {
+        "kind": "release",
+        "ref": null,
+        "ranAt": "2026-12-08T11:34:39.782Z"
+      },
       "namedFolder": {
         "tool": "attribution-docs-",
         "onBranch": false,
         "at": "2026-12-04T18:26:19.189Z"
       },
-      "reopenOn": "2026-12-05T18:26:19.189Z",
+      "reopenOn": null,
       "cause_code": "named-folder-missing",
       "cause_class": "defect",
       "cause_line": "The publish pre-check names a tools folder that is not on the branch."
@@ -1129,17 +1092,19 @@
     "elapsedMs": 2858,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D2-undelivered:publish-dataset"
+      ],
       "contradictions": []
     }
   },
   "plays": {
     "publish-dataset": {
       "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 5, 4, the latest 2026-11-28T22:32Z), so it is not offered until fewer than 3 fall in 14 days",
+      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 1, 2, 3, 4, the latest 2026-11-28T22:32Z), so it is not offered until fewer than 3 fall in 14 days",
       "since": "2026-11-28T22:32:29.442Z",
       "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+        "fewer than 3 episodes in 14 days (2026-12-11T17:38:52.533Z)"
       ]
     },
     "propose": {
@@ -1263,10 +1228,10 @@
   "publishable": {
     "tools": [
       "asterdrive-release-timeline",
-      "bankr-skill-checker",
       "mt-artifacts-lint",
       "mt-code-line-stats",
       "mt-goal-lint",
+      "mt-readme-lint",
       "mt-receipt-verifier",
       "mt-skill-lint"
     ],
@@ -1287,7 +1252,7 @@
         "tool": null,
         "reason": "the app it started in tools/bankr-skill-checker/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796727636404
+        "at": 1796728682813
       }
     ]
   },
@@ -1296,11 +1261,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-632-s-publish-dataset",
-        "cause_code": "named-folder-missing",
-        "cause_class": "defect"
-      },
       {
         "id": "rp-632-s-propose",
         "cause_code": "host-record-gap",
