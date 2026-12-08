@@ -1,10 +1,9 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-08T02:31:48.654Z",
+  "at": "2026-12-08T06:00:19.738Z",
   "step": null,
   "reasons": [
-    "rp-864-s-propose",
     "rp-864-s-tell-agents",
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -194,14 +193,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the agent only read GitHub data and reported failure.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-07T04:28:44.273Z",
+      "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1703,
-        "failedAttempts": 9,
-        "consecutive": 9,
+        "observations": 1736,
+        "failedAttempts": 10,
+        "consecutive": 10,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -214,7 +213,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T04:28:44.273Z",
+      "lastTryAt": "2026-12-08T04:42:29.555Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -234,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-07T21:11:01.275Z",
       "counters": {
-        "observations": 1142,
+        "observations": 1174,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -350,7 +349,7 @@
       "suspended": null,
       "originalAssertion": {
         "sha256": "746084312afec304f390fb4fdfc8bf082f6eb750a63c10f2818a8f35debdcc7e",
-        "ranAt": "2026-12-07T23:20:31.000Z",
+        "ranAt": "2026-12-08T04:26:18.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -525,34 +524,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T20:38:38.271Z",
-  "repo": {
-    "at": "2026-12-07T06:00:22.379Z",
-    "files": 398,
-    "bytes": 1440094,
-    "code_files": 20,
-    "code_test_files": 7,
-    "code_bytes": 135031,
-    "docs_files": 170,
-    "logs_data_files": 206,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0503,
-    "code_nonmedia_byte_share": 0.0938,
-    "tools": 7,
-    "problems": []
-  },
+  "computersAt": "2026-12-08T02:47:19.063Z",
   "focus": {
-    "line": "Focus 2026-12-06: red · build + live ship 48%, under 50% · 118 commits",
+    "line": "Focus 2026-12-07: red · build + live ship 44%, under 50% · 154 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-30",
-        "verdict": "RED",
-        "commits": 49,
-        "buildShip": 0.12244897959183673
-      },
       {
         "day": "2026-12-01",
         "verdict": "RED",
@@ -588,7 +564,34 @@
         "verdict": "RED",
         "commits": 118,
         "buildShip": 0.4830508474576271
+      },
+      {
+        "day": "2026-12-07",
+        "verdict": "RED",
+        "commits": 154,
+        "buildShip": 0.43506493506493504
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 5, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-08T06:00:21.308Z",
+    "files": 449,
+    "bytes": 1672282,
+    "code_files": 25,
+    "code_test_files": 7,
+    "code_bytes": 148836,
+    "docs_files": 191,
+    "logs_data_files": 231,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0557,
+    "code_nonmedia_byte_share": 0.089,
+    "tools": 7,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -617,7 +620,7 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796696176369
+        "at": 1796703900707
       }
     ]
   },
@@ -628,8 +631,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-s-tell-agents",
