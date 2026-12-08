@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-08T11:23:57.940Z",
+  "at": "2026-12-08T18:49:33.111Z",
   "step": null,
   "reasons": [
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -409,18 +409,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, tanod.dev, agent-data-tools.revmesh2074.workers.dev).",
-      "firstFailureAt": "2026-12-08T06:45:06.121Z",
-      "lastObservedAt": "2026-12-08T06:45:06.121Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, api.aiskills402.com).",
+      "firstFailureAt": "2026-12-08T18:48:18.815Z",
+      "lastObservedAt": "2026-12-08T18:48:18.815Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -429,8 +429,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T06:45:06.121Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T06:45:06.121Z",
+      "lastTryAt": "2026-12-08T18:48:18.815Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T18:48:18.815Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -456,6 +456,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T06:45:06.121Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, tanod.dev, agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T18:48:18.815Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, api.aiskills402.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -513,7 +520,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T07:34:24.759Z",
+  "computersAt": "2026-12-08T13:34:51.390Z",
   "rateLimits": {
     "day": "2026-12-08",
     "hosts": [
@@ -594,6 +601,7 @@
   },
   "publishable": {
     "tools": [
+      "backlog-csv-validator",
       "dataset-card-check",
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
@@ -619,9 +627,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/hf-card-completeness/",
+        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796727099950
+        "at": 1796750668888
       }
     ]
   },
