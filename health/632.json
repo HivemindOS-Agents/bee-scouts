@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-08T06:00:19.738Z",
+  "at": "2026-12-08T07:11:32.156Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset"
@@ -1070,18 +1070,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
-      "firstFailureAt": "2026-12-08T00:57:16.374Z",
-      "lastObservedAt": "2026-12-08T00:57:16.374Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com).",
+      "firstFailureAt": "2026-12-08T07:10:13.638Z",
+      "lastObservedAt": "2026-12-08T07:10:13.638Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1090,8 +1090,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T00:57:16.374Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T00:57:16.374Z",
+      "lastTryAt": "2026-12-08T07:10:13.638Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T07:10:13.638Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1103,6 +1103,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T00:57:16.374Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T07:10:13.638Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1183,6 +1190,28 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-08T06:00:21.744Z",
+    "files": 2374,
+    "bytes": 14596395,
+    "code_files": 116,
+    "code_test_files": 44,
+    "code_bytes": 571214,
+    "docs_files": 1316,
+    "logs_data_files": 883,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 5,
+    "code_file_share": 0.0489,
+    "code_nonmedia_byte_share": 0.0696,
+    "tools": 41,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked",
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-07: red · build + live ship 43%, under 50% · 319 commits",
     "flagged": true,
@@ -1229,30 +1258,6 @@
         "commits": 319,
         "buildShip": 0.43260188087774293
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 0, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-08T06:00:21.744Z",
-    "files": 2374,
-    "bytes": 14596395,
-    "code_files": 116,
-    "code_test_files": 44,
-    "code_bytes": 571214,
-    "docs_files": 1316,
-    "logs_data_files": 883,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 5,
-    "code_file_share": 0.0489,
-    "code_nonmedia_byte_share": 0.0696,
-    "tools": 41,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked",
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1283,7 +1288,7 @@
         "tool": null,
         "reason": "the app it started in tools/bankr-skill-checker/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796706082109
+        "at": 1796709919224
       }
     ]
   },
