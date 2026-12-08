@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-08T12:52:31.484Z",
+  "at": "2026-12-08T19:22:23.467Z",
   "step": null,
   "reasons": [
     "rp-411-l-hive-receipt-validator",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -259,12 +259,12 @@
       "state": "PARKED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "FAIL README commands match real CLI flags",
+      "cause": "Re-judged 2026-12-08 18:50 UTC: its runner passed at 21f4750 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134958749), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T12:46:27.000Z",
-      "lastObservedAt": "2026-12-08T06:35:34.000Z",
+      "lastObservedAt": "2026-12-08T18:50:39.000Z",
       "counters": {
-        "observations": 30,
+        "observations": 57,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -291,20 +291,26 @@
         "id": "f9bc3e59f",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 27
+        "seen": 54
       },
       "originalAssertion": {
         "sha256": "651d00c0c69815188910a95e4c025cd8e7d139e16331f206e579541445466005",
-        "ranAt": "2026-12-08T03:18:53.000Z",
+        "ranAt": "2026-12-08T18:50:39.000Z",
         "passed": false
       },
       "testEditHold": {
         "since": "2026-12-08T01:06:43.000Z",
         "receipts": [],
-        "requeuedAt": "2026-12-08T03:17:36.843Z",
+        "requeuedAt": "2026-12-08T18:50:39.000Z",
         "peerAskedAt": null
       },
       "recurredAt": "2026-12-08T00:33:56.000Z",
+      "rejudged": {
+        "at": "2026-12-08T18:50:39.000Z",
+        "input": "21f47500a3ae58ae73cf74483721501fd199dbac",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134958749",
+        "verdict": "held"
+      },
       "reopenOn": "2026-12-09T06:35:34.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
@@ -369,9 +375,9 @@
       "cause": "HiveOS Evidence Lab: the tool hive-receipt-validator is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-15 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T12:36:12.221Z",
-      "lastObservedAt": "2026-12-08T12:36:12.221Z",
+      "lastObservedAt": "2026-12-08T18:49:57.952Z",
       "counters": {
-        "observations": 1,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -500,7 +506,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T12:36:10.604Z",
+  "computersAt": "2026-12-08T18:49:57.190Z",
   "rateLimits": {
     "day": "2026-12-08",
     "hosts": [
@@ -608,7 +614,7 @@
         "tool": null,
         "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796731437616
+        "at": 1796747023502
       }
     ]
   },
