@@ -1,20 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T21:52:38.336Z",
-  "step": {
-    "id": "hl-1071-f-7b0b5581",
-    "kind": "frozen",
-    "tool": "provenance-row",
-    "play": "build",
-    "action": "None, released: the gate read https://github.com/HivemindOS-Agents/hivepunk-1071/tree/main/tools/provenance-row clean at 2026-11-13 05:28 UTC. Keep tools/provenance-row/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.",
-    "openedAt": "2026-12-08T21:52:38.336Z"
-  },
+  "at": "2026-12-08T22:09:04.131Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
-    "rp-1071-s-build-tool",
-    "rp-1071-t-provenance-row",
     "rp-1071-f-provenance-row",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -1042,7 +1033,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 50,
+        "observations": 51,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1137,7 +1128,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-08T18:35:33.607Z",
       "counters": {
-        "observations": 153,
+        "observations": 154,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1166,17 +1157,17 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: test_skip.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-08T19:42:10.264Z",
+      "lastObservedAt": "2026-12-08T21:20:29.428Z",
       "counters": {
-        "observations": 141,
+        "observations": 146,
         "failedAttempts": 5,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -1187,15 +1178,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:834); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48170297643)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T19:42:10.264Z",
+      "lastTryAt": "2026-12-08T21:20:29.428Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:c7037002632ac07fd84fc3c946ee5e3664cd176c21ef05674f05ace655275afd",
       "regressed": {
         "at": "2026-12-08T19:42:10.264Z",
         "input": "sha:9032972dabfd791fd8c107ed2d7b8ddf2b545de7675cbba1f6ed954eb70a3c70",
         "was": "sha:8d2441892004df0c6867212c47fd5193a6c71ba2c05befda0e579a205f0f8f99"
+      },
+      "closedAt": "2026-12-08T21:20:29.428Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48170297643",
+        "ranAt": "2026-12-08T21:20:29.428Z",
+        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:834"
       },
       "recurredAt": "2026-12-08T19:42:10.264Z",
       "reopenOn": null,
@@ -1207,37 +1206,56 @@
       "id": "rp-1071-t-provenance-row",
       "artifact": "provenance-row",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "ValueError: Issue cell is not repo/issues#N: example-repo/issues#58",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T21:20:51.000Z",
-      "lastObservedAt": "2026-12-08T21:20:51.000Z",
+      "lastObservedAt": "2026-12-08T21:53:59.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-08T21:53:09.323Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48170297643)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T21:20:51.000Z",
+      "lastTryAt": "2026-12-08T21:53:59.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "03f2a4b6ffef01f2da842bb9431d2a78f0994bf5",
       "fingerprint": {
         "id": "fd1208338",
         "check": "valueerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-08T21:53:59.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48170297643",
+        "ranAt": "2026-12-08T21:53:59.000Z",
+        "sha": "03f2a4b6ffef01f2da842bb9431d2a78f0994bf5"
+      },
+      "originalAssertion": {
+        "sha256": "69679a7a5cce0e539b01048dab2f7159a5123ce17d6f5a284075d8da36e54e7c",
+        "ranAt": "2026-12-08T21:53:59.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-08T21:53:59.000Z",
+        "input": "03f2a4b6ffef01f2da842bb9431d2a78f0994bf5",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48170297643",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1475,6 +1493,7 @@
       "md-fence-language-check",
       "md-long-line-check",
       "md-trailing-whitespace-check",
+      "provenance-row",
       "receipt-check"
     ],
     "rejectedPlans": 0
@@ -1494,7 +1513,7 @@
         "tool": "md-trailing-whitespace-check",
         "reason": null,
         "commit": null,
-        "at": 1796764806749
+        "at": 1796766782198
       }
     ]
   },
@@ -1531,16 +1550,6 @@
       {
         "id": "rp-1071-s-pay-outside",
         "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-t-provenance-row",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
