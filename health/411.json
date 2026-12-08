@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-08T03:34:18.770Z",
+  "at": "2026-12-08T05:28:42.917Z",
   "step": null,
   "reasons": [
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -340,6 +340,11 @@
         "field": null,
         "seen": 1
       },
+      "originalAssertion": {
+        "sha256": "651d00c0c69815188910a95e4c025cd8e7d139e16331f206e579541445466005",
+        "ranAt": "2026-12-08T03:18:53.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-08T01:06:43.000Z",
         "receipts": [],
@@ -351,8 +356,51 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-411-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, agent402.tools).",
+      "firstFailureAt": "2026-12-08T05:27:28.578Z",
+      "lastObservedAt": "2026-12-08T05:27:28.578Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T05:27:28.578Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T05:27:28.578Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T05:27:28.578Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, agent402.tools).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-08T00:13:48.830Z",
     "version": "watchdog-v1",
