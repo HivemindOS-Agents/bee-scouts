@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-08T03:56:36.685Z",
+  "at": "2026-12-08T04:12:47.100Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset"
@@ -1126,8 +1126,46 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 5, 4, the latest 2026-11-28T22:32Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-11-28T22:32:29.442Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
-  "computersAt": "2026-12-07T22:10:07.861Z",
+  "computersAt": "2026-12-08T04:12:46.582Z",
   "rateLimits": {
     "day": "2026-12-08",
     "hosts": [
@@ -1242,7 +1280,7 @@
         "tool": null,
         "reason": "the app it started in tools/bankr-skill-checker/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796701227088
+        "at": 1796702203362
       }
     ]
   },
