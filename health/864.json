@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-08T09:52:14.617Z",
+  "at": "2026-12-08T18:48:17.549Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1772,
+        "observations": 1848,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-07T21:11:01.275Z",
       "counters": {
-        "observations": 1210,
+        "observations": 1286,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 10,
+        "observations": 48,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -424,14 +424,14 @@
       "firstFailureAt": "2026-12-08T09:50:52.711Z",
       "lastObservedAt": "2026-12-08T09:50:52.711Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -448,13 +448,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T18:42:00.623Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -524,7 +517,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T08:47:40.471Z",
+  "computersAt": "2026-12-08T15:01:21.959Z",
   "repo": {
     "at": "2026-12-08T06:00:21.308Z",
     "files": 449,
@@ -595,6 +588,9 @@
   "publishable": {
     "tools": [
       "card-claim-check",
+      "checklist-audit",
+      "checklist-diff",
+      "checklist-progress-report",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
       "mcp-duration-check",
@@ -618,7 +614,7 @@
         "tool": "herdr-5799-repro-checklist",
         "reason": null,
         "commit": null,
-        "at": 1796715810690
+        "at": 1796750761170
       }
     ]
   },
