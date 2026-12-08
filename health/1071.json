@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-08T01:49:09.743Z",
+  "at": "2026-12-08T06:00:19.738Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -773,7 +773,7 @@
       },
       "originalAssertion": {
         "sha256": "6a96a4a4e4505a539107601bda55d06afad47a7652327372f4ef6213a34e319c",
-        "ranAt": "2026-12-08T00:12:43.000Z",
+        "ranAt": "2026-12-08T02:39:49.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -1240,7 +1240,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-07T22:01:51.391Z",
+  "computersAt": "2026-12-08T04:15:43.733Z",
   "rateLimits": {
     "day": "2026-12-08",
     "hosts": [
@@ -1258,33 +1258,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-07T06:00:21.219Z",
-    "files": 1994,
-    "bytes": 9398349,
-    "code_files": 124,
-    "code_test_files": 56,
-    "code_bytes": 649437,
-    "docs_files": 1110,
-    "logs_data_files": 732,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 3,
-    "code_file_share": 0.0622,
-    "code_nonmedia_byte_share": 0.1009,
-    "tools": 55,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-06: red · build + live ship 32%, under 50% · 170 commits",
+    "line": "Focus 2026-12-07: red · build + live ship 32%, under 50% · 224 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-30",
-        "verdict": "RED",
-        "commits": 114,
-        "buildShip": 0.08771929824561403
-      },
       {
         "day": "2026-12-01",
         "verdict": "RED",
@@ -1320,7 +1297,34 @@
         "verdict": "RED",
         "commits": 170,
         "buildShip": 0.3176470588235294
+      },
+      {
+        "day": "2026-12-07",
+        "verdict": "RED",
+        "commits": 224,
+        "buildShip": 0.32142857142857145
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 5, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-08T06:00:23.431Z",
+    "files": 2072,
+    "bytes": 9730678,
+    "code_files": 130,
+    "code_test_files": 60,
+    "code_bytes": 716874,
+    "docs_files": 1144,
+    "logs_data_files": 770,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 3,
+    "code_file_share": 0.0627,
+    "code_nonmedia_byte_share": 0.1059,
+    "tools": 57,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1330,7 +1334,7 @@
       "cursor-restore-retry",
       "goal-check",
       "json-file-check",
-      "markdown-link-check",
+      "md-local-link-check",
       "oak-pinned-dataset-builder",
       "receipt-check",
       "x402-robinhood-claims-register"
@@ -1352,7 +1356,7 @@
         "tool": null,
         "reason": "the app it started in tools/cursor-restore-retry/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796693561834
+        "at": 1796709106022
       }
     ]
   },
