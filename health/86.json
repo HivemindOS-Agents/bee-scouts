@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-07T23:42:50.942Z",
+  "at": "2026-12-08T00:44:26.465Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -45,6 +45,7 @@
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43210633684",
         "ranAt": "2026-11-12T11:36:51.000Z"
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -85,6 +86,7 @@
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43285117300",
         "ranAt": "2026-11-12T18:57:20.000Z"
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -125,6 +127,7 @@
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43410015743",
         "ranAt": "2026-11-13T10:34:03.000Z"
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -165,6 +168,7 @@
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43477893047",
         "ranAt": "2026-11-13T17:57:48.000Z"
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -205,6 +209,7 @@
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44208969610",
         "ranAt": "2026-11-18T00:35:00.000Z"
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -247,6 +252,7 @@
         "ranAt": "2026-12-04T16:11:47.496Z",
         "judgeId": "research-20791:1393e853-8b1c-4bd7-b3ff-5006e8464c63:207:1796400618157:093f4c03-26af-435d-99b0-561df3795929"
       },
+      "reopenOn": null,
       "cause_code": "model-output",
       "cause_class": "host-cause",
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
@@ -258,7 +264,7 @@
       "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-07T01:25:56.299Z",
@@ -282,6 +288,7 @@
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -329,6 +336,7 @@
         "requeuedAt": "2026-12-05T02:34:40.436Z",
         "peerAskedAt": null
       },
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -387,6 +395,7 @@
         "ranAt": "2026-12-06T18:11:11.000Z",
         "passed": false
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -434,6 +443,7 @@
         "ranAt": "2026-12-07T16:34:00.266Z",
         "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -483,77 +493,32 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-07T00:23:28.687Z",
+    "at": "2026-12-08T00:44:15.746Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 3 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 4 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3192,
+    "elapsedMs": 3497,
     "intake": {
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
-  "funding": {
-    "state": "ok",
-    "label": null,
-    "since": "2026-11-22T00:16:58.208Z",
-    "balance": 1006270,
-    "smallestQuote": null,
-    "heldPlays": [],
-    "skips": 245,
-    "refusals": 5,
-    "resumedAt": "2026-12-01T14:31:51.303Z",
-    "unit": "micro-USDC"
-  },
   "computers": [],
   "computersAt": "2026-12-07T19:37:03.844Z",
   "rateLimits": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
-        "today": 1,
+        "today": 0,
         "week": 2,
         "rising": false
       }
