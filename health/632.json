@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-08T00:40:12.247Z",
+  "at": "2026-12-08T00:58:37.111Z",
   "step": null,
   "reasons": [
     "rp-632-s-publish-dataset"
@@ -749,11 +749,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-05T02:55:12.213Z",
+      "lastObservedAt": "2026-12-08T00:41:41.552Z",
       "counters": {
-        "observations": 214,
-        "failedAttempts": 3,
-        "consecutive": 3,
+        "observations": 215,
+        "failedAttempts": 4,
+        "consecutive": 4,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -766,7 +766,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T02:55:12.213Z",
+      "lastTryAt": "2026-12-08T00:41:41.552Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1045,6 +1045,11 @@
       "lastTryAt": "2026-12-07T23:50:48.253Z",
       "receiver": null,
       "suspended": null,
+      "originalAssertion": {
+        "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
+        "ranAt": "2026-12-08T00:25:30.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-07T23:50:05.089Z",
         "receipts": [
@@ -1057,8 +1062,51 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-632-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
+      "firstFailureAt": "2026-12-08T00:57:16.374Z",
+      "lastObservedAt": "2026-12-08T00:57:16.374Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T00:57:16.374Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T00:57:16.374Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T00:57:16.374Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-08T00:06:55.638Z",
     "version": "watchdog-v1",
