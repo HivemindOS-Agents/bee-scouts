@@ -1,17 +1,9 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-08T21:17:55.017Z",
-  "step": {
-    "id": "hl-632-f-26e8034d",
-    "kind": "frozen",
-    "tool": "attribution-docs-check-fixtures",
-    "play": "build",
-    "action": "None, released: the gate read https://huggingface.co/datasets/hivepunk-632-4934c76e/attribution-docs-check-fixtures clean at 2026-11-13 05:17 UTC. Keep tools/attribution-docs-check-fixtures/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.",
-    "openedAt": "2026-12-08T21:17:55.017Z"
-  },
+  "at": "2026-12-08T21:34:22.050Z",
+  "step": null,
   "reasons": [
-    "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-build-tool",
     "failing: attribution-docs-check x2"
   ],
@@ -954,7 +946,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 10,
+        "observations": 11,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -976,7 +968,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 9
+        "seen": 10
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1052,13 +1044,13 @@
       "id": "rp-632-f-attribution-docs-check-fixtures",
       "artifact": "attribution-docs-check-fixtures",
       "kind": "frozen",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "PERMISSION_OR_POLICY_BLOCK",
       "runner": null,
       "cause": "Its frozen target is not clean yet.",
       "causeOf": "policy",
       "firstFailureAt": "2026-12-08T21:17:54.538Z",
-      "lastObservedAt": "2026-12-08T21:17:54.538Z",
+      "lastObservedAt": "2026-12-08T21:34:21.690Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 0,
@@ -1069,15 +1061,21 @@
         "sameCauseRun": 0
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-08T21:18:10.639Z"
       },
       "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": null,
+      "closedBy": "publication: the frozen gate read its public page back clean",
       "escalation": null,
-      "lastTryAt": null,
+      "lastTryAt": "2026-12-08T21:34:21.690Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-08T21:34:21.690Z",
+      "closedRecord": {
+        "kind": "publication",
+        "ref": null,
+        "ranAt": "2026-12-08T21:34:21.690Z"
+      },
       "reopenOn": null,
       "cause_code": "frozen-not-clean",
       "cause_class": "defect",
@@ -1095,7 +1093,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-08T21:01:46.369Z",
       "counters": {
-        "observations": 39,
+        "observations": 40,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1194,44 +1192,6 @@
         "wd-632-D2-undelivered:publish-dataset"
       ],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-12-08T11:34:39.782Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
@@ -1352,7 +1312,7 @@
         "tool": "mt-json-lint",
         "reason": null,
         "commit": null,
-        "at": 1796763655576
+        "at": 1796764700333
       }
     ]
   },
@@ -1380,11 +1340,6 @@
         "id": "rp-632-t-mt-yaml-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-f-attribution-docs-check-fixtures",
-        "cause_code": "frozen-not-clean",
-        "cause_class": "defect"
       },
       {
         "id": "rp-632-s-build-tool",
