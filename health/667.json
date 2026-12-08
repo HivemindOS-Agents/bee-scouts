@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "needs_funding",
-  "at": "2026-12-08T00:25:04.197Z",
+  "at": "2026-12-08T06:00:19.738Z",
   "step": null,
   "reasons": [
     "no_funds"
@@ -47,6 +47,7 @@
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43373990882",
         "ranAt": "2026-11-13T05:44:50.000Z"
       },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -87,6 +88,7 @@
         "ref": null,
         "ranAt": "2026-11-13T07:41:22.338Z"
       },
+      "reopenOn": null,
       "cause_code": "frozen-not-clean",
       "cause_class": "defect",
       "cause_line": "Its frozen target's public page is not clean yet."
@@ -98,12 +100,12 @@
       "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its propose play: its judge, its notes and its step record gave none.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-06T03:00:26.765Z",
       "counters": {
-        "observations": 1303,
+        "observations": 1308,
         "failedAttempts": 10,
         "consecutive": 3,
         "sameCause": 1,
@@ -126,6 +128,7 @@
         "since": "2026-12-07T00:07:23.736Z",
         "held": "REPAIR_ATTEMPTED"
       },
+      "reopenOn": null,
       "cause_code": "needs-funding",
       "cause_class": "funding",
       "cause_line": "The play is paused because funds do not cover the next quote."
@@ -165,6 +168,7 @@
         "since": "2026-12-07T00:07:23.736Z",
         "held": "OPEN"
       },
+      "reopenOn": null,
       "cause_code": "needs-funding",
       "cause_class": "funding",
       "cause_line": "The play is paused because funds do not cover the next quote."
@@ -212,6 +216,13 @@
         "ranAt": "2026-12-04T03:41:25.000Z",
         "passed": true
       },
+      "rejudged": {
+        "at": "2026-12-04T03:41:25.000Z",
+        "input": "b6ac84f9a09ac5d2dd0f3b92e6801a329b11fdb0",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47261003600",
+        "verdict": "closed"
+      },
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -259,6 +270,7 @@
         "ranAt": "2026-12-05T22:53:10.088Z",
         "judgeId": "build:a693b742-f702-40e6-ac8d-b3f0aa677821:134"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -358,7 +370,7 @@
       "propose",
       "research"
     ],
-    "skips": 25,
+    "skips": 30,
     "refusals": 1,
     "resumedAt": null,
     "unit": "micro-USDC"
@@ -376,33 +388,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-07T06:00:20.732Z",
-    "files": 534,
-    "bytes": 1980897,
-    "code_files": 15,
-    "code_test_files": 4,
-    "code_bytes": 60563,
-    "docs_files": 351,
-    "logs_data_files": 161,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 4,
-    "code_file_share": 0.0281,
-    "code_nonmedia_byte_share": 0.0375,
-    "tools": 4,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-06: red · paused profile: 29 commits, 0 Builder Index · 29 commits",
-    "flagged": true,
+    "line": "Focus 2026-12-07: amber · paused profile: 11 commits, 0 Builder Index, 4 build, ship or opportunity · 11 commits",
+    "flagged": false,
     "days": [
-      {
-        "day": "2026-11-30",
-        "verdict": "RED",
-        "commits": 22,
-        "buildShip": null
-      },
       {
         "day": "2026-12-01",
         "verdict": "RED",
@@ -438,8 +427,33 @@
         "verdict": "RED",
         "commits": 29,
         "buildShip": null
+      },
+      {
+        "day": "2026-12-07",
+        "verdict": "AMBER",
+        "commits": 11,
+        "buildShip": null
       }
-    ]
+    ],
+    "cost": "Last 7 days: 55 steps, $0.00 known, 55 with no cost read.",
+    "noop": "No-op steps 25, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-08T06:00:21.412Z",
+    "files": 536,
+    "bytes": 1981211,
+    "code_files": 15,
+    "code_test_files": 4,
+    "code_bytes": 60563,
+    "docs_files": 351,
+    "logs_data_files": 163,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 4,
+    "code_file_share": 0.028,
+    "code_nonmedia_byte_share": 0.0375,
+    "tools": 4,
+    "problems": []
   },
   "publishable": {
     "tools": [
