@@ -1,13 +1,21 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-08T10:35:22.921Z",
-  "step": null,
+  "at": "2026-12-08T10:51:08.331Z",
+  "step": {
+    "id": "hl-310-t-40cebba8",
+    "kind": "selfTest",
+    "tool": "hf-card-completeness",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-card-completeness/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-08T10:51:08.331Z"
+  },
   "reasons": [
     "rp-310-s-build-tool",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-310-t-hf-card-completeness",
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -306,7 +314,7 @@
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
       "lastObservedAt": "2026-12-08T10:19:15.929Z",
       "counters": {
-        "observations": 54,
+        "observations": 56,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -334,6 +342,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-310-t-hf-card-completeness",
+      "artifact": "hf-card-completeness",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "- README.md documents the jsonl fixture",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-08T10:19:43.000Z",
+      "lastObservedAt": "2026-12-08T10:19:43.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T10:19:43.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f146279b3",
+        "check": "- readme.md documents the jsonl fixture",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -571,6 +620,11 @@
       {
         "id": "rp-310-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-t-hf-card-completeness",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
