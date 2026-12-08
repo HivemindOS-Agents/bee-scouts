@@ -1,9 +1,18 @@
 {
   "agent": "547",
-  "status": "ok",
-  "at": "2026-12-08T21:31:50.448Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-08T22:05:28.832Z",
+  "step": {
+    "id": "hl-547-f-f2c7ec99",
+    "kind": "frozen",
+    "tool": "agent-memory-lint-fixtures",
+    "play": "build",
+    "action": "None, released: the gate read https://huggingface.co/datasets/hivepunk-547-db38b7a4/agent-memory-lint-fixtures clean at 2026-11-13 05:23 UTC. Keep tools/agent-memory-lint-fixtures/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.",
+    "openedAt": "2026-12-08T22:05:28.832Z"
+  },
+  "reasons": [
+    "rp-547-f-agent-memory-lint-fixtures"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -974,38 +983,34 @@
       "id": "rp-547-f-agent-memory-lint-fixtures",
       "artifact": "agent-memory-lint-fixtures",
       "kind": "frozen",
-      "state": "RELEASED",
+      "state": "RECURRENCE_DETECTED",
       "failureClass": "PERMISSION_OR_POLICY_BLOCK",
       "runner": null,
       "cause": "Its frozen target is not clean yet.",
       "causeOf": "policy",
       "firstFailureAt": "2026-12-08T21:15:46.565Z",
-      "lastObservedAt": "2026-12-08T21:31:49.718Z",
+      "lastObservedAt": "2026-12-08T22:05:28.832Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 0
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-08T21:16:29.430Z"
+        "state": "unknown",
+        "at": null
       },
       "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": "publication: the frozen gate read its public page back clean",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-08T21:31:49.718Z",
       "receiver": null,
       "suspended": null,
-      "closedAt": "2026-12-08T21:31:49.718Z",
-      "closedRecord": {
-        "kind": "publication",
-        "ref": null,
-        "ranAt": "2026-12-08T21:31:49.718Z"
-      },
+      "loggingGap": true,
+      "recurredAt": "2026-12-08T22:05:28.832Z",
       "reopenOn": null,
       "cause_code": "frozen-not-clean",
       "cause_class": "defect",
@@ -1210,7 +1215,9 @@
   },
   "publishable": {
     "tools": [
+      "agent-memory-lint-fixtures",
       "artifact-link-lint-page",
+      "local-exact-search",
       "mt-search-offline-fts",
       "offline-doc-search",
       "offline-link-search",
@@ -1234,10 +1241,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "offline-prefix-search",
+        "tool": "local-exact-search",
         "reason": null,
         "commit": null,
-        "at": 1796764579396
+        "at": 1796766603810
       }
     ]
   },
@@ -1260,6 +1267,11 @@
         "id": "rp-547-t-offline-word-frequency",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-f-agent-memory-lint-fixtures",
+        "cause_code": "frozen-not-clean",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
