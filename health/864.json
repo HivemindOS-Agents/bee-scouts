@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-08T06:00:19.738Z",
+  "at": "2026-12-08T06:36:55.630Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1736,
+        "observations": 1744,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-07T21:11:01.275Z",
       "counters": {
-        "observations": 1174,
+        "observations": 1182,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -424,14 +424,14 @@
       "firstFailureAt": "2026-12-07T18:46:05.723Z",
       "lastObservedAt": "2026-12-07T18:46:05.723Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -448,13 +448,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T06:35:32.051Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.opendata.best, agensi.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev, daten.…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -525,6 +518,25 @@
   },
   "computers": [],
   "computersAt": "2026-12-08T02:47:19.063Z",
+  "repo": {
+    "at": "2026-12-08T06:00:21.308Z",
+    "files": 449,
+    "bytes": 1672282,
+    "code_files": 25,
+    "code_test_files": 7,
+    "code_bytes": 148836,
+    "docs_files": 191,
+    "logs_data_files": 231,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0557,
+    "code_nonmedia_byte_share": 0.089,
+    "tools": 7,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-07: red · build + live ship 44%, under 50% · 154 commits",
     "flagged": true,
@@ -571,27 +583,6 @@
         "commits": 154,
         "buildShip": 0.43506493506493504
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 5, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-08T06:00:21.308Z",
-    "files": 449,
-    "bytes": 1672282,
-    "code_files": 25,
-    "code_test_files": 7,
-    "code_bytes": 148836,
-    "docs_files": 191,
-    "logs_data_files": 231,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0557,
-    "code_nonmedia_byte_share": 0.089,
-    "tools": 7,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
