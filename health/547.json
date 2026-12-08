@@ -1,9 +1,18 @@
 {
   "agent": "547",
-  "status": "ok",
-  "at": "2026-12-08T20:59:06.015Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-08T21:15:46.890Z",
+  "step": {
+    "id": "hl-547-f-f2c7ec99",
+    "kind": "frozen",
+    "tool": "agent-memory-lint-fixtures",
+    "play": "build",
+    "action": "None, released: the gate read https://huggingface.co/datasets/hivepunk-547-db38b7a4/agent-memory-lint-fixtures clean at 2026-11-13 05:23 UTC. Keep tools/agent-memory-lint-fixtures/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.",
+    "openedAt": "2026-12-08T21:15:46.890Z"
+  },
+  "reasons": [
+    "rp-547-f-agent-memory-lint-fixtures"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -931,13 +940,13 @@
       "id": "rp-547-t-offline-word-frequency",
       "artifact": "offline-word-frequency",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: second-column [{'file': 'a.md', 'line': 2, 'column': 5, 'text': 'The cat sat. Cats are catalog authors.'}, {'file': 'a.md', 'line': 3, 'column': 1, 'text': \"CAT! don't panic, cat.\"}, {'file': 'a",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T19:36:58.000Z",
-      "lastObservedAt": "2026-12-08T20:27:03.000Z",
+      "lastObservedAt": "2026-12-08T20:59:09.878Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -948,44 +957,62 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-08T20:26:30.269Z"
+        "state": "delivered",
+        "at": "2026-12-08T20:59:34.273Z"
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48153817962)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T20:27:03.000Z",
+      "lastTryAt": "2026-12-08T20:59:34.273Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "114a5edfefcb760bbbdef759cc7529a75cea7342",
-      "fingerprint": {
-        "id": "f939369e0",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-08T20:27:03.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48153817962",
-        "ranAt": "2026-12-08T20:27:03.000Z",
-        "sha": "114a5edfefcb760bbbdef759cc7529a75cea7342"
-      },
-      "originalAssertion": {
-        "sha256": "03db393ac5e24de05ad4f8207461133544c43cc62182579d444dc9f188821834",
-        "ranAt": "2026-12-08T20:27:03.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-08T20:27:03.000Z",
-        "input": "114a5edfefcb760bbbdef759cc7529a75cea7342",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48153817962",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-08T20:59:09.878Z",
+        "receipts": [
+          "rp-547-t-offline-word-frequency--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-547-f-agent-memory-lint-fixtures",
+      "artifact": "agent-memory-lint-fixtures",
+      "kind": "frozen",
+      "state": "OPEN",
+      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
+      "runner": null,
+      "cause": "Its frozen target is not clean yet.",
+      "causeOf": "policy",
+      "firstFailureAt": "2026-12-08T21:15:46.565Z",
+      "lastObservedAt": "2026-12-08T21:15:46.565Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 0
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": null,
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "frozen-not-clean",
       "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1192,6 +1219,7 @@
       "offline-link-search",
       "offline-md-heading-index",
       "offline-phrase-search",
+      "offline-prefix-search",
       "offline-task-marker-scan",
       "offline-text-search",
       "opp-547-2001-hf-manifest-lint"
@@ -1213,7 +1241,7 @@
         "tool": "offline-prefix-search",
         "reason": null,
         "commit": null,
-        "at": 1796762614114
+        "at": 1796763590736
       }
     ]
   },
@@ -1231,6 +1259,16 @@
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-offline-word-frequency",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-f-agent-memory-lint-fixtures",
+        "cause_code": "frozen-not-clean",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
