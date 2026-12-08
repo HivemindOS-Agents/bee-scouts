@@ -1,14 +1,15 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T18:52:56.415Z",
+  "at": "2026-12-08T19:57:10.330Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-s-build-tool",
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1032,7 +1033,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 38,
+        "observations": 42,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1054,55 +1055,6 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: input.txt (it was empty).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-08T15:20:38.899Z",
-      "counters": {
-        "observations": 91,
-        "failedAttempts": 4,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 4,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:829); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48092381388)",
-      "escalation": null,
-      "lastTryAt": "2026-12-08T15:20:38.899Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:8d2441892004df0c6867212c47fd5193a6c71ba2c05befda0e579a205f0f8f99",
-      "regressed": {
-        "at": "2026-12-08T14:15:32.306Z",
-        "input": "sha:e1bbdaea1d733bbc00059559933623f8082ecc1eda4e37ed1a981031e383ded9",
-        "was": "sha:909c2daecb0f94a494f24ec1ac0b540a69909f5e1ad4313911a2a19e71663104"
-      },
-      "closedAt": "2026-12-08T15:20:38.899Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48092381388",
-        "ranAt": "2026-12-08T15:20:38.899Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:829"
-      },
-      "recurredAt": "2026-12-08T14:15:32.306Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-1071-t-md-long-line-check",
@@ -1176,7 +1128,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-08T18:35:33.607Z",
       "counters": {
-        "observations": 141,
+        "observations": 145,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1196,6 +1148,47 @@
       "receiver": null,
       "suspended": null,
       "recurredAt": "2026-12-08T18:35:33.607Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: test_skip.py (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-08T19:42:10.264Z",
+      "counters": {
+        "observations": 93,
+        "failedAttempts": 5,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 5,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T19:42:10.264Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-08T19:42:10.264Z",
+        "input": "sha:9032972dabfd791fd8c107ed2d7b8ddf2b545de7675cbba1f6ed954eb70a3c70",
+        "was": "sha:8d2441892004df0c6867212c47fd5193a6c71ba2c05befda0e579a205f0f8f99"
+      },
+      "recurredAt": "2026-12-08T19:42:10.264Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1387,7 +1380,6 @@
       "artifacts-check",
       "goal-check",
       "md-fence-language-check",
-      "md-long-line-check",
       "md-trailing-whitespace-check",
       "oak-pinned-dataset-builder",
       "receipt-check"
@@ -1409,7 +1401,7 @@
         "tool": "md-trailing-whitespace-check",
         "reason": null,
         "commit": null,
-        "at": 1796752890013
+        "at": 1796758901315
       }
     ]
   },
@@ -1445,6 +1437,11 @@
       },
       {
         "id": "rp-1071-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
       }
