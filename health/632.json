@@ -1,10 +1,19 @@
 {
   "agent": "632",
   "status": "ok",
-  "at": "2026-12-08T16:01:02.858Z",
-  "step": null,
-  "reasons": [],
-  "failures": 1,
+  "at": "2026-12-08T16:18:19.975Z",
+  "step": {
+    "id": "hl-632-t-d86080d1",
+    "kind": "selfTest",
+    "tool": "mt-yaml-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/mt-yaml-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-08T16:18:17.576Z"
+  },
+  "reasons": [
+    "failing: mt-yaml-lint x2"
+  ],
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1033,16 +1042,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL t_clean_passes: AssertionError(('name: example\\nvalues:\\n  - 1\\n  - 2\\nnested:\\n  a: true\\n  b: null\\n', {'ok': True, 'problems': [], 'top_level_type': 'mapping'}))",
+      "cause": "FAIL t_clean_passes: AssertionError(('- one\\n- 2\\n- [3, 4]\\n- {k: v}\\n', {'ok': False, 'problems': ['parse: invalid YAML (unterminated flow)'], 'top_level_type': None}))",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T11:53:12.000Z",
-      "lastObservedAt": "2026-12-08T15:13:16.000Z",
+      "lastObservedAt": "2026-12-08T15:46:21.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 3,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1053,14 +1062,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T15:13:16.000Z",
+      "lastTryAt": "2026-12-08T15:46:21.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f5e597424",
         "check": "fail t_clean_passes",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "testEditHold": {
         "since": "2026-12-08T13:00:30.000Z",
@@ -1301,7 +1310,7 @@
         "tool": "mt-json-lint",
         "reason": null,
         "commit": null,
-        "at": 1796744725996
+        "at": 1796745710475
       }
     ]
   },
