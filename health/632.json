@@ -1,13 +1,10 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-08T13:15:07.655Z",
+  "status": "ok",
+  "at": "2026-12-08T13:32:03.147Z",
   "step": null,
-  "reasons": [
-    "rp-632-t-mt-yaml-lint",
-    "failing: mt-yaml-lint x3"
-  ],
-  "failures": 3,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1065,10 +1062,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-08T13:00:30.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1296,7 +1299,7 @@
         "tool": "mt-json-lint",
         "reason": null,
         "commit": null,
-        "at": 1796734783197
+        "at": 1796735753899
       }
     ]
   },
@@ -1322,8 +1325,8 @@
       },
       {
         "id": "rp-632-t-mt-yaml-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
