@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-08T19:22:23.467Z",
+  "at": "2026-12-08T21:53:24.145Z",
   "step": null,
   "reasons": [
     "rp-411-l-hive-receipt-validator",
@@ -377,7 +377,7 @@
       "firstFailureAt": "2026-12-08T12:36:12.221Z",
       "lastObservedAt": "2026-12-08T18:49:57.952Z",
       "counters": {
-        "observations": 30,
+        "observations": 42,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -407,18 +407,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
-      "firstFailureAt": "2026-12-08T08:44:32.215Z",
-      "lastObservedAt": "2026-12-08T08:44:32.215Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
+      "firstFailureAt": "2026-12-08T21:52:10.671Z",
+      "lastObservedAt": "2026-12-08T21:52:10.671Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -427,8 +427,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T08:44:32.215Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T08:44:32.215Z",
+      "lastTryAt": "2026-12-08T21:52:10.671Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T21:52:10.671Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -447,6 +447,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T08:44:32.215Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T21:52:10.671Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -588,14 +595,14 @@
   "publishable": {
     "tools": [
       "audited-dataset-summary",
-      "claude-messages-adapter",
       "harness-checker-report",
       "harness-submission-builder",
       "harness-submission-check",
       "hf-dataset-export",
       "qwen-backlog-check",
       "receipt-check",
-      "receipt-dir-ingest"
+      "receipt-dir-ingest",
+      "receipt-to-dataset-pipeline"
     ],
     "rejectedPlans": 0
   },
@@ -614,7 +621,7 @@
         "tool": null,
         "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796747023502
+        "at": 1796758740546
       }
     ]
   },
