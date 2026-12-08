@@ -1,12 +1,12 @@
 {
   "agent": "667",
   "status": "needs_funding",
-  "at": "2026-12-07T06:00:19.749Z",
+  "at": "2026-12-08T00:25:04.197Z",
   "step": null,
   "reasons": [
     "no_funds"
   ],
-  "failures": 2,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -103,7 +103,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-06T03:00:26.765Z",
       "counters": {
-        "observations": 1284,
+        "observations": 1303,
         "failedAttempts": 10,
         "consecutive": 3,
         "sameCause": 1,
@@ -161,7 +161,7 @@
       "receiver": null,
       "suspended": {
         "state": "precondition_unmet",
-        "reason": "play precondition unmet: no_funds: balance 3834 < quote 50000 micro-USDC",
+        "reason": "play precondition unmet: no_funds: paused for funding, so no play is offered (balance 3834 micro-USDC)",
         "since": "2026-12-07T00:07:23.736Z",
         "held": "OPEN"
       },
@@ -265,7 +265,7 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-07T00:00:24.105Z",
+    "at": "2026-12-08T00:24:51.632Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 5,
@@ -275,8 +275,8 @@
       "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 21,
-    "elapsedMs": 3357,
+    "requests": 20,
+    "elapsedMs": 3127,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -339,11 +339,10 @@
     },
     "agents": {
       "state": "precondition_unmet",
-      "reason": "no_funds: balance 3834 < quote 50000 micro-USDC",
+      "reason": "no_funds: paused for funding, so no play is offered (balance 3834 micro-USDC)",
       "since": "2026-12-07T00:06:09.253Z",
       "reopenOn": [
-        "balance covers quote",
-        "the free thinking allowance renews (next UTC day)"
+        "balance covers quote"
       ]
     }
   },
@@ -353,22 +352,21 @@
     "label": "paused: needs funding",
     "since": "2026-12-07T00:06:09.253Z",
     "balance": 3834,
-    "smallestQuote": 50000,
+    "smallestQuote": 110000,
     "heldPlays": [
       "publish-dataset",
       "propose",
-      "research",
-      "agents"
+      "research"
     ],
-    "skips": 6,
+    "skips": 25,
     "refusals": 1,
     "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-07T00:00:31.302Z",
+  "computersAt": "2026-12-08T00:25:01.527Z",
   "rateLimits": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
@@ -377,6 +375,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-07T06:00:20.732Z",
+    "files": 534,
+    "bytes": 1980897,
+    "code_files": 15,
+    "code_test_files": 4,
+    "code_bytes": 60563,
+    "docs_files": 351,
+    "logs_data_files": 161,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 4,
+    "code_file_share": 0.0281,
+    "code_nonmedia_byte_share": 0.0375,
+    "tools": 4,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-06: red · paused profile: 29 commits, 0 Builder Index · 29 commits",
@@ -424,26 +439,7 @@
         "commits": 29,
         "buildShip": null
       }
-    ],
-    "cost": "Last 7 days: 56 steps, $0.00 known, 56 with no cost read.",
-    "noop": "No-op steps 26, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-07T06:00:20.732Z",
-    "files": 534,
-    "bytes": 1980897,
-    "code_files": 15,
-    "code_test_files": 4,
-    "code_bytes": 60563,
-    "docs_files": 351,
-    "logs_data_files": 161,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 4,
-    "code_file_share": 0.0281,
-    "code_nonmedia_byte_share": 0.0375,
-    "tools": 4,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
