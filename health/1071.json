@@ -1,10 +1,13 @@
 {
   "agent": "1071",
-  "status": "ok",
-  "at": "2026-12-08T06:42:53.192Z",
+  "status": "repairing",
+  "at": "2026-12-08T09:09:27.144Z",
   "step": null,
-  "reasons": [],
-  "failures": 2,
+  "reasons": [
+    "rp-1071-s-build-tool",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+  ],
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1061,20 +1064,20 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
+      "cause": "Not committed by the host: test_empty_link.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-08T00:12:21.577Z",
+      "lastObservedAt": "2026-12-08T08:53:27.837Z",
       "counters": {
-        "observations": 26,
-        "failedAttempts": 2,
-        "consecutive": 0,
+        "observations": 28,
+        "failedAttempts": 3,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 2,
+        "recurrences": 3,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -1082,24 +1085,17 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:815); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47951602762)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T00:12:21.577Z",
+      "lastTryAt": "2026-12-08T08:53:27.837Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:815@steps-2026-11-30",
       "regressed": {
-        "at": "2026-12-07T22:34:55.382Z",
-        "input": "steps-2026-11-30",
-        "was": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:779@steps-2026-11-30"
+        "at": "2026-12-08T08:53:27.837Z",
+        "input": "sha:04b6873cf9486a3075e52ad20564b32fc5408b1e9a5b945ea58d65552226ab2c",
+        "was": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:815@steps-2026-11-30"
       },
-      "closedAt": "2026-12-08T00:12:21.577Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47951602762",
-        "ranAt": "2026-12-08T00:12:21.577Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:815"
-      },
+      "recurredAt": "2026-12-08T08:53:27.837Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1116,14 +1112,14 @@
       "firstFailureAt": "2026-12-08T06:41:35.090Z",
       "lastObservedAt": "2026-12-08T06:41:35.090Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1140,13 +1136,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T08:59:11.159Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
@@ -1339,7 +1328,6 @@
       "cursor-restore-retry",
       "goal-check",
       "json-file-check",
-      "md-local-link-check",
       "oak-pinned-dataset-builder",
       "receipt-check",
       "x402-robinhood-claims-register"
@@ -1361,7 +1349,7 @@
         "tool": null,
         "reason": "the app it started in tools/cursor-restore-retry/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796709106022
+        "at": 1796719978951
       }
     ]
   },
@@ -1389,6 +1377,11 @@
         "id": "rp-1071-t-texel-skills-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
