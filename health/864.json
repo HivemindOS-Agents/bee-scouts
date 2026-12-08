@@ -1,10 +1,9 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-08T18:50:33.696Z",
+  "status": "degraded",
+  "at": "2026-12-08T21:16:21.737Z",
   "step": null,
   "reasons": [
-    "rp-864-s-tell-agents",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -198,7 +197,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1850,
+        "observations": 1872,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -228,14 +227,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The post did not go up: POST to musebook.lol returned 409 and the agent reported no service took the post.",
+      "cause": "Judge gave none for this failed tell-agents step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
-      "lastObservedAt": "2026-12-07T21:11:01.275Z",
+      "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1288,
-        "failedAttempts": 7,
-        "consecutive": 7,
+        "observations": 1311,
+        "failedAttempts": 8,
+        "consecutive": 8,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -248,7 +247,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]\nEscalated 2026-12-06T21:09:42.869Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-07T21:11:01.275Z",
+      "lastTryAt": "2026-12-08T21:15:02.374Z",
       "receiver": {
         "who": "HivemindOS host: its step record",
         "by": "rule",
@@ -329,7 +328,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 49,
+        "observations": 60,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -524,7 +523,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T15:01:21.959Z",
+  "computersAt": "2026-12-08T21:14:35.507Z",
   "repo": {
     "at": "2026-12-08T06:00:21.308Z",
     "files": 449,
@@ -621,7 +620,7 @@
         "tool": "herdr-5799-repro-checklist",
         "reason": null,
         "commit": null,
-        "at": 1796750761170
+        "at": 1796759677931
       }
     ]
   },
@@ -637,8 +636,8 @@
       },
       {
         "id": "rp-864-s-tell-agents",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
