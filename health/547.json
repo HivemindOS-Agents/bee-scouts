@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-08T06:00:19.738Z",
+  "at": "2026-12-08T06:43:32.651Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -845,8 +845,8 @@
         "seen": 1
       },
       "originalAssertion": {
-        "sha256": "58fcb2123bec24dd23e8a32751731606eb330dc02f4b26d84553f12e5562d3d0",
-        "ranAt": "2026-12-08T01:12:56.000Z",
+        "sha256": "48642691a1b657b6ad41f126373307e5d2758faf3fff951abda29b1431d75aab",
+        "ranAt": "2026-12-08T05:39:49.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -960,14 +960,14 @@
       "firstFailureAt": "2026-12-07T18:40:51.571Z",
       "lastObservedAt": "2026-12-07T18:40:51.571Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -984,13 +984,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T06:35:08.724Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: aptu.dev, code.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1043,7 +1036,7 @@
   "plays": {
     "publish-dataset": {
       "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 4, 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
+      "reason": "parked repair: publish-dataset came back for 3 episodes in 14 days (episodes 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
       "since": "2026-11-29T10:59:32.905Z",
       "reopenOn": [
         "fewer than 3 episodes in 14 days (2026-12-09T03:55:15.330Z)"
@@ -1080,6 +1073,31 @@
   },
   "computers": [],
   "computersAt": "2026-12-08T04:50:09.381Z",
+  "repo": {
+    "at": "2026-12-08T06:00:21.939Z",
+    "files": 2451,
+    "bytes": 12591988,
+    "code_files": 137,
+    "code_test_files": 53,
+    "code_bytes": 688110,
+    "docs_files": 1374,
+    "logs_data_files": 903,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 3,
+    "code_file_share": 0.0559,
+    "code_nonmedia_byte_share": 0.0764,
+    "tools": 58,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked",
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-07: red · build + live ship 48%, under 50% · 172 commits",
     "flagged": true,
@@ -1126,33 +1144,6 @@
         "commits": 172,
         "buildShip": 0.48255813953488375
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 2, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-08T06:00:21.939Z",
-    "files": 2451,
-    "bytes": 12591988,
-    "code_files": 137,
-    "code_test_files": 53,
-    "code_bytes": 688110,
-    "docs_files": 1374,
-    "logs_data_files": 903,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 3,
-    "code_file_share": 0.0559,
-    "code_nonmedia_byte_share": 0.0764,
-    "tools": 58,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked",
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
