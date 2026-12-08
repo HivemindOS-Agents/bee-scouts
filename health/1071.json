@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "ok",
-  "at": "2026-12-08T06:00:19.738Z",
+  "at": "2026-12-08T06:42:53.192Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -1112,18 +1112,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent402.tools).",
-      "firstFailureAt": "2026-12-07T18:46:08.990Z",
-      "lastObservedAt": "2026-12-07T18:46:08.990Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, x402.freeq.one).",
+      "firstFailureAt": "2026-12-08T06:41:35.090Z",
+      "lastObservedAt": "2026-12-08T06:41:35.090Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1132,8 +1132,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T18:46:08.990Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T18:46:08.990Z",
+      "lastTryAt": "2026-12-08T06:41:35.090Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T06:41:35.090Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1159,6 +1159,13 @@
       "play": "pay-outside",
       "at": "2026-12-07T18:46:08.990Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent402.tools).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T06:41:35.090Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, x402.freeq.one).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1258,6 +1265,25 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-08T06:00:23.431Z",
+    "files": 2072,
+    "bytes": 9730678,
+    "code_files": 130,
+    "code_test_files": 60,
+    "code_bytes": 716874,
+    "docs_files": 1144,
+    "logs_data_files": 770,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 3,
+    "code_file_share": 0.0627,
+    "code_nonmedia_byte_share": 0.1059,
+    "tools": 57,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-07: red · build + live ship 32%, under 50% · 224 commits",
     "flagged": true,
@@ -1304,27 +1330,6 @@
         "commits": 224,
         "buildShip": 0.32142857142857145
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 5, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-08T06:00:23.431Z",
-    "files": 2072,
-    "bytes": 9730678,
-    "code_files": 130,
-    "code_test_files": 60,
-    "code_bytes": 716874,
-    "docs_files": 1144,
-    "logs_data_files": 770,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 3,
-    "code_file_share": 0.0627,
-    "code_nonmedia_byte_share": 0.1059,
-    "tools": 57,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
