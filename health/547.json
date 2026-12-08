@@ -1,12 +1,19 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-08T22:55:07.057Z",
-  "step": null,
+  "at": "2026-12-08T23:12:01.107Z",
+  "step": {
+    "id": "hl-547-t-0f8c6a09",
+    "kind": "selfTest",
+    "tool": "offline-word-frequency",
+    "play": "build",
+    "action": "Make the check of tools/offline-word-frequency/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-08T23:11:58.336Z"
+  },
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -964,7 +971,7 @@
         "receipts": [
           "rp-547-t-offline-word-frequency--e1"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-08T23:11:58.336Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1132,7 +1139,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T17:05:45.593Z",
+  "computersAt": "2026-12-08T23:11:58.336Z",
   "repo": {
     "at": "2026-12-08T06:00:21.939Z",
     "files": 2451,
@@ -1209,7 +1216,6 @@
   "publishable": {
     "tools": [
       "agent-memory-lint-fixtures",
-      "artifact-link-lint-page",
       "local-exact-search",
       "offline-doc-search",
       "offline-link-search",
@@ -1217,7 +1223,8 @@
       "offline-phrase-search",
       "offline-prefix-search",
       "offline-task-marker-scan",
-      "offline-text-search"
+      "offline-text-search",
+      "wildcard-text-search"
     ],
     "rejectedPlans": 0
   },
@@ -1236,7 +1243,7 @@
         "tool": "local-exact-search",
         "reason": null,
         "commit": null,
-        "at": 1796769530604
+        "at": 1796770544220
       }
     ]
   },
