@@ -1,10 +1,18 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-08T21:50:57.049Z",
-  "step": null,
+  "at": "2026-12-08T22:24:06.564Z",
+  "step": {
+    "id": "hl-632-f-26e8034d",
+    "kind": "frozen",
+    "tool": "attribution-docs-check-fixtures",
+    "play": "build",
+    "action": "None, released: the gate read https://huggingface.co/datasets/hivepunk-632-4934c76e/attribution-docs-check-fixtures clean at 2026-11-13 05:17 UTC. Keep tools/attribution-docs-check-fixtures/ as it is, since its pins still hold, and go on to your next approved task. If this block reads BLOCKED again, a pinned file changed.",
+    "openedAt": "2026-12-08T22:24:01.921Z"
+  },
   "reasons": [
     "rp-632-s-build-tool",
+    "rp-632-f-attribution-docs-check-fixtures",
     "failing: attribution-docs-check x2"
   ],
   "failures": 2,
@@ -946,7 +954,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 12,
+        "observations": 14,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -968,7 +976,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 11
+        "seen": 13
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1041,47 +1049,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-632-f-attribution-docs-check-fixtures",
-      "artifact": "attribution-docs-check-fixtures",
-      "kind": "frozen",
-      "state": "RELEASED",
-      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
-      "runner": null,
-      "cause": "Its frozen target is not clean yet.",
-      "causeOf": "policy",
-      "firstFailureAt": "2026-12-08T21:17:54.538Z",
-      "lastObservedAt": "2026-12-08T21:34:21.690Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 0
-      },
-      "delivery": {
-        "state": "delivered",
-        "at": "2026-12-08T21:18:10.639Z"
-      },
-      "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": "publication: the frozen gate read its public page back clean",
-      "escalation": null,
-      "lastTryAt": "2026-12-08T21:34:21.690Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-08T21:34:21.690Z",
-      "closedRecord": {
-        "kind": "publication",
-        "ref": null,
-        "ranAt": "2026-12-08T21:34:21.690Z"
-      },
-      "reopenOn": null,
-      "cause_code": "frozen-not-clean",
-      "cause_class": "defect",
-      "cause_line": "Its frozen target's public page is not clean yet."
-    },
-    {
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -1093,7 +1060,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-08T21:01:46.369Z",
       "counters": {
-        "observations": 41,
+        "observations": 43,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1121,6 +1088,43 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-632-f-attribution-docs-check-fixtures",
+      "artifact": "attribution-docs-check-fixtures",
+      "kind": "frozen",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
+      "runner": null,
+      "cause": "Its frozen target is not clean yet.",
+      "causeOf": "policy",
+      "firstFailureAt": "2026-12-08T21:17:54.538Z",
+      "lastObservedAt": "2026-12-08T22:24:01.487Z",
+      "counters": {
+        "observations": 2,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 0
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T21:34:21.690Z",
+      "receiver": null,
+      "suspended": null,
+      "loggingGap": true,
+      "recurredAt": "2026-12-08T22:24:01.487Z",
+      "reopenOn": null,
+      "cause_code": "frozen-not-clean",
+      "cause_class": "defect",
+      "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1382,6 +1386,11 @@
       {
         "id": "rp-632-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-f-attribution-docs-check-fixtures",
+        "cause_code": "frozen-not-clean",
         "cause_class": "defect"
       }
     ],
