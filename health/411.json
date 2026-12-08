@@ -1,9 +1,17 @@
 {
   "agent": "411",
-  "status": "degraded",
-  "at": "2026-12-07T22:52:09.350Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-08T01:05:11.339Z",
+  "step": {
+    "id": "hl-411-t-d2f34f06",
+    "kind": "selfTest",
+    "tool": "hive-receipt-validator",
+    "play": "build",
+    "action": "Make the self-test of tools/hive-receipt-validator/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-08T01:05:11.339Z"
+  },
   "reasons": [
+    "rp-411-t-hive-receipt-validator",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -49,6 +57,7 @@
         "ranAt": "2026-12-04T06:24:17.356Z",
         "judgeId": "research-20791:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:37:1796365388755:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -96,54 +105,13 @@
         "ranAt": "2026-12-04T04:17:46.000Z",
         "passed": true
       },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-411-t-hive-receipt-validator",
-      "artifact": "hive-receipt-validator",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL sample file all valid",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T12:46:27.000Z",
-      "lastObservedAt": "2026-12-04T14:29:44.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
+      "rejudged": {
+        "at": "2026-12-04T04:17:46.000Z",
+        "input": "5e97bb3760a21e7ec40315e70d20be4c63711836",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47265471894",
+        "verdict": "closed"
       },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-04T13:03:10.018Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618)",
-      "escalation": null,
-      "lastTryAt": "2026-12-04T14:29:44.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "02f83ad3256f7236f2b07ab4ebe09af44314add9",
-      "fingerprint": {
-        "id": "fa486ae3a",
-        "check": "fail sample file all valid",
-        "field": null,
-        "seen": 2
-      },
-      "closedAt": "2026-12-04T14:29:44.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618",
-        "ranAt": "2026-12-04T14:29:44.000Z",
-        "sha": "02f83ad3256f7236f2b07ab4ebe09af44314add9"
-      },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -197,6 +165,7 @@
         "requeuedAt": "2026-12-05T08:47:51.883Z",
         "peerAskedAt": null
       },
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -244,6 +213,7 @@
         "ranAt": "2026-12-07T13:02:30.898Z",
         "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:113"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -284,6 +254,7 @@
         "ref": "b9a5896",
         "ranAt": "2026-12-07T18:28:21.874Z"
       },
+      "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -331,28 +302,76 @@
         "requeuedAt": "2026-12-07T19:02:51.376Z",
         "peerAskedAt": null
       },
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-411-t-hive-receipt-validator",
+      "artifact": "hive-receipt-validator",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL README commands match real CLI flags",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T12:46:27.000Z",
+      "lastObservedAt": "2026-12-08T00:33:56.000Z",
+      "counters": {
+        "observations": 4,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T00:33:56.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-08T00:33:56.000Z",
+        "input": "7297f2f57eb71e7e6e5e25b2a989847b2c2570e7",
+        "was": "02f83ad3256f7236f2b07ab4ebe09af44314add9"
+      },
+      "fingerprint": {
+        "id": "f9bc3e59f",
+        "check": "fail readme commands match real cli flags",
+        "field": null,
+        "seen": 1
+      },
+      "recurredAt": "2026-12-08T00:33:56.000Z",
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
-    "at": "2026-12-07T00:00:51.815Z",
+    "at": "2026-12-08T00:13:48.830Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 6,
     "top": {
       "check": "D22",
-      "subject": "tools/hf-trending-diff/diff_snapshots.py",
-      "detail": "A step said it built tools/hf-trending-diff/diff_snapshots.py; it is not in the commit."
+      "subject": "tools/harness-submission-builder/zed.json",
+      "detail": "A step said it built tools/harness-submission-builder/zed.json; it is not in the commit."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3416,
+    "elapsedMs": 3408,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D22-tools/hf-trending-diff/diff_snapshots.py"
+        "wd-411-D22-tools/harness-submission-builder/zed.json"
       ],
       "contradictions": []
     }
@@ -391,18 +410,18 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T18:28:19.263Z",
+  "computersAt": "2026-12-08T00:32:09.557Z",
   "rateLimits": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "hosts": [
       {
-        "host": "discuss.huggingface.co",
-        "today": 1,
+        "host": "api.bittuitive.ai",
+        "today": 0,
         "week": 1,
         "rising": false
       },
       {
-        "host": "api.bittuitive.ai",
+        "host": "discuss.huggingface.co",
         "today": 0,
         "week": 1,
         "rising": false
@@ -470,7 +489,6 @@
       "harness-submission-builder",
       "harness-submission-check",
       "hf-dataset-export",
-      "hive-receipt-validator",
       "qwen-backlog-check",
       "receipt-check",
       "receipt-lint"
@@ -496,6 +514,11 @@
         "id": "rp-411-t-hf-agent-task-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-t-hive-receipt-validator",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
