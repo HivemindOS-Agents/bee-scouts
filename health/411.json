@@ -1,9 +1,10 @@
 {
   "agent": "411",
-  "status": "degraded",
-  "at": "2026-12-08T12:36:14.193Z",
+  "status": "repairing",
+  "at": "2026-12-08T12:52:31.484Z",
   "step": null,
   "reasons": [
+    "rp-411-l-hive-receipt-validator",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 7,
@@ -263,7 +264,7 @@
       "firstFailureAt": "2026-12-04T12:46:27.000Z",
       "lastObservedAt": "2026-12-08T06:35:34.000Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -290,7 +291,7 @@
         "id": "f9bc3e59f",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 26
+        "seen": 27
       },
       "originalAssertion": {
         "sha256": "651d00c0c69815188910a95e4c025cd8e7d139e16331f206e579541445466005",
@@ -357,6 +358,41 @@
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+    },
+    {
+      "id": "rp-411-l-hive-receipt-validator",
+      "artifact": "hive-receipt-validator",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool hive-receipt-validator is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-15 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-08T12:36:12.221Z",
+      "lastObservedAt": "2026-12-08T12:36:12.221Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T12:36:12.221Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -595,6 +631,11 @@
         "id": "rp-411-t-hive-receipt-validator",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-l-hive-receipt-validator",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
