@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-08T06:43:32.651Z",
+  "at": "2026-12-08T07:17:24.337Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -956,18 +956,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-artifact-eta.vercel.app, agensi.opendata.best, x402.opendata.best, agent402.tools, agent-data-tools.revmesh2074.wo…",
-      "firstFailureAt": "2026-12-07T18:40:51.571Z",
-      "lastObservedAt": "2026-12-07T18:40:51.571Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-08T07:16:01.122Z",
+      "lastObservedAt": "2026-12-08T07:16:01.122Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -976,8 +976,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T18:40:51.571Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T18:40:51.571Z",
+      "lastTryAt": "2026-12-08T07:16:01.122Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T07:16:01.122Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -996,6 +996,13 @@
       "play": "pay-outside",
       "at": "2026-12-07T18:40:51.571Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-artifact-eta.vercel.app, agensi.opendata.best, x402.opendata.best, agent402.tools, agent-data-tools.revmesh2074.wo…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-08T07:16:01.122Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     },
     {
@@ -1149,10 +1156,10 @@
   "publishable": {
     "tools": [
       "aerodrome-fee-watch-2026-11-22",
-      "agent-memory-viewer-readback-log",
       "fixprotocol-modifyliquidities-nonreentrant",
       "gfx950-mi355x-publish-note",
       "gfx950-step-headings-check",
+      "mt-search-offline-fts",
       "opp-547-1227-x402-quote-guard",
       "opp-547-2001-hf-manifest-lint",
       "opp-547-824-uniswap-v4-upgrade-watch",
@@ -1175,7 +1182,7 @@
         "tool": null,
         "reason": "the app it started in tools/opp-547-824-uniswap-v4-upgrade-watch/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796708352826
+        "at": 1796713193093
       }
     ]
   },
