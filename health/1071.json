@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T14:31:26.526Z",
+  "at": "2026-12-08T15:51:44.807Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
-    "rp-1071-s-build-tool",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
@@ -1073,7 +1072,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 20,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1100,17 +1099,17 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: input.txt (it was empty).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-08T14:15:32.306Z",
+      "lastObservedAt": "2026-12-08T15:20:38.899Z",
       "counters": {
-        "observations": 66,
+        "observations": 91,
         "failedAttempts": 4,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 4,
@@ -1121,15 +1120,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:829); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48092381388)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T14:15:32.306Z",
+      "lastTryAt": "2026-12-08T15:20:38.899Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:8d2441892004df0c6867212c47fd5193a6c71ba2c05befda0e579a205f0f8f99",
       "regressed": {
         "at": "2026-12-08T14:15:32.306Z",
         "input": "sha:e1bbdaea1d733bbc00059559933623f8082ecc1eda4e37ed1a981031e383ded9",
         "was": "sha:909c2daecb0f94a494f24ec1ac0b540a69909f5e1ad4313911a2a19e71663104"
+      },
+      "closedAt": "2026-12-08T15:20:38.899Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48092381388",
+        "ranAt": "2026-12-08T15:20:38.899Z",
+        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:829"
       },
       "recurredAt": "2026-12-08T14:15:32.306Z",
       "reopenOn": null,
@@ -1363,9 +1370,10 @@
       "artifacts-check",
       "goal-check",
       "md-fence-language-check",
+      "md-long-line-check",
+      "md-trailing-whitespace-check",
       "oak-pinned-dataset-builder",
-      "receipt-check",
-      "x402-robinhood-claims-register"
+      "receipt-check"
     ],
     "rejectedPlans": 0
   },
@@ -1384,7 +1392,7 @@
         "tool": "md-trailing-whitespace-check",
         "reason": null,
         "commit": null,
-        "at": 1796739332306
+        "at": 1796743212135
       }
     ]
   },
@@ -1416,11 +1424,6 @@
       {
         "id": "rp-1071-t-md-local-link-check",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
