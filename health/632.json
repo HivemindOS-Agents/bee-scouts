@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-08T21:34:22.050Z",
+  "at": "2026-12-08T21:50:57.049Z",
   "step": null,
   "reasons": [
     "rp-632-s-build-tool",
@@ -946,7 +946,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -968,7 +968,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 10
+        "seen": 11
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1093,7 +1093,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-08T21:01:46.369Z",
       "counters": {
-        "observations": 40,
+        "observations": 41,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1192,6 +1192,44 @@
         "wd-632-D2-undelivered:publish-dataset"
       ],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-12-08T11:34:39.782Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
@@ -1312,7 +1350,7 @@
         "tool": "mt-json-lint",
         "reason": null,
         "commit": null,
-        "at": 1796764700333
+        "at": 1796765674264
       }
     ]
   },
