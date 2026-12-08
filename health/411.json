@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-08T06:00:19.738Z",
+  "at": "2026-12-08T07:07:07.818Z",
   "step": null,
   "reasons": [
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -303,21 +303,21 @@
       "id": "rp-411-t-hive-receipt-validator",
       "artifact": "hive-receipt-validator",
       "kind": "selfTest",
-      "state": "REGRESSED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL README commands match real CLI flags",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T12:46:27.000Z",
-      "lastObservedAt": "2026-12-08T00:33:56.000Z",
+      "lastObservedAt": "2026-12-08T06:35:34.000Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 2,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 5,
+        "failedAttempts": 3,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 1,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -325,8 +325,8 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-08T03:18:18.508Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 1 after it was delivered) on the self-test of tools/hive-receipt-validator/. It stays parked until its files change. Latest cause: FAIL README commands match real CLI flags\n- 2026-12-04T12:46:27.000Z failed (not yet delivered): FAIL sample file all valid [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47337293805]\n- 2026-12-04T14:29:44.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618]\n- 2026-12-08T00:33:56.000Z failed (not yet delivered): FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47954779100]\n- 2026-12-08T06:35:34.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48003437075]",
+      "lastTryAt": "2026-12-08T06:35:34.000Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -338,7 +338,7 @@
         "id": "f9bc3e59f",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "originalAssertion": {
         "sha256": "651d00c0c69815188910a95e4c025cd8e7d139e16331f206e579541445466005",
@@ -352,7 +352,7 @@
         "peerAskedAt": null
       },
       "recurredAt": "2026-12-08T00:33:56.000Z",
-      "reopenOn": null,
+      "reopenOn": "2026-12-09T06:35:34.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -456,7 +456,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T00:32:09.557Z",
+  "computersAt": "2026-12-08T06:32:41.582Z",
   "rateLimits": {
     "day": "2026-12-08",
     "hosts": [
@@ -472,6 +472,25 @@
         "week": 1,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-08T06:00:21.599Z",
+    "files": 460,
+    "bytes": 1529850,
+    "code_files": 37,
+    "code_test_files": 13,
+    "code_bytes": 214884,
+    "docs_files": 204,
+    "logs_data_files": 217,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0804,
+    "code_nonmedia_byte_share": 0.1405,
+    "tools": 13,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "focus": {
@@ -514,27 +533,6 @@
         "commits": 145,
         "buildShip": 0.2206896551724138
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-08T06:00:21.599Z",
-    "files": 460,
-    "bytes": 1529850,
-    "code_files": 37,
-    "code_test_files": 13,
-    "code_bytes": 214884,
-    "docs_files": 204,
-    "logs_data_files": 217,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0804,
-    "code_nonmedia_byte_share": 0.1405,
-    "tools": 13,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -564,9 +562,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/hive-receipt-validator/",
+        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796699883180
+        "at": 1796711607372
       }
     ]
   },
