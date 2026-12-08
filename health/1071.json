@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T18:17:18.073Z",
+  "at": "2026-12-08T18:33:31.521Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
-    "rp-1071-t-md-long-line-check",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
@@ -13,47 +12,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-1071-f-provenance-row",
-      "artifact": "provenance-row",
-      "kind": "frozen",
-      "state": "RELEASED",
-      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
-      "runner": null,
-      "cause": "Its frozen target is not clean yet.",
-      "causeOf": "policy",
-      "firstFailureAt": "2026-11-12T09:27:18.823Z",
-      "lastObservedAt": "2026-11-12T10:01:13.995Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 0
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-12T09:45:34.490Z"
-      },
-      "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": "publication: the frozen gate read its public page back clean",
-      "escalation": null,
-      "lastTryAt": "2026-11-12T10:01:13.995Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-12T10:01:13.995Z",
-      "closedRecord": {
-        "kind": "publication",
-        "ref": null,
-        "ranAt": "2026-11-12T10:01:13.995Z"
-      },
-      "reopenOn": null,
-      "cause_code": "frozen-not-clean",
-      "cause_class": "defect",
-      "cause_line": "Its frozen target's public page is not clean yet."
-    },
     {
       "id": "rp-1071-t-glb-metadata",
       "artifact": "glb-metadata",
@@ -1073,7 +1031,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 34,
+        "observations": 35,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1149,17 +1107,17 @@
       "id": "rp-1071-t-md-long-line-check",
       "artifact": "md-long-line-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: parse_args default max -- got (['a.md'], 120, False, False)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T17:29:53.000Z",
-      "lastObservedAt": "2026-12-08T17:29:53.000Z",
+      "lastObservedAt": "2026-12-08T18:02:13.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1170,16 +1128,35 @@
         "at": "2026-12-08T18:01:44.346Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48125310895)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T18:01:44.346Z",
+      "lastTryAt": "2026-12-08T18:02:13.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "f1a810df154f6c31740416bc9bbf5ff190ca2072",
       "fingerprint": {
         "id": "f22f8672d",
         "check": "fail",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-08T18:02:13.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48125310895",
+        "ranAt": "2026-12-08T18:02:13.000Z",
+        "sha": "f1a810df154f6c31740416bc9bbf5ff190ca2072"
+      },
+      "originalAssertion": {
+        "sha256": "0cbf27c5c547a32d865d16a57d4c7a40455c0d6c1b50904fdf7e3e3f256afed6",
+        "ranAt": "2026-12-08T18:02:13.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-08T18:02:13.000Z",
+        "input": "f1a810df154f6c31740416bc9bbf5ff190ca2072",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48125310895",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1412,6 +1389,7 @@
       "artifacts-check",
       "goal-check",
       "md-fence-language-check",
+      "md-long-line-check",
       "md-trailing-whitespace-check",
       "oak-pinned-dataset-builder",
       "receipt-check"
@@ -1464,11 +1442,6 @@
       },
       {
         "id": "rp-1071-t-md-local-link-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-t-md-long-line-check",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
