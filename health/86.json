@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-08T03:21:48.140Z",
+  "at": "2026-12-08T06:00:19.738Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -267,11 +267,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-08T01:48:46.228Z",
+      "lastObservedAt": "2026-12-08T03:53:48.593Z",
       "counters": {
-        "observations": 124,
-        "failedAttempts": 5,
-        "consecutive": 5,
+        "observations": 125,
+        "failedAttempts": 6,
+        "consecutive": 6,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -284,7 +284,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T01:48:46.228Z",
+      "lastTryAt": "2026-12-08T03:53:48.593Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -574,33 +574,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-07T06:00:21.230Z",
-    "files": 735,
-    "bytes": 3731808,
-    "code_files": 49,
-    "code_test_files": 20,
-    "code_bytes": 264334,
-    "docs_files": 383,
-    "logs_data_files": 286,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 3,
-    "code_file_share": 0.0667,
-    "code_nonmedia_byte_share": 0.1138,
-    "tools": 19,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-06: red · build + live ship 42%, under 50% · 186 commits",
+    "line": "Focus 2026-12-07: red · build + live ship 46%, under 50% · 123 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-30",
-        "verdict": "RED",
-        "commits": 53,
-        "buildShip": null
-      },
       {
         "day": "2026-12-01",
         "verdict": "RED",
@@ -636,7 +613,34 @@
         "verdict": "RED",
         "commits": 186,
         "buildShip": 0.41935483870967744
+      },
+      {
+        "day": "2026-12-07",
+        "verdict": "RED",
+        "commits": 123,
+        "buildShip": 0.45528455284552843
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 13, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-08T06:00:21.955Z",
+    "files": 796,
+    "bytes": 3921235,
+    "code_files": 56,
+    "code_test_files": 22,
+    "code_bytes": 290907,
+    "docs_files": 410,
+    "logs_data_files": 313,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 3,
+    "code_file_share": 0.0704,
+    "code_nonmedia_byte_share": 0.1158,
+    "tools": 21,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -647,6 +651,7 @@
       "ledger-diff",
       "manifest-check",
       "manifest-pipeline",
+      "rfc-v7-hive-lite",
       "space-probe",
       "space-urls-to-manifest",
       "status-post"
@@ -668,7 +673,7 @@
         "tool": null,
         "reason": "the app it started in tools/harness-submission-entry/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796698272201
+        "at": 1796705756384
       }
     ]
   },
