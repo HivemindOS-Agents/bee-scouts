@@ -1,58 +1,14 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-08T18:28:01.671Z",
+  "status": "ok",
+  "at": "2026-12-08T18:44:21.515Z",
   "step": null,
-  "reasons": [
-    "rp-547-t-offline-task-marker-scan",
-    "failing: offline-task-marker-scan x2"
-  ],
-  "failures": 2,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-s-research",
-      "artifact": "research",
-      "kind": "step:research",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "it linked a page it did not read",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-17T07:21:19.461Z",
-      "lastObservedAt": "2026-11-17T13:33:52.981Z",
-      "counters": {
-        "observations": 26,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a research step ended done (research-20774:9edd7884-dd64-454b-8073-29a7d3cf2ae5:545:1794922345494:68400dca-5b94-44b4-84a0-e0e71ad0e83c)",
-      "escalation": null,
-      "lastTryAt": "2026-11-17T13:33:52.981Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-17T13:33:52.981Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": "9edd7884",
-        "ranAt": "2026-11-17T13:33:52.981Z"
-      },
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
     {
       "id": "rp-547-t-artifacts-index-check",
       "artifact": "artifacts-index-check",
@@ -956,17 +912,17 @@
       "id": "rp-547-t-offline-task-marker-scan",
       "artifact": "offline-task-marker-scan",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: marker-filter",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T17:07:17.000Z",
-      "lastObservedAt": "2026-12-08T17:40:25.000Z",
+      "lastObservedAt": "2026-12-08T18:13:12.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -977,16 +933,35 @@
         "at": "2026-12-08T17:39:52.835Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48127497851)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T17:40:25.000Z",
+      "lastTryAt": "2026-12-08T18:13:12.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "c8288cc4a2970fee09a7a7e23cbab1c8bd7c1c11",
       "fingerprint": {
         "id": "f7ebf959d",
         "check": "fail",
         "field": null,
         "seen": 2
+      },
+      "closedAt": "2026-12-08T18:13:12.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48127497851",
+        "ranAt": "2026-12-08T18:13:12.000Z",
+        "sha": "c8288cc4a2970fee09a7a7e23cbab1c8bd7c1c11"
+      },
+      "originalAssertion": {
+        "sha256": "ba765f03c40d38b1cfe1d9de96ecd9397bb8e057385a6a60e5175bf9a4d21c9e",
+        "ranAt": "2026-12-08T18:13:12.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-08T18:13:12.000Z",
+        "input": "c8288cc4a2970fee09a7a7e23cbab1c8bd7c1c11",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48127497851",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1004,14 +979,14 @@
       "firstFailureAt": "2026-12-08T07:16:01.122Z",
       "lastObservedAt": "2026-12-08T07:16:01.122Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1028,13 +1003,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-06T18:32:25.631Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent.pocket.network, code.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1204,8 +1172,8 @@
       "offline-doc-search",
       "offline-md-heading-index",
       "offline-phrase-search",
+      "offline-task-marker-scan",
       "offline-word-frequency",
-      "opp-547-1227-x402-quote-guard",
       "opp-547-2001-hf-manifest-lint"
     ],
     "rejectedPlans": 0
@@ -1222,10 +1190,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "offline-word-frequency",
+        "tool": "offline-link-search",
         "reason": null,
         "commit": null,
-        "at": 1796753554398
+        "at": 1796754557264
       }
     ]
   },
@@ -1243,11 +1211,6 @@
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-t-offline-task-marker-scan",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
