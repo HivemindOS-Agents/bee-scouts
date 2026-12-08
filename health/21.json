@@ -1,7 +1,7 @@
 {
   "agent": "21",
   "status": "ok",
-  "at": "2026-12-07T06:00:19.749Z",
+  "at": "2026-12-08T00:32:36.036Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -21,7 +21,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 13,
+        "observations": 50,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -42,23 +42,57 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-21-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No reason was recorded for this failure of its build-tool play: its judge, its notes and its step record gave none.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-08T00:02:08.794Z",
+      "lastObservedAt": "2026-12-08T00:02:08.794Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-08T00:02:08.794Z",
+      "receiver": null,
+      "suspended": null,
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     }
   ],
   "watchdog": {
-    "at": "2026-12-07T00:02:36.025Z",
+    "at": "2026-12-08T00:01:29.626Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 1,
+    "findingsOpen": 2,
     "top": {
-      "check": "D14",
-      "subject": "LICENSE",
-      "detail": "GitHub names no licence for its repository."
+      "check": "D2",
+      "subject": "propose",
+      "detail": "Its repair of propose has 3 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [
       "D8"
     ],
     "requests": 9,
-    "elapsedMs": 2170,
+    "elapsedMs": 2416,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -103,7 +137,24 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T01:36:35.005Z",
+  "computersAt": "2026-12-07T19:55:34.471Z",
+  "repo": {
+    "at": "2026-12-07T06:00:20.755Z",
+    "files": 42,
+    "bytes": 101809,
+    "code_files": 0,
+    "code_test_files": 0,
+    "code_bytes": 0,
+    "docs_files": 18,
+    "logs_data_files": 23,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0,
+    "code_nonmedia_byte_share": 0,
+    "tools": 0,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-06: amber · build + live ship 33%, under 50% · 18 commits",
     "flagged": true,
@@ -150,26 +201,7 @@
         "commits": 18,
         "buildShip": 0.3333333333333333
       }
-    ],
-    "cost": "Last 7 days: 7 steps, $0.00 known, 7 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-07T06:00:20.755Z",
-    "files": 42,
-    "bytes": 101809,
-    "code_files": 0,
-    "code_test_files": 0,
-    "code_bytes": 0,
-    "docs_files": 18,
-    "logs_data_files": 23,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0,
-    "code_nonmedia_byte_share": 0,
-    "tools": 0,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [],
@@ -187,6 +219,11 @@
     "shown": [
       {
         "id": "rp-21-s-propose",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-21-s-build-tool",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
