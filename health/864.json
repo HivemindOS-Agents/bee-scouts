@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-08T00:23:51.649Z",
+  "at": "2026-12-08T02:31:48.654Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -49,6 +49,7 @@
         "ref": "1d0c51e",
         "ranAt": "2026-12-01T19:34:56.777Z"
       },
+      "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -89,6 +90,7 @@
         "ref": "6dd48da",
         "ranAt": "2026-12-02T01:40:43.550Z"
       },
+      "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
@@ -131,6 +133,13 @@
         "ranAt": "2026-12-01T17:14:42.000Z",
         "sha": "52ad2b47acd417de270fe94b3fd2d835a053e045"
       },
+      "rejudged": {
+        "at": "2026-12-01T17:14:42.000Z",
+        "input": "52ad2b47acd417de270fe94b3fd2d835a053e045",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46700769930",
+        "verdict": "closed"
+      },
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -142,7 +151,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No reason was recorded for this failure of its research play: its judge, its notes and its step record gave none.",
+      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-02T10:28:58.878Z",
@@ -173,6 +182,7 @@
         "ranAt": "2026-12-02T10:28:58.878Z",
         "judgeId": "research-20789:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:30:1796207219597:1d78cec0-a1a8-4b00-bbcb-c4cd71534d87"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -189,7 +199,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-07T04:28:44.273Z",
       "counters": {
-        "observations": 1685,
+        "observations": 1703,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -207,6 +217,7 @@
       "lastTryAt": "2026-12-07T04:28:44.273Z",
       "receiver": null,
       "suspended": null,
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -223,7 +234,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-07T21:11:01.275Z",
       "counters": {
-        "observations": 1124,
+        "observations": 1142,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -247,6 +258,7 @@
         "returnedAt": "2026-12-06T21:09:42.869Z"
       },
       "suspended": null,
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -295,6 +307,13 @@
         "ranAt": "2026-12-04T01:29:51.000Z",
         "sha": "7fc545afabc7379714f3aa716f7fd8b9f22f0130"
       },
+      "rejudged": {
+        "at": "2026-12-04T01:29:51.000Z",
+        "input": "7fc545afabc7379714f3aa716f7fd8b9f22f0130",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47243902329",
+        "verdict": "closed"
+      },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -342,6 +361,7 @@
         "requeuedAt": "2026-12-07T16:04:20.443Z",
         "peerAskedAt": null
       },
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -389,6 +409,7 @@
         "ranAt": "2026-12-07T23:20:10.705Z",
         "judgeId": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:121"
       },
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -585,6 +606,20 @@
     "listRead": true,
     "checked": 0,
     "byCapability": {}
+  },
+  "appWrap": {
+    "days": [
+      {
+        "day": "2026-12-08",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796696176369
+      }
+    ]
   },
   "launchHealth": {
     "rule": "hb130",
