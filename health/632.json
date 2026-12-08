@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "paused",
-  "at": "2026-12-07T23:50:01.513Z",
+  "at": "2026-12-08T00:07:10.100Z",
   "step": {
     "id": "hl-632-t-e1222f06",
     "kind": "selfTest",
@@ -11,7 +11,7 @@
     "openedAt": "2026-12-04T18:27:36.822Z"
   },
   "reasons": [
-    "its step on attribution-docs- has been open 77 h",
+    "its step on attribution-docs- has been open 78 h",
     "65 tries at it failed"
   ],
   "failures": 65,
@@ -974,13 +974,13 @@
       "id": "rp-632-t-attribution-docs-check",
       "artifact": "attribution-docs-check",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL t_no_network_tokens_in_tool: AssertionError('urllib')",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
-      "lastObservedAt": "2026-12-07T23:17:49.000Z",
+      "lastObservedAt": "2026-12-07T23:50:05.089Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -991,44 +991,33 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-07T23:50:48.253Z"
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47942880553)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T23:17:49.000Z",
+      "lastTryAt": "2026-12-07T23:50:48.253Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "50bf02e13087f70b6d9f73de7594a55b8183987a",
-      "fingerprint": {
-        "id": "f1d357e42",
-        "check": "fail t_no_network_tokens_in_tool",
-        "field": null,
-        "seen": 1
+      "testEditHold": {
+        "since": "2026-12-07T23:50:05.089Z",
+        "receipts": [
+          "rp-632-t-attribution-docs-check--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
-      "closedAt": "2026-12-07T23:17:49.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47942880553",
-        "ranAt": "2026-12-07T23:17:49.000Z",
-        "sha": "50bf02e13087f70b6d9f73de7594a55b8183987a"
-      },
-      "originalAssertion": {
-        "sha256": "cebee96477d0f10c1450f6c1ef90e890aa5319e9d5cf10b8fe7a42a908566799",
-        "ranAt": "2026-12-07T23:17:49.000Z",
-        "passed": false
-      },
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "watchdog": {
-    "at": "2026-12-07T00:05:38.587Z",
+    "at": "2026-12-08T00:06:55.638Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 13,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
@@ -1036,7 +1025,7 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3149,
+    "elapsedMs": 2858,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1084,7 +1073,7 @@
   "computers": [],
   "computersAt": "2026-12-07T22:10:07.861Z",
   "rateLimits": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "hosts": [
       {
         "host": "github.com",
@@ -1214,6 +1203,11 @@
       },
       {
         "id": "rp-632-t-opp-632-364",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-attribution-docs-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
