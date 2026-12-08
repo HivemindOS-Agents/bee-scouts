@@ -1,10 +1,10 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-08T01:28:31.715Z",
+  "at": "2026-12-08T06:00:19.738Z",
   "step": null,
   "reasons": [],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -846,7 +846,7 @@
       },
       "originalAssertion": {
         "sha256": "58fcb2123bec24dd23e8a32751731606eb330dc02f4b26d84553f12e5562d3d0",
-        "ranAt": "2026-12-07T23:00:09.000Z",
+        "ranAt": "2026-12-08T01:12:56.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -1079,41 +1079,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-07T22:43:02.637Z",
-  "repo": {
-    "at": "2026-12-07T06:00:21.468Z",
-    "files": 2393,
-    "bytes": 12332954,
-    "code_files": 136,
-    "code_test_files": 52,
-    "code_bytes": 695463,
-    "docs_files": 1348,
-    "logs_data_files": 872,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 3,
-    "code_file_share": 0.0568,
-    "code_nonmedia_byte_share": 0.0795,
-    "tools": 58,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
-    ]
-  },
+  "computersAt": "2026-12-08T04:50:09.381Z",
   "focus": {
-    "line": "Focus 2026-12-06: red · build + live ship 42%, under 50% · 185 commits",
+    "line": "Focus 2026-12-07: red · build + live ship 48%, under 50% · 172 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-11-30",
-        "verdict": "RED",
-        "commits": 178,
-        "buildShip": 0.24157303370786518
-      },
       {
         "day": "2026-12-01",
         "verdict": "RED",
@@ -1149,7 +1119,40 @@
         "verdict": "RED",
         "commits": 185,
         "buildShip": 0.41621621621621624
+      },
+      {
+        "day": "2026-12-07",
+        "verdict": "RED",
+        "commits": 172,
+        "buildShip": 0.48255813953488375
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 2, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-08T06:00:21.939Z",
+    "files": 2451,
+    "bytes": 12591988,
+    "code_files": 137,
+    "code_test_files": 53,
+    "code_bytes": 688110,
+    "docs_files": 1374,
+    "logs_data_files": 903,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 3,
+    "code_file_share": 0.0559,
+    "code_nonmedia_byte_share": 0.0764,
+    "tools": 58,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked",
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1181,7 +1184,7 @@
         "tool": null,
         "reason": "the app it started in tools/opp-547-824-uniswap-v4-upgrade-watch/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796692324959
+        "at": 1796708352826
       }
     ]
   },
