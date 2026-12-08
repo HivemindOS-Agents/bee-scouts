@@ -1,12 +1,20 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-08T17:55:12.273Z",
-  "step": null,
+  "at": "2026-12-08T18:12:05.160Z",
+  "step": {
+    "id": "hl-547-t-4a109422",
+    "kind": "selfTest",
+    "tool": "offline-task-marker-scan",
+    "play": "build",
+    "action": "Make the self-test of tools/offline-task-marker-scan/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-08T18:12:05.160Z"
+  },
   "reasons": [
-    "rp-547-t-offline-task-marker-scan"
+    "rp-547-t-offline-task-marker-scan",
+    "failing: offline-task-marker-scan x2"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -958,16 +966,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: count [{'file': 'a.md', 'line': 2, 'marker': 'TODO', 'text': 'TODO add examples'}, {'file': 'a.md', 'line': 4, 'marker': 'FIXME', 'text': 'FIXME: fix slug'}, {'file': 'b.md', 'line': 2, 'marker'",
+      "cause": "FAIL: marker-filter",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T17:07:17.000Z",
-      "lastObservedAt": "2026-12-08T17:07:17.000Z",
+      "lastObservedAt": "2026-12-08T17:40:25.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -978,14 +986,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T17:39:52.835Z",
+      "lastTryAt": "2026-12-08T17:40:25.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f7ebf959d",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
