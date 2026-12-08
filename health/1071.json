@@ -1,13 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T18:33:31.521Z",
+  "at": "2026-12-08T18:36:56.044Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-s-pay-outside",
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1031,7 +1032,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 35,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1167,34 +1168,38 @@
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, x402.freeq.one).",
-      "firstFailureAt": "2026-12-08T06:41:35.090Z",
-      "lastObservedAt": "2026-12-08T06:41:35.090Z",
+      "cause": "It did not use a vetted service, and its output did not report that none fits with the services compared and why each was rejected; it only refused a single non-vetted service.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T20:19:15.440Z",
+      "lastObservedAt": "2026-12-08T18:35:33.607Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 140,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1,
         "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T06:41:35.090Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T06:41:35.090Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-08T18:35:33.607Z",
+      "receiver": null,
+      "suspended": null,
+      "recurredAt": "2026-12-08T18:35:33.607Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1443,6 +1448,11 @@
       {
         "id": "rp-1071-t-md-local-link-check",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-pay-outside",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
