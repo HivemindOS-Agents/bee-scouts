@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-09T17:17:48.944Z",
+  "at": "2026-12-09T17:34:24.606Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -423,7 +423,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 54,
+        "observations": 55,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -542,6 +542,39 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-09T13:10:52.000Z",
   "rateLimits": {
@@ -633,7 +666,6 @@
       "harness-submission-builder",
       "harness-submission-check",
       "hf-dataset-export",
-      "receipt-check",
       "receipt-dir-ingest",
       "receipt-to-dataset-pipeline"
     ],
@@ -664,7 +696,7 @@
         "tool": null,
         "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796825875011
+        "at": 1796836679397
       }
     ]
   },
