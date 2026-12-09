@@ -1,12 +1,20 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-09T15:48:53.761Z",
-  "step": null,
+  "at": "2026-12-09T16:20:14.675Z",
+  "step": {
+    "id": "hl-86-t-9822568a",
+    "kind": "selfTest",
+    "tool": "space-mcp-config-from-ref",
+    "play": "build",
+    "action": "Make the self-test of tools/space-mcp-config-from-ref/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T16:20:14.675Z"
+  },
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
     "rp-86-s-build-tool",
+    "rp-86-t-space-mcp-config-from-ref",
     "failing: space-id-normalize x2"
   ],
   "failures": 2,
@@ -417,7 +425,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 9,
+        "observations": 10,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -439,7 +447,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 9
+        "seen": 10
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -458,7 +466,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-09T15:17:09.342Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -493,7 +501,7 @@
       "firstFailureAt": "2026-12-07T14:25:51.308Z",
       "lastObservedAt": "2026-12-09T15:18:19.545Z",
       "counters": {
-        "observations": 24,
+        "observations": 26,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -521,6 +529,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-t-space-mcp-config-from-ref",
+      "artifact": "space-mcp-config-from-ref",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL 53. validate positive streamable",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T15:18:49.000Z",
+      "lastObservedAt": "2026-12-09T15:18:49.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T15:18:49.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f825ef3bc",
+        "check": "fail #. validate positive streamable",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -785,6 +834,11 @@
       {
         "id": "rp-86-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-t-space-mcp-config-from-ref",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
