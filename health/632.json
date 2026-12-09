@@ -1,13 +1,11 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T19:12:03.755Z",
+  "at": "2026-12-09T19:29:10.959Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-l-attribution-docs-check",
-    "rp-632-s-build-tool",
-    "failing: attribution-docs-check x2",
     "failing: py-outline-632 x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -680,7 +678,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-09T17:01:02.484Z",
       "counters": {
-        "observations": 225,
+        "observations": 226,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -993,7 +991,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T16:43:17.677Z",
       "counters": {
-        "observations": 66,
+        "observations": 67,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1146,7 +1144,7 @@
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
       "lastObservedAt": "2026-12-09T13:26:27.000Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 5,
         "consecutive": 2,
         "sameCause": 2,
@@ -1168,7 +1166,7 @@
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 24
+        "seen": 25
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
@@ -1187,17 +1185,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-09T11:38:44.951Z",
+      "lastObservedAt": "2026-12-09T13:25:50.016Z",
       "counters": {
-        "observations": 144,
+        "observations": 146,
         "failedAttempts": 3,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 3,
@@ -1208,15 +1206,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1098); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48379923525)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T11:38:44.951Z",
+      "lastTryAt": "2026-12-09T13:25:50.016Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:c1f4d099702c534a1686edd318e93ae4b0c530c3ccb4d92d5e02b08e1d18611c",
       "regressed": {
         "at": "2026-12-09T11:38:44.951Z",
         "input": "sha:c4102acdceb396519d3f46897847cb20d076d431a3d9bc1c560fc82564249334",
         "was": "sha:eb7ac54c65c06320fe81b6ae56c00cf7c5d164bed51c8ab11e863f64a19e93a5"
+      },
+      "closedAt": "2026-12-09T13:25:50.016Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48379923525",
+        "ranAt": "2026-12-09T13:25:50.016Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1098"
       },
       "recurredAt": "2026-12-09T11:38:44.951Z",
       "reopenOn": null,
@@ -1417,6 +1423,7 @@
       "literal-find-632",
       "mt-search-code-632",
       "opendesign-models-dev-632",
+      "opp-632-450",
       "wordfreq-632",
       "yaml-lint-632"
     ],
@@ -1447,7 +1454,7 @@
         "tool": "opendesign-models-dev-632",
         "reason": null,
         "commit": null,
-        "at": 1796842574435
+        "at": 1796843625618
       }
     ]
   },
@@ -1495,11 +1502,6 @@
         "id": "rp-632-t-py-outline-632",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
