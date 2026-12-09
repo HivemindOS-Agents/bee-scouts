@@ -1,15 +1,8 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T06:02:42.011Z",
-  "step": {
-    "id": "hl-1071-t-b2901b85",
-    "kind": "selfTest",
-    "tool": "mt-data-csv-profile",
-    "play": "build",
-    "action": "Make the self-test of tools/mt-data-csv-profile/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-09T06:02:42.011Z"
-  },
+  "at": "2026-12-09T06:19:18.406Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
@@ -691,6 +684,11 @@
         "field": null,
         "seen": 13
       },
+      "originalAssertion": {
+        "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
+        "ranAt": "2026-12-09T05:47:11.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-04T21:38:54.000Z",
         "receipts": [],
@@ -774,7 +772,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -796,7 +794,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 16
+        "seen": 17
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -1042,7 +1040,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 83,
+        "observations": 84,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1137,7 +1135,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 200,
+        "observations": 202,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1329,13 +1327,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-09T06:03:31.365Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T05:31:08.000Z",
+      "lastTryAt": "2026-12-09T06:03:31.365Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1562,9 +1560,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/md-trailing-whitespace-check/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/mt-data-csv-profile/",
         "commit": null,
-        "at": 1796795183990
+        "at": 1796796196662
       }
     ]
   },
