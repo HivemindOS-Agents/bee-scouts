@@ -1,11 +1,19 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-09T18:58:55.463Z",
-  "step": null,
+  "at": "2026-12-09T22:21:11.673Z",
+  "step": {
+    "id": "hl-86-t-bed2009a",
+    "kind": "selfTest",
+    "tool": "space-ref-batch",
+    "play": "build",
+    "action": "Make the self-test of tools/space-ref-batch/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T22:21:11.673Z"
+  },
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
+    "rp-86-t-space-ref-batch",
     "failing: space-id-normalize x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -417,7 +425,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 16,
+        "observations": 23,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -439,7 +447,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 16
+        "seen": 23
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -456,9 +464,9 @@
       "cause": "HiveOS Evidence Lab: the tool space-id-normalize is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-16 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
-      "lastObservedAt": "2026-12-09T15:17:09.342Z",
+      "lastObservedAt": "2026-12-09T21:18:28.533Z",
       "counters": {
-        "observations": 8,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -591,6 +599,47 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-86-t-space-ref-batch",
+      "artifact": "space-ref-batch",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL 84. dedupe streamable-http",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T21:20:04.000Z",
+      "lastObservedAt": "2026-12-09T21:20:04.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T21:20:04.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fb309b613",
+        "check": "fail #. dedupe streamable-http",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -713,7 +762,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-09T15:17:06.609Z",
+  "computersAt": "2026-12-09T21:18:28.021Z",
   "rateLimits": {
     "day": "2026-12-09",
     "hosts": [
@@ -798,7 +847,6 @@
       "rfc-v7-hive-lite",
       "run-and-record",
       "space-probe",
-      "space-ref-batch",
       "status-post"
     ],
     "rejectedPlans": 0
@@ -828,7 +876,7 @@
         "tool": "run-and-record",
         "reason": null,
         "commit": null,
-        "at": 1796840782228
+        "at": 1796851144147
       }
     ]
   },
@@ -855,6 +903,11 @@
       {
         "id": "rp-86-l-space-id-normalize",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-t-space-ref-batch",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
