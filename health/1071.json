@@ -1,59 +1,16 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T20:31:37.908Z",
+  "at": "2026-12-09T20:35:07.064Z",
   "step": null,
   "reasons": [
-    "rp-1071-s-pay-outside",
-    "rp-1071-f-provenance-row",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-f-provenance-row"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-1071-t-fixprotocol-modifyliquidities-reentrancy-cases",
-      "artifact": "fixprotocol-modifyliquidities-reentrancy-cases",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: no invented URLs in records",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-21T07:40:17.000Z",
-      "lastObservedAt": "2026-11-21T08:30:00.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-21T08:11:27.282Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44885139037)",
-      "escalation": null,
-      "lastTryAt": "2026-11-21T08:30:00.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-21T08:30:00.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44885139037",
-        "ranAt": "2026-11-21T08:30:00.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-1071-s-research",
       "artifact": "research",
@@ -1016,43 +973,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-1071-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Did not use a vetted service under the cap, and did not report that none fits while naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T20:19:15.440Z",
-      "lastObservedAt": "2026-12-09T02:45:26.484Z",
-      "counters": {
-        "observations": 314,
-        "failedAttempts": 4,
-        "consecutive": 2,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-09T02:45:26.484Z",
-      "receiver": null,
-      "suspended": null,
-      "recurredAt": "2026-12-08T18:35:33.607Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-provenance-row",
       "artifact": "provenance-row",
       "kind": "selfTest",
@@ -1317,6 +1237,39 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com).",
+      "firstFailureAt": "2026-12-09T20:33:47.823Z",
+      "lastObservedAt": "2026-12-09T20:33:47.823Z",
+      "counters": {
+        "observations": 2,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 2
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T20:33:47.823Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T20:33:47.823Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -1325,6 +1278,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T06:41:35.090Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T20:33:47.823Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1555,11 +1515,6 @@
         "id": "rp-1071-t-md-local-link-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-s-pay-outside",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-f-provenance-row",
