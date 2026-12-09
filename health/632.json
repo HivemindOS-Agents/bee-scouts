@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-09T22:34:06.225Z",
+  "at": "2026-12-09T22:36:29.518Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
@@ -679,7 +679,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-09T17:01:02.484Z",
       "counters": {
-        "observations": 237,
+        "observations": 238,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -992,7 +992,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T16:43:17.677Z",
       "counters": {
-        "observations": 78,
+        "observations": 79,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1145,7 +1145,7 @@
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
       "lastObservedAt": "2026-12-09T13:26:27.000Z",
       "counters": {
-        "observations": 39,
+        "observations": 40,
         "failedAttempts": 5,
         "consecutive": 2,
         "sameCause": 2,
@@ -1167,7 +1167,7 @@
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 36
+        "seen": 37
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
@@ -1243,7 +1243,7 @@
       "firstFailureAt": "2026-12-09T20:04:17.000Z",
       "lastObservedAt": "2026-12-09T20:04:17.000Z",
       "counters": {
-        "observations": 8,
+        "observations": 9,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1265,7 +1265,7 @@
         "id": "fcc79213a",
         "check": "fail t_app_page",
         "field": null,
-        "seen": 8
+        "seen": 9
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -1326,18 +1326,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.macaroonnetwork.com, denk.halowerk.com, tanod.dev).",
-      "firstFailureAt": "2026-12-09T14:47:33.508Z",
-      "lastObservedAt": "2026-12-09T14:47:33.508Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: sql-check.fmf-x402.workers.dev, agent402.tools, api.aiskills402.com, agent-data-tools.revmesh2074.workers.dev, detect.ha…",
+      "firstFailureAt": "2026-12-09T22:34:57.622Z",
+      "lastObservedAt": "2026-12-09T22:34:57.622Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1346,8 +1346,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T14:47:33.508Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T14:47:33.508Z",
+      "lastTryAt": "2026-12-09T22:34:57.622Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T22:34:57.622Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1373,6 +1373,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T14:47:33.508Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.macaroonnetwork.com, denk.halowerk.com, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T22:34:57.622Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: sql-check.fmf-x402.workers.dev, agent402.tools, api.aiskills402.com, agent-data-tools.revmesh2074.workers.dev, detect.ha…",
       "filter": "hb141:no-fit"
     }
   ],
