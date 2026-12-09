@@ -1,15 +1,15 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-08T22:09:04.131Z",
+  "at": "2026-12-09T01:24:02.208Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1033,7 +1033,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 51,
+        "observations": 64,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1128,7 +1128,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-08T18:35:33.607Z",
       "counters": {
-        "observations": 154,
+        "observations": 167,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1318,18 +1318,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-08T00:10:57.033Z",
+    "at": "2026-12-09T00:02:47.583Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 9,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
       "detail": "Its repair of publish-dataset has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3931,
+    "requests": 23,
+    "elapsedMs": 4330,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1394,24 +1394,18 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-08T16:39:24.407Z",
+  "computersAt": "2026-12-08T22:41:07.324Z",
   "rateLimits": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
-        "today": 1,
-        "week": 1,
-        "rising": false
-      },
-      {
-        "host": "insights4vc.substack.com",
         "today": 0,
         "week": 1,
         "rising": false
       },
       {
-        "host": "portal.reqproof.com",
+        "host": "insights4vc.substack.com",
         "today": 0,
         "week": 1,
         "rising": false
@@ -1514,6 +1508,16 @@
         "reason": null,
         "commit": null,
         "at": 1796766782198
+      },
+      {
+        "day": "2026-12-09",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/md-trailing-whitespace-check/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796778473471
       }
     ]
   },
