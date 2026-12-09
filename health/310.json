@@ -1,9 +1,17 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2026-12-09T09:26:15.135Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-09T15:58:16.834Z",
+  "step": {
+    "id": "hl-310-t-239ca72a",
+    "kind": "selfTest",
+    "tool": "hf-spaces-mcp-inventory",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-spaces-mcp-inventory/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T15:58:16.834Z"
+  },
   "reasons": [
+    "rp-310-t-hf-spaces-mcp-inventory",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -403,6 +411,47 @@
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
+      "id": "rp-310-t-hf-spaces-mcp-inventory",
+      "artifact": "hf-spaces-mcp-inventory",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL fixture stats: got {'entries_seen': 5, 'skipped_no_id': 2, 'duplicates_removed': 1} want {'entries_seen': 4, 'skipped_no_id': 2, 'duplicates_removed': 1}",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T15:27:33.000Z",
+      "lastObservedAt": "2026-12-09T15:27:33.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T15:27:33.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f996998f1",
+        "check": "fail fixture stats",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -522,7 +571,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T08:04:03.126Z",
+  "computersAt": "2026-12-09T14:19:41.497Z",
   "rateLimits": {
     "day": "2026-12-09",
     "hosts": [
@@ -611,7 +660,6 @@
       "dataset-card-check",
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
-      "hf-unanswered-discussions",
       "prime-agent-evaluation-request",
       "receipt-index",
       "receipt-lint",
@@ -645,7 +693,7 @@
         "tool": "backlog-csv-validator",
         "reason": null,
         "commit": null,
-        "at": 1796806464643
+        "at": 1796829992779
       }
     ]
   },
@@ -658,6 +706,11 @@
         "id": "rp-310-t-qwen-backlog-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-t-hf-spaces-mcp-inventory",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
