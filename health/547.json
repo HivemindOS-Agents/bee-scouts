@@ -1,12 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-09T03:41:22.397Z",
+  "at": "2026-12-09T04:15:15.336Z",
   "step": null,
   "reasons": [
-    "rp-547-f-agent-memory-lint-fixtures"
+    "rp-547-f-agent-memory-lint-fixtures",
+    "rp-547-s-publish-dataset"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -379,53 +380,6 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
-      "id": "rp-547-s-publish-dataset",
-      "artifact": "publish-dataset",
-      "kind": "step:publish-dataset",
-      "state": "ESCALATED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
-      "runner": null,
-      "cause": "The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, whose self-test has not passed since its last commit.",
-      "causeOf": "provider",
-      "firstFailureAt": "2026-11-29T10:59:32.905Z",
-      "lastObservedAt": "2026-12-04T20:30:02.121Z",
-      "counters": {
-        "observations": 908,
-        "failedAttempts": 16,
-        "consecutive": 16,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 7,
-        "sameCauseRun": 1,
-        "policySkips": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (2 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: The host's check refused the answer's format.\n- 2026-11-29T10:59:32.905Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:764:1795949702758:60c57783-030b-4ee2-a85f-c07bc629f275]\n- 2026-11-29T20:58:29.115Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:9edd7884-dd64-454b-8073-29a7d3cf2ae5:767:1795985834331:60c57783-030b-4ee2-a85f-c07bc629f275]\nEscalated 2026-11-30T21:05:20.558Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-04T20:30:02.121Z",
-      "receiver": {
-        "who": "HivemindOS host: the repair rule (HB-065)",
-        "by": "rule",
-        "at": "2026-12-01T15:34:58.657Z",
-        "returned": "Escalated with its reason: The publish pre-check refused it: it names tools/opp-547-38-gfx950-mi355x-summary/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded. The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
-        "returnedAt": "2026-12-01T15:34:58.657Z"
-      },
-      "suspended": null,
-      "namedFolder": {
-        "tool": "opp-547-38-gfx950-mi355x-summary",
-        "onBranch": true,
-        "at": "2026-12-04T16:33:22.286Z"
-      },
-      "reopenOn": "2026-12-05T20:30:02.121Z",
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
@@ -1093,6 +1047,39 @@
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
+    },
+    {
+      "id": "rp-547-s-publish-dataset",
+      "artifact": "publish-dataset",
+      "kind": "step:publish-dataset",
+      "state": "STUCK_AFTER_SKIPS",
+      "failureClass": "POLICY_SKIP_STUCK",
+      "runner": null,
+      "cause": "it was about HivemindOS's own issues or self-tests, not something people outside need",
+      "firstFailureAt": "2026-11-28T22:36:25.496Z",
+      "lastObservedAt": "2026-11-29T17:00:44.784Z",
+      "counters": {
+        "observations": 2,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 2
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-11-29T17:00:44.784Z",
+      "hb062": "blocks: no step of this play ended done within 48 h of the first skip",
+      "cause_code": "policy-skip-stuck",
+      "cause_class": "defect",
+      "cause_line": "Policy skips went on for 48 hours with no step of the play ending done."
     }
   ],
   "policySkips": [
@@ -1141,18 +1128,15 @@
     "elapsedMs": 6030,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-547-D2-undelivered:publish-dataset"
+      ],
       "contradictions": []
     }
   },
   "plays": {
     "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 3 episodes in 14 days (episodes 5, 6, 7, the latest 2026-11-29T10:59Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-11-29T10:59:32.905Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-09T03:55:15.330Z)"
-      ]
+      "state": "offered"
     },
     "propose": {
       "state": "offered"
@@ -1261,6 +1245,7 @@
   "publishable": {
     "tools": [
       "agent-memory-lint-fixtures",
+      "exact-line-search",
       "line-all-terms-search",
       "line-prefix-search",
       "line-suffix-search",
@@ -1297,7 +1282,7 @@
         "tool": null,
         "reason": "the app it started in tools/offline-word-frequency/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796786703493
+        "at": 1796788666642
       }
     ]
   },
@@ -1306,11 +1291,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-547-s-publish-dataset",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
-      },
       {
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
         "cause_code": "test-edit-green",
@@ -1330,6 +1310,11 @@
         "id": "rp-547-t-fixed-string-search",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-s-publish-dataset",
+        "cause_code": "policy-skip-stuck",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
