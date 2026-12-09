@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-09T09:10:09.376Z",
+  "at": "2026-12-09T09:26:15.135Z",
   "step": null,
   "reasons": [
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -357,17 +357,17 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed build-tool step; run step build:cd901660-8c49-49be-a27d-a8f49a8f4751:102.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-09T05:53:08.600Z",
+      "lastObservedAt": "2026-12-09T08:54:24.643Z",
       "counters": {
-        "observations": 88,
+        "observations": 90,
         "failedAttempts": 3,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 4,
@@ -378,15 +378,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:103); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48265360001)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T05:53:08.600Z",
+      "lastTryAt": "2026-12-09T08:54:24.643Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:64b189afdab5c3360ad1fcac4ba2e54a1f6b9eefb52a6acbc3df2b1dd7d7d8cf",
       "regressed": {
         "at": "2026-12-09T05:53:08.600Z",
         "input": "steps-2026-11-30",
         "was": "sha:2244e31ce5e8c2cc079d55c634f8b91d23c6419d728e9853fa74971e66a9cd20"
+      },
+      "closedAt": "2026-12-09T08:54:24.643Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48265360001",
+        "ranAt": "2026-12-09T08:54:24.643Z",
+        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:103"
       },
       "recurredAt": "2026-12-09T05:53:08.600Z",
       "reopenOn": null,
@@ -599,6 +607,7 @@
   },
   "publishable": {
     "tools": [
+      "backlog-csv-validator",
       "dataset-card-check",
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
@@ -648,11 +657,6 @@
       {
         "id": "rp-310-t-qwen-backlog-check",
         "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-s-build-tool",
-        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
     ],
