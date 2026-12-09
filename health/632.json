@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T06:00:19.731Z",
+  "at": "2026-12-09T06:10:56.892Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
@@ -883,7 +883,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 49,
+        "observations": 50,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -905,7 +905,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 48
+        "seen": 49
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1075,7 +1075,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 31,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1111,7 +1111,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 8,
+        "observations": 9,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1277,6 +1277,27 @@
   },
   "computers": [],
   "computersAt": "2026-12-09T04:42:59.070Z",
+  "repo": {
+    "at": "2026-12-09T06:00:23.412Z",
+    "files": 2590,
+    "bytes": 15231290,
+    "code_files": 151,
+    "code_test_files": 60,
+    "code_bytes": 786969,
+    "docs_files": 1434,
+    "logs_data_files": 945,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 6,
+    "code_file_share": 0.0583,
+    "code_nonmedia_byte_share": 0.089,
+    "tools": 56,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-08: red · build + live ship 35%, under 50% · 434 commits",
     "flagged": true,
@@ -1323,29 +1344,6 @@
         "commits": 434,
         "buildShip": 0.35253456221198154
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 1, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-09T06:00:23.412Z",
-    "files": 2590,
-    "bytes": 15231290,
-    "code_files": 151,
-    "code_test_files": 60,
-    "code_bytes": 786969,
-    "docs_files": 1434,
-    "logs_data_files": 945,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 6,
-    "code_file_share": 0.0583,
-    "code_nonmedia_byte_share": 0.089,
-    "tools": 56,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1354,7 +1352,6 @@
       "code-lines-632",
       "line-counter-632",
       "literal-find-632",
-      "mt-json-lint",
       "mt-py-lint",
       "mt-search-code-632",
       "mt-toml-lint"
