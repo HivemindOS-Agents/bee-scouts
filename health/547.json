@@ -1,8 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-09T11:33:42.498Z",
-  "step": null,
+  "at": "2026-12-09T11:50:15.127Z",
+  "step": {
+    "id": "hl-547-t-fddb5028",
+    "kind": "selfTest",
+    "tool": "fixed-string-search",
+    "play": "build",
+    "action": "Make the self-test of tools/fixed-string-search/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T11:50:15.127Z"
+  },
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures",
     "rp-547-s-publish-dataset"
@@ -940,16 +947,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: overlap-count [{'file': 'a.md', 'line': 1, 'column': 2, 'text': 'banana'}, {'file': 'a.md', 'line': 1, 'column': 4, 'text': 'banana'}, {'file': 'b.txt', 'line': 2, 'column': 1, 'text': 'ana agai",
+      "cause": "FAIL: multiword-phrase",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T22:56:19.000Z",
-      "lastObservedAt": "2026-12-08T22:56:19.000Z",
+      "lastObservedAt": "2026-12-09T11:19:11.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -960,14 +967,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T23:29:46.988Z",
+      "lastTryAt": "2026-12-09T11:19:11.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f27db36c0",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "testEditHold": {
         "since": "2026-12-08T23:30:21.000Z",
@@ -1313,7 +1320,7 @@
         "tool": "offline-word-frequency",
         "reason": null,
         "commit": null,
-        "at": 1796815095467
+        "at": 1796816066566
       }
     ]
   },
