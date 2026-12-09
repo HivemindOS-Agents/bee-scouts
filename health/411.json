@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-09T06:00:19.731Z",
+  "at": "2026-12-09T06:37:29.541Z",
   "step": null,
   "reasons": [
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -255,7 +255,7 @@
       "id": "rp-411-t-hive-receipt-validator",
       "artifact": "hive-receipt-validator",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "Re-judged 2026-12-08 18:50 UTC: its runner passed at 21f4750 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134958749), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
@@ -277,9 +277,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 1 after it was delivered) on the self-test of tools/hive-receipt-validator/. It stays parked until its files change. Latest cause: FAIL README commands match real CLI flags\n- 2026-12-04T12:46:27.000Z failed (not yet delivered): FAIL sample file all valid [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47337293805]\n- 2026-12-04T14:29:44.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618]\n- 2026-12-08T00:33:56.000Z failed (not yet delivered): FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47954779100]\n- 2026-12-08T06:35:34.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48003437075]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 1 after it was delivered) on the self-test of tools/hive-receipt-validator/. It stays parked until its files change. Latest cause: FAIL README commands match real CLI flags\n- 2026-12-04T12:46:27.000Z failed (not yet delivered): FAIL sample file all valid [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47337293805]\n- 2026-12-04T14:29:44.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47354473618]\n- 2026-12-08T00:33:56.000Z failed (not yet delivered): FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47954779100]\n- 2026-12-08T06:35:34.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48003437075]\nEscalated 2026-12-09T06:37:28.892Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-08T06:35:34.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-09T06:37:28.892Z",
+        "returned": "Escalated with its reason: Re-judged 2026-12-08 18:50 UTC: its runner passed at 21f4750 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134958749), on its edited test; it closes when the earlier failing check The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-09T06:37:28.892Z"
+      },
       "suspended": null,
       "regressed": {
         "at": "2026-12-08T00:33:56.000Z",
@@ -417,7 +423,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 4,
+        "observations": 8,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -581,6 +587,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-09T06:00:22.751Z",
+    "files": 519,
+    "bytes": 1713015,
+    "code_files": 44,
+    "code_test_files": 16,
+    "code_bytes": 247941,
+    "docs_files": 229,
+    "logs_data_files": 244,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0848,
+    "code_nonmedia_byte_share": 0.1447,
+    "tools": 16,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-08: red · build + live ship 36%, under 50% · 149 commits",
     "flagged": true,
@@ -627,26 +650,7 @@
         "commits": 149,
         "buildShip": 0.35570469798657717
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-09T06:00:22.751Z",
-    "files": 519,
-    "bytes": 1713015,
-    "code_files": 44,
-    "code_test_files": 16,
-    "code_bytes": 247941,
-    "docs_files": 229,
-    "logs_data_files": 244,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0848,
-    "code_nonmedia_byte_share": 0.1447,
-    "tools": 16,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
