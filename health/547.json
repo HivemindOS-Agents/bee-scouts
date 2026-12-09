@@ -1,13 +1,12 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-08T23:45:53.504Z",
+  "at": "2026-12-09T00:02:59.057Z",
   "step": null,
   "reasons": [
-    "rp-547-f-agent-memory-lint-fixtures",
-    "rp-547-t-fixed-string-search"
+    "rp-547-f-agent-memory-lint-fixtures"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1051,10 +1050,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-08T23:30:21.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1122,10 +1127,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-08T00:03:56.016Z",
+    "at": "2026-12-09T00:02:46.828Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "publish-dataset",
@@ -1133,7 +1138,7 @@
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 4005,
+    "elapsedMs": 6030,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1257,7 +1262,6 @@
     "tools": [
       "agent-memory-lint-fixtures",
       "local-exact-search",
-      "offline-doc-search",
       "offline-link-search",
       "offline-md-heading-index",
       "offline-phrase-search",
@@ -1283,7 +1287,7 @@
         "tool": "local-exact-search",
         "reason": null,
         "commit": null,
-        "at": 1796772577054
+        "at": 1796773594596
       }
     ]
   },
@@ -1314,8 +1318,8 @@
       },
       {
         "id": "rp-547-t-fixed-string-search",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
