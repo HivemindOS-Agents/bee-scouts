@@ -1,12 +1,20 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T06:10:56.892Z",
-  "step": null,
+  "at": "2026-12-09T06:13:00.887Z",
+  "step": {
+    "id": "hl-632-t-e975f033",
+    "kind": "selfTest",
+    "tool": "regex-grep-632",
+    "play": "build",
+    "action": "Make the self-test of tools/regex-grep-632/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T06:13:00.887Z"
+  },
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
+    "rp-632-t-regex-grep-632",
     "failing: attribution-docs-check x2"
   ],
   "failures": 2,
@@ -883,7 +891,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 50,
+        "observations": 51,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -905,7 +913,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 49
+        "seen": 50
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1075,7 +1083,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 32,
+        "observations": 33,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1111,7 +1119,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 9,
+        "observations": 10,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1199,6 +1207,47 @@
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
       "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
+    },
+    {
+      "id": "rp-632-t-regex-grep-632",
+      "artifact": "regex-grep-632",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL t_found: AssertionError({'pattern': 'def\\\\\\\\s+check_', 'ignore_case': False, 'extensions': ['.py', '.md', '.txt', '.js', '.ts', '.html', '.css', '.json'], 'match_count': 0, 'file_count': 0, 'coun",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T05:55:44.000Z",
+      "lastObservedAt": "2026-12-09T05:55:44.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T05:55:44.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fff9d2a8c",
+        "check": "fail t_found",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1235,44 +1284,6 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-12-08T11:34:39.782Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
@@ -1425,6 +1436,11 @@
       {
         "id": "rp-632-l-attribution-docs-check",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-regex-grep-632",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
