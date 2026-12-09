@@ -1,12 +1,11 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-09T17:54:54.548Z",
+  "at": "2026-12-09T18:58:55.463Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
-    "rp-86-s-build-tool",
     "failing: space-id-normalize x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -418,7 +417,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 13,
+        "observations": 16,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -440,7 +439,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 13
+        "seen": 16
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -459,7 +458,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-09T15:17:09.342Z",
       "counters": {
-        "observations": 5,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,17 +545,17 @@
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); README.md (the host commits at most 4 files a step).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T14:25:51.308Z",
-      "lastObservedAt": "2026-12-09T17:24:19.657Z",
+      "lastObservedAt": "2026-12-09T18:26:42.206Z",
       "counters": {
-        "observations": 32,
+        "observations": 41,
         "failedAttempts": 3,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 7,
@@ -567,15 +566,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:286); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48373889957)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T17:24:19.657Z",
+      "lastTryAt": "2026-12-09T18:26:42.206Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:9540326b7fdfe286d9a69c64faab0ee5552b643e152db10da13d68b382e90673",
       "regressed": {
         "at": "2026-12-09T17:24:19.657Z",
         "input": "sha:27104b807c0f2ed696236b024dac256befe753f552a47cf3a9514c8966a0a8fe",
         "was": "sha:314685714bb2dd735bbc1edd768812406a275ea84282f99e1963d9fb007dbea2"
+      },
+      "closedAt": "2026-12-09T18:26:42.206Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48373889957",
+        "ranAt": "2026-12-09T18:26:42.206Z",
+        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:286"
       },
       "recurredAt": "2026-12-09T17:24:19.657Z",
       "reopenOn": null,
@@ -590,18 +597,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
-      "firstFailureAt": "2026-12-09T09:00:41.592Z",
-      "lastObservedAt": "2026-12-09T09:00:41.592Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-09T18:57:26.075Z",
+      "lastObservedAt": "2026-12-09T18:57:26.075Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -610,8 +617,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T09:00:41.592Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T09:00:41.592Z",
+      "lastTryAt": "2026-12-09T18:57:26.075Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T18:57:26.075Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -630,6 +637,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T09:00:41.592Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-86-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T18:57:26.075Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -784,7 +798,7 @@
       "rfc-v7-hive-lite",
       "run-and-record",
       "space-probe",
-      "space-urls-to-manifest",
+      "space-ref-batch",
       "status-post"
     ],
     "rejectedPlans": 0
@@ -814,7 +828,7 @@
         "tool": "run-and-record",
         "reason": null,
         "commit": null,
-        "at": 1796837020557
+        "at": 1796840782228
       }
     ]
   },
@@ -841,11 +855,6 @@
       {
         "id": "rp-86-l-space-id-normalize",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-86-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
