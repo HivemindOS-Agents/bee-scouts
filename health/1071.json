@@ -1,8 +1,15 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T12:12:26.544Z",
-  "step": null,
+  "at": "2026-12-09T12:29:34.298Z",
+  "step": {
+    "id": "hl-1071-t-74cfb2bd",
+    "kind": "selfTest",
+    "tool": "md-local-link-check",
+    "play": "build",
+    "action": "Make the self-test of tools/md-local-link-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T12:29:34.298Z"
+  },
   "reasons": [
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
@@ -951,16 +958,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "SyntaxError: invalid syntax",
+      "cause": "AssertionError: {'total_lines': 3, 'link_count': 1, 'checked_count': 1, 'skipped_count': 0, 'links': [{'line': 3, 'target': 'other.md', 'kind': 'reference'}], 'findings': [], 'ok': True}",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
-      "lastObservedAt": "2026-12-09T09:08:02.000Z",
+      "lastObservedAt": "2026-12-09T11:57:04.000Z",
       "counters": {
-        "observations": 94,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 95,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -971,12 +978,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T09:08:02.000Z",
+      "lastTryAt": "2026-12-09T11:57:04.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f82a07177",
-        "check": "syntaxerror",
+        "id": "f88b40956",
+        "check": "assertionerror",
         "field": null,
         "seen": 1
       },
@@ -1063,7 +1070,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 248,
+        "observations": 250,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1317,7 +1324,7 @@
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
       "lastObservedAt": "2026-12-09T11:03:46.386Z",
       "counters": {
-        "observations": 203,
+        "observations": 210,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1564,7 +1571,7 @@
         "tool": "slate-csv-profile",
         "reason": null,
         "commit": null,
-        "at": 1796817370444
+        "at": 1796818390072
       }
     ]
   },
