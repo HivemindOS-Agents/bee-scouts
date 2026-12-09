@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-09T06:37:29.541Z",
+  "at": "2026-12-09T06:39:28.119Z",
   "step": null,
   "reasons": [
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -423,7 +423,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 8,
+        "observations": 9,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -465,18 +465,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
-      "firstFailureAt": "2026-12-08T21:52:10.671Z",
-      "lastObservedAt": "2026-12-08T21:52:10.671Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, api.agentmercantile.com, quartermaster.surewhynot.app). quartermaster.surewhynot.…",
+      "firstFailureAt": "2026-12-09T06:38:07.022Z",
+      "lastObservedAt": "2026-12-09T06:38:07.022Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -485,8 +485,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T21:52:10.671Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T21:52:10.671Z",
+      "lastTryAt": "2026-12-09T06:38:07.022Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T06:38:07.022Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -512,6 +512,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T21:52:10.671Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com, agent-data-tools.revmesh2074.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T06:38:07.022Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, api.agentmercantile.com, quartermaster.surewhynot.app). quartermaster.surewhynot.…",
       "filter": "hb141:no-fit"
     }
   ],
