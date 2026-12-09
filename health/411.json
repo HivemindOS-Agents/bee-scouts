@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-09T09:55:41.455Z",
+  "at": "2026-12-09T10:12:09.881Z",
   "step": null,
   "reasons": [
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -423,7 +423,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 24,
+        "observations": 25,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -542,6 +542,39 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-09T06:54:57.929Z",
   "rateLimits": {
@@ -634,8 +667,7 @@
       "harness-submission-check",
       "hf-dataset-export",
       "receipt-check",
-      "receipt-dir-ingest",
-      "receipt-to-dataset-pipeline"
+      "receipt-dir-ingest"
     ],
     "rejectedPlans": 0
   },
@@ -664,7 +696,7 @@
         "tool": null,
         "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796802189187
+        "at": 1796810151923
       }
     ]
   },
