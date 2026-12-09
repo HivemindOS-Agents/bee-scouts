@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-08T23:01:38.948Z",
+  "at": "2026-12-09T02:14:16.612Z",
   "step": null,
   "reasons": [
     "rp-632-s-build-tool",
@@ -717,11 +717,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-08T00:41:41.552Z",
+      "lastObservedAt": "2026-12-09T00:54:25.978Z",
       "counters": {
-        "observations": 215,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 216,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -734,7 +734,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T00:41:41.552Z",
+      "lastTryAt": "2026-12-09T00:54:25.978Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -948,7 +948,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 19,
+        "observations": 31,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -970,7 +970,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 18
+        "seen": 30
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1054,7 +1054,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-08T21:01:46.369Z",
       "counters": {
-        "observations": 48,
+        "observations": 60,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1132,7 +1132,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 1,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1175,23 +1175,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-08T00:06:55.638Z",
+    "at": "2026-12-09T00:05:41.817Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 13,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
-      "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 20 failed attempts, 0 of them after it was delivered."
+      "subject": "propose",
+      "detail": "Its repair of propose has 4 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 2858,
+    "requests": 24,
+    "elapsedMs": 3631,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D2-undelivered:publish-dataset"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1235,23 +1233,6 @@
   },
   "computers": [],
   "computersAt": "2026-12-08T22:40:39.033Z",
-  "rateLimits": {
-    "day": "2026-12-08",
-    "hosts": [
-      {
-        "host": "github.com",
-        "today": 0,
-        "week": 4,
-        "rising": false
-      },
-      {
-        "host": "huggingface.co",
-        "today": 0,
-        "week": 2,
-        "rising": false
-      }
-    ]
-  },
   "repo": {
     "at": "2026-12-08T06:00:21.744Z",
     "files": 2374,
@@ -1352,6 +1333,16 @@
         "reason": null,
         "commit": null,
         "at": 1796769647503
+      },
+      {
+        "day": "2026-12-09",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/mt-json-lint/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796781486000
       }
     ]
   },
