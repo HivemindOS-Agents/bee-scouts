@@ -1,0 +1,33 @@
+{
+  "day": "2026-12-08",
+  "at": "2026-12-09T00:30:19.980Z",
+  "exit": 2,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#411: pass, skipped: the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
+        "#547: pass, app wrap of tools/local-exact-search/",
+        "#632: pass, app wrap of tools/mt-json-lint/"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "not_evaluable",
+      "exit": 2,
+      "lines": [
+        "not_evaluable: 1 day of repair-ages.json history"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
