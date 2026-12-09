@@ -1,12 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T15:51:17.412Z",
+  "at": "2026-12-09T16:07:31.338Z",
   "step": null,
   "reasons": [
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
-    "rp-1071-s-build-tool",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -1063,7 +1062,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 278,
+        "observations": 280,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1309,17 +1308,17 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: sample.ndjson (file kind .ndjson is not committed by the host).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-09T12:47:24.137Z",
+      "lastObservedAt": "2026-12-09T15:19:00.500Z",
       "counters": {
-        "observations": 321,
+        "observations": 327,
         "failedAttempts": 8,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 8,
@@ -1330,15 +1329,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:867); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48338219191)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T12:47:24.137Z",
+      "lastTryAt": "2026-12-09T15:19:00.500Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:59ee50c2fecc93e6756821454730c855aa2beab74cc5de1e3747b26d2b945afb",
       "regressed": {
         "at": "2026-12-09T12:47:24.137Z",
         "input": "sha:b91c81a666522e56ad4a15b1d9c26c4829fae8f3acd1158e0422f1fe0d135a0b",
         "was": "sha:049fa3fa09931369cb929d406664909ce6e9ddb6c48421d6c79824afea2dcf93"
+      },
+      "closedAt": "2026-12-09T15:19:00.500Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48338219191",
+        "ranAt": "2026-12-09T15:19:00.500Z",
+        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:867"
       },
       "recurredAt": "2026-12-09T12:47:24.137Z",
       "reopenOn": null,
@@ -1527,9 +1534,9 @@
       "mt-env-file-check",
       "mt-jsonl-profile",
       "mt-todo-list-check",
-      "mt-url-list-check",
       "ndjson-profile",
       "slate-csv-profile",
+      "tabular-csv-profile",
       "toml-key-profile"
     ],
     "rejectedPlans": 0
@@ -1559,7 +1566,7 @@
         "tool": "slate-csv-profile",
         "reason": null,
         "commit": null,
-        "at": 1796830504398
+        "at": 1796831525344
       }
     ]
   },
@@ -1601,11 +1608,6 @@
       {
         "id": "rp-1071-f-provenance-row",
         "cause_code": "frozen-not-clean",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
