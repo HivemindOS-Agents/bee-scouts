@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-09T06:09:17.882Z",
+  "at": "2026-12-09T06:42:48.538Z",
   "step": null,
   "reasons": [
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -365,7 +365,7 @@
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
       "lastObservedAt": "2026-12-09T05:53:08.600Z",
       "counters": {
-        "observations": 62,
+        "observations": 68,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -401,18 +401,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, api.aiskills402.com).",
-      "firstFailureAt": "2026-12-08T18:48:18.815Z",
-      "lastObservedAt": "2026-12-08T18:48:18.815Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, api.delx.ai).",
+      "firstFailureAt": "2026-12-09T06:41:37.852Z",
+      "lastObservedAt": "2026-12-09T06:41:37.852Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -421,8 +421,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T18:48:18.815Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T18:48:18.815Z",
+      "lastTryAt": "2026-12-09T06:41:37.852Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T06:41:37.852Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -455,6 +455,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T18:48:18.815Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T06:41:37.852Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, api.delx.ai).",
       "filter": "hb141:no-fit"
     }
   ],
