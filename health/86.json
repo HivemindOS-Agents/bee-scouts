@@ -1,10 +1,12 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-09T06:00:19.731Z",
+  "status": "repairing",
+  "at": "2026-12-09T06:53:06.458Z",
   "step": null,
-  "reasons": [],
-  "failures": 0,
+  "reasons": [
+    "rp-86-s-pay-outside"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -452,34 +454,43 @@
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best).",
-      "firstFailureAt": "2026-12-09T01:40:30.314Z",
-      "lastObservedAt": "2026-12-09T01:40:30.314Z",
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the compared services.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T07:46:24.414Z",
+      "lastObservedAt": "2026-12-09T06:51:50.804Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 8,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1,
         "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T01:40:30.314Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T01:40:30.314Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-09T06:51:50.804Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-09T06:51:50.804Z",
+        "input": "steps-2026-11-30",
+        "was": "own-outside-20261206T095107Z@steps-2026-11-30"
+      },
+      "recurredAt": "2026-12-09T06:51:50.804Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -576,6 +587,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-09T06:00:21.254Z",
+    "files": 829,
+    "bytes": 3994933,
+    "code_files": 58,
+    "code_test_files": 22,
+    "code_bytes": 286455,
+    "docs_files": 422,
+    "logs_data_files": 332,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 3,
+    "code_file_share": 0.07,
+    "code_nonmedia_byte_share": 0.1108,
+    "tools": 21,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-08: red · build + live ship 38%, under 50% · 106 commits",
     "flagged": true,
@@ -622,26 +650,7 @@
         "commits": 106,
         "buildShip": 0.37735849056603776
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 7, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-09T06:00:21.254Z",
-    "files": 829,
-    "bytes": 3994933,
-    "code_files": 58,
-    "code_test_files": 22,
-    "code_bytes": 286455,
-    "docs_files": 422,
-    "logs_data_files": 332,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 3,
-    "code_file_share": 0.07,
-    "code_nonmedia_byte_share": 0.1108,
-    "tools": 21,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -701,6 +710,11 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
