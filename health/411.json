@@ -1,15 +1,8 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-09T01:58:02.285Z",
-  "step": {
-    "id": "hl-411-t-f2c3ff9c",
-    "kind": "selfTest",
-    "tool": "dataset-row-checker",
-    "play": "build",
-    "action": "Make the self-test of tools/dataset-row-checker/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-09T01:58:02.285Z"
-  },
+  "at": "2026-12-09T02:14:38.717Z",
+  "step": null,
   "reasons": [
     "rp-411-s-build-tool",
     "rp-411-t-dataset-row-checker",
@@ -377,7 +370,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-08T22:43:11.383Z",
       "counters": {
-        "observations": 178,
+        "observations": 181,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -427,13 +420,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-09T01:58:38.546Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T01:26:11.000Z",
+      "lastTryAt": "2026-12-09T01:58:38.546Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -673,9 +666,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/dataset-row-checker/",
         "commit": null,
-        "at": 1796779529167
+        "at": 1796781510348
       }
     ]
   },
