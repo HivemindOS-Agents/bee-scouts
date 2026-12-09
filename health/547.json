@@ -1,8 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-09T00:36:47.868Z",
-  "step": null,
+  "at": "2026-12-09T01:44:08.447Z",
+  "step": {
+    "id": "hl-547-t-2daed1d7",
+    "kind": "selfTest",
+    "tool": "fixed-string-search",
+    "play": "build",
+    "action": "Make the check of tools/fixed-string-search/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-09T01:44:08.447Z"
+  },
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures"
   ],
@@ -1053,7 +1060,7 @@
       "testEditHold": {
         "since": "2026-12-08T23:30:21.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-09T01:44:08.078Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1261,13 +1268,13 @@
   "publishable": {
     "tools": [
       "agent-memory-lint-fixtures",
+      "line-prefix-search",
+      "line-suffix-search",
       "local-exact-search",
-      "offline-link-search",
       "offline-phrase-search",
-      "offline-prefix-search",
-      "offline-task-marker-scan",
-      "offline-text-search",
       "regex-line-search",
+      "substring-search",
+      "whole-word-search",
       "wildcard-text-search"
     ],
     "rejectedPlans": 0
@@ -1297,7 +1304,7 @@
         "tool": null,
         "reason": "the app it started in tools/offline-word-frequency/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796775636726
+        "at": 1796779672914
       }
     ]
   },
