@@ -1,12 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T02:14:16.612Z",
+  "at": "2026-12-09T04:42:59.744Z",
   "step": null,
   "reasons": [
     "rp-632-s-build-tool",
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
+    "rp-632-l-attribution-docs-check",
     "failing: attribution-docs-check x2"
   ],
   "failures": 2,
@@ -948,7 +949,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 31,
+        "observations": 42,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -970,7 +971,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 30
+        "seen": 41
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1054,7 +1055,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-08T21:01:46.369Z",
       "counters": {
-        "observations": 60,
+        "observations": 71,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1132,7 +1133,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 13,
+        "observations": 24,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1155,6 +1156,41 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-632-l-attribution-docs-check",
+      "artifact": "attribution-docs-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool attribution-docs-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), today · fresh until 2026-12-15 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T04:26:05.579Z",
+      "lastObservedAt": "2026-12-09T04:26:05.579Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T04:26:05.579Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     }
   ],
   "policySkips": [
@@ -1232,7 +1268,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T22:40:39.033Z",
+  "computersAt": "2026-12-09T04:42:59.070Z",
   "repo": {
     "at": "2026-12-08T06:00:21.744Z",
     "files": 2374,
@@ -1308,7 +1344,6 @@
       "code-check-632",
       "code-lines-632",
       "line-counter-632",
-      "mt-goal-lint",
       "mt-json-lint",
       "mt-py-lint",
       "mt-readme-lint",
@@ -1338,11 +1373,11 @@
         "day": "2026-12-09",
         "eligible": true,
         "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/mt-json-lint/ in the last 7 days has its files (one new app a week)",
+        "state": "wrapped",
+        "tool": "aeon-skill-schedule-checker",
+        "reason": null,
         "commit": null,
-        "at": 1796781486000
+        "at": 1796790426074
       }
     ]
   },
@@ -1384,6 +1419,11 @@
       {
         "id": "rp-632-s-pay-outside",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-l-attribution-docs-check",
+        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
