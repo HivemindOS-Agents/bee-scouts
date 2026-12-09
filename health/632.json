@@ -1,18 +1,16 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-09T22:16:47.400Z",
+  "status": "degraded",
+  "at": "2026-12-09T22:34:06.225Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-l-attribution-docs-check",
     "rp-632-t-opp-632-447",
-    "rp-632-t-opp-632-448",
-    "failing: opp-632-448 x4",
     "failing: py-outline-632 x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -681,7 +679,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-09T17:01:02.484Z",
       "counters": {
-        "observations": 236,
+        "observations": 237,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -994,7 +992,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T16:43:17.677Z",
       "counters": {
-        "observations": 77,
+        "observations": 78,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1147,7 +1145,7 @@
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
       "lastObservedAt": "2026-12-09T13:26:27.000Z",
       "counters": {
-        "observations": 38,
+        "observations": 39,
         "failedAttempts": 5,
         "consecutive": 2,
         "sameCause": 2,
@@ -1169,7 +1167,7 @@
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 35
+        "seen": 36
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
@@ -1245,7 +1243,7 @@
       "firstFailureAt": "2026-12-09T20:04:17.000Z",
       "lastObservedAt": "2026-12-09T20:04:17.000Z",
       "counters": {
-        "observations": 7,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1267,7 +1265,7 @@
         "id": "fcc79213a",
         "check": "fail t_app_page",
         "field": null,
-        "seen": 7
+        "seen": 8
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -1310,10 +1308,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-09T22:01:18.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1538,7 +1542,7 @@
         "tool": "opp-632-448",
         "reason": null,
         "commit": null,
-        "at": 1796853639793
+        "at": 1796854651239
       }
     ]
   },
@@ -1594,8 +1598,8 @@
       },
       {
         "id": "rp-632-t-opp-632-448",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
