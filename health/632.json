@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T10:46:46.018Z",
+  "at": "2026-12-09T11:04:07.645Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
@@ -842,7 +842,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 70,
+        "observations": 71,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -864,7 +864,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 69
+        "seen": 70
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1034,7 +1034,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 52,
+        "observations": 53,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1070,7 +1070,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T10:29:56.363Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1215,13 +1215,13 @@
       "id": "rp-632-t-py-outline-632",
       "artifact": "py-outline-632",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\nsub/d.pyi:1:def stub\\n'))",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
-      "lastObservedAt": "2026-12-09T10:14:26.000Z",
+      "lastObservedAt": "2026-12-09T10:46:50.463Z",
       "counters": {
         "observations": 3,
         "failedAttempts": 3,
@@ -1232,44 +1232,27 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-09T09:06:05.049Z"
+        "state": "delivered",
+        "at": "2026-12-09T10:47:18.763Z"
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T10:14:26.000Z",
+      "lastTryAt": "2026-12-09T10:47:18.763Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "41c4bafb85214a53fd91bc27cf69c2b202e1b54a",
-      "fingerprint": {
-        "id": "f77278a40",
-        "check": "fail t_kind",
-        "field": null,
-        "seen": 3
-      },
-      "closedAt": "2026-12-09T10:14:26.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660",
-        "ranAt": "2026-12-09T10:14:26.000Z",
-        "sha": "41c4bafb85214a53fd91bc27cf69c2b202e1b54a"
-      },
-      "originalAssertion": {
-        "sha256": "154ba94aef19e97c7f605f8bb4884ae205d40ffd67045b766be798ecbdd8e26b",
-        "ranAt": "2026-12-09T10:14:26.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-09T10:14:26.000Z",
-        "input": "41c4bafb85214a53fd91bc27cf69c2b202e1b54a",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-09T10:46:50.463Z",
+        "receipts": [
+          "rp-632-t-py-outline-632--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "policySkips": [
@@ -1419,11 +1402,11 @@
   },
   "publishable": {
     "tools": [
-      "code-check-632",
       "code-lines-632",
       "line-counter-632",
       "literal-find-632",
       "mt-search-code-632",
+      "opendesign-models-dev-632",
       "wordfreq-632"
     ],
     "rejectedPlans": 0
@@ -1453,7 +1436,7 @@
         "tool": "literal-find-632",
         "reason": null,
         "commit": null,
-        "at": 1796812270111
+        "at": 1796813255389
       }
     ]
   },
@@ -1499,6 +1482,11 @@
       },
       {
         "id": "rp-632-t-regex-grep-632",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-py-outline-632",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
