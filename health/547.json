@@ -1,17 +1,18 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-09T07:21:10.390Z",
+  "at": "2026-12-09T07:38:10.664Z",
   "step": {
-    "id": "hl-547-t-0f8c6a09",
+    "id": "hl-547-t-cb13ee82",
     "kind": "selfTest",
-    "tool": "offline-word-frequency",
+    "tool": "line-length-search",
     "play": "build",
-    "action": "Make the check of tools/offline-word-frequency/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-09T07:21:10.390Z"
+    "action": "Make the self-test of tools/line-length-search/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T07:38:10.664Z"
   },
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures",
+    "rp-547-t-line-length-search",
     "rp-547-s-publish-dataset"
   ],
   "failures": 1,
@@ -1023,6 +1024,47 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-547-t-line-length-search",
+      "artifact": "line-length-search",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: no-bounds-nonempty",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T07:05:37.000Z",
+      "lastObservedAt": "2026-12-09T07:05:37.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T07:05:37.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f54f21107",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-547-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1258,7 +1300,6 @@
       "line-suffix-search",
       "regex-line-search",
       "substring-line-search",
-      "substring-search",
       "whole-word-search"
     ],
     "rejectedPlans": 0
@@ -1286,9 +1327,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/offline-word-frequency/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/offline-word-frequency/",
         "commit": null,
-        "at": 1796799896637
+        "at": 1796800914393
       }
     ]
   },
@@ -1316,6 +1357,11 @@
         "id": "rp-547-t-fixed-string-search",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-line-length-search",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
