@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T18:18:59.861Z",
+  "at": "2026-12-09T18:51:06.752Z",
   "step": null,
   "reasons": [
     "rp-1071-s-pay-outside",
@@ -1061,14 +1061,14 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 296,
+        "observations": 300,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
         "sameCauseRun": 1,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1357,13 +1357,6 @@
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-07T18:46:08.990Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agent402.tools).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-08T06:41:35.090Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, x402.freeq.one).",
       "filter": "hb141:no-fit"
@@ -1528,10 +1521,10 @@
   "publishable": {
     "tools": [
       "env-file-profile",
+      "ini-file-profile",
       "json-shape-diff",
       "jsonl-file-profile",
       "jsonl-schema-profile",
-      "mt-jsonl-profile",
       "ndjson-profile",
       "slate-csv-profile",
       "tabular-csv-profile",
@@ -1565,7 +1558,7 @@
         "tool": "slate-csv-profile",
         "reason": null,
         "commit": null,
-        "at": 1796839419853
+        "at": 1796841341324
       }
     ]
   },
