@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-09T18:58:40.656Z",
+  "at": "2026-12-09T19:00:23.607Z",
   "step": null,
   "reasons": [
     "rp-310-s-build-tool",
@@ -355,72 +355,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-310-t-hf-spaces-mcp-inventory",
-      "artifact": "hf-spaces-mcp-inventory",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL package custom title: got '' want '# My Title X'",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T15:27:33.000Z",
-      "lastObservedAt": "2026-12-09T18:41:59.000Z",
-      "counters": {
-        "observations": 3,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48376899092)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T18:41:59.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "8a09050ea988a3d850f99282fb794db1a9d0e1a0",
-      "regressed": {
-        "at": "2026-12-09T18:09:21.000Z",
-        "input": "5164293c2623f1673f9ce7158dae3cdaa0a9c918",
-        "was": "a17430edaf0218fa15b8c7d6e82a1cf8a0ab655d"
-      },
-      "fingerprint": {
-        "id": "f6b0ea6cc",
-        "check": "fail package custom title",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-09T18:41:59.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48376899092",
-        "ranAt": "2026-12-09T18:41:59.000Z",
-        "sha": "8a09050ea988a3d850f99282fb794db1a9d0e1a0"
-      },
-      "originalAssertion": {
-        "sha256": "68ab9cbba78e54491d6caa2f66b7de01f8ea4516be7187afc6454b2c7c98581e",
-        "ranAt": "2026-12-09T18:41:59.000Z",
-        "passed": false
-      },
-      "recurredAt": "2026-12-09T18:09:21.000Z",
-      "rejudged": {
-        "at": "2026-12-09T18:41:59.000Z",
-        "input": "8a09050ea988a3d850f99282fb794db1a9d0e1a0",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48376899092",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
@@ -432,7 +366,7 @@
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
       "lastObservedAt": "2026-12-09T18:41:28.307Z",
       "counters": {
-        "observations": 95,
+        "observations": 98,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -462,24 +396,67 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-310-t-hf-spaces-mcp-inventory",
+      "artifact": "hf-spaces-mcp-inventory",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e2). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T15:27:33.000Z",
+      "lastObservedAt": "2026-12-09T18:58:44.574Z",
+      "counters": {
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "delivered",
+        "at": "2026-12-09T18:58:50.482Z"
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T18:58:50.482Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-09T18:58:44.574Z",
+        "receipts": [
+          "rp-310-t-hf-spaces-mcp-inventory--e2"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "reopenOn": null,
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, api.delx.ai).",
-      "firstFailureAt": "2026-12-09T06:41:37.852Z",
-      "lastObservedAt": "2026-12-09T06:41:37.852Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best). agensi.opendata.best gave no price that matches its list…",
+      "firstFailureAt": "2026-12-09T18:59:03.823Z",
+      "lastObservedAt": "2026-12-09T18:59:03.823Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -488,8 +465,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T06:41:37.852Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T06:41:37.852Z",
+      "lastTryAt": "2026-12-09T18:59:03.823Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T18:59:03.823Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -515,6 +492,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T06:41:37.852Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, api.delx.ai).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T18:59:03.823Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best). agensi.opendata.best gave no price that matches its list…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -714,6 +698,11 @@
         "id": "rp-310-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-t-hf-spaces-mcp-inventory",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
