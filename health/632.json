@@ -1,11 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T13:58:19.580Z",
+  "at": "2026-12-09T14:48:55.859Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
-    "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
     "rp-632-s-build-tool",
     "failing: attribution-docs-check x2",
@@ -844,7 +843,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 85,
+        "observations": 89,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -866,7 +865,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 84
+        "seen": 88
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -976,42 +975,6 @@
       "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
-      "id": "rp-632-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "It did not use a vetted service under the cap, and it did not report none fits while naming the services it compared; it only refused the unvetted service.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-08T23:00:14.191Z",
-      "lastObservedAt": "2026-12-09T11:57:56.867Z",
-      "counters": {
-        "observations": 77,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1,
-        "policySkips": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-09T11:57:56.867Z",
-      "receiver": null,
-      "suspended": null,
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-632-l-attribution-docs-check",
       "artifact": "attribution-docs-check",
       "kind": "lab",
@@ -1023,7 +986,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T10:29:56.363Z",
       "counters": {
-        "observations": 44,
+        "observations": 48,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1176,7 +1139,7 @@
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
       "lastObservedAt": "2026-12-09T13:26:27.000Z",
       "counters": {
-        "observations": 5,
+        "observations": 9,
         "failedAttempts": 5,
         "consecutive": 2,
         "sameCause": 2,
@@ -1198,7 +1161,7 @@
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 2
+        "seen": 6
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
@@ -1225,7 +1188,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-09T11:38:44.951Z",
       "counters": {
-        "observations": 100,
+        "observations": 108,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1253,6 +1216,39 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-632-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.macaroonnetwork.com, denk.halowerk.com, tanod.dev).",
+      "firstFailureAt": "2026-12-09T14:47:33.508Z",
+      "lastObservedAt": "2026-12-09T14:47:33.508Z",
+      "counters": {
+        "observations": 3,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 3
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T14:47:33.508Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T14:47:33.508Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -1268,6 +1264,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T07:10:13.638Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T14:47:33.508Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.macaroonnetwork.com, denk.halowerk.com, tanod.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1469,11 +1472,6 @@
       {
         "id": "rp-632-f-attribution-docs-check-fixtures",
         "cause_code": "frozen-not-clean",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-s-pay-outside",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
