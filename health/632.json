@@ -1,16 +1,17 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T14:48:55.859Z",
+  "at": "2026-12-09T18:55:30.864Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-l-attribution-docs-check",
     "rp-632-s-build-tool",
     "failing: attribution-docs-check x2",
-    "failing: py-outline-632 x2"
+    "failing: py-outline-632 x2",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -677,11 +678,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-09T00:54:25.978Z",
+      "lastObservedAt": "2026-12-09T17:01:02.484Z",
       "counters": {
-        "observations": 216,
-        "failedAttempts": 5,
-        "consecutive": 5,
+        "observations": 224,
+        "failedAttempts": 6,
+        "consecutive": 6,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -694,7 +695,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T00:54:25.978Z",
+      "lastTryAt": "2026-12-09T17:01:02.484Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -835,7 +836,7 @@
       "id": "rp-632-t-attribution-docs-check",
       "artifact": "attribution-docs-check",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError()",
@@ -843,7 +844,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 89,
+        "observations": 106,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -857,15 +858,21 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/attribution-docs-check/. It stays parked until its files change. Latest cause: FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError()\n- 2026-12-07T22:44:12.000Z failed (not yet delivered): FAIL t_no_network_tokens_in_tool: AssertionError('urllib') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47937122264]\n- 2026-12-07T23:17:49.000Z passed (not yet delivered):  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47942880553]\n- 2026-12-08T18:17:42.000Z failed: FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError() [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48128383197]\n- 2026-12-08T18:50:52.000Z failed: FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError() [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134991985]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/attribution-docs-check/. It stays parked until its files change. Latest cause: FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError()\n- 2026-12-07T22:44:12.000Z failed (not yet delivered): FAIL t_no_network_tokens_in_tool: AssertionError('urllib') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47937122264]\n- 2026-12-07T23:17:49.000Z passed (not yet delivered):  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47942880553]\n- 2026-12-08T18:17:42.000Z failed: FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError() [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48128383197]\n- 2026-12-08T18:50:52.000Z failed: FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError() [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134991985]\nEscalated 2026-12-09T18:55:30.471Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-08T18:50:52.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-09T18:55:30.471Z",
+        "returned": "Escalated with its reason: FAIL t_readme_and_goal_record_disclosure_and_untested: AssertionError() The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-09T18:55:30.471Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 88
+        "seen": 105
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -984,9 +991,9 @@
       "cause": "HiveOS Evidence Lab: the tool attribution-docs-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), today · fresh until 2026-12-15 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
-      "lastObservedAt": "2026-12-09T10:29:56.363Z",
+      "lastObservedAt": "2026-12-09T16:43:17.677Z",
       "counters": {
-        "observations": 48,
+        "observations": 65,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1139,7 +1146,7 @@
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
       "lastObservedAt": "2026-12-09T13:26:27.000Z",
       "counters": {
-        "observations": 9,
+        "observations": 26,
         "failedAttempts": 5,
         "consecutive": 2,
         "sameCause": 2,
@@ -1161,7 +1168,7 @@
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 6
+        "seen": 23
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
@@ -1188,7 +1195,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-09T11:38:44.951Z",
       "counters": {
-        "observations": 108,
+        "observations": 142,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1333,7 +1340,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T10:46:44.462Z",
+  "computersAt": "2026-12-09T16:59:30.905Z",
   "repo": {
     "at": "2026-12-09T06:00:23.412Z",
     "files": 2590,
@@ -1440,7 +1447,7 @@
         "tool": "opendesign-models-dev-632",
         "reason": null,
         "commit": null,
-        "at": 1796823729477
+        "at": 1796841596059
       }
     ]
   },
