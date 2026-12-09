@@ -1,15 +1,8 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-09T01:44:08.447Z",
-  "step": {
-    "id": "hl-547-t-2daed1d7",
-    "kind": "selfTest",
-    "tool": "fixed-string-search",
-    "play": "build",
-    "action": "Make the check of tools/fixed-string-search/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-09T01:44:08.447Z"
-  },
+  "at": "2026-12-09T02:01:11.290Z",
+  "step": null,
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures"
   ],
@@ -1268,6 +1261,7 @@
   "publishable": {
     "tools": [
       "agent-memory-lint-fixtures",
+      "line-all-terms-search",
       "line-prefix-search",
       "line-suffix-search",
       "local-exact-search",
@@ -1302,9 +1296,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/offline-word-frequency/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/fixed-string-search/",
         "commit": null,
-        "at": 1796779672914
+        "at": 1796780691682
       }
     ]
   },
