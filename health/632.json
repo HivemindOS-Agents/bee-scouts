@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T05:54:14.417Z",
+  "at": "2026-12-09T06:00:19.731Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
@@ -883,7 +883,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 48,
+        "observations": 49,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -905,7 +905,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 47
+        "seen": 48
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1075,7 +1075,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 30,
+        "observations": 31,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1111,7 +1111,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 7,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1237,40 +1237,50 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-12-08T11:34:39.782Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-09T04:42:59.070Z",
-  "repo": {
-    "at": "2026-12-08T06:00:21.744Z",
-    "files": 2374,
-    "bytes": 14596395,
-    "code_files": 116,
-    "code_test_files": 44,
-    "code_bytes": 571214,
-    "docs_files": 1316,
-    "logs_data_files": 883,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 5,
-    "code_file_share": 0.0489,
-    "code_nonmedia_byte_share": 0.0696,
-    "tools": 41,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked",
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-07: red · build + live ship 43%, under 50% · 319 commits",
+    "line": "Focus 2026-12-08: red · build + live ship 35%, under 50% · 434 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-01",
-        "verdict": "RED",
-        "commits": 113,
-        "buildShip": 0.2743362831858407
-      },
       {
         "day": "2026-12-02",
         "verdict": "RED",
@@ -1306,7 +1316,36 @@
         "verdict": "RED",
         "commits": 319,
         "buildShip": 0.43260188087774293
+      },
+      {
+        "day": "2026-12-08",
+        "verdict": "RED",
+        "commits": 434,
+        "buildShip": 0.35253456221198154
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 1, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-09T06:00:23.412Z",
+    "files": 2590,
+    "bytes": 15231290,
+    "code_files": 151,
+    "code_test_files": 60,
+    "code_bytes": 786969,
+    "docs_files": 1434,
+    "logs_data_files": 945,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 6,
+    "code_file_share": 0.0583,
+    "code_nonmedia_byte_share": 0.089,
+    "tools": 56,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1347,7 +1386,7 @@
         "tool": "aeon-skill-schedule-checker",
         "reason": null,
         "commit": null,
-        "at": 1796794570960
+        "at": 1796795709765
       }
     ]
   },
