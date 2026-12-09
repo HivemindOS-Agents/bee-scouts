@@ -1,8 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-09T07:04:18.553Z",
-  "step": null,
+  "at": "2026-12-09T07:21:10.390Z",
+  "step": {
+    "id": "hl-547-t-0f8c6a09",
+    "kind": "selfTest",
+    "tool": "offline-word-frequency",
+    "play": "build",
+    "action": "Make the check of tools/offline-word-frequency/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-09T07:21:10.390Z"
+  },
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures",
     "rp-547-s-publish-dataset"
@@ -1249,6 +1256,7 @@
       "line-all-terms-search",
       "line-prefix-search",
       "line-suffix-search",
+      "regex-line-search",
       "substring-line-search",
       "substring-search",
       "whole-word-search"
@@ -1280,7 +1288,7 @@
         "tool": null,
         "reason": "the app it started in tools/offline-word-frequency/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796798883007
+        "at": 1796799896637
       }
     ]
   },
