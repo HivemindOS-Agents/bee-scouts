@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-08T18:49:33.111Z",
+  "at": "2026-12-09T01:49:16.837Z",
   "step": null,
   "reasons": [
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -468,7 +468,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-08T00:13:38.464Z",
+    "at": "2026-12-09T00:12:11.498Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 6,
@@ -479,10 +479,12 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2963,
+    "elapsedMs": 3202,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-310-D22-tools/receipt-index/receipts_index.csv"
+      ],
       "contradictions": []
     }
   },
@@ -520,9 +522,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T13:34:51.390Z",
+  "computersAt": "2026-12-09T01:49:13.214Z",
   "rateLimits": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -602,7 +604,6 @@
   "publishable": {
     "tools": [
       "backlog-csv-validator",
-      "dataset-card-check",
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
       "hf-unanswered-discussions",
@@ -629,7 +630,17 @@
         "tool": null,
         "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796750668888
+        "at": 1796768342644
+      },
+      {
+        "day": "2026-12-09",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796779979421
       }
     ]
   },
