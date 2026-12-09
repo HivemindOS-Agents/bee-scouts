@@ -1,10 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T20:35:07.064Z",
-  "step": null,
+  "at": "2026-12-09T22:48:30.812Z",
+  "step": {
+    "id": "hl-1071-t-5181b27d",
+    "kind": "selfTest",
+    "tool": "ini-file-profile",
+    "play": "build",
+    "action": "Make the self-test of tools/ini-file-profile/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T22:48:30.812Z"
+  },
   "reasons": [
-    "rp-1071-f-provenance-row"
+    "rp-1071-f-provenance-row",
+    "rp-1071-t-ini-file-profile"
   ],
   "failures": 2,
   "ignored": 0,
@@ -1239,6 +1247,47 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-1071-t-ini-file-profile",
+      "artifact": "ini-file-profile",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: {'kind': 'document', 'keys': ['server', 'empty_section', 'client'], 'key_count': 3, 'total_entries': 5, 'section_count': 3, 'section_entry_counts': {'server': 3, 'empty_section': 0, 'c",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T22:16:32.000Z",
+      "lastObservedAt": "2026-12-09T22:16:32.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T22:16:32.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "ff99aa574",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1450,15 +1499,14 @@
     "tools": [
       "csv-file-profile",
       "env-file-profile",
-      "ini-file-profile",
       "json-file-check",
       "json-shape-diff",
       "jsonl-file-profile",
-      "jsonl-schema-profile",
       "ndjson-profile",
       "tabular-csv-profile",
       "toml-file-profile",
-      "toml-key-profile"
+      "tsv-file-profile",
+      "xml-file-profile"
     ],
     "rejectedPlans": 0
   },
@@ -1487,7 +1535,7 @@
         "tool": "slate-csv-profile",
         "reason": null,
         "commit": null,
-        "at": 1796847210526
+        "at": 1796855539215
       }
     ]
   },
@@ -1519,6 +1567,11 @@
       {
         "id": "rp-1071-f-provenance-row",
         "cause_code": "frozen-not-clean",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-ini-file-profile",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
