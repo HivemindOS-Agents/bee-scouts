@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2026-12-09T22:07:28.476Z",
+  "at": "2026-12-09T22:56:57.927Z",
   "step": null,
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures",
@@ -1047,18 +1047,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, oden.on1.uno).",
-      "firstFailureAt": "2026-12-09T18:31:12.844Z",
-      "lastObservedAt": "2026-12-09T18:31:12.844Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: coinsbridge.online).",
+      "firstFailureAt": "2026-12-09T22:55:35.443Z",
+      "lastObservedAt": "2026-12-09T22:55:35.443Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1067,8 +1067,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T18:31:12.844Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T18:31:12.844Z",
+      "lastTryAt": "2026-12-09T22:55:35.443Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T22:55:35.443Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1127,6 +1127,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T18:31:12.844Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, oden.on1.uno).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T22:55:35.443Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: coinsbridge.online).",
       "filter": "hb141:no-fit"
     },
     {
