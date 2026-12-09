@@ -1,58 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T20:29:53.474Z",
+  "at": "2026-12-09T20:31:37.908Z",
   "step": null,
   "reasons": [
     "rp-1071-s-pay-outside",
-    "rp-1071-f-provenance-row"
+    "rp-1071-f-provenance-row",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-1071-t-glb-fixture-byte-layouts",
-      "artifact": "glb-fixture-byte-layouts",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: shipped MANIFEST.txt claims no published values",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-19T12:42:53.000Z",
-      "lastObservedAt": "2026-11-19T13:15:48.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 3,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-19T13:15:22.523Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44531664370)",
-      "escalation": null,
-      "lastTryAt": "2026-11-19T13:15:48.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-19T13:15:48.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44531664370",
-        "ranAt": "2026-11-19T13:15:48.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-1071-t-fixprotocol-modifyliquidities-reentrancy-cases",
       "artifact": "fixprotocol-modifyliquidities-reentrancy-cases",
@@ -182,17 +142,17 @@
       "id": "rp-1071-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "ESCALATED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": null,
-      "cause": "The publish pre-check refused it: it names tools/x402-robinhood-claims-register/, whose self-test has not passed since its last commit.",
+      "cause": "The publish pre-check refused it: it names tools/oak-release-check/, which is missing from its branch.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-28T10:41:16.224Z",
-      "lastObservedAt": "2026-12-04T18:20:27.141Z",
+      "lastObservedAt": "2026-12-09T20:30:22.442Z",
       "counters": {
-        "observations": 1651,
-        "failedAttempts": 20,
-        "consecutive": 17,
+        "observations": 1652,
+        "failedAttempts": 21,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -203,9 +163,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "host: it names tools/oak-release-check/, which is not a folder on its branch (cut off or never built); a repair names a folder only by its full existing slug (7 Dec 2026, P-03)",
       "escalation": "Parked after 2 failed steps of its publish-dataset play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: base-v4-hooks-index cannot be published as a dataset: tool_no_data.\n- 2026-11-28T14:14:24.388Z failed (not yet delivered): It cited a source it had not read. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:575:1795875122844:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T14:23:17.678Z failed (not yet delivered): The host's check refused the answer's format. [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:586:1795962125613:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-29T20:28:37.190Z passed (not yet delivered):  [step:dataset:249d8303-5ff6-48c6-b83f-19bf1802ab5d:587:1795983998173:8ead413e-3a18-4df7-a056-88a79d94c6c7]\n- 2026-11-30T00:57:03.930Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796000223930]\n- 2026-11-30T07:00:40.583Z failed (not yet delivered): base-v4-hooks-index cannot be published as a dataset: tool_no_data. [note:1796022040583]\nEscalated 2026-11-30T17:04:15.835Z: parked 50 h with no new input.",
-      "lastTryAt": "2026-12-04T18:20:27.141Z",
+      "lastTryAt": "2026-12-09T20:30:22.442Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -217,6 +177,12 @@
       "reopened": {
         "at": "2026-11-30T17:04:15.835Z",
         "why": "reopened: judge failed (row 140, 30 Nov 2026)"
+      },
+      "closedAt": "2026-12-09T20:31:37.908Z",
+      "closedRecord": {
+        "kind": "release",
+        "ref": null,
+        "ranAt": "2026-12-09T20:31:37.908Z"
       },
       "namedFolder": {
         "tool": "x402-robinhood-claims-register",
@@ -1061,7 +1027,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 312,
+        "observations": 314,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1378,7 +1344,9 @@
     "elapsedMs": 4330,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-1071-D2-undelivered:publish-dataset"
+      ],
       "contradictions": []
     }
   },
@@ -1568,11 +1536,6 @@
     "clear": true,
     "blocking": [],
     "shown": [
-      {
-        "id": "rp-1071-s-publish-dataset",
-        "cause_code": "publish-parked",
-        "cause_class": "external"
-      },
       {
         "id": "rp-1071-t-skill-pin-checker",
         "cause_code": "test-edit-green",
