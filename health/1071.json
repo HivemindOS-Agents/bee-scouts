@@ -1,13 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T06:35:16.540Z",
+  "at": "2026-12-09T06:52:06.349Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
-    "rp-1071-t-mt-data-csv-profile",
     "failing: texel-skills-check x4",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -16,47 +15,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-1071-t-glb-metadata",
-      "artifact": "glb-metadata",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "AssertionError: fixture size mismatch",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-13T06:04:08.000Z",
-      "lastObservedAt": "2026-11-13T09:04:01.000Z",
-      "counters": {
-        "observations": 10,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-13T09:03:43.588Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43398181419)",
-      "escalation": null,
-      "lastTryAt": "2026-11-13T09:04:01.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-13T09:04:01.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43398181419",
-        "ranAt": "2026-11-13T09:04:01.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-1071-t-glb-pad-cases",
       "artifact": "glb-pad-cases",
@@ -772,7 +730,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 49,
+        "observations": 50,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -794,7 +752,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 18
+        "seen": 19
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -1040,7 +998,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 85,
+        "observations": 86,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1135,7 +1093,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 204,
+        "observations": 206,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1310,17 +1268,17 @@
       "id": "rp-1071-t-mt-data-csv-profile",
       "artifact": "mt-data-csv-profile",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "AssertionError",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T05:31:08.000Z",
-      "lastObservedAt": "2026-12-09T05:31:08.000Z",
+      "lastObservedAt": "2026-12-09T06:20:43.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1331,16 +1289,35 @@
         "at": "2026-12-09T06:03:31.365Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48242945786)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T06:03:31.365Z",
+      "lastTryAt": "2026-12-09T06:20:43.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "89b25a0889da14ca23ec26f59069825ee5716fd6",
       "fingerprint": {
         "id": "fe233bf60",
         "check": "assertionerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-09T06:20:43.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48242945786",
+        "ranAt": "2026-12-09T06:20:43.000Z",
+        "sha": "89b25a0889da14ca23ec26f59069825ee5716fd6"
+      },
+      "originalAssertion": {
+        "sha256": "7528c28de8a0b1b25839ee3a375162e7345d99acce7bb708bc9dd5ceac0386e6",
+        "ranAt": "2026-12-09T06:20:43.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-09T06:20:43.000Z",
+        "input": "89b25a0889da14ca23ec26f59069825ee5716fd6",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48242945786",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1532,8 +1509,8 @@
       "md-fence-language-check",
       "md-long-line-check",
       "md-trailing-whitespace-check",
-      "provenance-row",
-      "receipt-check"
+      "mt-data-csv-profile",
+      "provenance-row"
     ],
     "rejectedPlans": 0
   },
@@ -1562,7 +1539,7 @@
         "tool": null,
         "reason": "the app it started in tools/md-trailing-whitespace-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796797193613
+        "at": 1796798154821
       }
     ]
   },
@@ -1604,11 +1581,6 @@
       {
         "id": "rp-1071-f-provenance-row",
         "cause_code": "frozen-not-clean",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-t-mt-data-csv-profile",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
