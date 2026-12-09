@@ -1,10 +1,18 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-09T21:22:11.069Z",
-  "step": null,
+  "at": "2026-12-09T21:23:45.003Z",
+  "step": {
+    "id": "hl-864-t-f6ab1894",
+    "kind": "selfTest",
+    "tool": "publish-dataset-usage-guide",
+    "play": "build",
+    "action": "Make the self-test of tools/publish-dataset-usage-guide/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T21:23:45.003Z"
+  },
   "reasons": [
     "rp-864-s-build-tool",
+    "rp-864-t-publish-dataset-usage-guide",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -198,7 +206,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-09T11:04:36.114Z",
       "counters": {
-        "observations": 2093,
+        "observations": 2095,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -233,7 +241,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1626,
+        "observations": 1629,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -329,7 +337,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 165,
+        "observations": 166,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -437,7 +445,7 @@
       "firstFailureAt": "2026-12-07T18:14:28.442Z",
       "lastObservedAt": "2026-12-09T17:35:08.709Z",
       "counters": {
-        "observations": 159,
+        "observations": 163,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -465,6 +473,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-864-t-publish-dataset-usage-guide",
+      "artifact": "publish-dataset-usage-guide",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL USAGE.md untested closed-folder run",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T21:07:28.000Z",
+      "lastObservedAt": "2026-12-09T21:07:28.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T21:07:28.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f4e22bed8",
+        "check": "fail usage.md untested closed-folder run",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -716,6 +765,11 @@
       {
         "id": "rp-864-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-publish-dataset-usage-guide",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
