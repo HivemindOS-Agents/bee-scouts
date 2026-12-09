@@ -1,13 +1,20 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-09T08:30:44.982Z",
-  "step": null,
+  "at": "2026-12-09T11:17:17.454Z",
+  "step": {
+    "id": "hl-547-t-2daed1d7",
+    "kind": "selfTest",
+    "tool": "fixed-string-search",
+    "play": "build",
+    "action": "Make the check of tools/fixed-string-search/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-09T11:17:17.454Z"
+  },
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures",
     "rp-547-s-publish-dataset"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1278,7 +1285,7 @@
       "all-words-search",
       "any-term-search",
       "exact-line-search",
-      "line-all-terms-search",
+      "fixed-phrase-locate",
       "line-length-search",
       "line-prefix-search",
       "line-suffix-search",
@@ -1313,7 +1320,7 @@
         "tool": "offline-word-frequency",
         "reason": null,
         "commit": null,
-        "at": 1796803933036
+        "at": 1796814054698
       }
     ]
   },
