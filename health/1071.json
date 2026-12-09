@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T04:56:57.758Z",
+  "at": "2026-12-09T06:00:19.731Z",
   "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
@@ -766,7 +766,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 42,
+        "observations": 46,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -788,7 +788,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 11
+        "seen": 15
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -1034,7 +1034,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 78,
+        "observations": 82,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1129,7 +1129,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 190,
+        "observations": 198,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1413,35 +1413,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-08T06:00:23.431Z",
-    "files": 2072,
-    "bytes": 9730678,
-    "code_files": 130,
-    "code_test_files": 60,
-    "code_bytes": 716874,
-    "docs_files": 1144,
-    "logs_data_files": 770,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 3,
-    "code_file_share": 0.0627,
-    "code_nonmedia_byte_share": 0.1059,
-    "tools": 57,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-07: red · build + live ship 32%, under 50% · 224 commits",
+    "line": "Focus 2026-12-08: red · build + live ship 31%, under 50% · 232 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-01",
-        "verdict": "RED",
-        "commits": 169,
-        "buildShip": 0.3136094674556213
-      },
       {
         "day": "2026-12-02",
         "verdict": "RED",
@@ -1477,8 +1452,33 @@
         "verdict": "RED",
         "commits": 224,
         "buildShip": 0.32142857142857145
+      },
+      {
+        "day": "2026-12-08",
+        "verdict": "RED",
+        "commits": 232,
+        "buildShip": 0.30603448275862066
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 4, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-09T06:00:23.119Z",
+    "files": 2174,
+    "bytes": 9981000,
+    "code_files": 142,
+    "code_test_files": 67,
+    "code_bytes": 782911,
+    "docs_files": 1183,
+    "logs_data_files": 820,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 4,
+    "code_file_share": 0.0653,
+    "code_nonmedia_byte_share": 0.1116,
+    "tools": 61,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1516,9 +1516,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/texel-skills-check/",
+        "reason": "the app it started in tools/md-trailing-whitespace-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796790265393
+        "at": 1796795183990
       }
     ]
   },
