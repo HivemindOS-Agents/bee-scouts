@@ -1,62 +1,19 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T10:29:58.489Z",
+  "at": "2026-12-09T10:46:46.018Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
-    "rp-632-t-py-outline-632",
-    "failing: py-outline-632 x3",
     "failing: attribution-docs-check x2"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-632-t-run-record-lint",
-      "artifact": "run-record-lint",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "MISSING_INPUT",
-      "runner": "assertion_failure",
-      "cause": "FAIL missing-why.txt exit code != 0 (got 0)",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-13T09:50:44.000Z",
-      "lastObservedAt": "2026-11-13T10:32:10.000Z",
-      "counters": {
-        "observations": 3,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-13T10:13:34.498Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43409772380)",
-      "escalation": null,
-      "lastTryAt": "2026-11-13T10:32:10.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-13T10:32:10.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43409772380",
-        "ranAt": "2026-11-13T10:32:10.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-missing-input",
-      "cause_class": "defect",
-      "cause_line": "A self-test could not find a file or input it needs."
-    },
     {
       "id": "rp-632-t-hf-trending-models",
       "artifact": "hf-trending-models",
@@ -885,7 +842,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 69,
+        "observations": 70,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -907,7 +864,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 68
+        "seen": 69
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1077,7 +1034,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 51,
+        "observations": 52,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1111,9 +1068,9 @@
       "cause": "HiveOS Evidence Lab: the tool attribution-docs-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), today · fresh until 2026-12-15 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
-      "lastObservedAt": "2026-12-09T04:26:05.579Z",
+      "lastObservedAt": "2026-12-09T10:29:56.363Z",
       "counters": {
-        "observations": 28,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1258,17 +1215,17 @@
       "id": "rp-632-t-py-outline-632",
       "artifact": "py-outline-632",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\nsub/d.pyi:1:def stub\\n'))",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
-      "lastObservedAt": "2026-12-09T09:40:56.000Z",
+      "lastObservedAt": "2026-12-09T10:14:26.000Z",
       "counters": {
         "observations": 3,
         "failedAttempts": 3,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 2,
         "recurrences": 0,
@@ -1279,16 +1236,35 @@
         "at": "2026-12-09T09:06:05.049Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T09:40:56.000Z",
+      "lastTryAt": "2026-12-09T10:14:26.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "41c4bafb85214a53fd91bc27cf69c2b202e1b54a",
       "fingerprint": {
         "id": "f77278a40",
         "check": "fail t_kind",
         "field": null,
         "seen": 3
+      },
+      "closedAt": "2026-12-09T10:14:26.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660",
+        "ranAt": "2026-12-09T10:14:26.000Z",
+        "sha": "41c4bafb85214a53fd91bc27cf69c2b202e1b54a"
+      },
+      "originalAssertion": {
+        "sha256": "154ba94aef19e97c7f605f8bb4884ae205d40ffd67045b766be798ecbdd8e26b",
+        "ranAt": "2026-12-09T10:14:26.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-09T10:14:26.000Z",
+        "input": "41c4bafb85214a53fd91bc27cf69c2b202e1b54a",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1371,7 +1347,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T04:42:59.070Z",
+  "computersAt": "2026-12-09T10:46:44.462Z",
   "repo": {
     "at": "2026-12-09T06:00:23.412Z",
     "files": 2590,
@@ -1477,7 +1453,7 @@
         "tool": "literal-find-632",
         "reason": null,
         "commit": null,
-        "at": 1796811220977
+        "at": 1796812270111
       }
     ]
   },
@@ -1525,11 +1501,6 @@
         "id": "rp-632-t-regex-grep-632",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-t-py-outline-632",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
