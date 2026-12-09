@@ -1,10 +1,9 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-09T04:16:04.574Z",
+  "status": "degraded",
+  "at": "2026-12-09T04:32:21.631Z",
   "step": null,
   "reasons": [
-    "rp-864-t-dataset-verify-checklist",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -198,7 +197,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1932,
+        "observations": 1934,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -233,7 +232,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1401,
+        "observations": 1404,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -329,7 +328,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 90,
+        "observations": 91,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -417,17 +416,17 @@
       "id": "rp-864-t-dataset-verify-checklist",
       "artifact": "dataset-verify-checklist",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL good run exit0",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T03:28:38.000Z",
-      "lastObservedAt": "2026-12-09T03:28:38.000Z",
+      "lastObservedAt": "2026-12-09T04:00:38.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -438,16 +437,35 @@
         "at": "2026-12-09T04:00:05.203Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48225111007)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T04:00:05.203Z",
+      "lastTryAt": "2026-12-09T04:00:38.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "db5d02109edadae8444ce77a6b827335c2c8781c",
       "fingerprint": {
         "id": "fdb489d77",
         "check": "fail good run exit#",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-09T04:00:38.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48225111007",
+        "ranAt": "2026-12-09T04:00:38.000Z",
+        "sha": "db5d02109edadae8444ce77a6b827335c2c8781c"
+      },
+      "originalAssertion": {
+        "sha256": "1c84a94f0ee722b023dff87a487993cb7681642d6ac166d6ae7b97e2cd7ce171",
+        "ranAt": "2026-12-09T04:00:38.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-09T04:00:38.000Z",
+        "input": "db5d02109edadae8444ce77a6b827335c2c8781c",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48225111007",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -695,11 +713,6 @@
         "id": "rp-864-t-herdr-5799-repro-checklist",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-864-t-dataset-verify-checklist",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
