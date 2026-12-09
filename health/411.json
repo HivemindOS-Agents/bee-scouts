@@ -1,12 +1,9 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-09T02:48:01.623Z",
+  "status": "degraded",
+  "at": "2026-12-09T03:04:13.165Z",
   "step": null,
   "reasons": [
-    "rp-411-s-build-tool",
-    "rp-411-t-dataset-row-checker",
-    "failing: dataset-row-checker x2",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -363,17 +360,17 @@
       "id": "rp-411-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: 2026-12-08-2110-announcement-hive-receipt-validator-make-submission-generator.md (its path is not one the host commits (at most 3 folders deep, letters, digits, dots…",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-08T22:43:11.383Z",
+      "lastObservedAt": "2026-12-09T01:25:47.827Z",
       "counters": {
-        "observations": 187,
+        "observations": 190,
         "failedAttempts": 3,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 4,
@@ -384,15 +381,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:136); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48213858366)",
       "escalation": null,
-      "lastTryAt": "2026-12-08T22:43:11.383Z",
+      "lastTryAt": "2026-12-09T01:25:47.827Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:b987d6a9f5c302a191030346bee652c75dd66818dea595eb6054b88de5898db8",
       "regressed": {
         "at": "2026-12-08T22:43:11.383Z",
         "input": "steps-2026-11-30",
         "was": "sha:9f58de9f5e167dc27a316cf04b24bcf735696c7f04fb1b557eb4cad816338910"
+      },
+      "closedAt": "2026-12-09T01:25:47.827Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48213858366",
+        "ranAt": "2026-12-09T01:25:47.827Z",
+        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:136"
       },
       "recurredAt": "2026-12-08T22:43:11.383Z",
       "reopenOn": null,
@@ -436,10 +441,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-09T02:32:32.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -694,14 +705,9 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-411-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-411-t-dataset-row-checker",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
