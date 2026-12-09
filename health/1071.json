@@ -1,15 +1,8 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T07:57:31.465Z",
-  "step": {
-    "id": "hl-1071-t-af1a73ed",
-    "kind": "selfTest",
-    "tool": "mt-env-file-check",
-    "play": "build",
-    "action": "Make the self-test of tools/mt-env-file-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-09T07:57:31.465Z"
-  },
+  "at": "2026-12-09T08:14:42.740Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
@@ -739,7 +732,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 54,
+        "observations": 55,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -761,7 +754,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 23
+        "seen": 24
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -1007,7 +1000,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 90,
+        "observations": 91,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1102,7 +1095,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 214,
+        "observations": 216,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1296,7 +1289,7 @@
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
       "lastObservedAt": "2026-12-09T07:26:08.366Z",
       "counters": {
-        "observations": 154,
+        "observations": 160,
         "failedAttempts": 6,
         "consecutive": 1,
         "sameCause": 1,
@@ -1346,13 +1339,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-09T07:58:35.379Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T07:26:31.000Z",
+      "lastTryAt": "2026-12-09T07:58:35.379Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1579,9 +1572,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/md-trailing-whitespace-check/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/mt-env-file-check/",
         "commit": null,
-        "at": 1796801144960
+        "at": 1796803099860
       }
     ]
   },
