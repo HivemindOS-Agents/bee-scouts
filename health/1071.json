@@ -1,12 +1,20 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T06:00:19.731Z",
-  "step": null,
+  "at": "2026-12-09T06:02:42.011Z",
+  "step": {
+    "id": "hl-1071-t-b2901b85",
+    "kind": "selfTest",
+    "tool": "mt-data-csv-profile",
+    "play": "build",
+    "action": "Make the self-test of tools/mt-data-csv-profile/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T06:02:42.011Z"
+  },
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
+    "rp-1071-t-mt-data-csv-profile",
     "failing: texel-skills-check x4",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -766,7 +774,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 46,
+        "observations": 47,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -788,7 +796,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 15
+        "seen": 16
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -1034,7 +1042,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 82,
+        "observations": 83,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1129,7 +1137,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 198,
+        "observations": 200,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1299,6 +1307,47 @@
       "cause_code": "frozen-not-clean",
       "cause_class": "defect",
       "cause_line": "Its frozen target's public page is not clean yet."
+    },
+    {
+      "id": "rp-1071-t-mt-data-csv-profile",
+      "artifact": "mt-data-csv-profile",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T05:31:08.000Z",
+      "lastObservedAt": "2026-12-09T05:31:08.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T05:31:08.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fe233bf60",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1413,6 +1462,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-09T06:00:23.119Z",
+    "files": 2174,
+    "bytes": 9981000,
+    "code_files": 142,
+    "code_test_files": 67,
+    "code_bytes": 782911,
+    "docs_files": 1183,
+    "logs_data_files": 820,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 4,
+    "code_file_share": 0.0653,
+    "code_nonmedia_byte_share": 0.1116,
+    "tools": 61,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-08: red · build + live ship 31%, under 50% · 232 commits",
     "flagged": true,
@@ -1459,30 +1525,10 @@
         "commits": 232,
         "buildShip": 0.30603448275862066
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-09T06:00:23.119Z",
-    "files": 2174,
-    "bytes": 9981000,
-    "code_files": 142,
-    "code_test_files": 67,
-    "code_bytes": 782911,
-    "docs_files": 1183,
-    "logs_data_files": 820,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 4,
-    "code_file_share": 0.0653,
-    "code_nonmedia_byte_share": 0.1116,
-    "tools": 61,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
-      "agent-app-lint",
       "artifacts-check",
       "goal-check",
       "md-fence-language-check",
@@ -1560,6 +1606,11 @@
       {
         "id": "rp-1071-f-provenance-row",
         "cause_code": "frozen-not-clean",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-mt-data-csv-profile",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
