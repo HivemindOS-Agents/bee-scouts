@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T05:18:03.442Z",
+  "at": "2026-12-09T05:34:43.308Z",
   "step": {
     "id": "hl-632-t-f1e4937c",
     "kind": "selfTest",
@@ -893,7 +893,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 45,
+        "observations": 46,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -915,7 +915,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 44
+        "seen": 45
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -999,7 +999,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-08T21:01:46.369Z",
       "counters": {
-        "observations": 74,
+        "observations": 75,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1077,7 +1077,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1113,7 +1113,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1148,7 +1148,7 @@
       "firstFailureAt": "2026-12-05T14:44:12.000Z",
       "lastObservedAt": "2026-12-09T05:01:27.000Z",
       "counters": {
-        "observations": 53,
+        "observations": 54,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1175,7 +1175,7 @@
         "id": "ff310671b",
         "check": "target-class disclosure missing",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "recurredAt": "2026-12-09T05:01:27.000Z",
       "reopenOn": null,
@@ -1218,6 +1218,44 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-12-08T11:34:39.782Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
@@ -1299,7 +1337,6 @@
       "line-counter-632",
       "mt-json-lint",
       "mt-py-lint",
-      "mt-readme-lint",
       "mt-search-code-632",
       "mt-toml-lint"
     ],
@@ -1330,7 +1367,7 @@
         "tool": "aeon-skill-schedule-checker",
         "reason": null,
         "commit": null,
-        "at": 1796792435433
+        "at": 1796793504110
       }
     ]
   },
