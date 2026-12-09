@@ -1,17 +1,24 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T09:56:00.467Z",
-  "step": null,
+  "at": "2026-12-09T10:13:01.205Z",
+  "step": {
+    "id": "hl-632-t-cdf09e77",
+    "kind": "selfTest",
+    "tool": "py-outline-632",
+    "play": "build",
+    "action": "Make the self-test of tools/py-outline-632/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T10:13:01.205Z"
+  },
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
     "rp-632-t-py-outline-632",
-    "failing: attribution-docs-check x2",
-    "failing: py-outline-632 x2"
+    "failing: py-outline-632 x3",
+    "failing: attribution-docs-check x2"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -885,7 +892,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 67,
+        "observations": 68,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -907,7 +914,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 66
+        "seen": 67
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1077,7 +1084,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 49,
+        "observations": 50,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1113,7 +1120,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 26,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1261,16 +1268,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\n'))",
+      "cause": "FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\nsub/d.pyi:1:def stub\\n'))",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
-      "lastObservedAt": "2026-12-09T09:06:32.000Z",
+      "lastObservedAt": "2026-12-09T09:40:56.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 3,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1281,14 +1288,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T09:06:32.000Z",
+      "lastTryAt": "2026-12-09T09:40:56.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f77278a40",
         "check": "fail t_kind",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1477,7 +1484,7 @@
         "tool": "literal-find-632",
         "reason": null,
         "commit": null,
-        "at": 1796809204580
+        "at": 1796810194476
       }
     ]
   },
