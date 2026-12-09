@@ -1,10 +1,9 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T09:56:52.128Z",
+  "at": "2026-12-09T10:13:41.069Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
     "failing: texel-skills-check x4",
@@ -689,7 +688,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 61,
+        "observations": 62,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -711,7 +710,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 30
+        "seen": 31
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -981,10 +980,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-09T09:41:29.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-t-md-long-line-check",
@@ -1058,7 +1063,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 228,
+        "observations": 230,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1530,7 +1535,6 @@
   "publishable": {
     "tools": [
       "md-long-line-check",
-      "md-trailing-whitespace-check",
       "mt-data-csv-profile",
       "mt-env-file-check",
       "mt-jsonl-profile",
@@ -1564,9 +1568,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/md-local-link-check/",
+        "reason": "the app it started in tools/md-trailing-whitespace-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796809236165
+        "at": 1796810244453
       }
     ]
   },
@@ -1597,8 +1601,8 @@
       },
       {
         "id": "rp-1071-t-md-local-link-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-1071-s-pay-outside",
