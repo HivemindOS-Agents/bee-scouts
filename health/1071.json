@@ -1,15 +1,15 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T10:29:51.497Z",
+  "at": "2026-12-09T11:19:40.221Z",
   "step": null,
   "reasons": [
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
-    "failing: texel-skills-check x4",
+    "rp-1071-s-build-tool",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -688,7 +688,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 63,
+        "observations": 65,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -710,7 +710,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 32
+        "seen": 34
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -1063,7 +1063,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 232,
+        "observations": 238,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1246,55 +1246,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: sample.env (file kind .env is not committed by the host).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-09T07:58:39.912Z",
-      "counters": {
-        "observations": 166,
-        "failedAttempts": 6,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 6,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:850); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48256597897)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T07:58:39.912Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:b8ecfca429b6262cc1821295a5b7da32c849349b585c0b6d71bbbf4579b16ce1",
-      "regressed": {
-        "at": "2026-12-09T07:26:08.366Z",
-        "input": "sha:af70bb7034954b06ce0c7c37fdaf30e40f07f99ca5532a14823e01c363d11aeb",
-        "was": "sha:c7037002632ac07fd84fc3c946ee5e3664cd176c21ef05674f05ace655275afd"
-      },
-      "closedAt": "2026-12-09T07:58:39.912Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48256597897",
-        "ranAt": "2026-12-09T07:58:39.912Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:850"
-      },
-      "recurredAt": "2026-12-09T07:26:08.366Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-mt-env-file-check",
       "artifact": "mt-env-file-check",
       "kind": "selfTest",
@@ -1353,6 +1304,47 @@
       "cause_code": "selftest-missing-input",
       "cause_class": "defect",
       "cause_line": "A self-test could not find a file or input it needs."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: sample.env (file kind .env is not committed by the host).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-09T11:03:46.386Z",
+      "counters": {
+        "observations": 168,
+        "failedAttempts": 7,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 7,
+        "sameCauseRun": 2
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T11:03:46.386Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-09T11:03:46.386Z",
+        "input": "sha:f616be0b76b0b58eb47e9331724537cebdf0fefe322ce663ac2e65688b6da29f",
+        "was": "sha:b8ecfca429b6262cc1821295a5b7da32c849349b585c0b6d71bbbf4579b16ce1"
+      },
+      "recurredAt": "2026-12-09T11:03:46.386Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1449,7 +1441,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-09T04:56:54.995Z",
+  "computersAt": "2026-12-09T11:02:47.829Z",
   "rateLimits": {
     "day": "2026-12-09",
     "hosts": [
@@ -1534,14 +1526,15 @@
   },
   "publishable": {
     "tools": [
-      "md-long-line-check",
+      "jsonl-schema-profile",
       "mt-data-csv-profile",
       "mt-env-file-check",
       "mt-jsonl-profile",
       "mt-text-hygiene-check",
       "mt-todo-list-check",
       "mt-url-list-check",
-      "provenance-row"
+      "slate-csv-profile",
+      "toml-key-profile"
     ],
     "rejectedPlans": 0
   },
@@ -1570,7 +1563,7 @@
         "tool": "slate-csv-profile",
         "reason": null,
         "commit": null,
-        "at": 1796811292114
+        "at": 1796814207978
       }
     ]
   },
@@ -1612,6 +1605,11 @@
       {
         "id": "rp-1071-f-provenance-row",
         "cause_code": "frozen-not-clean",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
