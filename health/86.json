@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-09T01:07:14.515Z",
+  "at": "2026-12-09T01:41:48.086Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -325,7 +325,7 @@
       "suspended": null,
       "originalAssertion": {
         "sha256": "3ee9ac65215fa94bc1d7746d4a48617bdc739e515ab6bb1ef38aada3a6085e48",
-        "ranAt": "2026-12-05T03:06:48.000Z",
+        "ranAt": "2026-12-09T00:38:04.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -455,18 +455,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.freeq.one).",
-      "firstFailureAt": "2026-12-07T15:29:24.725Z",
-      "lastObservedAt": "2026-12-07T15:29:24.725Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best).",
+      "firstFailureAt": "2026-12-09T01:40:30.314Z",
+      "lastObservedAt": "2026-12-09T01:40:30.314Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -475,8 +475,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T15:29:24.725Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-09T15:29:24.725Z",
+      "lastTryAt": "2026-12-09T01:40:30.314Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T01:40:30.314Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -488,6 +488,13 @@
       "play": "pay-outside",
       "at": "2026-12-07T15:29:24.725Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-86-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T01:40:30.314Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.opendata.best).",
       "filter": "hb141:no-fit"
     }
   ],
