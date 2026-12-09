@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-09T01:49:16.837Z",
+  "at": "2026-12-09T06:00:19.731Z",
   "step": null,
   "reasons": [
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -540,27 +540,8 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-08T06:00:21.450Z",
-    "files": 377,
-    "bytes": 1313768,
-    "code_files": 32,
-    "code_test_files": 12,
-    "code_bytes": 208935,
-    "docs_files": 160,
-    "logs_data_files": 183,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0849,
-    "code_nonmedia_byte_share": 0.159,
-    "tools": 11,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-07: red · build + live ship 41%, under 50% · 156 commits",
+    "line": "Focus 2026-12-08: red · build + live ship 36%, under 50% · 135 commits",
     "flagged": true,
     "days": [
       {
@@ -598,12 +579,38 @@
         "verdict": "RED",
         "commits": 156,
         "buildShip": 0.41025641025641024
+      },
+      {
+        "day": "2026-12-08",
+        "verdict": "RED",
+        "commits": 135,
+        "buildShip": 0.35555555555555557
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 10, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-09T06:00:21.033Z",
+    "files": 433,
+    "bytes": 1525798,
+    "code_files": 38,
+    "code_test_files": 13,
+    "code_bytes": 275286,
+    "docs_files": 180,
+    "logs_data_files": 213,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0878,
+    "code_nonmedia_byte_share": 0.1804,
+    "tools": 12,
+    "problems": []
   },
   "publishable": {
     "tools": [
       "backlog-csv-validator",
+      "dataset-card-check",
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
       "hf-unanswered-discussions",
@@ -640,7 +647,7 @@
         "tool": null,
         "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796779979421
+        "at": 1796795527073
       }
     ]
   },
