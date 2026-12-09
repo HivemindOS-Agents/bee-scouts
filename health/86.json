@@ -1,9 +1,18 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-09T09:01:59.266Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-09T11:06:06.700Z",
+  "step": {
+    "id": "hl-86-t-3ba5f598",
+    "kind": "selfTest",
+    "tool": "space-id-normalize",
+    "play": "build",
+    "action": "Make the self-test of tools/space-id-normalize/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T11:06:06.700Z"
+  },
+  "reasons": [
+    "rp-86-t-space-id-normalize"
+  ],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -449,6 +458,47 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-86-t-space-id-normalize",
+      "artifact": "space-id-normalize",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "its self-test failed",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T10:04:42.000Z",
+      "lastObservedAt": "2026-12-09T10:04:42.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T10:04:42.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f25c468bd",
+        "check": "its self-test failed",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -651,7 +701,6 @@
   "publishable": {
     "tools": [
       "check-output-to-ledger",
-      "harness-submission-entry",
       "ledger-diff",
       "manifest-check",
       "manifest-pipeline",
@@ -688,7 +737,7 @@
         "tool": null,
         "reason": "the app it started in tools/harness-submission-entry/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796802923991
+        "at": 1796810638343
       }
     ]
   },
@@ -706,6 +755,11 @@
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-space-id-normalize",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
