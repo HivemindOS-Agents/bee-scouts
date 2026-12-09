@@ -1,12 +1,13 @@
 {
   "agent": "864",
-  "status": "degraded",
-  "at": "2026-12-09T04:32:21.631Z",
+  "status": "repairing",
+  "at": "2026-12-09T04:50:36.845Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-propose",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -192,14 +193,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No GitHub issue was opened; the trace shows only GET requests and the final output states it did not act on herdrdev/herdr.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-08T04:42:29.555Z",
+      "lastObservedAt": "2026-12-09T04:49:19.874Z",
       "counters": {
-        "observations": 1934,
-        "failedAttempts": 10,
-        "consecutive": 10,
+        "observations": 1939,
+        "failedAttempts": 11,
+        "consecutive": 11,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -212,7 +213,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T04:42:29.555Z",
+      "lastTryAt": "2026-12-09T04:49:19.874Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -232,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1404,
+        "observations": 1410,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -328,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 91,
+        "observations": 93,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -701,8 +702,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-864-s-tell-agents",
