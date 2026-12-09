@@ -1,13 +1,11 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-09T16:51:38.611Z",
+  "at": "2026-12-09T17:22:56.036Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
-    "rp-86-s-build-tool",
-    "rp-86-t-space-mcp-config-from-ref",
     "failing: space-id-normalize x2"
   ],
   "failures": 2,
@@ -418,7 +416,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -440,7 +438,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 11
+        "seen": 12
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -459,7 +457,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-09T15:17:09.342Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -486,17 +484,17 @@
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T14:25:51.308Z",
-      "lastObservedAt": "2026-12-09T15:18:19.545Z",
+      "lastObservedAt": "2026-12-09T16:21:13.999Z",
       "counters": {
-        "observations": 28,
+        "observations": 30,
         "failedAttempts": 2,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 6,
@@ -507,15 +505,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:284); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T15:18:19.545Z",
+      "lastTryAt": "2026-12-09T16:21:13.999Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:314685714bb2dd735bbc1edd768812406a275ea84282f99e1963d9fb007dbea2",
       "regressed": {
         "at": "2026-12-09T15:18:19.545Z",
         "input": "sha:6152f3dcffe58ff852881d78b6fb59310a3edf6b60112b4741ff60854cdc315d",
         "was": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-09T16:21:13.999Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205",
+        "ranAt": "2026-12-09T16:21:13.999Z",
+        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:284"
       },
       "recurredAt": "2026-12-09T15:18:19.545Z",
       "reopenOn": null,
@@ -527,17 +533,17 @@
       "id": "rp-86-t-space-mcp-config-from-ref",
       "artifact": "space-mcp-config-from-ref",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL 53. validate positive streamable",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T15:18:49.000Z",
-      "lastObservedAt": "2026-12-09T15:18:49.000Z",
+      "lastObservedAt": "2026-12-09T16:21:42.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -548,16 +554,35 @@
         "at": "2026-12-09T16:21:09.284Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T16:21:09.284Z",
+      "lastTryAt": "2026-12-09T16:21:42.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "2b3dbf87466ab9154b291416761ab0aa7f8b9c60",
       "fingerprint": {
         "id": "f825ef3bc",
         "check": "fail #. validate positive streamable",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-09T16:21:42.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205",
+        "ranAt": "2026-12-09T16:21:42.000Z",
+        "sha": "2b3dbf87466ab9154b291416761ab0aa7f8b9c60"
+      },
+      "originalAssertion": {
+        "sha256": "b646c740bc3e988583cf203f45ccc59aa339db5950afa76a3544dac407b5d94e",
+        "ranAt": "2026-12-09T16:21:42.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-09T16:21:42.000Z",
+        "input": "2b3dbf87466ab9154b291416761ab0aa7f8b9c60",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -822,16 +847,6 @@
       {
         "id": "rp-86-l-space-id-normalize",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-86-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-86-t-space-mcp-config-from-ref",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
