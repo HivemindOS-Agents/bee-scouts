@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-09T17:51:08.651Z",
+  "at": "2026-12-09T18:41:15.237Z",
   "step": null,
   "reasons": [
     "rp-864-s-build-tool",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-09T11:04:36.114Z",
       "counters": {
-        "observations": 2063,
+        "observations": 2071,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1581,
+        "observations": 1593,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 150,
+        "observations": 154,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -437,7 +437,7 @@
       "firstFailureAt": "2026-12-07T18:14:28.442Z",
       "lastObservedAt": "2026-12-09T17:35:08.709Z",
       "counters": {
-        "observations": 99,
+        "observations": 115,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -473,18 +473,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
-      "firstFailureAt": "2026-12-09T09:24:51.005Z",
-      "lastObservedAt": "2026-12-09T09:24:51.005Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com).",
+      "firstFailureAt": "2026-12-09T18:40:01.157Z",
+      "lastObservedAt": "2026-12-09T18:40:01.157Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -493,8 +493,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T09:24:51.005Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T09:24:51.005Z",
+      "lastTryAt": "2026-12-09T18:40:01.157Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T18:40:01.157Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -527,6 +527,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T09:24:51.005Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T18:40:01.157Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -658,6 +665,7 @@
       "checklist-progress-report",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "hf-publish-dataset",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
