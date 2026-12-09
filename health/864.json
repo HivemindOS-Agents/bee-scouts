@@ -1,10 +1,9 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-09T09:26:08.922Z",
+  "status": "degraded",
+  "at": "2026-12-09T11:19:37.442Z",
   "step": null,
   "reasons": [
-    "rp-864-s-propose",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -193,14 +192,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No GitHub issue was opened; the trace shows only GET requests and the final output states it did not act on herdrdev/herdr.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-09T04:49:19.874Z",
+      "lastObservedAt": "2026-12-09T11:04:36.114Z",
       "counters": {
-        "observations": 1992,
-        "failedAttempts": 11,
-        "consecutive": 11,
+        "observations": 2007,
+        "failedAttempts": 12,
+        "consecutive": 12,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -213,7 +212,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T04:49:19.874Z",
+      "lastTryAt": "2026-12-09T11:04:36.114Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -233,7 +232,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1476,
+        "observations": 1497,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -329,7 +328,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 115,
+        "observations": 122,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -665,6 +664,7 @@
       "checklist-progress-report",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "hf-publish-dataset",
       "mcp-duration-check",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
@@ -696,7 +696,7 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796800524097
+        "at": 1796812195494
       }
     ]
   },
@@ -707,8 +707,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-s-tell-agents",
