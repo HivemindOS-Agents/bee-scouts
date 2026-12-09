@@ -1,16 +1,23 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T08:31:42.965Z",
-  "step": null,
+  "at": "2026-12-09T09:06:13.614Z",
+  "step": {
+    "id": "hl-1071-t-3611c17a",
+    "kind": "selfTest",
+    "tool": "md-local-link-check",
+    "play": "build",
+    "action": "Build tools/md-local-link-check/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
+    "openedAt": "2026-12-09T09:06:13.614Z"
+  },
   "reasons": [
     "rp-1071-t-md-local-link-check",
     "rp-1071-s-pay-outside",
     "rp-1071-f-provenance-row",
     "failing: texel-skills-check x4",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -689,7 +696,7 @@
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
       "lastObservedAt": "2026-12-09T04:25:14.000Z",
       "counters": {
-        "observations": 56,
+        "observations": 58,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 2,
@@ -711,7 +718,7 @@
         "id": "f4488b73e",
         "check": "disclosure",
         "field": null,
-        "seen": 25
+        "seen": 27
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
@@ -957,7 +964,7 @@
       "firstFailureAt": "2026-12-08T08:53:47.000Z",
       "lastObservedAt": "2026-12-08T08:53:47.000Z",
       "counters": {
-        "observations": 92,
+        "observations": 93,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1052,7 +1059,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-09T02:45:26.484Z",
       "counters": {
-        "observations": 218,
+        "observations": 222,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1529,6 +1536,7 @@
       "mt-data-csv-profile",
       "mt-env-file-check",
       "mt-text-hygiene-check",
+      "mt-todo-list-check",
       "mt-url-list-check",
       "provenance-row"
     ],
@@ -1559,7 +1567,7 @@
         "tool": null,
         "reason": "the app it started in tools/md-trailing-whitespace-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796804120138
+        "at": 1796806201137
       }
     ]
   },
