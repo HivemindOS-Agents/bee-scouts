@@ -1,10 +1,9 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-08T22:59:08.782Z",
+  "at": "2026-12-09T01:09:28.410Z",
   "step": null,
   "reasons": [
-    "rp-411-l-hive-receipt-validator",
     "rp-411-s-build-tool",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -321,17 +320,17 @@
       "id": "rp-411-l-hive-receipt-validator",
       "artifact": "hive-receipt-validator",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool hive-receipt-validator is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-15 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T12:36:12.221Z",
-      "lastObservedAt": "2026-12-08T18:49:57.952Z",
+      "lastObservedAt": "2026-12-09T00:53:24.284Z",
       "counters": {
-        "observations": 46,
+        "observations": 55,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -342,11 +341,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #547 came back REPRODUCED at 00a91c0",
       "escalation": null,
-      "lastTryAt": "2026-12-08T12:36:12.221Z",
+      "lastTryAt": "2026-12-09T00:53:24.284Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-09T00:53:24.284Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "00a91c0",
+        "ranAt": "2026-12-09T00:53:24.284Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -364,7 +369,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-08T22:43:11.383Z",
       "counters": {
-        "observations": 128,
+        "observations": 168,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -452,23 +457,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-08T00:13:48.830Z",
+    "at": "2026-12-09T00:05:21.418Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 7,
     "top": {
       "check": "D22",
-      "subject": "tools/harness-submission-builder/zed.json",
-      "detail": "A step said it built tools/harness-submission-builder/zed.json; it is not in the commit."
+      "subject": "tools/hf-agent-task-inventory/summary.txt",
+      "detail": "A step said it built tools/hf-agent-task-inventory/summary.txt; it is not in the commit."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3408,
+    "elapsedMs": 3948,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-411-D22-tools/harness-submission-builder/zed.json"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -506,9 +509,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-08T18:49:57.190Z",
+  "computersAt": "2026-12-09T00:53:23.760Z",
   "rateLimits": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "hosts": [
       {
         "host": "api.bittuitive.ai",
@@ -637,11 +640,6 @@
         "id": "rp-411-t-hive-receipt-validator",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-411-l-hive-receipt-validator",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       },
       {
         "id": "rp-411-s-build-tool",
