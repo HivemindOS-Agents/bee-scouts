@@ -1,17 +1,25 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T05:16:03.511Z",
-  "step": null,
+  "at": "2026-12-09T05:18:03.442Z",
+  "step": {
+    "id": "hl-632-t-f1e4937c",
+    "kind": "selfTest",
+    "tool": "aeon-skill-schedule-checker",
+    "play": "build",
+    "action": "In tools/aeon-skill-schedule-checker/: Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon. Change nothing else; the runner re-runs it.",
+    "openedAt": "2026-12-09T05:18:03.442Z"
+  },
   "reasons": [
     "rp-632-s-build-tool",
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
-    "failing: aeon-skill-schedule-checker x3",
+    "rp-632-t-aeon-skill-schedule-checker",
+    "failing: aeon-skill-schedule-checker x4",
     "failing: attribution-docs-check x2"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -833,71 +841,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-632-t-aeon-skill-schedule-checker",
-      "artifact": "aeon-skill-schedule-checker",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": "assertion_failure",
-      "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T14:44:12.000Z",
-      "lastObservedAt": "2026-12-06T04:47:27.000Z",
-      "counters": {
-        "observations": 51,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 0,
-        "recurrences": 2,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47609892715)",
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/aeon-skill-schedule-checker/. It stays parked until its files change. Latest cause: Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.\n- 2026-12-05T14:44:12.000Z failed (not yet delivered): Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532144349]\n- 2026-12-05T16:40:13.000Z failed (not yet delivered): Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47543312962]",
-      "lastTryAt": "2026-12-06T04:47:27.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "deb14bf1bc3b4eee966837974496d1d7a0f63b1e",
-      "regressed": {
-        "at": "2026-12-05T14:44:12.000Z",
-        "input": "a471ccbaddef2c86211c82db9ffb5f83fa013c31",
-        "was": "e0b5e5aee870c6746d970be05f7f45aa7c436b80"
-      },
-      "fingerprint": {
-        "id": "ff310671b",
-        "check": "target-class disclosure missing",
-        "field": null,
-        "seen": 51
-      },
-      "closedAt": "2026-12-06T04:47:27.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47609892715",
-        "ranAt": "2026-12-06T04:47:27.000Z",
-        "sha": "deb14bf1bc3b4eee966837974496d1d7a0f63b1e"
-      },
-      "originalAssertion": {
-        "sha256": "a21d270bcf7bcef241ea73bfc49a40868dfc7914682bd4dc6abfb6d78facb1f5",
-        "ranAt": "2026-12-06T04:47:27.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-06T04:47:27.000Z",
-        "input": "deb14bf1bc3b4eee966837974496d1d7a0f63b1e",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47609892715",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "disclosure-missing",
-      "cause_class": "defect",
-      "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
-    },
-    {
       "id": "rp-632-l-aeon-skill-schedule-checker",
       "artifact": "aeon-skill-schedule-checker",
       "kind": "lab",
@@ -950,7 +893,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 44,
+        "observations": 45,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -972,7 +915,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 43
+        "seen": 44
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1056,7 +999,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-08T21:01:46.369Z",
       "counters": {
-        "observations": 73,
+        "observations": 74,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1134,7 +1077,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 26,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1170,7 +1113,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1192,6 +1135,53 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-632-t-aeon-skill-schedule-checker",
+      "artifact": "aeon-skill-schedule-checker",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T14:44:12.000Z",
+      "lastObservedAt": "2026-12-09T05:01:27.000Z",
+      "counters": {
+        "observations": 53,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 3,
+        "sameCauseRun": 3
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T05:01:27.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-09T05:01:27.000Z",
+        "input": "6c95c9c233bf957fbb33e8795c468a8fee3cdfa5",
+        "was": "deb14bf1bc3b4eee966837974496d1d7a0f63b1e"
+      },
+      "fingerprint": {
+        "id": "ff310671b",
+        "check": "target-class disclosure missing",
+        "field": null,
+        "seen": 1
+      },
+      "recurredAt": "2026-12-09T05:01:27.000Z",
+      "reopenOn": null,
+      "cause_code": "disclosure-missing",
+      "cause_class": "defect",
+      "cause_line": "A target-class tool folder lacks its agent-app.json thirdParty or the exact disclosure at the top of its README."
     }
   ],
   "policySkips": [
@@ -1228,44 +1218,6 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-12-08T11:34:39.782Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
@@ -1425,6 +1377,11 @@
       {
         "id": "rp-632-l-attribution-docs-check",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-aeon-skill-schedule-checker",
+        "cause_code": "disclosure-missing",
         "cause_class": "defect"
       }
     ],
