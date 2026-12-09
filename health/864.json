@@ -1,12 +1,12 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-08T21:16:21.737Z",
+  "at": "2026-12-09T01:31:12.309Z",
   "step": null,
   "reasons": [
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -197,7 +197,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-08T04:42:29.555Z",
       "counters": {
-        "observations": 1872,
+        "observations": 1908,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -232,7 +232,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1311,
+        "observations": 1365,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -328,7 +328,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 60,
+        "observations": 78,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -471,18 +471,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-08T00:07:53.623Z",
+    "at": "2026-12-09T00:12:42.801Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 9 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 3353,
+    "elapsedMs": 3094,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -620,7 +620,17 @@
         "tool": "herdr-5799-repro-checklist",
         "reason": null,
         "commit": null,
-        "at": 1796759677931
+        "at": 1796768332209
+      },
+      {
+        "day": "2026-12-09",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796778947542
       }
     ]
   },
