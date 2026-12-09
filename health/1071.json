@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T23:05:12.627Z",
+  "at": "2026-12-09T23:22:29.694Z",
   "step": null,
   "reasons": [
-    "rp-1071-f-provenance-row",
-    "rp-1071-t-ini-file-profile"
+    "rp-1071-f-provenance-row"
   ],
   "failures": 1,
   "ignored": 0,
@@ -1275,10 +1274,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-09T22:49:52.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1405,7 +1410,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-09T17:12:32.981Z",
+  "computersAt": "2026-12-09T23:22:24.226Z",
   "rateLimits": {
     "day": "2026-12-09",
     "hosts": [
@@ -1528,7 +1533,7 @@
         "tool": "slate-csv-profile",
         "reason": null,
         "commit": null,
-        "at": 1796856540627
+        "at": 1796857569157
       }
     ]
   },
@@ -1564,8 +1569,8 @@
       },
       {
         "id": "rp-1071-t-ini-file-profile",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
