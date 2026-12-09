@@ -1,8 +1,15 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-09T04:58:35.037Z",
-  "step": null,
+  "at": "2026-12-09T05:14:56.994Z",
+  "step": {
+    "id": "hl-411-t-f2c3ff9c",
+    "kind": "selfTest",
+    "tool": "dataset-row-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/dataset-row-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T05:14:56.994Z"
+  },
   "reasons": [
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -412,16 +419,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL every README flag is in --help",
+      "cause": "FAIL good file exits 0",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
-      "lastObservedAt": "2026-12-09T01:59:16.000Z",
+      "lastObservedAt": "2026-12-09T04:43:00.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 3,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -432,12 +439,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T01:59:16.000Z",
+      "lastTryAt": "2026-12-09T04:43:00.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f68704fe5",
-        "check": "fail every readme flag is in --help",
+        "id": "f5e0d7ce5",
+        "check": "fail good file exits #",
         "field": null,
         "seen": 1
       },
