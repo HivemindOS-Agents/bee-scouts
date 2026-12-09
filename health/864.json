@@ -1,14 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-09T21:39:43.811Z",
+  "at": "2026-12-09T21:41:51.676Z",
   "step": null,
   "reasons": [
-    "rp-864-s-build-tool",
-    "rp-864-t-publish-dataset-usage-guide",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-tell-agents",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -199,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-09T11:04:36.114Z",
       "counters": {
-        "observations": 2097,
+        "observations": 2099,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -229,14 +228,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed tell-agents step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "The post did not go up; the attempted post was rejected.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
-      "lastObservedAt": "2026-12-08T21:15:02.374Z",
+      "lastObservedAt": "2026-12-09T21:40:24.770Z",
       "counters": {
-        "observations": 1632,
-        "failedAttempts": 8,
-        "consecutive": 8,
+        "observations": 1636,
+        "failedAttempts": 9,
+        "consecutive": 9,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -249,7 +248,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]\nEscalated 2026-12-06T21:09:42.869Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-08T21:15:02.374Z",
+      "lastTryAt": "2026-12-09T21:40:24.770Z",
       "receiver": {
         "who": "HivemindOS host: its step record",
         "by": "rule",
@@ -330,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 167,
+        "observations": 168,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -430,17 +429,17 @@
       "id": "rp-864-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T18:14:28.442Z",
-      "lastObservedAt": "2026-12-09T17:35:08.709Z",
+      "lastObservedAt": "2026-12-09T21:07:07.604Z",
       "counters": {
-        "observations": 167,
+        "observations": 171,
         "failedAttempts": 2,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -451,15 +450,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:143); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48408756272)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T17:35:08.709Z",
+      "lastTryAt": "2026-12-09T21:07:07.604Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:a0b1f706eb7bb563ab73ec3665c7151a4762ff6bf45482cdb2e6914b6ea65bcb",
       "regressed": {
         "at": "2026-12-09T17:35:08.709Z",
         "input": "sha:4a518743fa161efff43f1a6089fe5e5ad95df530fd0fe81ff51963e6635b901c",
         "was": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:121@steps-2026-11-30"
+      },
+      "closedAt": "2026-12-09T21:07:07.604Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48408756272",
+        "ranAt": "2026-12-09T21:07:07.604Z",
+        "judgeId": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:143"
       },
       "recurredAt": "2026-12-09T17:35:08.709Z",
       "reopenOn": null,
@@ -471,17 +478,17 @@
       "id": "rp-864-t-publish-dataset-usage-guide",
       "artifact": "publish-dataset-usage-guide",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL USAGE.md untested closed-folder run",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T21:07:28.000Z",
-      "lastObservedAt": "2026-12-09T21:07:28.000Z",
+      "lastObservedAt": "2026-12-09T21:24:46.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -492,16 +499,35 @@
         "at": "2026-12-09T21:24:18.474Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48408756272)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T21:24:18.474Z",
+      "lastTryAt": "2026-12-09T21:24:46.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "f3481a77f3e3fa20d399fed7a50283e3da852421",
       "fingerprint": {
         "id": "f4e22bed8",
         "check": "fail usage.md untested closed-folder run",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-09T21:24:46.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48408756272",
+        "ranAt": "2026-12-09T21:24:46.000Z",
+        "sha": "f3481a77f3e3fa20d399fed7a50283e3da852421"
+      },
+      "originalAssertion": {
+        "sha256": "04712b9c2427210fb2371065c9a1db4b00c2cb10d7c6b53ae47df3a694e34b04",
+        "ranAt": "2026-12-09T21:24:46.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-09T21:24:46.000Z",
+        "input": "f3481a77f3e3fa20d399fed7a50283e3da852421",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48408756272",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -626,7 +652,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T15:40:18.846Z",
+  "computersAt": "2026-12-09T21:41:51.185Z",
   "repo": {
     "at": "2026-12-09T06:00:20.973Z",
     "files": 516,
@@ -701,6 +727,7 @@
       "dsh-tracing-plugin-skeleton",
       "hf-publish-dataset",
       "mcp-duration-check",
+      "publish-dataset-usage-guide",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
     ],
@@ -747,23 +774,13 @@
       },
       {
         "id": "rp-864-s-tell-agents",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-864-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-864-t-publish-dataset-usage-guide",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
