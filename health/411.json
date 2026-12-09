@@ -1,12 +1,13 @@
 {
   "agent": "411",
-  "status": "degraded",
-  "at": "2026-12-09T17:34:24.606Z",
+  "status": "repairing",
+  "at": "2026-12-09T18:41:32.832Z",
   "step": null,
   "reasons": [
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-s-pay-outside",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -423,7 +424,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 55,
+        "observations": 61,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -462,34 +463,37 @@
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, api.agentmercantile.com, quartermaster.surewhynot.app). quartermaster.surewhynot.…",
-      "firstFailureAt": "2026-12-09T06:38:07.022Z",
-      "lastObservedAt": "2026-12-09T06:38:07.022Z",
+      "cause": "Did not use a vetted service under the cap, and did not name the vetted services compared when reporting none fits.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T18:40:12.870Z",
+      "lastObservedAt": "2026-12-09T18:40:12.870Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
+        "sameCauseRun": 1,
         "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T06:38:07.022Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T06:38:07.022Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-09T18:40:12.870Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -661,6 +665,7 @@
   },
   "publishable": {
     "tools": [
+      "agent-task-catalog",
       "audited-dataset-summary",
       "harness-checker-report",
       "harness-submission-builder",
@@ -724,6 +729,11 @@
         "id": "rp-411-t-dataset-row-checker",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
