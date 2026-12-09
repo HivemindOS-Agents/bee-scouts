@@ -1,14 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T13:41:17.335Z",
+  "at": "2026-12-09T13:58:19.580Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
     "rp-632-s-build-tool",
-    "failing: attribution-docs-check x2"
+    "failing: attribution-docs-check x2",
+    "failing: py-outline-632 x2"
   ],
   "failures": 2,
   "ignored": 0,
@@ -843,7 +844,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 84,
+        "observations": 85,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -865,7 +866,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 83
+        "seen": 84
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -986,7 +987,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-09T11:57:56.867Z",
       "counters": {
-        "observations": 75,
+        "observations": 77,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1022,7 +1023,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T10:29:56.363Z",
       "counters": {
-        "observations": 43,
+        "observations": 44,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1167,21 +1168,21 @@
       "id": "rp-632-t-py-outline-632",
       "artifact": "py-outline-632",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14})",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
-      "lastObservedAt": "2026-12-09T12:52:20.000Z",
+      "lastObservedAt": "2026-12-09T13:26:27.000Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 4,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 3,
+        "observations": 5,
+        "failedAttempts": 5,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 4,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1189,15 +1190,15 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-09T12:52:20.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (5 in all, 4 after it was delivered) on the self-test of tools/py-outline-632/. It stays parked until its files change. Latest cause: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14})\n- 2026-12-09T09:06:32.000Z failed: FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\n')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48267282492]\n- 2026-12-09T09:40:56.000Z failed: FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\nsub/d.pyi:1:def stub\\n')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48273175543]\n- 2026-12-09T10:14:26.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660]\n- 2026-12-09T12:52:20.000Z failed: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14}) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48306022094]\n- 2026-12-09T13:26:27.000Z failed: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14}) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48312198889]",
+      "lastTryAt": "2026-12-09T13:26:27.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
@@ -1207,7 +1208,7 @@
         "requeuedAt": "2026-12-09T12:50:41.920Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-10T13:26:27.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1224,7 +1225,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-09T11:38:44.951Z",
       "counters": {
-        "observations": 98,
+        "observations": 100,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1436,7 +1437,7 @@
         "tool": "opendesign-models-dev-632",
         "reason": null,
         "commit": null,
-        "at": 1796822731820
+        "at": 1796823729477
       }
     ]
   },
