@@ -1,10 +1,10 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-08T06:00:19.738Z",
+  "at": "2026-12-09T00:05:19.508Z",
   "step": null,
   "reasons": [],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -267,11 +267,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-08T03:53:48.593Z",
+      "lastObservedAt": "2026-12-08T05:57:50.773Z",
       "counters": {
-        "observations": 125,
-        "failedAttempts": 6,
-        "consecutive": 6,
+        "observations": 126,
+        "failedAttempts": 7,
+        "consecutive": 7,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -284,7 +284,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T03:53:48.593Z",
+      "lastTryAt": "2026-12-08T05:57:50.773Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -493,18 +493,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-08T00:44:15.746Z",
+    "at": "2026-12-09T00:05:09.838Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 4,
+    "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 4 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 6 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3497,
+    "elapsedMs": 3553,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -535,12 +535,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -562,9 +557,9 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-08T01:47:51.332Z",
+  "computersAt": "2026-12-08T20:29:11.143Z",
   "rateLimits": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
@@ -572,6 +567,25 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-08T06:00:21.955Z",
+    "files": 796,
+    "bytes": 3921235,
+    "code_files": 56,
+    "code_test_files": 22,
+    "code_bytes": 290907,
+    "docs_files": 410,
+    "logs_data_files": 313,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 3,
+    "code_file_share": 0.0704,
+    "code_nonmedia_byte_share": 0.1158,
+    "tools": 21,
+    "problems": [
+      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "focus": {
@@ -620,38 +634,17 @@
         "commits": 123,
         "buildShip": 0.45528455284552843
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 13, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-08T06:00:21.955Z",
-    "files": 796,
-    "bytes": 3921235,
-    "code_files": 56,
-    "code_test_files": 22,
-    "code_bytes": 290907,
-    "docs_files": 410,
-    "logs_data_files": 313,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 3,
-    "code_file_share": 0.0704,
-    "code_nonmedia_byte_share": 0.1158,
-    "tools": 21,
-    "problems": [
-      "artifacts/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
     "tools": [
-      "caption-motion-check",
       "check-output-to-ledger",
       "harness-submission-entry",
       "ledger-diff",
       "manifest-check",
       "manifest-pipeline",
       "rfc-v7-hive-lite",
+      "run-and-record",
       "space-probe",
       "space-urls-to-manifest",
       "status-post"
@@ -673,7 +666,7 @@
         "tool": null,
         "reason": "the app it started in tools/harness-submission-entry/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796705756384
+        "at": 1796735968250
       }
     ]
   },
