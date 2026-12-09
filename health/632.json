@@ -1,19 +1,20 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T08:47:46.106Z",
+  "at": "2026-12-09T09:04:46.306Z",
   "step": {
-    "id": "hl-632-t-a25cbb5e",
+    "id": "hl-632-t-cdf09e77",
     "kind": "selfTest",
-    "tool": "regex-grep-632",
+    "tool": "py-outline-632",
     "play": "build",
-    "action": "Make the check of tools/regex-grep-632/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-09T08:47:46.106Z"
+    "action": "Make the self-test of tools/py-outline-632/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-09T09:04:46.306Z"
   },
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
+    "rp-632-t-py-outline-632",
     "failing: attribution-docs-check x2"
   ],
   "failures": 2,
@@ -890,7 +891,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 63,
+        "observations": 64,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -912,7 +913,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 62
+        "seen": 63
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1082,7 +1083,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 45,
+        "observations": 46,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1118,7 +1119,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 22,
+        "observations": 23,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1258,6 +1259,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-632-t-py-outline-632",
+      "artifact": "py-outline-632",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\nsub/d.pyi:1:def stub\\n'))",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T08:32:13.000Z",
+      "lastObservedAt": "2026-12-09T08:32:13.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T08:32:13.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f77278a40",
+        "check": "fail t_kind",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1441,7 +1483,7 @@
         "tool": "literal-find-632",
         "reason": null,
         "commit": null,
-        "at": 1796805081074
+        "at": 1796806105994
       }
     ]
   },
@@ -1489,6 +1531,11 @@
         "id": "rp-632-t-regex-grep-632",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-py-outline-632",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
