@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-09T06:00:19.731Z",
+  "at": "2026-12-09T09:26:08.922Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-09T04:49:19.874Z",
       "counters": {
-        "observations": 1954,
+        "observations": 1992,
         "failedAttempts": 11,
         "consecutive": 11,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-08T21:15:02.374Z",
       "counters": {
-        "observations": 1425,
+        "observations": 1476,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 98,
+        "observations": 115,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -480,18 +480,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
-      "firstFailureAt": "2026-12-08T18:49:03.703Z",
-      "lastObservedAt": "2026-12-08T18:49:03.703Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
+      "firstFailureAt": "2026-12-09T09:24:51.005Z",
+      "lastObservedAt": "2026-12-09T09:24:51.005Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -500,8 +500,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T18:49:03.703Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-10T18:49:03.703Z",
+      "lastTryAt": "2026-12-09T09:24:51.005Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T09:24:51.005Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -527,6 +527,13 @@
       "play": "pay-outside",
       "at": "2026-12-08T18:49:03.703Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-09T09:24:51.005Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, tanod.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -584,7 +591,24 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T03:26:06.935Z",
+  "computersAt": "2026-12-09T09:26:08.251Z",
+  "repo": {
+    "at": "2026-12-09T06:00:20.973Z",
+    "files": 516,
+    "bytes": 1850815,
+    "code_files": 35,
+    "code_test_files": 11,
+    "code_bytes": 205845,
+    "docs_files": 217,
+    "logs_data_files": 262,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0678,
+    "code_nonmedia_byte_share": 0.1112,
+    "tools": 11,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-08: red · build + live ship 41%, under 50% · 153 commits",
     "flagged": true,
@@ -631,26 +655,7 @@
         "commits": 153,
         "buildShip": 0.40522875816993464
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 3, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-09T06:00:20.973Z",
-    "files": 516,
-    "bytes": 1850815,
-    "code_files": 35,
-    "code_test_files": 11,
-    "code_bytes": 205845,
-    "docs_files": 217,
-    "logs_data_files": 262,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0678,
-    "code_nonmedia_byte_share": 0.1112,
-    "tools": 11,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -689,9 +694,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/dataset-verify-checklist/",
+        "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796788762092
+        "at": 1796800524097
       }
     ]
   },
