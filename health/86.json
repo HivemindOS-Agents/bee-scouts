@@ -1,10 +1,12 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-09T13:42:24.732Z",
+  "at": "2026-12-09T15:48:53.761Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
+    "rp-86-l-space-id-normalize",
+    "rp-86-s-build-tool",
     "failing: space-id-normalize x2"
   ],
   "failures": 2,
@@ -404,54 +406,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-86-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T14:25:51.308Z",
-      "lastObservedAt": "2026-12-07T16:34:00.266Z",
-      "counters": {
-        "observations": 22,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 5,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47868044082)",
-      "escalation": null,
-      "lastTryAt": "2026-12-07T16:34:00.266Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257@steps-2026-11-30",
-      "regressed": {
-        "at": "2026-12-07T14:25:51.308Z",
-        "input": "steps-2026-11-30",
-        "was": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:223@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-07T16:34:00.266Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47868044082",
-        "ranAt": "2026-12-07T16:34:00.266Z",
-        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257"
-      },
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-86-t-space-id-normalize",
       "artifact": "space-id-normalize",
       "kind": "selfTest",
@@ -463,7 +417,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 5,
+        "observations": 9,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -485,12 +439,88 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 5
+        "seen": 9
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-86-l-space-id-normalize",
+      "artifact": "space-id-normalize",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool space-id-normalize is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-16 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T15:17:09.342Z",
+      "lastObservedAt": "2026-12-09T15:17:09.342Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T15:17:09.342Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-86-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T14:25:51.308Z",
+      "lastObservedAt": "2026-12-09T15:18:19.545Z",
+      "counters": {
+        "observations": 24,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 6,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-09T15:18:19.545Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-09T15:18:19.545Z",
+        "input": "sha:6152f3dcffe58ff852881d78b6fb59310a3edf6b60112b4741ff60854cdc315d",
+        "was": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:257@steps-2026-11-30"
+      },
+      "recurredAt": "2026-12-09T15:18:19.545Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -503,14 +533,14 @@
       "firstFailureAt": "2026-12-09T09:00:41.592Z",
       "lastObservedAt": "2026-12-09T09:00:41.592Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -527,13 +557,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-86-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-07T15:29:24.725Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.freeq.one).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-86-s-pay-outside",
       "play": "pay-outside",
@@ -615,7 +638,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-09T08:57:15.164Z",
+  "computersAt": "2026-12-09T15:17:06.609Z",
   "rateLimits": {
     "day": "2026-12-09",
     "hosts": [
@@ -696,9 +719,9 @@
     "tools": [
       "check-output-to-ledger",
       "ledger-diff",
-      "manifest-check",
       "manifest-pipeline",
       "rfc-v7-hive-lite",
+      "run-and-record",
       "space-probe",
       "space-urls-to-manifest",
       "status-post"
@@ -730,7 +753,7 @@
         "tool": "run-and-record",
         "reason": null,
         "commit": null,
-        "at": 1796821892391
+        "at": 1796829464983
       }
     ]
   },
@@ -752,6 +775,16 @@
       {
         "id": "rp-86-t-space-id-normalize",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-l-space-id-normalize",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
