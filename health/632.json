@@ -1,17 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-09T05:52:05.519Z",
+  "at": "2026-12-09T05:54:14.417Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-s-pay-outside",
     "rp-632-l-attribution-docs-check",
-    "rp-632-t-aeon-skill-schedule-checker",
-    "failing: aeon-skill-schedule-checker x4",
     "failing: attribution-docs-check x2"
   ],
-  "failures": 4,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -885,7 +883,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-08T18:50:52.000Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 2,
@@ -907,7 +905,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 46
+        "seen": 47
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1077,7 +1075,7 @@
       "firstFailureAt": "2026-12-08T23:00:14.191Z",
       "lastObservedAt": "2026-12-08T23:00:14.191Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1113,7 +1111,7 @@
       "firstFailureAt": "2026-12-09T04:26:05.579Z",
       "lastObservedAt": "2026-12-09T04:26:05.579Z",
       "counters": {
-        "observations": 6,
+        "observations": 7,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1140,17 +1138,17 @@
       "id": "rp-632-t-aeon-skill-schedule-checker",
       "artifact": "aeon-skill-schedule-checker",
       "kind": "selfTest",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
       "cause": "Target-class disclosure missing: add agent-app.json to the folder with {\"thirdParty\": \"Aeon\"}, and make the README's first line under its title exactly: Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T14:44:12.000Z",
-      "lastObservedAt": "2026-12-09T05:01:27.000Z",
+      "lastObservedAt": "2026-12-09T05:36:37.000Z",
       "counters": {
         "observations": 54,
         "failedAttempts": 3,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 3,
@@ -1161,11 +1159,12 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48237273941)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T05:01:27.000Z",
+      "lastTryAt": "2026-12-09T05:36:37.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "f6fbbdbed4a08981d1999b624ac52898666e707a",
       "regressed": {
         "at": "2026-12-09T05:01:27.000Z",
         "input": "6c95c9c233bf957fbb33e8795c468a8fee3cdfa5",
@@ -1177,7 +1176,25 @@
         "field": null,
         "seen": 2
       },
+      "closedAt": "2026-12-09T05:36:37.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48237273941",
+        "ranAt": "2026-12-09T05:36:37.000Z",
+        "sha": "f6fbbdbed4a08981d1999b624ac52898666e707a"
+      },
+      "originalAssertion": {
+        "sha256": "a21d270bcf7bcef241ea73bfc49a40868dfc7914682bd4dc6abfb6d78facb1f5",
+        "ranAt": "2026-12-09T05:36:37.000Z",
+        "passed": false
+      },
       "recurredAt": "2026-12-09T05:01:27.000Z",
+      "rejudged": {
+        "at": "2026-12-09T05:36:37.000Z",
+        "input": "f6fbbdbed4a08981d1999b624ac52898666e707a",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48237273941",
+        "verdict": "closed"
+      },
       "reopenOn": null,
       "cause_code": "disclosure-missing",
       "cause_class": "defect",
@@ -1218,44 +1235,6 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-12-08T11:34:39.782Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
@@ -1410,11 +1389,6 @@
       {
         "id": "rp-632-l-attribution-docs-check",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-t-aeon-skill-schedule-checker",
-        "cause_code": "disclosure-missing",
         "cause_class": "defect"
       }
     ],
