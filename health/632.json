@@ -1,57 +1,14 @@
 {
   "agent": "632",
-  "status": "degraded",
-  "at": "2026-12-10T11:18:09.774Z",
+  "status": "ok",
+  "at": "2026-12-10T11:34:39.362Z",
   "step": null,
-  "reasons": [
-    "rp-632-f-attribution-docs-check-fixtures"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-632-t-run-record-lint-fixtures",
-      "artifact": "run-record-lint-fixtures",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL clean.txt prints no finding line: got ['unlabelled-claim', 'unlabelled-claim']",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-17T01:52:05.000Z",
-      "lastObservedAt": "2026-11-17T02:24:04.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 3,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-17T02:23:49.389Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44002668951)",
-      "escalation": null,
-      "lastTryAt": "2026-11-17T02:24:04.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-17T02:24:04.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44002668951",
-        "ranAt": "2026-11-17T02:24:04.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-632-s-media",
       "artifact": "media",
@@ -593,7 +550,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T08:46:48.130Z",
       "counters": {
-        "observations": 303,
+        "observations": 304,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -861,13 +818,13 @@
       "id": "rp-632-f-attribution-docs-check-fixtures",
       "artifact": "attribution-docs-check-fixtures",
       "kind": "frozen",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "PERMISSION_OR_POLICY_BLOCK",
       "runner": null,
       "cause": "Its frozen target is not clean yet.",
       "causeOf": "policy",
       "firstFailureAt": "2026-12-08T21:17:54.538Z",
-      "lastObservedAt": "2026-12-08T22:24:01.487Z",
+      "lastObservedAt": "2026-12-10T11:34:37.360Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 0,
@@ -882,12 +839,18 @@
         "at": "2026-12-08T22:24:25.481Z"
       },
       "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": null,
+      "closedBy": "publication: the frozen gate read its public page back clean",
       "escalation": null,
-      "lastTryAt": "2026-12-08T22:24:25.481Z",
+      "lastTryAt": "2026-12-10T11:34:37.360Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
+      "closedAt": "2026-12-10T11:34:37.360Z",
+      "closedRecord": {
+        "kind": "publication",
+        "ref": null,
+        "ranAt": "2026-12-10T11:34:37.360Z"
+      },
       "recurredAt": "2026-12-08T22:24:01.487Z",
       "reopenOn": null,
       "cause_code": "frozen-not-clean",
@@ -1352,7 +1315,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T05:25:32.938Z",
+  "computersAt": "2026-12-10T11:34:38.314Z",
   "repo": {
     "at": "2026-12-10T06:00:21.337Z",
     "files": 2748,
@@ -1497,11 +1460,6 @@
         "id": "rp-632-t-mt-yaml-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-f-attribution-docs-check-fixtures",
-        "cause_code": "frozen-not-clean",
-        "cause_class": "defect"
       },
       {
         "id": "rp-632-t-regex-grep-632",
