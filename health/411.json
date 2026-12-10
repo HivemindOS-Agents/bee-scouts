@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-10T06:12:09.298Z",
+  "at": "2026-12-10T06:47:38.817Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -374,7 +374,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 111,
+        "observations": 115,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -572,18 +572,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, x402.iafri.com, tanod.dev). agensi.opendata.best gave no price that matches…",
-      "firstFailureAt": "2026-12-09T21:58:15.767Z",
-      "lastObservedAt": "2026-12-09T21:58:15.767Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, oden.on1.uno).",
+      "firstFailureAt": "2026-12-10T06:46:19.608Z",
+      "lastObservedAt": "2026-12-10T06:46:19.608Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -592,8 +592,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T21:58:15.767Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T21:58:15.767Z",
+      "lastTryAt": "2026-12-10T06:46:19.608Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T06:46:19.608Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -626,6 +626,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T21:58:15.767Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, x402.iafri.com, tanod.dev). agensi.opendata.best gave no price that matches…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-10T06:46:19.608Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, oden.on1.uno).",
       "filter": "hb141:no-fit"
     }
   ],
