@@ -1,15 +1,16 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T00:57:25.386Z",
+  "at": "2026-12-10T03:33:12.740Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
+    "rp-86-s-build-tool",
     "failing: space-id-normalize x2",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -417,7 +418,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 28,
+        "observations": 33,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -439,7 +440,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 28
+        "seen": 33
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -458,7 +459,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-09T21:18:28.533Z",
       "counters": {
-        "observations": 20,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -542,55 +543,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-86-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); README.md (the host commits at most 4 files a step).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T14:25:51.308Z",
-      "lastObservedAt": "2026-12-09T18:26:42.206Z",
-      "counters": {
-        "observations": 41,
-        "failedAttempts": 3,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 7,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:286); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48373889957)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T18:26:42.206Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:9540326b7fdfe286d9a69c64faab0ee5552b643e152db10da13d68b382e90673",
-      "regressed": {
-        "at": "2026-12-09T17:24:19.657Z",
-        "input": "sha:27104b807c0f2ed696236b024dac256befe753f552a47cf3a9514c8966a0a8fe",
-        "was": "sha:314685714bb2dd735bbc1edd768812406a275ea84282f99e1963d9fb007dbea2"
-      },
-      "closedAt": "2026-12-09T18:26:42.206Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48373889957",
-        "ranAt": "2026-12-09T18:26:42.206Z",
-        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:286"
-      },
-      "recurredAt": "2026-12-09T17:24:19.657Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-86-t-space-ref-batch",
       "artifact": "space-ref-batch",
       "kind": "selfTest",
@@ -626,6 +578,11 @@
         "field": null,
         "seen": 1
       },
+      "originalAssertion": {
+        "sha256": "8a144842cab4699304defd0eda0c9919d9ff684db60e38ba025149f25c6bbf36",
+        "ranAt": "2026-12-10T00:27:16.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-09T22:22:48.000Z",
         "receipts": [],
@@ -636,6 +593,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-86-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: self_test_inventory.py (its write did not land in the repository); self_test.py (its write did not land in the repository).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T14:25:51.308Z",
+      "lastObservedAt": "2026-12-10T03:02:35.157Z",
+      "counters": {
+        "observations": 43,
+        "failedAttempts": 4,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 8,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T03:02:35.157Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-10T03:02:35.157Z",
+        "input": "sha:236a958fd7657705ed5c587e07c05a8dda7fe3ba5ddfd218e78feabcafbfe347",
+        "was": "sha:9540326b7fdfe286d9a69c64faab0ee5552b643e152db10da13d68b382e90673"
+      },
+      "recurredAt": "2026-12-10T03:02:35.157Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -760,7 +758,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-09T21:18:28.021Z",
+  "computersAt": "2026-12-10T03:33:08.002Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -841,7 +839,6 @@
     "tools": [
       "check-output-to-ledger",
       "ledger-diff",
-      "manifest-pipeline",
       "rfc-v7-hive-lite",
       "run-and-record",
       "space-probe",
@@ -882,9 +879,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/space-ref-batch/",
+        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796862396791
+        "at": 1796871724995
       }
     ]
   },
@@ -917,6 +914,11 @@
         "id": "rp-86-t-space-ref-batch",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
