@@ -1,7 +1,7 @@
 {
   "agent": "21",
   "status": "ok",
-  "at": "2026-12-09T06:00:19.731Z",
+  "at": "2026-12-10T00:41:18.783Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -21,7 +21,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 158,
+        "observations": 229,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -51,14 +51,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "Judge gave none for this failed build-tool step; run step build:973e6a37-c47e-4811-9910-64447ef0147a:12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T00:02:08.794Z",
-      "lastObservedAt": "2026-12-08T00:02:08.794Z",
+      "lastObservedAt": "2026-12-10T00:11:06.548Z",
       "counters": {
-        "observations": 109,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 181,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -71,7 +71,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-08T00:02:08.794Z",
+      "lastTryAt": "2026-12-10T00:11:06.548Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -81,7 +81,7 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-09T00:13:35.029Z",
+    "at": "2026-12-10T00:10:17.902Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 3,
@@ -93,8 +93,8 @@
     "notChecked": [
       "D8"
     ],
-    "requests": 9,
-    "elapsedMs": 2468,
+    "requests": 10,
+    "elapsedMs": 3194,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -139,7 +139,26 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T02:21:19.722Z",
+  "computersAt": "2026-12-09T21:04:32.573Z",
+  "repo": {
+    "at": "2026-12-09T06:00:20.940Z",
+    "files": 64,
+    "bytes": 136382,
+    "code_files": 2,
+    "code_test_files": 1,
+    "code_bytes": 4578,
+    "docs_files": 30,
+    "logs_data_files": 31,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0.0313,
+    "code_nonmedia_byte_share": 0.0336,
+    "tools": 1,
+    "problems": [
+      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-08: red · build + live ship 33%, under 50% · 24 commits",
     "flagged": true,
@@ -186,27 +205,6 @@
         "commits": 24,
         "buildShip": 0.3333333333333333
       }
-    ],
-    "cost": "Last 7 days: 14 steps, $0.00 known, 14 with no cost read.",
-    "noop": "No-op steps 8, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-09T06:00:20.940Z",
-    "files": 64,
-    "bytes": 136382,
-    "code_files": 2,
-    "code_test_files": 1,
-    "code_bytes": 4578,
-    "docs_files": 30,
-    "logs_data_files": 31,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0.0313,
-    "code_nonmedia_byte_share": 0.0336,
-    "tools": 1,
-    "problems": [
-      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -229,6 +227,16 @@
         "reason": "no tool of it has a passing runner self-test",
         "commit": null,
         "at": 1796775252585
+      },
+      {
+        "day": "2026-12-10",
+        "eligible": false,
+        "why": "no tool whose runner passed",
+        "state": "skipped",
+        "tool": null,
+        "reason": "no tool of it has a passing runner self-test",
+        "commit": null,
+        "at": 1796861455909
       }
     ]
   },
