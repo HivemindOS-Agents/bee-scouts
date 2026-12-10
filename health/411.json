@@ -1,9 +1,17 @@
 {
   "agent": "411",
-  "status": "degraded",
-  "at": "2026-12-10T02:22:31.815Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-10T05:38:55.836Z",
+  "step": {
+    "id": "hl-411-t-0f4e9b4c",
+    "kind": "selfTest",
+    "tool": "markdown-link-check",
+    "play": "build",
+    "action": "Make the self-test of tools/markdown-link-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-10T05:38:55.836Z"
+  },
   "reasons": [
+    "rp-411-t-markdown-link-check",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -374,7 +382,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 96,
+        "observations": 109,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -519,6 +527,47 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-411-t-markdown-link-check",
+      "artifact": "markdown-link-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL inline links exact output, exit 1",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T05:07:35.000Z",
+      "lastObservedAt": "2026-12-10T05:07:35.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T05:07:35.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f141f0e4f",
+        "check": "fail inline links exact output, exit #",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -529,14 +578,14 @@
       "firstFailureAt": "2026-12-09T21:58:15.767Z",
       "lastObservedAt": "2026-12-09T21:58:15.767Z",
       "counters": {
-        "observations": 5,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 5
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -553,13 +602,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-08T05:27:28.578Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, agent402.tools).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -734,7 +776,6 @@
       "audited-dataset-summary",
       "harness-submission-builder",
       "hf-dataset-export",
-      "markdown-link-check",
       "receipt-dir-ingest",
       "receipt-to-dataset-pipeline",
       "sha256-manifest-check"
@@ -774,9 +815,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/sha256-manifest-check/",
+        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796867451843
+        "at": 1796879047087
       }
     ]
   },
@@ -804,6 +845,11 @@
         "id": "rp-411-t-dataset-row-checker",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-t-markdown-link-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
