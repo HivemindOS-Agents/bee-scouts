@@ -1,10 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-10T06:59:52.868Z",
+  "status": "degraded",
+  "at": "2026-12-10T13:16:19.315Z",
   "step": null,
   "reasons": [
-    "rp-310-s-pay-outside",
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 12,
@@ -515,37 +514,34 @@
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted service under the cap was used, and the output did not name vetted services compared that fit.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-10T06:42:39.555Z",
-      "lastObservedAt": "2026-12-10T06:42:39.555Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agensi.opendata.best, x402.opendata.best, beggar-bot-demand.beggarbot.workers.dev). horizonpulse.dev…",
+      "firstFailureAt": "2026-12-10T13:14:59.468Z",
+      "lastObservedAt": "2026-12-10T13:14:59.468Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 4,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T06:42:39.555Z",
-      "receiver": null,
-      "suspended": null,
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "lastTryAt": "2026-12-10T13:14:59.468Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T13:14:59.468Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -568,6 +564,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T18:59:03.823Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best). agensi.opendata.best gave no price that matches its list…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-10T13:14:59.468Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agensi.opendata.best, x402.opendata.best, beggar-bot-demand.beggarbot.workers.dev). horizonpulse.dev…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -628,7 +631,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T02:34:45.470Z",
+  "computersAt": "2026-12-10T08:36:11.710Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -758,9 +761,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/hf-mcp-spaces-inventory/",
+        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796879972396
+        "at": 1796900632988
       }
     ]
   },
@@ -778,11 +781,6 @@
         "id": "rp-310-t-hf-spaces-mcp-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-s-pay-outside",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
