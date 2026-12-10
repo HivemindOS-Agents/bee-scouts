@@ -1,14 +1,13 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-10T01:04:35.265Z",
+  "at": "2026-12-10T02:09:32.999Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
-    "rp-632-t-opp-632-447",
-    "failing: py-outline-632 x2"
+    "rp-632-t-opp-632-447"
   ],
-  "failures": 2,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -636,7 +635,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-09T17:01:02.484Z",
       "counters": {
-        "observations": 248,
+        "observations": 252,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1103,12 +1102,12 @@
       "state": "PARKED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14})",
+      "cause": "Re-judged 2026-12-10 01:37 UTC: its runner passed at 41c4baf (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48449832516), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
-      "lastObservedAt": "2026-12-09T13:26:27.000Z",
+      "lastObservedAt": "2026-12-10T01:37:06.000Z",
       "counters": {
-        "observations": 50,
+        "observations": 52,
         "failedAttempts": 5,
         "consecutive": 2,
         "sameCause": 2,
@@ -1130,15 +1129,26 @@
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 47
+        "seen": 49
+      },
+      "originalAssertion": {
+        "sha256": "e1b19aa7a24712806d6af50ee5bcde92e004efc50f30d42738f3891b87100a98",
+        "ranAt": "2026-12-10T01:37:06.000Z",
+        "passed": false
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
         "receipts": [
           "rp-632-t-py-outline-632--e1"
         ],
-        "requeuedAt": "2026-12-09T12:50:41.920Z",
+        "requeuedAt": "2026-12-10T01:37:06.000Z",
         "peerAskedAt": null
+      },
+      "rejudged": {
+        "at": "2026-12-10T01:37:06.000Z",
+        "input": "41c4bafb85214a53fd91bc27cf69c2b202e1b54a",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48449832516",
+        "verdict": "held"
       },
       "reopenOn": "2026-12-10T13:26:27.000Z",
       "cause_code": "test-edit-green",
@@ -1206,7 +1216,7 @@
       "firstFailureAt": "2026-12-09T20:04:17.000Z",
       "lastObservedAt": "2026-12-09T20:04:17.000Z",
       "counters": {
-        "observations": 19,
+        "observations": 23,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1228,7 +1238,7 @@
         "id": "fcc79213a",
         "check": "fail t_app_page",
         "field": null,
-        "seen": 19
+        "seen": 23
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -1520,7 +1530,7 @@
         "tool": "opp-632-448",
         "reason": null,
         "commit": null,
-        "at": 1796862733305
+        "at": 1796867596793
       }
     ]
   },
