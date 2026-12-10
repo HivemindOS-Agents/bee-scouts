@@ -1,12 +1,13 @@
 {
   "agent": "411",
-  "status": "degraded",
-  "at": "2026-12-10T15:23:21.042Z",
+  "status": "repairing",
+  "at": "2026-12-10T19:55:44.681Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-l-inventory-to-hf-rows",
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -374,7 +375,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 151,
+        "observations": 170,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -631,6 +632,41 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-411-l-inventory-to-hf-rows",
+      "artifact": "inventory-to-hf-rows",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool inventory-to-hf-rows is claimed (README: self-test passes) but its proof bundle at b826f99: tried, didn't hold · #1071 could not re-run it on 2026-12-10.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T19:40:08.501Z",
+      "lastObservedAt": "2026-12-10T19:40:08.501Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T19:40:08.501Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -750,7 +786,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T13:30:58.302Z",
+  "computersAt": "2026-12-10T19:40:07.036Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -836,9 +872,10 @@
   "publishable": {
     "tools": [
       "agent-task-catalog",
-      "audited-dataset-summary",
       "harness-submission-builder",
+      "hf-dataset-export",
       "hf-task-inventory",
+      "inventory-to-hf-rows",
       "receipt-dir-ingest",
       "receipt-to-dataset-pipeline",
       "sha256-manifest-check"
@@ -880,7 +917,7 @@
         "tool": "sha256-manifest-check",
         "reason": null,
         "commit": null,
-        "at": 1796914260197
+        "at": 1796929648641
       }
     ]
   },
@@ -913,6 +950,11 @@
         "id": "rp-411-t-markdown-link-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-l-inventory-to-hf-rows",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
