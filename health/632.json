@@ -1,15 +1,21 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-09T23:10:06.362Z",
-  "step": null,
+  "at": "2026-12-10T00:15:30.736Z",
+  "step": {
+    "id": "hl-632-t-572ba8de",
+    "kind": "selfTest",
+    "tool": "opp-632-448",
+    "play": "build",
+    "action": "Make the check of tools/opp-632-448/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-10T00:15:22.498Z"
+  },
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
     "rp-632-t-opp-632-447",
-    "failing: py-outline-632 x2",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: py-outline-632 x2"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -637,7 +643,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-09T17:01:02.484Z",
       "counters": {
-        "observations": 241,
+        "observations": 245,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1109,7 +1115,7 @@
       "firstFailureAt": "2026-12-09T08:32:13.000Z",
       "lastObservedAt": "2026-12-09T13:26:27.000Z",
       "counters": {
-        "observations": 43,
+        "observations": 47,
         "failedAttempts": 5,
         "consecutive": 2,
         "sameCause": 2,
@@ -1131,7 +1137,7 @@
         "id": "fb7b081e0",
         "check": "fail t_outline",
         "field": null,
-        "seen": 40
+        "seen": 44
       },
       "testEditHold": {
         "since": "2026-12-09T10:46:50.463Z",
@@ -1207,7 +1213,7 @@
       "firstFailureAt": "2026-12-09T20:04:17.000Z",
       "lastObservedAt": "2026-12-09T20:04:17.000Z",
       "counters": {
-        "observations": 12,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1229,7 +1235,7 @@
         "id": "fcc79213a",
         "check": "fail t_app_page",
         "field": null,
-        "seen": 12
+        "seen": 16
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -1275,7 +1281,7 @@
       "testEditHold": {
         "since": "2026-12-09T22:01:18.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-10T00:15:22.119Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1349,18 +1355,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-09T00:05:41.817Z",
+    "at": "2026-12-10T00:15:13.619Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 4 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 6 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3631,
+    "requests": 26,
+    "elapsedMs": 3058,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1370,7 +1376,7 @@
   "plays": {
     "publish-dataset": {
       "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 5 episodes in 14 days (episodes 1, 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
       "since": "2026-12-08T11:34:39.782Z",
       "reopenOn": [
         "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
@@ -1513,7 +1519,7 @@
         "tool": "opp-632-448",
         "reason": null,
         "commit": null,
-        "at": 1796854651239
+        "at": 1796859761653
       }
     ]
   },
