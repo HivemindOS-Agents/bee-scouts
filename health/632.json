@@ -1,9 +1,11 @@
 {
   "agent": "632",
-  "status": "ok",
-  "at": "2026-12-10T17:02:34.379Z",
+  "status": "repairing",
+  "at": "2026-12-10T17:19:43.996Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-632-s-build-tool"
+  ],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -1083,55 +1085,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-09T13:25:50.016Z",
-      "counters": {
-        "observations": 146,
-        "failedAttempts": 3,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 3,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1098); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48379923525)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T13:25:50.016Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:c1f4d099702c534a1686edd318e93ae4b0c530c3ccb4d92d5e02b08e1d18611c",
-      "regressed": {
-        "at": "2026-12-09T11:38:44.951Z",
-        "input": "sha:c4102acdceb396519d3f46897847cb20d076d431a3d9bc1c560fc82564249334",
-        "was": "sha:eb7ac54c65c06320fe81b6ae56c00cf7c5d164bed51c8ab11e863f64a19e93a5"
-      },
-      "closedAt": "2026-12-09T13:25:50.016Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48379923525",
-        "ranAt": "2026-12-09T13:25:50.016Z",
-        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1098"
-      },
-      "recurredAt": "2026-12-09T11:38:44.951Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-632-t-opp-632-447",
       "artifact": "opp-632-447",
       "kind": "selfTest",
@@ -1242,6 +1195,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (its write did not land in the repository).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-10T17:04:10.514Z",
+      "counters": {
+        "observations": 148,
+        "failedAttempts": 4,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 4,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T17:04:10.514Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-10T17:04:10.514Z",
+        "input": "sha:2171dfdb402342d169f0e05a9c89aeb343636431daa17cf3244715bfffbdae13",
+        "was": "sha:c1f4d099702c534a1686edd318e93ae4b0c530c3ccb4d92d5e02b08e1d18611c"
+      },
+      "recurredAt": "2026-12-10T17:04:10.514Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1476,7 +1470,7 @@
         "tool": "opp-632-462",
         "reason": null,
         "commit": null,
-        "at": 1796921233339
+        "at": 1796922212215
       }
     ]
   },
@@ -1519,6 +1513,11 @@
         "id": "rp-632-t-opp-632-448",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
