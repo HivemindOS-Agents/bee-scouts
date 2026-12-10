@@ -1,12 +1,11 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T06:00:19.732Z",
+  "at": "2026-12-10T06:07:01.131Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
-    "rp-86-s-build-tool",
     "failing: space-id-normalize x2",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -418,7 +417,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 37,
+        "observations": 38,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -440,7 +439,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 37
+        "seen": 38
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -459,7 +458,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-10T03:33:08.569Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -598,17 +597,17 @@
       "id": "rp-86-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: self_test_inventory.py (its write did not land in the repository); self_test.py (its write did not land in the repository).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T14:25:51.308Z",
-      "lastObservedAt": "2026-12-10T03:02:35.157Z",
+      "lastObservedAt": "2026-12-10T04:05:09.633Z",
       "counters": {
-        "observations": 59,
+        "observations": 63,
         "failedAttempts": 4,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 8,
@@ -619,15 +618,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:295); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48476976740)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T03:02:35.157Z",
+      "lastTryAt": "2026-12-10T04:05:09.633Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:ac28f8454aea86d168689c8b3718f1f30feb706f9c1ad640f9c89936fc27a59c",
       "regressed": {
         "at": "2026-12-10T03:02:35.157Z",
         "input": "sha:236a958fd7657705ed5c587e07c05a8dda7fe3ba5ddfd218e78feabcafbfe347",
         "was": "sha:9540326b7fdfe286d9a69c64faab0ee5552b643e152db10da13d68b382e90673"
+      },
+      "closedAt": "2026-12-10T04:05:09.633Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48476976740",
+        "ranAt": "2026-12-10T04:05:09.633Z",
+        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:295"
       },
       "recurredAt": "2026-12-10T03:02:35.157Z",
       "reopenOn": null,
@@ -770,6 +777,25 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-10T06:00:23.014Z",
+    "files": 905,
+    "bytes": 4217669,
+    "code_files": 66,
+    "code_test_files": 26,
+    "code_bytes": 357058,
+    "docs_files": 458,
+    "logs_data_files": 363,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 4,
+    "code_file_share": 0.0729,
+    "code_nonmedia_byte_share": 0.1272,
+    "tools": 26,
+    "problems": [
+      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-09: red · build + live ship 34%, under 50% · 172 commits",
     "flagged": true,
@@ -816,33 +842,13 @@
         "commits": 172,
         "buildShip": 0.3372093023255814
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 7, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-10T06:00:23.014Z",
-    "files": 905,
-    "bytes": 4217669,
-    "code_files": 66,
-    "code_test_files": 26,
-    "code_bytes": 357058,
-    "docs_files": 458,
-    "logs_data_files": 363,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 4,
-    "code_file_share": 0.0729,
-    "code_nonmedia_byte_share": 0.1272,
-    "tools": 26,
-    "problems": [
-      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
     "tools": [
       "check-output-to-ledger",
       "ledger-diff",
+      "presence-audit",
       "rfc-v7-hive-lite",
       "run-and-record",
       "space-probe"
@@ -917,11 +923,6 @@
         "id": "rp-86-t-space-ref-batch",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
