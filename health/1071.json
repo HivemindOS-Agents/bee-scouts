@@ -1,10 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-10T02:24:53.872Z",
+  "at": "2026-12-10T02:42:04.324Z",
   "step": null,
   "reasons": [
-    "rp-1071-f-provenance-row"
+    "rp-1071-f-provenance-row",
+    "rp-1071-s-build-tool"
   ],
   "failures": 1,
   "ignored": 0,
@@ -1190,55 +1191,6 @@
       "cause_line": "A self-test could not find a file or input it needs."
     },
     {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: sample.ndjson (file kind .ndjson is not committed by the host).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-09T15:19:00.500Z",
-      "counters": {
-        "observations": 327,
-        "failedAttempts": 8,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 8,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:867); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48338219191)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T15:19:00.500Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:59ee50c2fecc93e6756821454730c855aa2beab74cc5de1e3747b26d2b945afb",
-      "regressed": {
-        "at": "2026-12-09T12:47:24.137Z",
-        "input": "sha:b91c81a666522e56ad4a15b1d9c26c4829fae8f3acd1158e0422f1fe0d135a0b",
-        "was": "sha:049fa3fa09931369cb929d406664909ce6e9ddb6c48421d6c79824afea2dcf93"
-      },
-      "closedAt": "2026-12-09T15:19:00.500Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48338219191",
-        "ranAt": "2026-12-09T15:19:00.500Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:867"
-      },
-      "recurredAt": "2026-12-09T12:47:24.137Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-ini-file-profile",
       "artifact": "ini-file-profile",
       "kind": "selfTest",
@@ -1289,6 +1241,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Could not fix oak-release-check: its files are not in my input and the folder is closed; no test run, no pass claimed; listed likely causes and next step.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-10T02:26:00.599Z",
+      "counters": {
+        "observations": 329,
+        "failedAttempts": 9,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 9,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T02:26:00.599Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-10T02:26:00.599Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:59ee50c2fecc93e6756821454730c855aa2beab74cc5de1e3747b26d2b945afb"
+      },
+      "recurredAt": "2026-12-10T02:26:00.599Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1509,6 +1502,7 @@
       "json-shape-diff",
       "jsonl-file-profile",
       "properties-file-profile",
+      "srt-subtitle-profile",
       "toml-file-profile",
       "tsv-file-profile",
       "xml-file-profile",
@@ -1551,7 +1545,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796868568121
+        "at": 1796869532636
       }
     ]
   },
@@ -1589,6 +1583,11 @@
         "id": "rp-1071-t-ini-file-profile",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
