@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-10T08:45:35.347Z",
+  "at": "2026-12-10T11:18:09.774Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures"
@@ -591,11 +591,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-09T17:01:02.484Z",
+      "lastObservedAt": "2026-12-10T08:46:48.130Z",
       "counters": {
-        "observations": 278,
-        "failedAttempts": 6,
-        "consecutive": 6,
+        "observations": 303,
+        "failedAttempts": 7,
+        "consecutive": 7,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -608,7 +608,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T17:01:02.484Z",
+      "lastTryAt": "2026-12-10T08:46:48.130Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1351,44 +1351,6 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-12-08T11:34:39.782Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
-      ]
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
   "computersAt": "2026-12-10T05:25:32.938Z",
   "repo": {
@@ -1463,7 +1425,8 @@
   "publishable": {
     "tools": [
       "literal-find-632",
-      "mt-search-code-632",
+      "mt-datacard-lint",
+      "mt-frontmatter-lint",
       "opendesign-models-dev-632",
       "opp-632-450",
       "wordfreq-632",
@@ -1503,10 +1466,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "mt-frontmatter-lint",
+        "tool": "mt-datacard-lint",
         "reason": null,
         "commit": null,
-        "at": 1796891345869
+        "at": 1796900316939
       }
     ]
   },
