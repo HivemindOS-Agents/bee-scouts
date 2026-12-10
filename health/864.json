@@ -1,11 +1,10 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T20:01:34.009Z",
+  "at": "2026-12-10T20:18:00.689Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
-    "rp-864-t-herdr-verify-unified",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -199,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-10T16:44:44.975Z",
       "counters": {
-        "observations": 2307,
+        "observations": 2308,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -234,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-09T21:40:24.770Z",
       "counters": {
-        "observations": 2053,
+        "observations": 2056,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -330,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 275,
+        "observations": 276,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -547,7 +546,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-10T18:36:22.233Z",
       "counters": {
-        "observations": 14,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -574,17 +573,17 @@
       "id": "rp-864-t-herdr-verify-unified",
       "artifact": "herdr-verify-unified",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL artifacts source unchanged",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:14:52.000Z",
-      "lastObservedAt": "2026-12-10T19:14:52.000Z",
+      "lastObservedAt": "2026-12-10T19:46:49.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -595,16 +594,35 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48632107424)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T19:14:52.000Z",
+      "lastTryAt": "2026-12-10T19:46:49.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "2191445c26db96069899e351479ae84364446692",
       "fingerprint": {
         "id": "f55384b02",
         "check": "fail artifacts source unchanged",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-10T19:46:49.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48632107424",
+        "ranAt": "2026-12-10T19:46:49.000Z",
+        "sha": "2191445c26db96069899e351479ae84364446692"
+      },
+      "originalAssertion": {
+        "sha256": "28e20e475c9c6d0cb9b626e69652491bec330914cbc057d6e99eaa5e841b9362",
+        "ranAt": "2026-12-10T19:46:49.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-10T19:46:49.000Z",
+        "input": "2191445c26db96069899e351479ae84364446692",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48632107424",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -865,11 +883,6 @@
         "id": "rp-864-l-herdr-verify-unified",
         "cause_code": "service-unavailable",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-864-t-herdr-verify-unified",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
