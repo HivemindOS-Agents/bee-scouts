@@ -1,10 +1,18 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-10T15:07:40.908Z",
-  "step": null,
+  "at": "2026-12-10T15:24:00.161Z",
+  "step": {
+    "id": "hl-310-t-cb431064",
+    "kind": "selfTest",
+    "tool": "hf-package-reconcile",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-package-reconcile/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-10T15:24:00.161Z"
+  },
   "reasons": [
     "rp-310-t-hf-package-reconcile",
+    "failing: hf-package-reconcile x2",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -518,16 +526,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "SyntaxError: invalid syntax",
+      "cause": "FAIL pass ok: got False want True",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T14:20:49.000Z",
-      "lastObservedAt": "2026-12-10T14:20:49.000Z",
+      "lastObservedAt": "2026-12-10T14:52:53.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -538,12 +546,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T14:52:21.916Z",
+      "lastTryAt": "2026-12-10T14:52:53.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f7eb852e4",
-        "check": "syntaxerror",
+        "id": "f6ba47d88",
+        "check": "fail pass ok",
         "field": null,
         "seen": 1
       },
