@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T00:26:01.929Z",
-  "step": {
-    "id": "hl-86-t-dd5db2e9",
-    "kind": "selfTest",
-    "tool": "space-ref-batch",
-    "play": "build",
-    "action": "Make the check of tools/space-ref-batch/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-10T00:25:59.900Z"
-  },
+  "at": "2026-12-10T00:57:25.386Z",
+  "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
@@ -424,7 +417,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -446,7 +439,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 27
+        "seen": 28
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -465,7 +458,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-09T21:18:28.533Z",
       "counters": {
-        "observations": 19,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -882,6 +875,16 @@
         "reason": null,
         "commit": null,
         "at": 1796854917232
+      },
+      {
+        "day": "2026-12-10",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/space-ref-batch/",
+        "commit": null,
+        "at": 1796862396791
       }
     ]
   },
