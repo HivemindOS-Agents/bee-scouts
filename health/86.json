@@ -1,13 +1,10 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-10T15:04:09.749Z",
+  "status": "ok",
+  "at": "2026-12-10T16:37:39.197Z",
   "step": null,
-  "reasons": [
-    "rp-86-l-space-id-normalize",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
-  ],
-  "failures": 3,
+  "reasons": [],
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -445,6 +442,11 @@
         "field": null,
         "seen": 1
       },
+      "originalAssertion": {
+        "sha256": "3fff44a3382ba2d6fb602b8d64066c4de84bda292c92ff5c228ba00492b147c8",
+        "ranAt": "2026-12-10T14:34:28.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-10T12:30:13.000Z",
         "receipts": [],
@@ -460,17 +462,17 @@
       "id": "rp-86-l-space-id-normalize",
       "artifact": "space-id-normalize",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool space-id-normalize is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-16 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
-      "lastObservedAt": "2026-12-10T09:36:37.559Z",
+      "lastObservedAt": "2026-12-10T16:06:36.511Z",
       "counters": {
-        "observations": 52,
+        "observations": 54,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -481,11 +483,17 @@
         "at": "2026-12-10T12:29:36.600Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #411 came back REPRODUCED at 44e5297",
       "escalation": null,
-      "lastTryAt": "2026-12-10T12:29:36.600Z",
+      "lastTryAt": "2026-12-10T16:06:36.511Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-10T16:06:36.511Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "44e5297",
+        "ranAt": "2026-12-10T16:06:36.511Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -787,7 +795,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-10T09:36:36.970Z",
+  "computersAt": "2026-12-10T16:06:34.160Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -935,11 +943,6 @@
         "id": "rp-86-t-space-id-normalize",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-l-space-id-normalize",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       },
       {
         "id": "rp-86-t-space-ref-batch",
