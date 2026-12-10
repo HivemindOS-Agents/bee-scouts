@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T03:33:12.740Z",
+  "at": "2026-12-10T06:00:19.732Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
@@ -418,7 +418,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 33,
+        "observations": 37,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -440,7 +440,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 33
+        "seen": 37
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -457,9 +457,9 @@
       "cause": "HiveOS Evidence Lab: the tool space-id-normalize is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-16 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
-      "lastObservedAt": "2026-12-09T21:18:28.533Z",
+      "lastObservedAt": "2026-12-10T03:33:08.569Z",
       "counters": {
-        "observations": 25,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -606,7 +606,7 @@
       "firstFailureAt": "2026-12-07T14:25:51.308Z",
       "lastObservedAt": "2026-12-10T03:02:35.157Z",
       "counters": {
-        "observations": 43,
+        "observations": 59,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -770,33 +770,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-09T06:00:21.254Z",
-    "files": 829,
-    "bytes": 3994933,
-    "code_files": 58,
-    "code_test_files": 22,
-    "code_bytes": 286455,
-    "docs_files": 422,
-    "logs_data_files": 332,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 3,
-    "code_file_share": 0.07,
-    "code_nonmedia_byte_share": 0.1108,
-    "tools": 21,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-08: red · build + live ship 38%, under 50% · 106 commits",
+    "line": "Focus 2026-12-09: red · build + live ship 34%, under 50% · 172 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-02",
-        "verdict": "RED",
-        "commits": 45,
-        "buildShip": 0.2
-      },
       {
         "day": "2026-12-03",
         "verdict": "RED",
@@ -832,7 +809,34 @@
         "verdict": "RED",
         "commits": 106,
         "buildShip": 0.37735849056603776
+      },
+      {
+        "day": "2026-12-09",
+        "verdict": "RED",
+        "commits": 172,
+        "buildShip": 0.3372093023255814
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 7, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-10T06:00:23.014Z",
+    "files": 905,
+    "bytes": 4217669,
+    "code_files": 66,
+    "code_test_files": 26,
+    "code_bytes": 357058,
+    "docs_files": 458,
+    "logs_data_files": 363,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 4,
+    "code_file_share": 0.0729,
+    "code_nonmedia_byte_share": 0.1272,
+    "tools": 26,
+    "problems": [
+      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -841,8 +845,7 @@
       "ledger-diff",
       "rfc-v7-hive-lite",
       "run-and-record",
-      "space-probe",
-      "status-post"
+      "space-probe"
     ],
     "rejectedPlans": 0
   },
@@ -881,7 +884,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796871724995
+        "at": 1796879162961
       }
     ]
   },
