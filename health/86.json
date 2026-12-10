@@ -1,12 +1,10 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T12:59:46.546Z",
+  "at": "2026-12-10T13:30:53.833Z",
   "step": null,
   "reasons": [
-    "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
-    "failing: space-id-normalize x3",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -272,11 +270,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-09T12:09:19.269Z",
+      "lastObservedAt": "2026-12-10T13:00:40.949Z",
       "counters": {
-        "observations": 128,
-        "failedAttempts": 9,
-        "consecutive": 9,
+        "observations": 129,
+        "failedAttempts": 10,
+        "consecutive": 10,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -289,7 +287,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T12:09:19.269Z",
+      "lastTryAt": "2026-12-10T13:00:40.949Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -447,10 +445,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-10T12:30:13.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-86-l-space-id-normalize",
@@ -464,7 +468,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-10T09:36:37.559Z",
       "counters": {
-        "observations": 48,
+        "observations": 49,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -924,8 +928,8 @@
       },
       {
         "id": "rp-86-t-space-id-normalize",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-86-l-space-id-normalize",
