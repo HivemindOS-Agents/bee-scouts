@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-10T02:09:32.999Z",
+  "at": "2026-12-10T06:00:19.732Z",
   "step": null,
   "reasons": [
     "rp-632-f-attribution-docs-check-fixtures",
@@ -635,7 +635,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-09T17:01:02.484Z",
       "counters": {
-        "observations": 252,
+        "observations": 266,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1216,7 +1216,7 @@
       "firstFailureAt": "2026-12-09T20:04:17.000Z",
       "lastObservedAt": "2026-12-09T20:04:17.000Z",
       "counters": {
-        "observations": 23,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1238,7 +1238,7 @@
         "id": "fcc79213a",
         "check": "fail t_app_page",
         "field": null,
-        "seen": 23
+        "seen": 37
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -1413,38 +1413,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T23:10:05.218Z",
-  "repo": {
-    "at": "2026-12-09T06:00:23.412Z",
-    "files": 2590,
-    "bytes": 15231290,
-    "code_files": 151,
-    "code_test_files": 60,
-    "code_bytes": 786969,
-    "docs_files": 1434,
-    "logs_data_files": 945,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 6,
-    "code_file_share": 0.0583,
-    "code_nonmedia_byte_share": 0.089,
-    "tools": 56,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
-    ]
-  },
+  "computersAt": "2026-12-10T05:25:32.938Z",
   "focus": {
-    "line": "Focus 2026-12-08: red · build + live ship 35%, under 50% · 434 commits",
+    "line": "Focus 2026-12-09: red · build + live ship 31%, under 50% · 408 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-02",
-        "verdict": "RED",
-        "commits": 319,
-        "buildShip": 0.34796238244514105
-      },
       {
         "day": "2026-12-03",
         "verdict": "RED",
@@ -1480,7 +1453,36 @@
         "verdict": "RED",
         "commits": 434,
         "buildShip": 0.35253456221198154
+      },
+      {
+        "day": "2026-12-09",
+        "verdict": "RED",
+        "commits": 408,
+        "buildShip": 0.3137254901960784
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 2, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-10T06:00:21.337Z",
+    "files": 2748,
+    "bytes": 15678454,
+    "code_files": 165,
+    "code_test_files": 67,
+    "code_bytes": 902170,
+    "docs_files": 1506,
+    "logs_data_files": 1015,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 8,
+    "code_file_share": 0.06,
+    "code_nonmedia_byte_share": 0.0971,
+    "tools": 63,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1530,7 +1532,7 @@
         "tool": "opp-632-448",
         "reason": null,
         "commit": null,
-        "at": 1796867596793
+        "at": 1796879345954
       }
     ]
   },
