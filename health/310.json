@@ -1,9 +1,17 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2026-12-10T02:53:23.294Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-10T05:18:56.719Z",
+  "step": {
+    "id": "hl-310-t-58b45d32",
+    "kind": "selfTest",
+    "tool": "hf-mcp-spaces-inventory",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-mcp-spaces-inventory/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-10T05:18:56.719Z"
+  },
   "reasons": [
+    "rp-310-t-hf-mcp-spaces-inventory",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -451,6 +459,47 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-310-t-hf-mcp-spaces-inventory",
+      "artifact": "hf-mcp-spaces-inventory",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL inv stats: got {'entries_seen': 4, 'skipped_no_id': 1, 'duplicates_removed': 1} want {'entries_seen': 5, 'skipped_no_id': 1, 'duplicates_removed': 1}",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T04:47:18.000Z",
+      "lastObservedAt": "2026-12-10T04:47:18.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T04:47:18.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f96ba0c7d",
+        "check": "fail inv stats",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -663,7 +712,6 @@
       "prime-agent-evaluation-request",
       "receipt-index",
       "receipt-lint",
-      "research-receipt-lint",
       "two-source-check"
     ],
     "rejectedPlans": 0
@@ -703,7 +751,7 @@
         "tool": null,
         "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796870117881
+        "at": 1796877991044
       }
     ]
   },
@@ -721,6 +769,11 @@
         "id": "rp-310-t-hf-spaces-mcp-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-t-hf-mcp-spaces-inventory",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
