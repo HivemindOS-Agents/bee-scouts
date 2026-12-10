@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-09T23:22:29.694Z",
+  "at": "2026-12-10T00:28:35.599Z",
   "step": null,
   "reasons": [
     "rp-1071-f-provenance-row"
@@ -1337,24 +1337,27 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-09T00:02:47.583Z",
+    "at": "2026-12-10T00:12:05.403Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
-      "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 20 failed attempts, 0 of them after it was delivered."
+      "subject": "oak-release-check",
+      "detail": "Its repair of oak-release-check has 18 failed attempts, 8 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 4330,
+    "requests": 24,
+    "elapsedMs": 3556,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-1071-D2-undelivered:publish-dataset"
-      ],
-      "contradictions": []
+      "noRepair": [],
+      "contradictions": [
+        {
+          "finding": "wd-1071-D22-tools/mt-data-csv-profile/csv_profile.py",
+          "released": "rp-1071-t-mt-data-csv-profile"
+        }
+      ]
     }
   },
   "plays": {
@@ -1412,7 +1415,7 @@
   ],
   "computersAt": "2026-12-09T23:22:24.226Z",
   "rateLimits": {
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
@@ -1497,10 +1500,10 @@
     "tools": [
       "csv-file-profile",
       "env-file-profile",
-      "json-file-check",
       "json-shape-diff",
       "jsonl-file-profile",
       "ndjson-profile",
+      "properties-file-profile",
       "tabular-csv-profile",
       "toml-file-profile",
       "tsv-file-profile",
@@ -1533,7 +1536,17 @@
         "tool": "slate-csv-profile",
         "reason": null,
         "commit": null,
-        "at": 1796857569157
+        "at": 1796860598678
+      },
+      {
+        "day": "2026-12-10",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "json-file-check",
+        "reason": null,
+        "commit": null,
+        "at": 1796861605702
       }
     ]
   },
