@@ -1,0 +1,37 @@
+{
+  "day": "2026-12-09",
+  "at": "2026-12-10T00:30:19.737Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#86: pass, app wrap of tools/run-and-record/",
+        "#310: pass, app wrap of tools/backlog-csv-validator/",
+        "#411: pass, skipped: the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
+        "#547: FAIL, the wrap of tools/offline-word-frequency/ led a step and nothing was committed",
+        "#632: pass, app wrap of tools/opp-632-448/",
+        "#864: pass, skipped: its health loop holds this step to tools/publish-dataset-usage-guide/",
+        "#1071: pass, app wrap of tools/slate-csv-profile/"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-08 7 alarms, 2026-12-09 8"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
