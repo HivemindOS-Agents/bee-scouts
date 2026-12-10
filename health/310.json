@@ -1,12 +1,20 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2026-12-10T13:16:19.315Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-10T14:51:32.842Z",
+  "step": {
+    "id": "hl-310-t-cb431064",
+    "kind": "selfTest",
+    "tool": "hf-package-reconcile",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-package-reconcile/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-10T14:51:28.569Z"
+  },
   "reasons": [
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-310-t-hf-package-reconcile",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -511,6 +519,47 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-310-t-hf-package-reconcile",
+      "artifact": "hf-package-reconcile",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "SyntaxError: invalid syntax",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T14:20:49.000Z",
+      "lastObservedAt": "2026-12-10T14:20:49.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T14:20:49.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f7eb852e4",
+        "check": "syntaxerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -631,7 +680,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T08:36:11.710Z",
+  "computersAt": "2026-12-10T14:51:28.569Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -721,7 +770,6 @@
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
-      "prime-agent-evaluation-request",
       "receipt-index",
       "receipt-lint",
       "two-source-check"
@@ -763,7 +811,7 @@
         "tool": null,
         "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796900632988
+        "at": 1796912350850
       }
     ]
   },
@@ -781,6 +829,11 @@
         "id": "rp-310-t-hf-spaces-mcp-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-t-hf-package-reconcile",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
