@@ -1,8 +1,15 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T20:51:50.845Z",
-  "step": null,
+  "at": "2026-12-10T22:29:46.479Z",
+  "step": {
+    "id": "hl-864-t-4b29d9f3",
+    "kind": "selfTest",
+    "tool": "herdr-verify-unified",
+    "play": "build",
+    "action": "Make the check of tools/herdr-verify-unified/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-10T22:29:46.479Z"
+  },
   "reasons": [
     "rp-864-s-tell-agents",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -198,7 +205,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-10T16:44:44.975Z",
       "counters": {
-        "observations": 2311,
+        "observations": 2318,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -228,14 +235,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The post did not go up; the attempted post was rejected.",
+      "cause": "The post did not go up on either site, so it does not link the announced thing.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
-      "lastObservedAt": "2026-12-09T21:40:24.770Z",
+      "lastObservedAt": "2026-12-10T21:56:06.753Z",
       "counters": {
-        "observations": 2065,
-        "failedAttempts": 9,
-        "consecutive": 9,
+        "observations": 2089,
+        "failedAttempts": 10,
+        "consecutive": 10,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -248,7 +255,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]\nEscalated 2026-12-06T21:09:42.869Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-09T21:40:24.770Z",
+      "lastTryAt": "2026-12-10T21:56:06.753Z",
       "receiver": {
         "who": "HivemindOS host: its step record",
         "by": "rule",
@@ -329,7 +336,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 279,
+        "observations": 286,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +553,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-10T18:36:22.233Z",
       "counters": {
-        "observations": 18,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -604,7 +611,7 @@
         "receipts": [
           "rp-864-t-herdr-verify-unified--e1"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-10T22:29:46.479Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -723,7 +730,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T15:56:18.361Z",
+  "computersAt": "2026-12-10T21:57:23.306Z",
   "repo": {
     "at": "2026-12-10T06:00:20.777Z",
     "files": 562,
