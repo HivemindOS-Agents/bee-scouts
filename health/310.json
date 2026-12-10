@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-10T15:56:47.251Z",
+  "at": "2026-12-10T18:55:04.077Z",
   "step": null,
   "reasons": [
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -581,14 +581,14 @@
       "firstFailureAt": "2026-12-10T13:14:59.468Z",
       "lastObservedAt": "2026-12-10T13:14:59.468Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -605,13 +605,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-310-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-08T18:48:18.815Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, denk.halowerk.com, api.aiskills402.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-310-s-pay-outside",
       "play": "pay-outside",
@@ -821,9 +814,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/hf-package-reconcile/",
+        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796916286550
+        "at": 1796924093990
       }
     ]
   },
