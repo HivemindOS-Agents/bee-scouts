@@ -1,11 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-10T15:40:25.683Z",
+  "status": "degraded",
+  "at": "2026-12-10T15:56:47.251Z",
   "step": null,
   "reasons": [
-    "rp-310-t-hf-package-reconcile",
-    "failing: hf-package-reconcile x2",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -516,17 +514,17 @@
       "id": "rp-310-t-hf-package-reconcile",
       "artifact": "hf-package-reconcile",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL pass ok: got False want True",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T14:20:49.000Z",
-      "lastObservedAt": "2026-12-10T14:52:53.000Z",
+      "lastObservedAt": "2026-12-10T15:25:34.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -537,16 +535,35 @@
         "at": "2026-12-10T14:52:21.916Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48580069768)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T14:52:53.000Z",
+      "lastTryAt": "2026-12-10T15:25:34.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "39252ec96578ea1746d94b42268e73855d8c6f78",
       "fingerprint": {
         "id": "f6ba47d88",
         "check": "fail pass ok",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-10T15:25:34.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48580069768",
+        "ranAt": "2026-12-10T15:25:34.000Z",
+        "sha": "39252ec96578ea1746d94b42268e73855d8c6f78"
+      },
+      "originalAssertion": {
+        "sha256": "331ed55caed5a54e1c14cf3963dbb80702bc7cfa5591e8468770b496c4bae924",
+        "ranAt": "2026-12-10T15:25:34.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-10T15:25:34.000Z",
+        "input": "39252ec96578ea1746d94b42268e73855d8c6f78",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48580069768",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -764,6 +781,7 @@
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
+      "hf-package-reconcile",
       "receipt-index",
       "receipt-lint",
       "two-source-check"
@@ -823,11 +841,6 @@
         "id": "rp-310-t-hf-spaces-mcp-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-t-hf-package-reconcile",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
