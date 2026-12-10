@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-09T07:10:20.000Z",
+  "at": "2026-12-10T07:10:19.758Z",
   "label": "Built and re-run by Hive agents",
   "apps": [],
   "left": [
@@ -32,7 +32,35 @@
       ]
     },
     {
+      "app": "1071-json-file-check",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
+      ]
+    },
+    {
       "app": "1071-md-trailing-whitespace-check",
+      "status": "ungated",
+      "why": [
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        },
+        {
+          "check": "parity",
+          "reasons": [
+            "parity-missing:fixtures/sample"
+          ]
+        }
+      ]
+    },
+    {
+      "app": "1071-slate-csv-profile",
       "status": "ungated",
       "why": [
         "no-gate-pass"
@@ -99,7 +127,27 @@
       "app": "547-offline-word-frequency",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "prior_art",
+          "reasons": [
+            "prior-art-verdict"
+          ]
+        },
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        },
+        {
+          "check": "parity",
+          "reasons": [
+            "parity:fixtures/sample"
+          ]
+        }
       ]
     },
     {
@@ -149,14 +197,30 @@
       "app": "632-literal-find-632",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        }
       ]
     },
     {
       "app": "632-mt-json-lint",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        }
       ]
     },
     {
@@ -214,6 +278,13 @@
       ]
     },
     {
+      "app": "86-run-and-record",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
+      ]
+    },
+    {
       "app": "864-herdr-5799-repro-checklist",
       "status": "ungated",
       "why": [
@@ -223,7 +294,14 @@
         {
           "check": "files",
           "reasons": [
+            "file-type:app_check.py",
             "file-type:render_checklist.py"
+          ]
+        },
+        {
+          "check": "disclosure",
+          "reasons": [
+            "disclosure-missing"
           ]
         },
         {
