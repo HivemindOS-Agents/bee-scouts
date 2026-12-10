@@ -1,9 +1,11 @@
 {
   "agent": "1071",
-  "status": "ok",
-  "at": "2026-12-10T17:14:16.891Z",
+  "status": "repairing",
+  "at": "2026-12-10T17:34:20.300Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-1071-l-csv-data-profile"
+  ],
   "failures": 2,
   "ignored": 0,
   "pausedAt": null,
@@ -1253,11 +1255,47 @@
         "ranAt": "2026-12-10T02:43:00.950Z",
         "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:904"
       },
+      "closedNote": "The closing step ran no test on oak-release-check. Its self-test was for properties-file-profile. Artifact repair rp-1071-t-oak-release-check remained open.",
       "recurredAt": "2026-12-10T02:26:00.599Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-l-csv-data-profile",
+      "artifact": "csv-data-profile",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: tried, didn't hold · #411 could not re-run it on 2026-12-10.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T17:32:15.958Z",
+      "lastObservedAt": "2026-12-10T17:32:15.958Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T17:32:15.958Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1387,7 +1425,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-10T11:30:42.710Z",
+  "computersAt": "2026-12-10T17:32:15.004Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -1483,6 +1521,7 @@
       "plist-data-profile",
       "properties-file-profile",
       "srt-subtitle-profile",
+      "tsv-data-profile",
       "xml-data-profile"
     ],
     "rejectedPlans": 0
@@ -1522,7 +1561,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796921898304
+        "at": 1796923969177
       }
     ]
   },
@@ -1555,6 +1594,11 @@
         "id": "rp-1071-t-ini-file-profile",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-l-csv-data-profile",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
