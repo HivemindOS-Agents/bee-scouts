@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T12:28:33.174Z",
-  "step": {
-    "id": "hl-86-t-3ba5f598",
-    "kind": "selfTest",
-    "tool": "space-id-normalize",
-    "play": "build",
-    "action": "Make the self-test of tools/space-id-normalize/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-10T12:28:33.174Z"
-  },
+  "at": "2026-12-10T12:59:46.546Z",
+  "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
@@ -471,7 +464,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-10T09:36:37.559Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -480,13 +473,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-10T12:29:36.600Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T15:17:09.342Z",
+      "lastTryAt": "2026-12-10T12:29:36.600Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -908,9 +901,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/space-id-normalize/",
         "commit": null,
-        "at": 1796901991147
+        "at": 1796905757304
       }
     ]
   },
