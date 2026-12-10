@@ -1,10 +1,10 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-10T11:30:45.981Z",
+  "status": "ok",
+  "at": "2026-12-10T11:46:52.594Z",
   "step": null,
   "reasons": [
-    "rp-1071-f-provenance-row"
+    "failing: plist-data-profile x2"
   ],
   "failures": 2,
   "ignored": 0,
@@ -53,47 +53,6 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
-    },
-    {
-      "id": "rp-1071-t-agent-dispatch",
-      "artifact": "agent-dispatch",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: GOAL.md names the verified data file",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-26T01:27:41.000Z",
-      "lastObservedAt": "2026-11-26T02:31:19.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-26T01:58:41.561Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45742922323)",
-      "escalation": null,
-      "lastTryAt": "2026-11-26T02:31:19.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-26T02:31:19.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45742922323",
-        "ranAt": "2026-11-26T02:31:19.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-s-publish-dataset",
@@ -1042,13 +1001,13 @@
       "id": "rp-1071-f-provenance-row",
       "artifact": "provenance-row",
       "kind": "frozen",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "PERMISSION_OR_POLICY_BLOCK",
       "runner": null,
       "cause": "Its frozen target is not clean yet.",
       "causeOf": "policy",
       "firstFailureAt": "2026-12-08T21:19:47.749Z",
-      "lastObservedAt": "2026-12-08T21:52:37.922Z",
+      "lastObservedAt": "2026-12-10T11:46:52.265Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 0,
@@ -1063,12 +1022,18 @@
         "at": null
       },
       "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": null,
+      "closedBy": "publication: the frozen gate read its public page back clean",
       "escalation": null,
-      "lastTryAt": "2026-12-08T21:36:22.862Z",
+      "lastTryAt": "2026-12-10T11:46:52.265Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
+      "closedAt": "2026-12-10T11:46:52.265Z",
+      "closedRecord": {
+        "kind": "publication",
+        "ref": null,
+        "ranAt": "2026-12-10T11:46:52.265Z"
+      },
       "recurredAt": "2026-12-08T21:52:37.922Z",
       "reopenOn": null,
       "cause_code": "frozen-not-clean",
@@ -1552,7 +1517,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796901297757
+        "at": 1796902284487
       }
     ]
   },
@@ -1580,11 +1545,6 @@
         "id": "rp-1071-t-md-local-link-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-f-provenance-row",
-        "cause_code": "frozen-not-clean",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-t-ini-file-profile",
