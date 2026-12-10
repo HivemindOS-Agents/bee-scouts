@@ -1,15 +1,15 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T06:24:20.030Z",
+  "at": "2026-12-10T06:55:14.493Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
     "failing: space-id-normalize x2",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -417,7 +417,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 39,
+        "observations": 40,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -439,7 +439,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 39
+        "seen": 40
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -458,7 +458,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-10T03:33:08.569Z",
       "counters": {
-        "observations": 31,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -719,6 +719,51 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-22T00:16:58.208Z",
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
+    "refusals": 5,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
+    "unit": "micro-USDC"
+  },
   "computers": [],
   "computersAt": "2026-12-10T03:33:08.002Z",
   "rateLimits": {
@@ -803,7 +848,6 @@
     "tools": [
       "check-output-to-ledger",
       "ledger-diff",
-      "presence-audit",
       "rfc-v7-hive-lite",
       "run-and-record",
       "space-probe"
@@ -845,7 +889,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796882861269
+        "at": 1796883866168
       }
     ]
   },
