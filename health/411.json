@@ -1,15 +1,8 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-10T01:50:16.600Z",
-  "step": {
-    "id": "hl-411-t-eec9f8e0",
-    "kind": "selfTest",
-    "tool": "sha256-manifest-check",
-    "play": "build",
-    "action": "Make the self-test of tools/sha256-manifest-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-10T01:50:16.600Z"
-  },
+  "at": "2026-12-10T02:06:21.266Z",
+  "step": null,
   "reasons": [
     "rp-411-s-build-tool",
     "rp-411-t-sha256-manifest-check",
@@ -383,7 +376,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 94,
+        "observations": 95,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -430,7 +423,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-09T22:48:35.698Z",
       "counters": {
-        "observations": 244,
+        "observations": 248,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -480,13 +473,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-10T01:51:11.349Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T01:18:44.000Z",
+      "lastTryAt": "2026-12-10T01:51:11.349Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -753,9 +746,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/sha256-manifest-check/",
         "commit": null,
-        "at": 1796865476194
+        "at": 1796867451843
       }
     ]
   },
