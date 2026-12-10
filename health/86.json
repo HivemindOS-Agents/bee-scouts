@@ -1,8 +1,15 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-09T23:24:01.919Z",
-  "step": null,
+  "at": "2026-12-10T00:26:01.929Z",
+  "step": {
+    "id": "hl-86-t-dd5db2e9",
+    "kind": "selfTest",
+    "tool": "space-ref-batch",
+    "play": "build",
+    "action": "Make the check of tools/space-ref-batch/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-10T00:25:59.900Z"
+  },
   "reasons": [
     "rp-86-t-space-id-normalize",
     "rp-86-l-space-id-normalize",
@@ -417,7 +424,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 25,
+        "observations": 27,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -439,7 +446,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 25
+        "seen": 27
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -458,7 +465,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-09T21:18:28.533Z",
       "counters": {
-        "observations": 17,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -629,7 +636,7 @@
       "testEditHold": {
         "since": "2026-12-09T22:22:48.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-10T00:25:59.900Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -696,18 +703,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-09T00:05:09.838Z",
+    "at": "2026-12-10T00:25:51.207Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 6 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 9 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3553,
+    "requests": 24,
+    "elapsedMs": 3389,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -762,7 +769,7 @@
   "computers": [],
   "computersAt": "2026-12-09T21:18:28.021Z",
   "rateLimits": {
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
