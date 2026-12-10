@@ -1,13 +1,21 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T18:51:44.784Z",
-  "step": null,
+  "at": "2026-12-10T19:45:07.024Z",
+  "step": {
+    "id": "hl-864-t-e7742452",
+    "kind": "selfTest",
+    "tool": "herdr-verify-unified",
+    "play": "build",
+    "action": "Make the self-test of tools/herdr-verify-unified/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-10T19:45:07.024Z"
+  },
   "reasons": [
     "rp-864-s-tell-agents",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-t-herdr-verify-unified",
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -198,7 +206,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-10T16:44:44.975Z",
       "counters": {
-        "observations": 2289,
+        "observations": 2306,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -233,7 +241,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-09T21:40:24.770Z",
       "counters": {
-        "observations": 2012,
+        "observations": 2050,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -329,7 +337,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 262,
+        "observations": 274,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +554,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-10T18:36:22.233Z",
       "counters": {
-        "observations": 1,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -568,6 +576,47 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-864-t-herdr-verify-unified",
+      "artifact": "herdr-verify-unified",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL artifacts source unchanged",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T19:14:52.000Z",
+      "lastObservedAt": "2026-12-10T19:14:52.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T19:14:52.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f55384b02",
+        "check": "fail artifacts source unchanged",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -755,7 +804,6 @@
       "dsh-tracing-plugin-skeleton",
       "herdr-hf-uploader",
       "herdr-publish-status",
-      "herdr-verify-unified",
       "hf-publish-dataset",
       "publish-dataset-usage-guide"
     ],
@@ -796,7 +844,7 @@
         "tool": "herdr-verify-unified",
         "reason": null,
         "commit": null,
-        "at": 1796920107079
+        "at": 1796930024128
       }
     ]
   },
@@ -824,6 +872,11 @@
         "id": "rp-864-l-herdr-verify-unified",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-864-t-herdr-verify-unified",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
