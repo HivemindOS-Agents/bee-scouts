@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-10T20:00:22.916Z",
+  "at": "2026-12-10T21:07:52.972Z",
   "step": null,
   "reasons": [
     "rp-310-s-build-tool",
@@ -534,7 +534,7 @@
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
       "lastObservedAt": "2026-12-10T19:45:18.731Z",
       "counters": {
-        "observations": 136,
+        "observations": 160,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -562,6 +562,41 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-310-l-hf-package-reconcile",
+      "artifact": "hf-package-reconcile",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool hf-package-reconcile is claimed (README: self-test passes) but its proof bundle at dc49a55: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-10T20:51:37.176Z",
+      "lastObservedAt": "2026-12-10T20:51:37.176Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T20:51:37.176Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -677,7 +712,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T14:51:28.569Z",
+  "computersAt": "2026-12-10T20:51:36.559Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -767,6 +802,7 @@
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
+      "hf-package-reconcile",
       "receipt-index",
       "receipt-lint",
       "two-source-check"
@@ -831,6 +867,11 @@
         "id": "rp-310-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-l-hf-package-reconcile",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
