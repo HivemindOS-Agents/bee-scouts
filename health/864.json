@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T06:00:19.732Z",
+  "at": "2026-12-10T06:40:26.548Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-09T11:04:36.114Z",
       "counters": {
-        "observations": 2171,
+        "observations": 2179,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-09T21:40:24.770Z",
       "counters": {
-        "observations": 1780,
+        "observations": 1796,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 204,
+        "observations": 208,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -541,18 +541,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com).",
-      "firstFailureAt": "2026-12-09T18:40:01.157Z",
-      "lastObservedAt": "2026-12-09T18:40:01.157Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com, agent-data-tools.revmesh2074.workers.dev, paket.halowerk.com).",
+      "firstFailureAt": "2026-12-10T06:39:12.531Z",
+      "lastObservedAt": "2026-12-10T06:39:12.531Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -561,8 +561,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T18:40:01.157Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T18:40:01.157Z",
+      "lastTryAt": "2026-12-10T06:39:12.531Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T06:39:12.531Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -595,6 +595,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T18:40:01.157Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-10T06:39:12.531Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com, agent-data-tools.revmesh2074.workers.dev, paket.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -653,6 +660,23 @@
   },
   "computers": [],
   "computersAt": "2026-12-10T03:55:31.921Z",
+  "repo": {
+    "at": "2026-12-10T06:00:20.777Z",
+    "files": 562,
+    "bytes": 1975174,
+    "code_files": 43,
+    "code_test_files": 14,
+    "code_bytes": 259348,
+    "docs_files": 235,
+    "logs_data_files": 282,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0765,
+    "code_nonmedia_byte_share": 0.1313,
+    "tools": 14,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-09: red · build + live ship 45%, under 50% · 204 commits",
     "flagged": true,
@@ -699,26 +723,7 @@
         "commits": 204,
         "buildShip": 0.44607843137254904
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-10T06:00:20.777Z",
-    "files": 562,
-    "bytes": 1975174,
-    "code_files": 43,
-    "code_test_files": 14,
-    "code_bytes": 259348,
-    "docs_files": 235,
-    "logs_data_files": 282,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0765,
-    "code_nonmedia_byte_share": 0.1313,
-    "tools": 14,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
