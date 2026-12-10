@@ -1,10 +1,9 @@
 {
   "agent": "547",
-  "status": "degraded",
-  "at": "2026-12-10T11:22:57.370Z",
+  "status": "repairing",
+  "at": "2026-12-10T11:38:46.843Z",
   "step": null,
   "reasons": [
-    "rp-547-f-agent-memory-lint-fixtures",
     "rp-547-s-publish-dataset",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -13,47 +12,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-hf-listing-to-text",
-      "artifact": "hf-listing-to-text",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: unexpected ValueError: entry 1: object has no rfilename/path/file/filename/filepath/name string",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-19T06:38:34.000Z",
-      "lastObservedAt": "2026-11-19T07:10:23.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-19T07:09:58.086Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44477518810)",
-      "escalation": null,
-      "lastTryAt": "2026-11-19T07:10:23.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-19T07:10:23.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44477518810",
-        "ranAt": "2026-11-19T07:10:23.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-547-t-artifacts-link-check",
       "artifact": "artifacts-link-check",
@@ -853,13 +811,13 @@
       "id": "rp-547-f-agent-memory-lint-fixtures",
       "artifact": "agent-memory-lint-fixtures",
       "kind": "frozen",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "PERMISSION_OR_POLICY_BLOCK",
       "runner": null,
       "cause": "Its frozen target is not clean yet.",
       "causeOf": "policy",
       "firstFailureAt": "2026-12-08T21:15:46.565Z",
-      "lastObservedAt": "2026-12-08T22:05:28.832Z",
+      "lastObservedAt": "2026-12-10T11:38:46.843Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 0,
@@ -874,12 +832,18 @@
         "at": "2026-12-08T22:06:14.096Z"
       },
       "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
-      "closedBy": null,
+      "closedBy": "publication: the frozen gate read its public page back clean",
       "escalation": null,
-      "lastTryAt": "2026-12-08T22:06:14.096Z",
+      "lastTryAt": "2026-12-10T11:38:46.843Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
+      "closedAt": "2026-12-10T11:38:46.843Z",
+      "closedRecord": {
+        "kind": "publication",
+        "ref": null,
+        "ranAt": "2026-12-10T11:38:46.843Z"
+      },
       "recurredAt": "2026-12-08T22:05:28.832Z",
       "reopenOn": null,
       "cause_code": "frozen-not-clean",
@@ -1331,7 +1295,7 @@
         "tool": "consonant-line-search",
         "reason": null,
         "commit": null,
-        "at": 1796901688631
+        "at": 1796902634166
       }
     ]
   },
@@ -1349,11 +1313,6 @@
         "id": "rp-547-t-offline-word-frequency",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-f-agent-memory-lint-fixtures",
-        "cause_code": "frozen-not-clean",
-        "cause_class": "defect"
       },
       {
         "id": "rp-547-t-fixed-string-search",
