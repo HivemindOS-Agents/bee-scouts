@@ -1,10 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-10T05:35:09.662Z",
+  "status": "degraded",
+  "at": "2026-12-10T05:51:10.703Z",
   "step": null,
   "reasons": [
-    "rp-310-t-hf-mcp-spaces-inventory",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -455,17 +454,17 @@
       "id": "rp-310-t-hf-mcp-spaces-inventory",
       "artifact": "hf-mcp-spaces-inventory",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL inv stats: got {'entries_seen': 4, 'skipped_no_id': 1, 'duplicates_removed': 1} want {'entries_seen': 5, 'skipped_no_id': 1, 'duplicates_removed': 1}",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T04:47:18.000Z",
-      "lastObservedAt": "2026-12-10T04:47:18.000Z",
+      "lastObservedAt": "2026-12-10T05:20:19.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -476,16 +475,35 @@
         "at": "2026-12-10T05:19:51.033Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48478717420)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T05:19:51.033Z",
+      "lastTryAt": "2026-12-10T05:20:19.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "0dfd53b7547bc7b0a09e988665054f84abf53331",
       "fingerprint": {
         "id": "f96ba0c7d",
         "check": "fail inv stats",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-10T05:20:19.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48478717420",
+        "ranAt": "2026-12-10T05:20:19.000Z",
+        "sha": "0dfd53b7547bc7b0a09e988665054f84abf53331"
+      },
+      "originalAssertion": {
+        "sha256": "09cd48f8e47bc8875e0e4f9d1fcab926d2e26060e08b86af438252e409e3eeb6",
+        "ranAt": "2026-12-10T05:20:19.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-10T05:20:19.000Z",
+        "input": "0dfd53b7547bc7b0a09e988665054f84abf53331",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48478717420",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -702,6 +720,7 @@
       "dataset-card-check",
       "dcode-evaluation-request",
       "hf-dataset-publish-check",
+      "hf-mcp-spaces-inventory",
       "prime-agent-evaluation-request",
       "receipt-index",
       "receipt-lint",
@@ -762,11 +781,6 @@
         "id": "rp-310-t-hf-spaces-mcp-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-t-hf-mcp-spaces-inventory",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
