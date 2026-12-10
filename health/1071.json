@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-10T04:40:23.601Z",
+  "at": "2026-12-10T06:00:19.732Z",
   "step": null,
   "reasons": [
     "rp-1071-f-provenance-row"
   ],
-  "failures": 2,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1424,7 +1424,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-09T23:22:24.226Z",
+  "computersAt": "2026-12-10T05:29:53.494Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -1442,33 +1442,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-09T06:00:23.119Z",
-    "files": 2174,
-    "bytes": 9981000,
-    "code_files": 142,
-    "code_test_files": 67,
-    "code_bytes": 782911,
-    "docs_files": 1183,
-    "logs_data_files": 820,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 4,
-    "code_file_share": 0.0653,
-    "code_nonmedia_byte_share": 0.1116,
-    "tools": 61,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-08: red · build + live ship 31%, under 50% · 232 commits",
+    "line": "Focus 2026-12-09: red · build + live ship 40%, under 50% · 513 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-02",
-        "verdict": "RED",
-        "commits": 400,
-        "buildShip": 0.325
-      },
       {
         "day": "2026-12-03",
         "verdict": "RED",
@@ -1504,21 +1481,47 @@
         "verdict": "RED",
         "commits": 232,
         "buildShip": 0.30603448275862066
+      },
+      {
+        "day": "2026-12-09",
+        "verdict": "RED",
+        "commits": 513,
+        "buildShip": 0.39571150097465885
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 3, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-10T06:00:23.031Z",
+    "files": 2483,
+    "bytes": 10755434,
+    "code_files": 203,
+    "code_test_files": 94,
+    "code_bytes": 1081338,
+    "docs_files": 1331,
+    "logs_data_files": 918,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 6,
+    "code_file_share": 0.0818,
+    "code_nonmedia_byte_share": 0.1388,
+    "tools": 87,
+    "problems": [
+      "README's tools index omits tools/html-data-profile/"
     ]
   },
   "publishable": {
     "tools": [
+      "csv-data-profile",
       "csv-file-profile",
       "env-file-profile",
       "ics-calendar-profile",
       "json-file-check",
-      "jsonl-file-profile",
       "properties-file-profile",
       "srt-subtitle-profile",
-      "toml-file-profile",
+      "tsv-data-profile",
       "tsv-file-profile",
-      "xml-file-profile",
       "yaml-lite-profile"
     ],
     "rejectedPlans": 0
@@ -1558,7 +1561,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796873566854
+        "at": 1796881641178
       }
     ]
   },
