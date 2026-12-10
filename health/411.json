@@ -1,11 +1,9 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-10T02:06:21.266Z",
+  "status": "degraded",
+  "at": "2026-12-10T02:22:31.815Z",
   "step": null,
   "reasons": [
-    "rp-411-s-build-tool",
-    "rp-411-t-sha256-manifest-check",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -376,7 +374,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 95,
+        "observations": 96,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -415,17 +413,17 @@
       "id": "rp-411-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Reported the host's own passing self-test for tools/markdown-link-check; wrote no run log myself and changed no code, since no failure needed fixing.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-09T22:48:35.698Z",
+      "lastObservedAt": "2026-12-10T01:18:24.008Z",
       "counters": {
-        "observations": 248,
+        "observations": 252,
         "failedAttempts": 4,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 5,
@@ -436,15 +434,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:151); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946)",
       "escalation": null,
-      "lastTryAt": "2026-12-09T22:48:35.698Z",
+      "lastTryAt": "2026-12-10T01:18:24.008Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:b078a3dbe0b63247d4df6924037213e70be92a97e8f870de663ede629e9ef297",
       "regressed": {
         "at": "2026-12-09T22:48:35.698Z",
         "input": "steps-2026-11-30",
         "was": "sha:b987d6a9f5c302a191030346bee652c75dd66818dea595eb6054b88de5898db8"
+      },
+      "closedAt": "2026-12-10T01:18:24.008Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946",
+        "ranAt": "2026-12-10T01:18:24.008Z",
+        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:151"
       },
       "recurredAt": "2026-12-09T22:48:35.698Z",
       "reopenOn": null,
@@ -456,17 +462,17 @@
       "id": "rp-411-t-sha256-manifest-check",
       "artifact": "sha256-manifest-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL clean verify exits 0 with empty output",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T01:18:44.000Z",
-      "lastObservedAt": "2026-12-10T01:18:44.000Z",
+      "lastObservedAt": "2026-12-10T01:51:50.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -477,16 +483,35 @@
         "at": "2026-12-10T01:51:11.349Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T01:51:11.349Z",
+      "lastTryAt": "2026-12-10T01:51:50.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "36cc2af0ec9f62dc846a6ad57fcd401a2c940077",
       "fingerprint": {
         "id": "f08868515",
         "check": "fail clean verify exits # with empty output",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-10T01:51:50.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946",
+        "ranAt": "2026-12-10T01:51:50.000Z",
+        "sha": "36cc2af0ec9f62dc846a6ad57fcd401a2c940077"
+      },
+      "originalAssertion": {
+        "sha256": "628e085734ff4bf1d393a628ab940a439790c58a1d27b0aa4aaba2b0b326c56e",
+        "ranAt": "2026-12-10T01:51:50.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-10T01:51:50.000Z",
+        "input": "36cc2af0ec9f62dc846a6ad57fcd401a2c940077",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -580,7 +605,9 @@
     "elapsedMs": 3266,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-411-D2-undelivered:build-tool"
+      ],
       "contradictions": []
     }
   },
@@ -709,7 +736,8 @@
       "hf-dataset-export",
       "markdown-link-check",
       "receipt-dir-ingest",
-      "receipt-to-dataset-pipeline"
+      "receipt-to-dataset-pipeline",
+      "sha256-manifest-check"
     ],
     "rejectedPlans": 0
   },
@@ -776,16 +804,6 @@
         "id": "rp-411-t-dataset-row-checker",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-411-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-t-sha256-manifest-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
