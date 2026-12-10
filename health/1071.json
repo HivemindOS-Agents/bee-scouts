@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-10T03:49:01.120Z",
+  "at": "2026-12-10T04:40:23.601Z",
   "step": null,
   "reasons": [
     "rp-1071-f-provenance-row"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -601,7 +601,7 @@
       "id": "rp-1071-t-texel-skills-check",
       "artifact": "texel-skills-check",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "disclosure: fail (the top of the README lacks the exact disclosure for Texel)",
@@ -623,9 +623,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (14 in all, 13 after it was delivered) on the self-test of tools/texel-skills-check/. It stays parked until its files change. Latest cause: disclosure: fail (the top of the README lacks the exact disclosure for Texel)\n- 2026-12-07T16:04:57.000Z failed: FAIL: summary on bad file counts by finding code and total entries [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47861854125]\n- 2026-12-09T01:08:55.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48202200228]\n- 2026-12-09T01:41:46.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48206929619]\n- 2026-12-09T03:52:32.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48224106707]\n- 2026-12-09T04:25:14.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48228276984]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (14 in all, 13 after it was delivered) on the self-test of tools/texel-skills-check/. It stays parked until its files change. Latest cause: disclosure: fail (the top of the README lacks the exact disclosure for Texel)\n- 2026-12-07T16:04:57.000Z failed: FAIL: summary on bad file counts by finding code and total entries [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47861854125]\n- 2026-12-09T01:08:55.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48202200228]\n- 2026-12-09T01:41:46.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48206929619]\n- 2026-12-09T03:52:32.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48224106707]\n- 2026-12-09T04:25:14.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Texel) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48228276984]\nEscalated 2026-12-10T04:40:23.344Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-09T04:25:14.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-10T04:40:23.344Z",
+        "returned": "Escalated with its reason: disclosure: fail (the top of the README lacks the exact disclosure for Texel) The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-10T04:40:23.344Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "f4488b73e",
