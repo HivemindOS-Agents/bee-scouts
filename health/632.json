@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "ok",
-  "at": "2026-12-10T14:40:21.650Z",
+  "at": "2026-12-10T14:42:14.066Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -550,7 +550,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T08:46:48.130Z",
       "counters": {
-        "observations": 317,
+        "observations": 318,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1320,6 +1320,44 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-12-08T11:34:39.782Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-10T11:34:38.314Z",
   "repo": {
@@ -1438,7 +1476,7 @@
         "tool": "mt-datacard-lint",
         "reason": null,
         "commit": null,
-        "at": 1796912709906
+        "at": 1796913634689
       }
     ]
   },
