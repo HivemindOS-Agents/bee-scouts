@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-10T06:00:19.732Z",
+  "at": "2026-12-10T06:35:58.285Z",
   "step": null,
   "reasons": [
     "rp-1071-f-provenance-row"
@@ -1442,6 +1442,25 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-10T06:00:23.031Z",
+    "files": 2483,
+    "bytes": 10755434,
+    "code_files": 203,
+    "code_test_files": 94,
+    "code_bytes": 1081338,
+    "docs_files": 1331,
+    "logs_data_files": 918,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 6,
+    "code_file_share": 0.0818,
+    "code_nonmedia_byte_share": 0.1388,
+    "tools": 87,
+    "problems": [
+      "README's tools index omits tools/html-data-profile/"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-09: red · build + live ship 40%, under 50% · 513 commits",
     "flagged": true,
@@ -1488,40 +1507,19 @@
         "commits": 513,
         "buildShip": 0.39571150097465885
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 3, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-10T06:00:23.031Z",
-    "files": 2483,
-    "bytes": 10755434,
-    "code_files": 203,
-    "code_test_files": 94,
-    "code_bytes": 1081338,
-    "docs_files": 1331,
-    "logs_data_files": 918,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 6,
-    "code_file_share": 0.0818,
-    "code_nonmedia_byte_share": 0.1388,
-    "tools": 87,
-    "problems": [
-      "README's tools index omits tools/html-data-profile/"
     ]
   },
   "publishable": {
     "tools": [
       "csv-data-profile",
       "csv-file-profile",
-      "env-file-profile",
+      "html-data-profile",
       "ics-calendar-profile",
-      "json-file-check",
       "properties-file-profile",
       "srt-subtitle-profile",
       "tsv-data-profile",
       "tsv-file-profile",
+      "xml-data-profile",
       "yaml-lite-profile"
     ],
     "rejectedPlans": 0
@@ -1561,7 +1559,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796881641178
+        "at": 1796883639301
       }
     ]
   },
