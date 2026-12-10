@@ -1,13 +1,12 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-10T21:07:52.972Z",
+  "status": "degraded",
+  "at": "2026-12-10T22:27:27.587Z",
   "step": null,
   "reasons": [
-    "rp-310-s-build-tool",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -526,17 +525,17 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); README.md (the host commits at most 4 files a step).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-10T19:45:18.731Z",
+      "lastObservedAt": "2026-12-10T21:55:53.928Z",
       "counters": {
-        "observations": 160,
+        "observations": 180,
         "failedAttempts": 5,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 6,
@@ -547,16 +546,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:124); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48656843221)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T19:45:18.731Z",
+      "lastTryAt": "2026-12-10T21:55:53.928Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:18a4e4373edad94d719e8c681ee17b9abfc1900ddf679e41878989306e4a198a",
       "regressed": {
         "at": "2026-12-10T19:45:18.731Z",
         "input": "sha:0a38d688205a942d138888a919bad0c10e607e734763aa0ecb778d46c737fccc",
         "was": "sha:fdd261e12023e2c69455e5cfa24ee8595a1b8bd24a23c5a27f4078845cd4961f"
       },
+      "closedAt": "2026-12-10T21:55:53.928Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48656843221",
+        "ranAt": "2026-12-10T21:55:53.928Z",
+        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:124"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-10T19:45:18.731Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -575,7 +583,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-10T20:51:37.176Z",
       "counters": {
-        "observations": 1,
+        "observations": 6,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -799,12 +807,12 @@
     "tools": [
       "backlog-csv-validator",
       "dataset-card-check",
-      "dcode-evaluation-request",
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
       "hf-package-reconcile",
       "receipt-index",
       "receipt-lint",
+      "text-json-reconcile-check",
       "two-source-check"
     ],
     "rejectedPlans": 0
@@ -844,7 +852,7 @@
         "tool": null,
         "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796931865800
+        "at": 1796939725561
       }
     ]
   },
@@ -862,11 +870,6 @@
         "id": "rp-310-t-hf-spaces-mcp-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-310-l-hf-package-reconcile",
