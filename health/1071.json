@@ -1,8 +1,15 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-10T00:28:35.599Z",
-  "step": null,
+  "at": "2026-12-10T01:01:35.739Z",
+  "step": {
+    "id": "hl-1071-t-31c64db0",
+    "kind": "selfTest",
+    "tool": "ini-file-profile",
+    "play": "build",
+    "action": "Make the check of tools/ini-file-profile/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-10T01:01:35.739Z"
+  },
   "reasons": [
     "rp-1071-f-provenance-row"
   ],
@@ -1277,7 +1284,7 @@
       "testEditHold": {
         "since": "2026-12-09T22:49:52.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-10T01:01:35.739Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1500,9 +1507,9 @@
     "tools": [
       "csv-file-profile",
       "env-file-profile",
+      "json-file-check",
       "json-shape-diff",
       "jsonl-file-profile",
-      "ndjson-profile",
       "properties-file-profile",
       "tabular-csv-profile",
       "toml-file-profile",
@@ -1546,7 +1553,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796861605702
+        "at": 1796863520516
       }
     ]
   },
