@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2026-12-10T06:00:19.732Z",
+  "at": "2026-12-10T06:37:39.795Z",
   "step": null,
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures",
@@ -1005,7 +1005,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-10T04:23:37.644Z",
       "counters": {
-        "observations": 29,
+        "observations": 34,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1041,18 +1041,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: coinsbridge.online).",
-      "firstFailureAt": "2026-12-09T22:55:35.443Z",
-      "lastObservedAt": "2026-12-09T22:55:35.443Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, agent402.tools, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.com, www.brainiac.soft…",
+      "firstFailureAt": "2026-12-10T06:36:22.453Z",
+      "lastObservedAt": "2026-12-10T06:36:22.453Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -1061,8 +1061,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T22:55:35.443Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T22:55:35.443Z",
+      "lastTryAt": "2026-12-10T06:36:22.453Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T06:36:22.453Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1128,6 +1128,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T22:55:35.443Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: coinsbridge.online).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-10T06:36:22.453Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, agent402.tools, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.com, www.brainiac.soft…",
       "filter": "hb141:no-fit"
     },
     {
@@ -1200,6 +1207,30 @@
   },
   "computers": [],
   "computersAt": "2026-12-10T05:46:19.218Z",
+  "repo": {
+    "at": "2026-12-10T06:00:21.342Z",
+    "files": 2872,
+    "bytes": 13615726,
+    "code_files": 208,
+    "code_test_files": 87,
+    "code_bytes": 1009456,
+    "docs_files": 1590,
+    "logs_data_files": 1036,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 4,
+    "code_file_share": 0.0724,
+    "code_nonmedia_byte_share": 0.1006,
+    "tools": 92,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-09: red · build + live ship 46%, under 50% · 500 commits",
     "flagged": true,
@@ -1246,32 +1277,6 @@
         "commits": 500,
         "buildShip": 0.464
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 0, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-10T06:00:21.342Z",
-    "files": 2872,
-    "bytes": 13615726,
-    "code_files": 208,
-    "code_test_files": 87,
-    "code_bytes": 1009456,
-    "docs_files": 1590,
-    "logs_data_files": 1036,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 4,
-    "code_file_share": 0.0724,
-    "code_nonmedia_byte_share": 0.1006,
-    "tools": 92,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
