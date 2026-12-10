@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T06:55:14.493Z",
+  "at": "2026-12-10T09:06:02.267Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
@@ -417,7 +417,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 40,
+        "observations": 48,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -439,7 +439,7 @@
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 40
+        "seen": 48
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -458,7 +458,7 @@
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
       "lastObservedAt": "2026-12-10T03:33:08.569Z",
       "counters": {
-        "observations": 32,
+        "observations": 40,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -649,18 +649,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
-      "firstFailureAt": "2026-12-09T18:57:26.075Z",
-      "lastObservedAt": "2026-12-09T18:57:26.075Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-10T09:04:33.000Z",
+      "lastObservedAt": "2026-12-10T09:04:33.000Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -669,8 +669,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T18:57:26.075Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-11T18:57:26.075Z",
+      "lastTryAt": "2026-12-10T09:04:33.000Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T09:04:33.000Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -696,6 +696,13 @@
       "play": "pay-outside",
       "at": "2026-12-09T18:57:26.075Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-86-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-10T09:04:33.000Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -846,11 +853,12 @@
   },
   "publishable": {
     "tools": [
-      "check-output-to-ledger",
       "ledger-diff",
+      "presence-audit",
       "rfc-v7-hive-lite",
       "run-and-record",
-      "space-probe"
+      "space-probe",
+      "status-note"
     ],
     "rejectedPlans": 0
   },
@@ -889,7 +897,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796883866168
+        "at": 1796889647436
       }
     ]
   },
