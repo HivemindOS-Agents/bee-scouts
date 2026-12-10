@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T20:18:00.689Z",
+  "at": "2026-12-10T20:34:28.796Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-10T16:44:44.975Z",
       "counters": {
-        "observations": 2308,
+        "observations": 2309,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-09T21:40:24.770Z",
       "counters": {
-        "observations": 2056,
+        "observations": 2059,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 276,
+        "observations": 277,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +546,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-10T18:36:22.233Z",
       "counters": {
-        "observations": 15,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -573,13 +573,13 @@
       "id": "rp-864-t-herdr-verify-unified",
       "artifact": "herdr-verify-unified",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL artifacts source unchanged",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:14:52.000Z",
-      "lastObservedAt": "2026-12-10T19:46:49.000Z",
+      "lastObservedAt": "2026-12-10T20:18:05.121Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -593,41 +593,24 @@
         "state": "unknown",
         "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48632107424)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-10T19:46:49.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "2191445c26db96069899e351479ae84364446692",
-      "fingerprint": {
-        "id": "f55384b02",
-        "check": "fail artifacts source unchanged",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-10T19:46:49.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48632107424",
-        "ranAt": "2026-12-10T19:46:49.000Z",
-        "sha": "2191445c26db96069899e351479ae84364446692"
-      },
-      "originalAssertion": {
-        "sha256": "28e20e475c9c6d0cb9b626e69652491bec330914cbc057d6e99eaa5e841b9362",
-        "ranAt": "2026-12-10T19:46:49.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-10T19:46:49.000Z",
-        "input": "2191445c26db96069899e351479ae84364446692",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48632107424",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-10T20:18:05.121Z",
+        "receipts": [
+          "rp-864-t-herdr-verify-unified--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -883,6 +866,11 @@
         "id": "rp-864-l-herdr-verify-unified",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-864-t-herdr-verify-unified",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
