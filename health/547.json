@@ -1,13 +1,14 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2026-12-09T22:56:57.927Z",
+  "at": "2026-12-10T02:27:32.339Z",
   "step": null,
   "reasons": [
     "rp-547-f-agent-memory-lint-fixtures",
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1153,23 +1154,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-09T00:02:46.828Z",
+    "at": "2026-12-10T00:01:16.499Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 5,
     "top": {
-      "check": "D2",
-      "subject": "publish-dataset",
-      "detail": "Its repair of publish-dataset has 16 failed attempts, 0 of them after it was delivered."
+      "check": "D22",
+      "subject": "tools/mt-search-vowel-line-search/vowel_line_search.py",
+      "detail": "A step said it built tools/mt-search-vowel-line-search/vowel_line_search.py; it is not in the commit."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 6030,
+    "elapsedMs": 3610,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-547-D2-undelivered:publish-dataset"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1207,7 +1206,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T17:39:02.952Z",
+  "computersAt": "2026-12-09T23:45:06.679Z",
   "repo": {
     "at": "2026-12-09T06:00:22.938Z",
     "files": 2721,
@@ -1322,6 +1321,16 @@
         "reason": null,
         "commit": null,
         "at": 1796849093909
+      },
+      {
+        "day": "2026-12-10",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "consonant-line-search",
+        "reason": null,
+        "commit": null,
+        "at": 1796868706825
       }
     ]
   },
