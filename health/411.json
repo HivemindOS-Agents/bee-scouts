@@ -1,15 +1,8 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-10T05:38:55.836Z",
-  "step": {
-    "id": "hl-411-t-0f4e9b4c",
-    "kind": "selfTest",
-    "tool": "markdown-link-check",
-    "play": "build",
-    "action": "Make the self-test of tools/markdown-link-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-10T05:38:55.836Z"
-  },
+  "at": "2026-12-10T05:55:54.567Z",
+  "step": null,
   "reasons": [
     "rp-411-t-markdown-link-check",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -382,7 +375,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 109,
+        "observations": 110,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -547,13 +540,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-10T05:39:56.207Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T05:07:35.000Z",
+      "lastTryAt": "2026-12-10T05:39:56.207Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -815,9 +808,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/markdown-link-check/",
         "commit": null,
-        "at": 1796879047087
+        "at": 1796881172376
       }
     ]
   },
