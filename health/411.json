@@ -1,12 +1,12 @@
 {
   "agent": "411",
   "status": "degraded",
-  "at": "2026-12-10T08:07:55.177Z",
+  "at": "2026-12-10T08:56:15.394Z",
   "step": null,
   "reasons": [
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -374,7 +374,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 120,
+        "observations": 123,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -554,6 +554,11 @@
         "field": null,
         "seen": 1
       },
+      "originalAssertion": {
+        "sha256": "284cf1781641213e541ba3f842e730722a33114011d3409e08df5b47513002e3",
+        "ranAt": "2026-12-10T07:52:20.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-10T05:40:35.000Z",
         "receipts": [],
@@ -576,14 +581,14 @@
       "firstFailureAt": "2026-12-10T06:46:19.608Z",
       "lastObservedAt": "2026-12-10T06:46:19.608Z",
       "counters": {
-        "observations": 5,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 5
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -600,13 +605,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-08T08:44:32.215Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
