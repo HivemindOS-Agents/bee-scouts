@@ -1,15 +1,8 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-10T14:51:32.842Z",
-  "step": {
-    "id": "hl-310-t-cb431064",
-    "kind": "selfTest",
-    "tool": "hf-package-reconcile",
-    "play": "build",
-    "action": "Make the self-test of tools/hf-package-reconcile/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-10T14:51:28.569Z"
-  },
+  "at": "2026-12-10T15:07:40.908Z",
+  "step": null,
   "reasons": [
     "rp-310-t-hf-package-reconcile",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -539,13 +532,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-10T14:52:21.916Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T14:20:49.000Z",
+      "lastTryAt": "2026-12-10T14:52:21.916Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -809,9 +802,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/hf-package-reconcile/",
         "commit": null,
-        "at": 1796912350850
+        "at": 1796914326037
       }
     ]
   },
