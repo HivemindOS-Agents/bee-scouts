@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-09T23:04:38.622Z",
+  "at": "2026-12-10T01:34:11.281Z",
   "step": null,
   "reasons": [
     "rp-411-s-build-tool",
@@ -375,7 +375,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 81,
+        "observations": 93,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -422,7 +422,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-09T22:48:35.698Z",
       "counters": {
-        "observations": 192,
+        "observations": 240,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -524,18 +524,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-09T00:05:21.418Z",
+    "at": "2026-12-10T00:11:58.777Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 10,
     "top": {
-      "check": "D22",
-      "subject": "tools/hf-agent-task-inventory/summary.txt",
-      "detail": "A step said it built tools/hf-agent-task-inventory/summary.txt; it is not in the commit."
+      "check": "D2",
+      "subject": "hive-receipt-validator",
+      "detail": "Its repair of hive-receipt-validator has 3 failed attempts, 1 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3948,
+    "elapsedMs": 3266,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -576,9 +576,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T19:12:07.886Z",
+  "computersAt": "2026-12-10T01:17:15.083Z",
   "rateLimits": {
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "hosts": [
       {
         "host": "api.bittuitive.ai",
@@ -664,7 +664,6 @@
       "agent-task-catalog",
       "audited-dataset-summary",
       "harness-submission-builder",
-      "harness-submission-check",
       "hf-dataset-export",
       "markdown-link-check",
       "receipt-dir-ingest",
@@ -698,6 +697,16 @@
         "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1796856495239
+      },
+      {
+        "day": "2026-12-10",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796865476194
       }
     ]
   },
