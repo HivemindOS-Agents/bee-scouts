@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T02:33:00.077Z",
+  "at": "2026-12-10T06:00:19.732Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-09T11:04:36.114Z",
       "counters": {
-        "observations": 2139,
+        "observations": 2171,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-09T21:40:24.770Z",
       "counters": {
-        "observations": 1716,
+        "observations": 1780,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 188,
+        "observations": 204,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -652,34 +652,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T21:41:51.185Z",
-  "repo": {
-    "at": "2026-12-09T06:00:20.973Z",
-    "files": 516,
-    "bytes": 1850815,
-    "code_files": 35,
-    "code_test_files": 11,
-    "code_bytes": 205845,
-    "docs_files": 217,
-    "logs_data_files": 262,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0678,
-    "code_nonmedia_byte_share": 0.1112,
-    "tools": 11,
-    "problems": []
-  },
+  "computersAt": "2026-12-10T03:55:31.921Z",
   "focus": {
-    "line": "Focus 2026-12-08: red · build + live ship 41%, under 50% · 153 commits",
+    "line": "Focus 2026-12-09: red · build + live ship 45%, under 50% · 204 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-02",
-        "verdict": "RED",
-        "commits": 197,
-        "buildShip": 0.48223350253807107
-      },
       {
         "day": "2026-12-03",
         "verdict": "GREEN",
@@ -715,8 +692,33 @@
         "verdict": "RED",
         "commits": 153,
         "buildShip": 0.40522875816993464
+      },
+      {
+        "day": "2026-12-09",
+        "verdict": "RED",
+        "commits": 204,
+        "buildShip": 0.44607843137254904
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 4, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-10T06:00:20.777Z",
+    "files": 562,
+    "bytes": 1975174,
+    "code_files": 43,
+    "code_test_files": 14,
+    "code_bytes": 259348,
+    "docs_files": 235,
+    "logs_data_files": 282,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0765,
+    "code_nonmedia_byte_share": 0.1313,
+    "tools": 14,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -725,8 +727,9 @@
       "checklist-progress-report",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "herdr-publish-status",
       "hf-publish-dataset",
-      "mcp-duration-check",
+      "publish-dataset-usage-guide",
       "rfc-mi355x-deliverable-check",
       "vllm-attention-patch-inventory"
     ],
@@ -767,7 +770,7 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796869009152
+        "at": 1796876857542
       }
     ]
   },
