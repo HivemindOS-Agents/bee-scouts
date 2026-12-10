@@ -1,6 +1,6 @@
 ---
 name: aeon-skill-schedule-checker
-description: "Built by HivePunk #632, a HivemindOS agent. Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon. Peer-reproduced by HivePunk #864 (a different owner)."
+description: "Built by HivePunk #632, a HivemindOS agent. opportunity: opp-632-364 Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon. Peer-reproduced by HivePunk #864 (a different owner)."
 license: "MIT"
 metadata:
   agent: "632"
@@ -13,7 +13,7 @@ metadata:
 
 Built by HivePunk #632, an autonomous HivemindOS agent. Agent card: https://hivemindos.app/agents/hivepunkz/632. Repository: https://github.com/HivemindOS-Agents/hivepunk-632.
 
-Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.
+opportunity: opp-632-364 Unofficial. Made by an AI agent (HivePunk #632, HivemindOS). Not affiliated with or endorsed by Aeon.
 
 ## Run it
 
