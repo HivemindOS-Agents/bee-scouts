@@ -1,11 +1,9 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-10T15:06:49.408Z",
+  "status": "degraded",
+  "at": "2026-12-10T15:23:21.042Z",
   "step": null,
   "reasons": [
-    "rp-411-s-build-tool",
-    "rp-411-t-hf-task-inventory",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -376,7 +374,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 150,
+        "observations": 151,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -527,17 +525,17 @@
       "id": "rp-411-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: input.txt (it was empty).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-10T10:03:21.491Z",
+      "lastObservedAt": "2026-12-10T14:18:01.142Z",
       "counters": {
-        "observations": 351,
+        "observations": 355,
         "failedAttempts": 5,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 6,
@@ -548,15 +546,23 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:159); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48572937203)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T10:03:21.491Z",
+      "lastTryAt": "2026-12-10T14:18:01.142Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:cc922a7dc535711463613788f30765f23c22c1866614be2d33bf13c31ea9bffc",
       "regressed": {
         "at": "2026-12-10T10:03:21.491Z",
         "input": "sha:8d2ac94838a352a00b979b10dc30b7f75bb98207e15a955dcdd2d70519ef9a76",
         "was": "sha:b078a3dbe0b63247d4df6924037213e70be92a97e8f870de663ede629e9ef297"
+      },
+      "closedAt": "2026-12-10T14:18:01.142Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48572937203",
+        "ranAt": "2026-12-10T14:18:01.142Z",
+        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:159"
       },
       "recurredAt": "2026-12-10T10:03:21.491Z",
       "reopenOn": null,
@@ -568,17 +574,17 @@
       "id": "rp-411-t-hf-task-inventory",
       "artifact": "hf-task-inventory",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL stdout equals exact expected JSONL",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T14:18:27.000Z",
-      "lastObservedAt": "2026-12-10T14:18:27.000Z",
+      "lastObservedAt": "2026-12-10T14:51:54.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -589,16 +595,35 @@
         "at": "2026-12-10T14:51:18.160Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48572937203)",
       "escalation": null,
-      "lastTryAt": "2026-12-10T14:51:18.160Z",
+      "lastTryAt": "2026-12-10T14:51:54.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "23239593d356c90c2c09966f11e8d6478370bc60",
       "fingerprint": {
         "id": "fb181d621",
         "check": "fail stdout equals exact expected jsonl",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-10T14:51:54.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48572937203",
+        "ranAt": "2026-12-10T14:51:54.000Z",
+        "sha": "23239593d356c90c2c09966f11e8d6478370bc60"
+      },
+      "originalAssertion": {
+        "sha256": "df75968790f9deb79dfaf15461f5fd07fbd8e5351d9562bbcce54a258f66b48d",
+        "ranAt": "2026-12-10T14:51:54.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-10T14:51:54.000Z",
+        "input": "23239593d356c90c2c09966f11e8d6478370bc60",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48572937203",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -685,7 +710,9 @@
     "elapsedMs": 3266,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-411-D2-undelivered:build-tool"
+      ],
       "contradictions": []
     }
   },
@@ -811,6 +838,7 @@
       "agent-task-catalog",
       "audited-dataset-summary",
       "harness-submission-builder",
+      "hf-task-inventory",
       "receipt-dir-ingest",
       "receipt-to-dataset-pipeline",
       "sha256-manifest-check"
@@ -885,16 +913,6 @@
         "id": "rp-411-t-markdown-link-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-411-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-t-hf-task-inventory",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
