@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "ok",
-  "at": "2026-12-10T11:34:39.362Z",
+  "at": "2026-12-10T13:30:18.720Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -550,7 +550,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T08:46:48.130Z",
       "counters": {
-        "observations": 304,
+        "observations": 311,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1020,7 +1020,7 @@
       "id": "rp-632-t-py-outline-632",
       "artifact": "py-outline-632",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "Re-judged 2026-12-10 01:37 UTC: its runner passed at 41c4baf (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48449832516), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
@@ -1042,9 +1042,15 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (5 in all, 4 after it was delivered) on the self-test of tools/py-outline-632/. It stays parked until its files change. Latest cause: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14})\n- 2026-12-09T09:06:32.000Z failed: FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\n')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48267282492]\n- 2026-12-09T09:40:56.000Z failed: FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\nsub/d.pyi:1:def stub\\n')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48273175543]\n- 2026-12-09T10:14:26.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660]\n- 2026-12-09T12:52:20.000Z failed: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14}) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48306022094]\n- 2026-12-09T13:26:27.000Z failed: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14}) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48312198889]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (5 in all, 4 after it was delivered) on the self-test of tools/py-outline-632/. It stays parked until its files change. Latest cause: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14})\n- 2026-12-09T09:06:32.000Z failed: FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\n')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48267282492]\n- 2026-12-09T09:40:56.000Z failed: FAIL t_kind: AssertionError((['--kind', 'function', '--no-nested'], 0, 'a.py:1:def top\\nsub/d.pyi:1:def stub\\n')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48273175543]\n- 2026-12-09T10:14:26.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48278991660]\n- 2026-12-09T12:52:20.000Z failed: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14}) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48306022094]\n- 2026-12-09T13:26:27.000Z failed: FAIL t_outline: AssertionError({'os': 1, 'system': 2, 'CONST': 4, 'Widget': 7, 'top': 14}) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48312198889]\nEscalated 2026-12-10T13:30:17.760Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-09T13:26:27.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-10T13:30:17.760Z",
+        "returned": "Escalated with its reason: Re-judged 2026-12-10 01:37 UTC: its runner passed at 41c4baf (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48449832516), on its edited test; it closes when the earlier failing check The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-10T13:30:17.760Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "fb7b081e0",
