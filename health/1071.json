@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-10T06:35:58.285Z",
+  "at": "2026-12-10T06:52:49.884Z",
   "step": null,
   "reasons": [
     "rp-1071-f-provenance-row"
@@ -1307,14 +1307,14 @@
       "firstFailureAt": "2026-12-09T20:33:47.823Z",
       "lastObservedAt": "2026-12-09T20:33:47.823Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1331,13 +1331,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-08T06:41:35.090Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, x402.freeq.one).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
@@ -1511,10 +1504,10 @@
   },
   "publishable": {
     "tools": [
-      "csv-data-profile",
       "csv-file-profile",
       "html-data-profile",
       "ics-calendar-profile",
+      "json-data-profile",
       "properties-file-profile",
       "srt-subtitle-profile",
       "tsv-data-profile",
@@ -1559,7 +1552,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796883639301
+        "at": 1796884593877
       }
     ]
   },
