@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-10T09:06:02.267Z",
+  "at": "2026-12-10T11:09:29.043Z",
   "step": null,
   "reasons": [
     "rp-86-t-space-id-normalize",
@@ -409,7 +409,7 @@
       "id": "rp-86-t-space-id-normalize",
       "artifact": "space-id-normalize",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "its self-test failed",
@@ -417,7 +417,7 @@
       "firstFailureAt": "2026-12-09T10:04:42.000Z",
       "lastObservedAt": "2026-12-09T11:07:11.000Z",
       "counters": {
-        "observations": 48,
+        "observations": 52,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -431,15 +431,21 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/space-id-normalize/. It stays parked until its files change. Latest cause: its self-test failed\n- 2026-12-09T10:04:42.000Z failed (not yet delivered): its self-test failed [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48277308713]\n- 2026-12-09T11:07:11.000Z failed: its self-test failed [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48288059616]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/space-id-normalize/. It stays parked until its files change. Latest cause: its self-test failed\n- 2026-12-09T10:04:42.000Z failed (not yet delivered): its self-test failed [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48277308713]\n- 2026-12-09T11:07:11.000Z failed: its self-test failed [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48288059616]\nEscalated 2026-12-10T11:09:28.526Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-09T11:07:11.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-10T11:09:28.526Z",
+        "returned": "Escalated with its reason: its self-test failed The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-10T11:09:28.526Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "f25c468bd",
         "check": "its self-test failed",
         "field": null,
-        "seen": 48
+        "seen": 52
       },
       "reopenOn": "2026-12-10T11:07:11.000Z",
       "cause_code": "selftest-assert-failed",
@@ -456,9 +462,9 @@
       "cause": "HiveOS Evidence Lab: the tool space-id-normalize is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-16 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T15:17:09.342Z",
-      "lastObservedAt": "2026-12-10T03:33:08.569Z",
+      "lastObservedAt": "2026-12-10T09:36:37.559Z",
       "counters": {
-        "observations": 40,
+        "observations": 44,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -772,7 +778,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-10T03:33:08.002Z",
+  "computersAt": "2026-12-10T09:36:36.970Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -897,7 +903,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796889647436
+        "at": 1796897296907
       }
     ]
   },
