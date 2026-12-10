@@ -1,10 +1,18 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-10T10:18:38.691Z",
-  "step": null,
+  "at": "2026-12-10T14:49:57.365Z",
+  "step": {
+    "id": "hl-411-t-563eeb74",
+    "kind": "selfTest",
+    "tool": "hf-task-inventory",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-task-inventory/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-10T14:49:57.365Z"
+  },
   "reasons": [
     "rp-411-s-build-tool",
+    "rp-411-t-hf-task-inventory",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -375,7 +383,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 130,
+        "observations": 149,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -534,7 +542,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-10T10:03:21.491Z",
       "counters": {
-        "observations": 254,
+        "observations": 347,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -562,6 +570,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-411-t-hf-task-inventory",
+      "artifact": "hf-task-inventory",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL stdout equals exact expected JSONL",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T14:18:27.000Z",
+      "lastObservedAt": "2026-12-10T14:18:27.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T14:18:27.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fb181d621",
+        "check": "fail stdout equals exact expected jsonl",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -681,7 +730,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T07:18:54.389Z",
+  "computersAt": "2026-12-10T13:30:58.302Z",
   "rateLimits": {
     "day": "2026-12-10",
     "hosts": [
@@ -769,9 +818,9 @@
       "agent-task-catalog",
       "audited-dataset-summary",
       "harness-submission-builder",
-      "hf-dataset-export",
       "receipt-dir-ingest",
-      "receipt-to-dataset-pipeline"
+      "receipt-to-dataset-pipeline",
+      "sha256-manifest-check"
     ],
     "rejectedPlans": 0
   },
@@ -810,7 +859,7 @@
         "tool": "sha256-manifest-check",
         "reason": null,
         "commit": null,
-        "at": 1796897001491
+        "at": 1796912247256
       }
     ]
   },
@@ -847,6 +896,11 @@
       {
         "id": "rp-411-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-t-hf-task-inventory",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
