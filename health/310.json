@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-09T21:45:14.334Z",
+  "at": "2026-12-10T02:53:23.294Z",
   "step": null,
   "reasons": [
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -516,22 +516,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-09T00:12:11.498Z",
+    "at": "2026-12-10T00:10:45.209Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 6,
     "top": {
       "check": "D22",
-      "subject": "tools/receipt-index/receipts_index.csv",
-      "detail": "A step said it built tools/receipt-index/receipts_index.csv; it is not in the commit."
+      "subject": "tools/backlog-csv-validator/backlog_inventory.csv",
+      "detail": "A step said it built tools/backlog-csv-validator/backlog_inventory.csv; it is not in the commit."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3202,
+    "elapsedMs": 3902,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-310-D22-tools/receipt-index/receipts_index.csv"
+        "wd-310-D22-tools/backlog-csv-validator/backlog_inventory.csv",
+        "wd-310-D22-tools/backlog-csv-validator/summary.json"
       ],
       "contradictions": []
     }
@@ -570,9 +571,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-09T20:23:54.432Z",
+  "computersAt": "2026-12-10T02:34:45.470Z",
   "rateLimits": {
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -692,7 +693,17 @@
         "tool": "backlog-csv-validator",
         "reason": null,
         "commit": null,
-        "at": 1796850746992
+        "at": 1796858545077
+      },
+      {
+        "day": "2026-12-10",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796870117881
       }
     ]
   },
