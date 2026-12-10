@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T10:15:31.202Z",
+  "at": "2026-12-10T18:51:44.784Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -196,11 +196,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-09T11:04:36.114Z",
+      "lastObservedAt": "2026-12-10T16:44:44.975Z",
       "counters": {
-        "observations": 2211,
-        "failedAttempts": 12,
-        "consecutive": 12,
+        "observations": 2289,
+        "failedAttempts": 14,
+        "consecutive": 14,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -213,7 +213,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T11:04:36.114Z",
+      "lastTryAt": "2026-12-10T16:44:44.975Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-09T21:40:24.770Z",
       "counters": {
-        "observations": 1860,
+        "observations": 2012,
         "failedAttempts": 9,
         "consecutive": 9,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 224,
+        "observations": 262,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -535,6 +535,41 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-864-l-herdr-verify-unified",
+      "artifact": "herdr-verify-unified",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool herdr-verify-unified is claimed (README: self-test passes) but its proof bundle at aea7968: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-10T18:36:22.233Z",
+      "lastObservedAt": "2026-12-10T18:36:22.233Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T18:36:22.233Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
       "id": "rp-864-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -545,14 +580,14 @@
       "firstFailureAt": "2026-12-10T06:39:12.531Z",
       "lastObservedAt": "2026-12-10T06:39:12.531Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -569,13 +604,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-08T18:49:03.703Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, tanod.dev, www.mahastrategies.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -652,7 +680,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T09:55:56.547Z",
+  "computersAt": "2026-12-10T15:56:18.361Z",
   "repo": {
     "at": "2026-12-10T06:00:20.777Z",
     "files": 562,
@@ -725,10 +753,11 @@
       "checklist-progress-report",
       "cyber-security-duplication-census",
       "dsh-tracing-plugin-skeleton",
+      "herdr-hf-uploader",
       "herdr-publish-status",
+      "herdr-verify-unified",
       "hf-publish-dataset",
-      "publish-dataset-usage-guide",
-      "rfc-mi355x-deliverable-check"
+      "publish-dataset-usage-guide"
     ],
     "rejectedPlans": 0
   },
@@ -764,10 +793,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "herdr-hf-uploader",
+        "tool": "herdr-verify-unified",
         "reason": null,
         "commit": null,
-        "at": 1796896820274
+        "at": 1796920107079
       }
     ]
   },
@@ -790,6 +819,11 @@
         "id": "rp-864-t-herdr-5799-repro-checklist",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-l-herdr-verify-unified",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
