@@ -1,9 +1,11 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2026-12-11T02:46:33.006Z",
+  "status": "repairing",
+  "at": "2026-12-11T03:18:03.621Z",
   "step": null,
   "reasons": [
+    "rp-310-l-qwen-backlog-check",
+    "rp-310-l-text-json-reconcile-check",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -108,47 +110,6 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
-    },
-    {
-      "id": "rp-310-l-qwen-backlog-check",
-      "artifact": "qwen-backlog-check",
-      "kind": "lab",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool qwen-backlog-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-12 · checked once another operator re-runs it.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T18:13:34.071Z",
-      "lastObservedAt": "2026-12-06T00:28:01.297Z",
-      "counters": {
-        "observations": 27,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-06T00:12:01.881Z"
-      },
-      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
-      "escalation": null,
-      "lastTryAt": "2026-12-06T00:28:01.297Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-06T00:28:01.297Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": null,
-        "ranAt": "2026-12-06T00:28:01.297Z"
-      },
-      "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-310-t-receipt-lint",
@@ -587,9 +548,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-package-reconcile is claimed (README: self-test passes) but its proof bundle at dc49a55: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
-      "lastObservedAt": "2026-12-10T20:51:37.176Z",
+      "lastObservedAt": "2026-12-11T03:01:53.423Z",
       "counters": {
-        "observations": 23,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -611,6 +572,78 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-310-l-qwen-backlog-check",
+      "artifact": "qwen-backlog-check",
+      "kind": "lab",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool qwen-backlog-check is claimed (README: self-test passes) but its proof bundle at dbc54f6: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T18:13:34.071Z",
+      "lastObservedAt": "2026-12-11T03:01:53.423Z",
+      "counters": {
+        "observations": 29,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T03:01:53.423Z",
+      "receiver": null,
+      "suspended": null,
+      "loggingGap": true,
+      "recurredAt": "2026-12-11T03:01:53.423Z",
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-310-l-text-json-reconcile-check",
+      "artifact": "text-json-reconcile-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool text-json-reconcile-check is claimed (README: self-test passes) but its proof bundle at 2eaa42e: tried, didn't hold · #632 could not re-run it on 2026-12-10.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T03:01:53.423Z",
+      "lastObservedAt": "2026-12-11T03:01:53.423Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T03:01:53.423Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -723,7 +756,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T20:51:36.559Z",
+  "computersAt": "2026-12-11T03:01:52.777Z",
   "rateLimits": {
     "day": "2026-12-11",
     "hosts": [
@@ -872,6 +905,16 @@
         "id": "rp-310-l-hf-package-reconcile",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-310-l-qwen-backlog-check",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-l-text-json-reconcile-check",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
