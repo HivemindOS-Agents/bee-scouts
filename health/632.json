@@ -1,14 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-11T16:38:32.763Z",
+  "at": "2026-12-11T18:40:50.460Z",
   "step": null,
   "reasons": [
     "rp-632-t-duration-parse",
+    "rp-632-s-build-tool",
     "failing: duration-parse x2",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1199,56 +1200,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-11T08:55:42.103Z",
-      "counters": {
-        "observations": 234,
-        "failedAttempts": 8,
-        "consecutive": 0,
-        "sameCause": 4,
-        "acknowledgedFailed": 0,
-        "recurrences": 4,
-        "sameCauseRun": 4
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1146); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48749280770)",
-      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (6 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).\n- 2026-12-09T11:38:44.951Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1094]\n- 2026-12-09T13:25:50.016Z passed (not yet delivered):  [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1098]\n- 2026-12-10T17:04:10.514Z failed (not yet delivered): Not committed by the host: README.md (its write did not land in the repository). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1136]\n- 2026-12-11T00:13:22.861Z failed (not yet delivered): Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026). [note:1796948002861]\n- 2026-12-11T01:34:48.051Z failed (not yet delivered): Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026). [note:1796952888051]",
-      "lastTryAt": "2026-12-11T08:55:42.103Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:53d87d48bebc9b1dcfed72b4b6a2f86489839573583f5853507e7ad7ac908a86",
-      "regressed": {
-        "at": "2026-12-10T17:04:10.514Z",
-        "input": "sha:2171dfdb402342d169f0e05a9c89aeb343636431daa17cf3244715bfffbdae13",
-        "was": "sha:c1f4d099702c534a1686edd318e93ae4b0c530c3ccb4d92d5e02b08e1d18611c"
-      },
-      "closedAt": "2026-12-11T08:55:42.103Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48749280770",
-        "ranAt": "2026-12-11T08:55:42.103Z",
-        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1146"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-10T17:04:10.514Z",
-      "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
-    },
-    {
       "id": "rp-632-t-duration-parse",
       "artifact": "duration-parse",
       "kind": "selfTest",
@@ -1260,7 +1211,7 @@
       "firstFailureAt": "2026-12-11T10:33:40.000Z",
       "lastObservedAt": "2026-12-11T10:52:14.000Z",
       "counters": {
-        "observations": 41,
+        "observations": 50,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1282,12 +1233,53 @@
         "id": "f86a06b01",
         "check": "fail app_manifest_parses :",
         "field": null,
-        "seen": 41
+        "seen": 50
       },
       "reopenOn": "2026-12-12T10:52:14.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-11T18:25:27.708Z",
+      "counters": {
+        "observations": 236,
+        "failedAttempts": 9,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 5,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T18:25:27.708Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-11T18:25:27.708Z",
+        "input": "sha:5e05293018e98abc519089e3867920d7ec8af4522c629a8cd6ac1b7fd5faa1c8",
+        "was": "sha:53d87d48bebc9b1dcfed72b4b6a2f86489839573583f5853507e7ad7ac908a86"
+      },
+      "recurredAt": "2026-12-11T18:25:27.708Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1371,7 +1363,7 @@
   "plays": {
     "publish-dataset": {
       "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "reason": "parked repair: publish-dataset came back for 3 episodes in 14 days (episodes 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
       "since": "2026-12-08T11:34:39.782Z",
       "reopenOn": [
         "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
@@ -1407,7 +1399,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T12:01:07.465Z",
+  "computersAt": "2026-12-11T18:06:33.419Z",
   "repo": {
     "at": "2026-12-11T06:00:21.694Z",
     "files": 2819,
@@ -1524,7 +1516,7 @@
         "tool": "duration-parse",
         "reason": null,
         "commit": null,
-        "at": 1797006107234
+        "at": 1797013423673
       }
     ]
   },
@@ -1571,6 +1563,11 @@
       {
         "id": "rp-632-t-duration-parse",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
