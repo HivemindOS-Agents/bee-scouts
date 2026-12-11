@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T11:15:28.338Z",
+  "at": "2026-12-11T11:33:19.436Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -377,7 +377,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 237,
+        "observations": 239,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -596,7 +596,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 68,
+        "observations": 70,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -631,7 +631,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 42,
+        "observations": 44,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -666,7 +666,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 42,
+        "observations": 44,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -751,7 +751,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 16,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -786,7 +786,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 16,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,6 +881,39 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-11T08:00:08.653Z",
   "rateLimits": {
@@ -970,7 +1003,6 @@
       "agent-task-catalog",
       "hf-bundle-assemble",
       "hf-dataset-export",
-      "hf-jsonl-normalize",
       "hf-rows-diff",
       "hf-task-inventory",
       "inventory-to-hf-rows",
@@ -1014,7 +1046,7 @@
         "tool": null,
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796979998675
+        "at": 1796987852511
       }
     ]
   },
