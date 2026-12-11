@@ -1,12 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-11T01:09:10.558Z",
+  "at": "2026-12-11T06:00:19.746Z",
   "step": null,
   "reasons": [
-    "rp-1071-l-csv-data-profile"
+    "rp-1071-l-csv-data-profile",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1274,7 +1275,7 @@
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
       "lastObservedAt": "2026-12-11T00:00:20.739Z",
       "counters": {
-        "observations": 87,
+        "observations": 164,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1432,35 +1433,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-10T06:00:23.031Z",
-    "files": 2483,
-    "bytes": 10755434,
-    "code_files": 203,
-    "code_test_files": 94,
-    "code_bytes": 1081338,
-    "docs_files": 1331,
-    "logs_data_files": 918,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 6,
-    "code_file_share": 0.0818,
-    "code_nonmedia_byte_share": 0.1388,
-    "tools": 87,
-    "problems": [
-      "README's tools index omits tools/html-data-profile/"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-09: red · build + live ship 40%, under 50% · 513 commits",
+    "line": "Focus 2026-12-10: red · build + live ship 49%, under 50% · 380 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-03",
-        "verdict": "RED",
-        "commits": 520,
-        "buildShip": 0.34615384615384615
-      },
       {
         "day": "2026-12-04",
         "verdict": "RED",
@@ -1496,13 +1472,39 @@
         "verdict": "RED",
         "commits": 513,
         "buildShip": 0.39571150097465885
+      },
+      {
+        "day": "2026-12-10",
+        "verdict": "RED",
+        "commits": 380,
+        "buildShip": 0.48947368421052634
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 59, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-11T06:00:21.664Z",
+    "files": 2584,
+    "bytes": 10999674,
+    "code_files": 213,
+    "code_test_files": 99,
+    "code_bytes": 1127721,
+    "docs_files": 1379,
+    "logs_data_files": 959,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 8,
+    "code_file_share": 0.0824,
+    "code_nonmedia_byte_share": 0.1403,
+    "tools": 92,
+    "problems": []
   },
   "publishable": {
     "tools": [
       "csv-data-profile",
       "diff-data-profile",
+      "gleam-version-guard",
       "html-data-profile",
       "ics-calendar-profile",
       "ics-data-profile",
@@ -1549,7 +1551,7 @@
         "tool": "gleam-version-guard",
         "reason": null,
         "commit": null,
-        "at": 1796950447038
+        "at": 1796968781936
       }
     ]
   },
