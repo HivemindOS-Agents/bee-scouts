@@ -1,14 +1,14 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-11T03:18:03.621Z",
+  "at": "2026-12-11T06:00:19.746Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
     "rp-310-l-text-json-reconcile-check",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -244,7 +244,7 @@
       },
       "originalAssertion": {
         "sha256": "ebddab938ce92865fbb4fd9e423fa0ce16498be7d139e33b420496cd4fd0df2d",
-        "ranAt": "2026-12-07T15:35:44.000Z",
+        "ranAt": "2026-12-11T04:28:05.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -550,7 +550,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-11T03:01:53.423Z",
       "counters": {
-        "observations": 25,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -585,7 +585,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-11T03:01:53.423Z",
       "counters": {
-        "observations": 29,
+        "observations": 41,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -622,7 +622,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-11T03:01:53.423Z",
       "counters": {
-        "observations": 1,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -768,33 +768,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-10T06:00:23.072Z",
-    "files": 486,
-    "bytes": 1720189,
-    "code_files": 44,
-    "code_test_files": 16,
-    "code_bytes": 341378,
-    "docs_files": 203,
-    "logs_data_files": 237,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0905,
-    "code_nonmedia_byte_share": 0.1985,
-    "tools": 14,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-09: red · build + live ship 39%, under 50% · 135 commits",
+    "line": "Focus 2026-12-10: red · build + live ship 39%, under 50% · 148 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-03",
-        "verdict": "RED",
-        "commits": 99,
-        "buildShip": 0.3434343434343434
-      },
       {
         "day": "2026-12-04",
         "verdict": "RED",
@@ -830,8 +807,33 @@
         "verdict": "RED",
         "commits": 135,
         "buildShip": 0.3851851851851852
+      },
+      {
+        "day": "2026-12-10",
+        "verdict": "RED",
+        "commits": 148,
+        "buildShip": 0.3918918918918919
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 6, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-11T06:00:21.440Z",
+    "files": 541,
+    "bytes": 1933633,
+    "code_files": 49,
+    "code_test_files": 18,
+    "code_bytes": 392697,
+    "docs_files": 226,
+    "logs_data_files": 263,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 3,
+    "code_file_share": 0.0906,
+    "code_nonmedia_byte_share": 0.2031,
+    "tools": 16,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -880,9 +882,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/qwen-backlog-check/",
+        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796955259347
+        "at": 1796963148557
       }
     ]
   },
