@@ -1,10 +1,11 @@
 {
   "agent": "21",
   "status": "repairing",
-  "at": "2026-12-11T06:00:19.746Z",
+  "at": "2026-12-11T16:35:12.592Z",
   "step": null,
   "reasons": [
-    "rp-21-s-build-tool"
+    "rp-21-s-build-tool",
+    "rp-21-l-todo-checklist"
   ],
   "failures": 1,
   "ignored": 0,
@@ -23,7 +24,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 336,
+        "observations": 361,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -58,7 +59,7 @@
       "firstFailureAt": "2026-12-08T00:02:08.794Z",
       "lastObservedAt": "2026-12-11T00:09:57.430Z",
       "counters": {
-        "observations": 413,
+        "observations": 488,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -80,6 +81,41 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-21-l-todo-checklist",
+      "artifact": "todo-checklist",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool todo-checklist is claimed (README: self-test passes) but its proof bundle at 9908cd1: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T16:04:11.961Z",
+      "lastObservedAt": "2026-12-11T16:04:11.961Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T16:04:11.961Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     }
   ],
   "watchdog": {
@@ -141,7 +177,26 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T03:53:02.123Z",
+  "computersAt": "2026-12-11T16:04:11.112Z",
+  "repo": {
+    "at": "2026-12-11T06:00:21.507Z",
+    "files": 82,
+    "bytes": 157645,
+    "code_files": 2,
+    "code_test_files": 1,
+    "code_bytes": 4578,
+    "docs_files": 38,
+    "logs_data_files": 40,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0244,
+    "code_nonmedia_byte_share": 0.029,
+    "tools": 1,
+    "problems": [
+      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-10: green · build + live ship 68% · 40 commits",
     "flagged": true,
@@ -188,31 +243,12 @@
         "commits": 40,
         "buildShip": 0.675
       }
-    ],
-    "cost": "Last 7 days: 20 steps, $0.00 known, 20 with no cost read.",
-    "noop": "No-op steps 10, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-11T06:00:21.507Z",
-    "files": 82,
-    "bytes": 157645,
-    "code_files": 2,
-    "code_test_files": 1,
-    "code_bytes": 4578,
-    "docs_files": 38,
-    "logs_data_files": 40,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0244,
-    "code_nonmedia_byte_share": 0.029,
-    "tools": 1,
-    "problems": [
-      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
-    "tools": [],
+    "tools": [
+      "todo-checklist"
+    ],
     "rejectedPlans": 0
   },
   "checkedServices": {
@@ -267,6 +303,11 @@
       {
         "id": "rp-21-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-21-l-todo-checklist",
+        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
