@@ -1,14 +1,15 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-11T06:00:19.746Z",
+  "at": "2026-12-11T06:52:31.205Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
     "rp-310-l-text-json-reconcile-check",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-310-s-build-tool",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -489,56 +490,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-310-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all); README.md (the host commits at most 4 files a step).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-10T21:55:53.928Z",
-      "counters": {
-        "observations": 180,
-        "failedAttempts": 5,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 6,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:124); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48656843221)",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T21:55:53.928Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:18a4e4373edad94d719e8c681ee17b9abfc1900ddf679e41878989306e4a198a",
-      "regressed": {
-        "at": "2026-12-10T19:45:18.731Z",
-        "input": "sha:0a38d688205a942d138888a919bad0c10e607e734763aa0ecb778d46c737fccc",
-        "was": "sha:fdd261e12023e2c69455e5cfa24ee8595a1b8bd24a23c5a27f4078845cd4961f"
-      },
-      "closedAt": "2026-12-10T21:55:53.928Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48656843221",
-        "ranAt": "2026-12-10T21:55:53.928Z",
-        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:124"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-10T19:45:18.731Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-310-l-hf-package-reconcile",
       "artifact": "hf-package-reconcile",
       "kind": "lab",
@@ -550,7 +501,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-11T03:01:53.423Z",
       "counters": {
-        "observations": 37,
+        "observations": 41,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -585,7 +536,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-11T03:01:53.423Z",
       "counters": {
-        "observations": 41,
+        "observations": 45,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -622,7 +573,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-11T03:01:53.423Z",
       "counters": {
-        "observations": 13,
+        "observations": 17,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -646,6 +597,47 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-310-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: index.html (its write did not land in the repository); input.txt (its write did not land in the repository); cli.out (its write did not land in the repository)…",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T02:42:18.890Z",
+      "lastObservedAt": "2026-12-11T06:37:15.801Z",
+      "counters": {
+        "observations": 182,
+        "failedAttempts": 6,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 7,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T06:37:15.801Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-11T06:37:15.801Z",
+        "input": "sha:191ceec920143b7eac3e5ff6e662707024e48a041010c07849a4f7a85f454a35",
+        "was": "sha:18a4e4373edad94d719e8c681ee17b9abfc1900ddf679e41878989306e4a198a"
+      },
+      "recurredAt": "2026-12-11T06:37:15.801Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -656,14 +648,14 @@
       "firstFailureAt": "2026-12-10T13:14:59.468Z",
       "lastObservedAt": "2026-12-10T13:14:59.468Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -680,13 +672,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-310-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-09T06:41:37.852Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, api.delx.ai).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-310-s-pay-outside",
       "play": "pay-outside",
@@ -768,6 +753,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-11T06:00:21.440Z",
+    "files": 541,
+    "bytes": 1933633,
+    "code_files": 49,
+    "code_test_files": 18,
+    "code_bytes": 392697,
+    "docs_files": 226,
+    "logs_data_files": 263,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 3,
+    "code_file_share": 0.0906,
+    "code_nonmedia_byte_share": 0.2031,
+    "tools": 16,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-10: red · build + live ship 39%, under 50% · 148 commits",
     "flagged": true,
@@ -814,26 +816,7 @@
         "commits": 148,
         "buildShip": 0.3918918918918919
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 6, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-11T06:00:21.440Z",
-    "files": 541,
-    "bytes": 1933633,
-    "code_files": 49,
-    "code_test_files": 18,
-    "code_bytes": 392697,
-    "docs_files": 226,
-    "logs_data_files": 263,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 3,
-    "code_file_share": 0.0906,
-    "code_nonmedia_byte_share": 0.2031,
-    "tools": 16,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -880,11 +863,11 @@
         "day": "2026-12-11",
         "eligible": true,
         "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
+        "state": "led",
+        "tool": "text-json-reconcile-check",
+        "reason": null,
         "commit": null,
-        "at": 1796963148557
+        "at": 1796970981728
       }
     ]
   },
@@ -916,6 +899,11 @@
       {
         "id": "rp-310-l-text-json-reconcile-check",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
