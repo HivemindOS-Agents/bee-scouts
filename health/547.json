@@ -1,16 +1,25 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-11T19:59:43.370Z",
-  "step": null,
+  "at": "2026-12-11T20:16:30.321Z",
+  "step": {
+    "id": "hl-547-t-f213afe6",
+    "kind": "selfTest",
+    "tool": "blank-run-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/blank-run-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-11T20:16:30.321Z"
+  },
   "reasons": [
     "rp-547-l-bom-lint",
     "rp-547-l-consecutive-blank-lines-lint",
     "rp-547-l-duplicate-line-locate",
     "rp-547-l-final-newline-lint",
-    "rp-547-s-publish-dataset"
+    "rp-547-t-blank-run-lint",
+    "rp-547-s-publish-dataset",
+    "failing: blank-run-lint x2"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1021,7 +1030,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1056,7 +1065,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1091,7 +1100,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1126,7 +1135,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1148,6 +1157,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-547-t-blank-run-lint",
+      "artifact": "blank-run-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: findings-second-run {'tool': 'blank-run-lint', 'file': 'two.txt', 'strict': False, 'valid': False, 'allow_all': False, 'max_blank': 2, 'finding_count': 1, 'findings': [{'file': 'two.txt', 'line'",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T19:28:31.000Z",
+      "lastObservedAt": "2026-12-11T19:45:04.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T19:45:04.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f86917f67",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1434,7 +1484,7 @@
         "tool": "artifact-link-lint",
         "reason": null,
         "commit": null,
-        "at": 1797018245385
+        "at": 1797019221987
       }
     ]
   },
@@ -1476,6 +1526,11 @@
       {
         "id": "rp-547-l-final-newline-lint",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-blank-run-lint",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
