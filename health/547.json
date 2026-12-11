@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-11T20:52:37.714Z",
+  "at": "2026-12-11T23:03:53.525Z",
   "step": null,
   "reasons": [
     "rp-547-l-bom-lint",
@@ -10,7 +10,8 @@
     "rp-547-l-final-newline-lint",
     "rp-547-t-blank-run-lint",
     "rp-547-s-publish-dataset",
-    "failing: blank-run-lint x3"
+    "failing: blank-run-lint x3",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
   "ignored": 0,
@@ -1023,7 +1024,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 15,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1058,7 +1059,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 15,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1093,7 +1094,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 15,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1128,7 +1129,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 15,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1163,7 +1164,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-11T20:18:25.000Z",
       "counters": {
-        "observations": 3,
+        "observations": 13,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1185,7 +1186,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 3
+        "seen": 13
       },
       "reopenOn": "2026-12-12T20:18:25.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1204,7 +1205,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 1,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1238,14 +1239,14 @@
       "firstFailureAt": "2026-12-11T18:23:13.888Z",
       "lastObservedAt": "2026-12-11T18:23:13.888Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1295,13 +1296,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-09T22:55:35.443Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: coinsbridge.online).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
