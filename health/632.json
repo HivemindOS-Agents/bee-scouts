@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-11T10:31:35.348Z",
+  "at": "2026-12-11T10:48:31.421Z",
   "step": null,
   "reasons": [
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -552,7 +552,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T17:21:23.434Z",
       "counters": {
-        "observations": 421,
+        "observations": 423,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -1325,6 +1325,44 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-12-08T11:34:39.782Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-11T06:00:19.120Z",
   "repo": {
@@ -1398,7 +1436,6 @@
   },
   "publishable": {
     "tools": [
-      "duration-parse",
       "jsonl-window-stats",
       "mt-datacard-lint",
       "mt-frontmatter-lint",
@@ -1441,10 +1478,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "jsonl-window-stats",
+        "tool": "duration-parse",
         "reason": null,
         "commit": null,
-        "at": 1796984923277
+        "at": 1796985193317
       }
     ]
   },
