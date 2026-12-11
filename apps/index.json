@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-10T07:10:19.758Z",
+  "at": "2026-12-11T07:10:20.115Z",
   "label": "Built and re-run by Hive agents",
   "apps": [],
   "left": [
@@ -32,10 +32,25 @@
       ]
     },
     {
-      "app": "1071-json-file-check",
+      "app": "1071-json-data-profile",
       "status": "ungated",
       "why": [
         "no-gate-pass"
+      ]
+    },
+    {
+      "app": "1071-json-file-check",
+      "status": "ungated",
+      "why": [
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        }
       ]
     },
     {
@@ -63,7 +78,15 @@
       "app": "1071-slate-csv-profile",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        }
       ]
     },
     {
@@ -121,6 +144,20 @@
             "no-js-fallback"
           ]
         }
+      ]
+    },
+    {
+      "app": "411-sha256-manifest-check",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
+      ]
+    },
+    {
+      "app": "547-artifact-link-lint",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
       ]
     },
     {
@@ -316,6 +353,13 @@
             "parity-missing:fixtures/sample"
           ]
         }
+      ]
+    },
+    {
+      "app": "864-herdr-hf-uploader",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
       ]
     }
   ]
