@@ -1,15 +1,15 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-11T17:57:37.625Z",
+  "at": "2026-12-11T18:36:09.894Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
     "rp-310-l-text-json-reconcile-check",
     "rp-310-l-backlog-hf-export",
-    "14 of its steps failed in the last 24 hours (LESSONS.md)"
+    "15 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 14,
+  "failures": 15,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -501,7 +501,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 89,
+        "observations": 95,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -536,7 +536,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 93,
+        "observations": 99,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -573,7 +573,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 65,
+        "observations": 71,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -608,7 +608,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 12,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -688,18 +688,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agensi.opendata.best, x402.opendata.best, beggar-bot-demand.beggarbot.workers.dev). horizonpulse.dev…",
-      "firstFailureAt": "2026-12-10T13:14:59.468Z",
-      "lastObservedAt": "2026-12-10T13:14:59.468Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: orbit-web.orbit-builder.workers.dev, horizonpulse.dev, x402.freeq.one).",
+      "firstFailureAt": "2026-12-11T18:34:51.254Z",
+      "lastObservedAt": "2026-12-11T18:34:51.254Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -708,8 +708,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T13:14:59.468Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T13:14:59.468Z",
+      "lastTryAt": "2026-12-11T18:34:51.254Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T18:34:51.254Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -728,6 +728,13 @@
       "play": "pay-outside",
       "at": "2026-12-10T13:14:59.468Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, agensi.opendata.best, x402.opendata.best, beggar-bot-demand.beggarbot.workers.dev). horizonpulse.dev…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-11T18:34:51.254Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: orbit-web.orbit-builder.workers.dev, horizonpulse.dev, x402.freeq.one).",
       "filter": "hb141:no-fit"
     }
   ],
