@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-11T14:48:48.733Z",
+  "at": "2026-12-11T16:38:32.763Z",
   "step": null,
   "reasons": [
     "rp-632-t-duration-parse",
@@ -1260,7 +1260,7 @@
       "firstFailureAt": "2026-12-11T10:33:40.000Z",
       "lastObservedAt": "2026-12-11T10:52:14.000Z",
       "counters": {
-        "observations": 33,
+        "observations": 41,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1282,7 +1282,7 @@
         "id": "f86a06b01",
         "check": "fail app_manifest_parses :",
         "field": null,
-        "seen": 33
+        "seen": 41
       },
       "reopenOn": "2026-12-12T10:52:14.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1366,6 +1366,44 @@
         "wd-632-D22-tools/mt-code-masscheck/mass_check.py"
       ],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 4 episodes in 14 days (episodes 2, 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-12-08T11:34:39.782Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
+      ]
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
@@ -1486,7 +1524,7 @@
         "tool": "duration-parse",
         "reason": null,
         "commit": null,
-        "at": 1796999597894
+        "at": 1797006107234
       }
     ]
   },
