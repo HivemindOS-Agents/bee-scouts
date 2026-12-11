@@ -1,17 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-11T18:03:24.511Z",
+  "at": "2026-12-11T18:24:36.989Z",
   "step": null,
   "reasons": [
     "rp-547-l-bom-lint",
     "rp-547-l-consecutive-blank-lines-lint",
     "rp-547-l-duplicate-line-locate",
     "rp-547-l-final-newline-lint",
-    "rp-547-s-publish-dataset",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-547-s-publish-dataset"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1022,7 +1021,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 1,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1057,7 +1056,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 1,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1092,7 +1091,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 1,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1127,7 +1126,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-11T18:00:41.974Z",
       "counters": {
-        "observations": 1,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1157,18 +1156,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, agent402.tools, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.com, www.brainiac.soft…",
-      "firstFailureAt": "2026-12-10T06:36:22.453Z",
-      "lastObservedAt": "2026-12-10T06:36:22.453Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: paket.halowerk.com).",
+      "firstFailureAt": "2026-12-11T18:23:13.888Z",
+      "lastObservedAt": "2026-12-11T18:23:13.888Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1177,8 +1176,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T06:36:22.453Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T06:36:22.453Z",
+      "lastTryAt": "2026-12-11T18:23:13.888Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T18:23:13.888Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1237,6 +1236,13 @@
       "play": "pay-outside",
       "at": "2026-12-10T06:36:22.453Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, agent402.tools, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.com, www.brainiac.soft…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-11T18:23:13.888Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: paket.halowerk.com).",
       "filter": "hb141:no-fit"
     },
     {
