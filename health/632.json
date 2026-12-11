@@ -1,12 +1,12 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-11T00:08:57.116Z",
+  "status": "degraded",
+  "at": "2026-12-11T00:28:55.063Z",
   "step": null,
   "reasons": [
-    "rp-632-s-build-tool"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -552,7 +552,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T17:21:23.434Z",
       "counters": {
-        "observations": 358,
+        "observations": 360,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -1203,14 +1203,14 @@
       "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: README.md (its write did not land in the repository).",
+      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-10T17:04:10.514Z",
+      "lastObservedAt": "2026-12-11T00:13:22.861Z",
       "counters": {
-        "observations": 177,
-        "failedAttempts": 4,
-        "consecutive": 1,
+        "observations": 180,
+        "failedAttempts": 5,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 4,
@@ -1223,7 +1223,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T17:04:10.514Z",
+      "lastTryAt": "2026-12-11T00:13:22.861Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1233,9 +1233,9 @@
       },
       "recurredAt": "2026-12-10T17:04:10.514Z",
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1310,7 +1310,9 @@
     "elapsedMs": 3467,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D22-tools/mt-code-masscheck/mass_check.py"
+      ],
       "contradictions": []
     }
   },
@@ -1471,7 +1473,7 @@
         "tool": null,
         "reason": "the app it started in tools/literal-find-632/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796947522205
+        "at": 1796947780148
       }
     ]
   },
@@ -1517,8 +1519,8 @@
       },
       {
         "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
