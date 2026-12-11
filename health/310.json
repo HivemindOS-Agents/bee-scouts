@@ -1,12 +1,13 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-11T19:08:38.333Z",
+  "at": "2026-12-11T19:57:20.122Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
     "rp-310-l-text-json-reconcile-check",
     "rp-310-l-backlog-hf-export",
+    "rp-310-s-build-tool",
     "14 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 14,
@@ -501,7 +502,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 97,
+        "observations": 100,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -536,7 +537,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 101,
+        "observations": 104,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -573,7 +574,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 73,
+        "observations": 76,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -608,7 +609,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 20,
+        "observations": 23,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -635,20 +636,20 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
-      "cause": "Not committed by the host: SHA256SUMS (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all); GOAL.md (the host commits at most 4 files a step).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-11T17:26:10.486Z",
+      "lastObservedAt": "2026-12-11T19:42:08.119Z",
       "counters": {
-        "observations": 418,
-        "failedAttempts": 8,
-        "consecutive": 0,
+        "observations": 420,
+        "failedAttempts": 9,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 8,
+        "recurrences": 9,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -656,26 +657,17 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:136); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48836220363)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T17:26:10.486Z",
+      "lastTryAt": "2026-12-11T19:42:08.119Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "sha:cae7a015e654d91a0dc4d55a448f5295ebb9a5e9794c33520406af2ca5f84b6a",
       "regressed": {
-        "at": "2026-12-11T15:17:02.467Z",
-        "input": "sha:235778b535a38f3444e25bfc917fe887127ea94766343dddb6e0f61574995b05",
-        "was": "sha:9168a4cb601a0c36c7bf3f06049e023271501bf408d587777e3846f1ce4be1a7"
+        "at": "2026-12-11T19:42:08.119Z",
+        "input": "sha:f71eece64b9ef2b25d2d8133170a812c918965f5f7e34fea55b4955d94853fcc",
+        "was": "sha:cae7a015e654d91a0dc4d55a448f5295ebb9a5e9794c33520406af2ca5f84b6a"
       },
-      "closedAt": "2026-12-11T17:26:10.486Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48836220363",
-        "ranAt": "2026-12-11T17:26:10.486Z",
-        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:136"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-11T15:17:02.467Z",
+      "recurredAt": "2026-12-11T19:42:08.119Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -865,7 +857,6 @@
   "publishable": {
     "tools": [
       "backlog-csv-validator",
-      "backlog-hf-export",
       "dataset-card-check",
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
@@ -911,7 +902,7 @@
         "tool": "text-json-reconcile-check",
         "reason": null,
         "commit": null,
-        "at": 1797009945951
+        "at": 1797018102342
       }
     ]
   },
@@ -948,6 +939,11 @@
       {
         "id": "rp-310-l-backlog-hf-export",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
