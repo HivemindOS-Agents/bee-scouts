@@ -1,14 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-11T06:00:19.746Z",
+  "at": "2026-12-11T08:33:45.675Z",
   "step": null,
   "reasons": [
     "rp-547-l-artifact-link-lint",
     "rp-547-s-publish-dataset",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1017,9 +1017,9 @@
       "cause": "HiveOS Evidence Lab: the tool artifact-link-lint is claimed (README: self-test passes) but its proof bundle at c82fd33: tried, didn't hold · #864 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T23:49:10.732Z",
-      "lastObservedAt": "2026-12-10T23:49:10.732Z",
+      "lastObservedAt": "2026-12-11T05:51:35.161Z",
       "counters": {
-        "observations": 69,
+        "observations": 81,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1053,14 +1053,14 @@
       "firstFailureAt": "2026-12-10T06:36:22.453Z",
       "lastObservedAt": "2026-12-10T06:36:22.453Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1110,13 +1110,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-09T08:29:14.206Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: code.halowerk.com, coinsbridge.online).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1211,6 +1204,30 @@
   },
   "computers": [],
   "computersAt": "2026-12-11T05:51:33.663Z",
+  "repo": {
+    "at": "2026-12-11T06:00:22.005Z",
+    "files": 2916,
+    "bytes": 13724010,
+    "code_files": 212,
+    "code_test_files": 89,
+    "code_bytes": 1029234,
+    "docs_files": 1611,
+    "logs_data_files": 1053,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 6,
+    "code_file_share": 0.0727,
+    "code_nonmedia_byte_share": 0.1015,
+    "tools": 94,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-10: red · build + live ship 27%, under 50% · 189 commits",
     "flagged": true,
@@ -1257,32 +1274,6 @@
         "commits": 189,
         "buildShip": 0.2698412698412698
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 55, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-11T06:00:22.005Z",
-    "files": 2916,
-    "bytes": 13724010,
-    "code_files": 212,
-    "code_test_files": 89,
-    "code_bytes": 1029234,
-    "docs_files": 1611,
-    "logs_data_files": 1053,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 6,
-    "code_file_share": 0.0727,
-    "code_nonmedia_byte_share": 0.1015,
-    "tools": 94,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1336,7 +1327,7 @@
         "tool": "artifact-link-lint",
         "reason": null,
         "commit": null,
-        "at": 1796967289648
+        "at": 1796971227312
       }
     ]
   },
