@@ -1,14 +1,16 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-11T13:40:02.376Z",
+  "at": "2026-12-11T15:32:13.777Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
     "rp-310-l-text-json-reconcile-check",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-310-l-backlog-hf-export",
+    "rp-310-s-build-tool",
+    "14 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 14,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -498,9 +500,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-package-reconcile is claimed (README: self-test passes) but its proof bundle at dc49a55: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
-      "lastObservedAt": "2026-12-11T09:03:02.828Z",
+      "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 70,
+        "observations": 78,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -533,9 +535,9 @@
       "cause": "HiveOS Evidence Lab: the tool qwen-backlog-check is claimed (README: self-test passes) but its proof bundle at dbc54f6: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
-      "lastObservedAt": "2026-12-11T09:03:02.828Z",
+      "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 74,
+        "observations": 82,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -570,9 +572,9 @@
       "cause": "HiveOS Evidence Lab: the tool text-json-reconcile-check is claimed (README: self-test passes) but its proof bundle at 2eaa42e: tried, didn't hold · #632 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
-      "lastObservedAt": "2026-12-11T09:03:02.828Z",
+      "lastObservedAt": "2026-12-11T15:15:54.779Z",
       "counters": {
-        "observations": 46,
+        "observations": 54,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -596,23 +598,58 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-310-l-backlog-hf-export",
+      "artifact": "backlog-hf-export",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool backlog-hf-export is claimed (README: self-test passes) but its proof bundle at 930228e: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T15:15:54.779Z",
+      "lastObservedAt": "2026-12-11T15:15:54.779Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T15:15:54.779Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run step build:cd901660-8c49-49be-a27d-a8f49a8f4751:133.",
+      "cause": "Not committed by the host: SHA256SUMS (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-11T13:09:27.654Z",
+      "lastObservedAt": "2026-12-11T15:17:02.467Z",
       "counters": {
-        "observations": 339,
-        "failedAttempts": 7,
-        "consecutive": 0,
+        "observations": 341,
+        "failedAttempts": 8,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 7,
+        "recurrences": 8,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -620,30 +657,21 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:134); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48789235117)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T13:09:27.654Z",
+      "lastTryAt": "2026-12-11T15:17:02.467Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "sha:9168a4cb601a0c36c7bf3f06049e023271501bf408d587777e3846f1ce4be1a7",
       "regressed": {
-        "at": "2026-12-11T06:37:15.801Z",
-        "input": "sha:191ceec920143b7eac3e5ff6e662707024e48a041010c07849a4f7a85f454a35",
-        "was": "sha:18a4e4373edad94d719e8c681ee17b9abfc1900ddf679e41878989306e4a198a"
+        "at": "2026-12-11T15:17:02.467Z",
+        "input": "sha:235778b535a38f3444e25bfc917fe887127ea94766343dddb6e0f61574995b05",
+        "was": "sha:9168a4cb601a0c36c7bf3f06049e023271501bf408d587777e3846f1ce4be1a7"
       },
-      "closedAt": "2026-12-11T13:09:27.654Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48789235117",
-        "ranAt": "2026-12-11T13:09:27.654Z",
-        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:134"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-11T06:37:15.801Z",
+      "recurredAt": "2026-12-11T15:17:02.467Z",
       "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -749,7 +777,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T09:03:01.948Z",
+  "computersAt": "2026-12-11T15:15:51.592Z",
   "rateLimits": {
     "day": "2026-12-11",
     "hosts": [
@@ -829,12 +857,12 @@
   "publishable": {
     "tools": [
       "backlog-csv-validator",
-      "backlog-hf-export",
       "dataset-card-check",
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
       "hf-package-reconcile",
       "receipt-index",
+      "selftest-run-record",
       "text-json-reconcile-check"
     ],
     "rejectedPlans": 0
@@ -874,14 +902,19 @@
         "tool": "text-json-reconcile-check",
         "reason": null,
         "commit": null,
-        "at": 1796994539512
+        "at": 1797002192603
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "rp-310-s-build-tool",
+        "why": "an open money, security or identity repair (step-failed)"
+      }
+    ],
     "shown": [
       {
         "id": "rp-310-t-qwen-backlog-check",
@@ -905,6 +938,11 @@
       },
       {
         "id": "rp-310-l-text-json-reconcile-check",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-l-backlog-hf-export",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
