@@ -1,13 +1,12 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T13:45:48.217Z",
+  "at": "2026-12-11T16:26:02.780Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
-    "rp-411-s-build-tool",
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 12,
@@ -378,7 +377,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 249,
+        "observations": 261,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -595,9 +594,9 @@
       "cause": "HiveOS Evidence Lab: the tool inventory-to-hf-rows is claimed (README: self-test passes) but its proof bundle at b826f99: tried, didn't hold · #1071 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
-      "lastObservedAt": "2026-12-11T08:00:11.206Z",
+      "lastObservedAt": "2026-12-11T14:01:15.604Z",
       "counters": {
-        "observations": 80,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -630,9 +629,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-bundle-assemble is claimed (README: self-test passes) but its proof bundle at 39b408c: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T08:00:11.206Z",
+      "lastObservedAt": "2026-12-11T14:01:15.604Z",
       "counters": {
-        "observations": 54,
+        "observations": 66,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -665,9 +664,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-dataset-export is claimed (README: self-test passes) but its proof bundle at f65face: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T08:00:11.206Z",
+      "lastObservedAt": "2026-12-11T14:01:15.604Z",
       "counters": {
-        "observations": 54,
+        "observations": 66,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -700,9 +699,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-jsonl-normalize is claimed (README: self-test passes) but its proof bundle at f2ed200: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-11T08:00:11.206Z",
+      "lastObservedAt": "2026-12-11T14:01:15.604Z",
       "counters": {
-        "observations": 28,
+        "observations": 40,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -735,9 +734,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-rows-diff is claimed (README: self-test passes) but its proof bundle at 400fd5e: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-11T08:00:11.206Z",
+      "lastObservedAt": "2026-12-11T14:01:15.604Z",
       "counters": {
-        "observations": 28,
+        "observations": 40,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -764,17 +763,17 @@
       "id": "rp-411-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Could not read hf-trending-audit files (not in input, no fetch); wrote no guess, changed no files, claimed no pass.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-11T13:28:39.484Z",
+      "lastObservedAt": "2026-12-11T15:54:32.881Z",
       "counters": {
-        "observations": 420,
+        "observations": 492,
         "failedAttempts": 7,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 8,
@@ -785,16 +784,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:173); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48818907309)",
       "escalation": null,
-      "lastTryAt": "2026-12-11T13:28:39.484Z",
+      "lastTryAt": "2026-12-11T15:54:32.881Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:80eb07e597bf6b9fb8eb63f93fb8099f1e26b45d435cb19105f34b15bf4edc81",
       "regressed": {
         "at": "2026-12-11T13:28:39.484Z",
         "input": "steps-2026-11-30",
         "was": "sha:7429e199765dd95ac032b361ce8bbcbf325242098204a90a011db7aefef96426"
       },
+      "closedAt": "2026-12-11T15:54:32.881Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48818907309",
+        "ranAt": "2026-12-11T15:54:32.881Z",
+        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:173"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-11T13:28:39.484Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -914,7 +922,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T08:00:08.653Z",
+  "computersAt": "2026-12-11T14:01:13.269Z",
   "rateLimits": {
     "day": "2026-12-11",
     "hosts": [
@@ -1046,7 +1054,7 @@
         "tool": null,
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796995711822
+        "at": 1797004444859
       }
     ]
   },
@@ -1103,11 +1111,6 @@
       {
         "id": "rp-411-l-hf-rows-diff",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
