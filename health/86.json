@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T07:57:34.807Z",
+  "at": "2026-12-11T09:30:12.358Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
@@ -722,7 +722,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 8,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -757,7 +757,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 8,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -791,14 +791,14 @@
       "firstFailureAt": "2026-12-10T09:04:33.000Z",
       "lastObservedAt": "2026-12-10T09:04:33.000Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -815,13 +815,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-86-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-09T09:00:41.592Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-86-s-pay-outside",
       "play": "pay-outside",
@@ -1025,9 +1018,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/status-note/",
+        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796974010025
+        "at": 1796977711922
       }
     ]
   },
