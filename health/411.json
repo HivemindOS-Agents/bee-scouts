@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T13:43:46.479Z",
+  "at": "2026-12-11T13:45:48.217Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -378,7 +378,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 248,
+        "observations": 249,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -597,7 +597,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 79,
+        "observations": 80,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -632,7 +632,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 53,
+        "observations": 54,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -667,7 +667,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 53,
+        "observations": 54,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -702,7 +702,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -737,7 +737,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -772,7 +772,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-11T13:28:39.484Z",
       "counters": {
-        "observations": 414,
+        "observations": 420,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -808,18 +808,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, oden.on1.uno).",
-      "firstFailureAt": "2026-12-10T06:46:19.608Z",
-      "lastObservedAt": "2026-12-10T06:46:19.608Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best). agensi.opendata.best gave no price that matches its listing. Nothing was pa…",
+      "firstFailureAt": "2026-12-11T13:44:22.490Z",
+      "lastObservedAt": "2026-12-11T13:44:22.490Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -828,8 +828,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T06:46:19.608Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T06:46:19.608Z",
+      "lastTryAt": "2026-12-11T13:44:22.490Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T13:44:22.490Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -848,6 +848,13 @@
       "play": "pay-outside",
       "at": "2026-12-10T06:46:19.608Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, oden.on1.uno).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-11T13:44:22.490Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best). agensi.opendata.best gave no price that matches its listing. Nothing was pa…",
       "filter": "hb141:no-fit"
     }
   ],
