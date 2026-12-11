@@ -1,9 +1,17 @@
 {
   "agent": "632",
-  "status": "degraded",
-  "at": "2026-12-11T10:48:31.421Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-11T10:50:59.172Z",
+  "step": {
+    "id": "hl-632-t-ad161dbb",
+    "kind": "selfTest",
+    "tool": "duration-parse",
+    "play": "build",
+    "action": "Make the self-test of tools/duration-parse/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-11T10:50:58.938Z"
+  },
   "reasons": [
+    "rp-632-t-duration-parse",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -552,7 +560,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T17:21:23.434Z",
       "counters": {
-        "observations": 423,
+        "observations": 424,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -1247,6 +1255,47 @@
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
+      "id": "rp-632-t-duration-parse",
+      "artifact": "duration-parse",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL app_manifest_parses :: Expecting value: line 1 column 1 (char 0)",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T10:33:40.000Z",
+      "lastObservedAt": "2026-12-11T10:33:40.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T10:33:40.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f86a06b01",
+        "check": "fail app_manifest_parses :",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1481,7 +1530,7 @@
         "tool": "duration-parse",
         "reason": null,
         "commit": null,
-        "at": 1796985193317
+        "at": 1796986152949
       }
     ]
   },
@@ -1524,6 +1573,11 @@
         "id": "rp-632-t-opp-632-448",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-duration-parse",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
