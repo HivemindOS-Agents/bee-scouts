@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-10T22:46:35.232Z",
+  "at": "2026-12-11T01:13:31.667Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-10T16:44:44.975Z",
       "counters": {
-        "observations": 2319,
+        "observations": 2330,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-10T21:56:06.753Z",
       "counters": {
-        "observations": 2093,
+        "observations": 2137,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 287,
+        "observations": 298,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -544,9 +544,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-verify-unified is claimed (README: self-test passes) but its proof bundle at aea7968: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
-      "lastObservedAt": "2026-12-10T18:36:22.233Z",
+      "lastObservedAt": "2026-12-11T00:39:40.589Z",
       "counters": {
-        "observations": 26,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -599,6 +599,11 @@
       "lastTryAt": "2026-12-10T22:30:54.878Z",
       "receiver": null,
       "suspended": null,
+      "originalAssertion": {
+        "sha256": "28e20e475c9c6d0cb9b626e69652491bec330914cbc057d6e99eaa5e841b9362",
+        "ranAt": "2026-12-10T22:31:28.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-10T20:18:05.121Z",
         "receipts": [
@@ -671,18 +676,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-10T00:06:46.046Z",
+    "at": "2026-12-11T00:07:40.355Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 12 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 14 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 3057,
+    "elapsedMs": 2980,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -811,16 +816,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-08",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "herdr-5799-repro-checklist",
-        "reason": null,
-        "commit": null,
-        "at": 1796768332209
-      },
-      {
         "day": "2026-12-09",
         "eligible": true,
         "why": null,
@@ -839,6 +834,16 @@
         "reason": null,
         "commit": null,
         "at": 1796941820433
+      },
+      {
+        "day": "2026-12-11",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796951529024
       }
     ]
   },
