@@ -1,10 +1,12 @@
 {
   "agent": "21",
-  "status": "ok",
-  "at": "2026-12-10T06:00:19.732Z",
+  "status": "repairing",
+  "at": "2026-12-11T00:40:40.145Z",
   "step": null,
-  "reasons": [],
-  "failures": 0,
+  "reasons": [
+    "rp-21-s-build-tool"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -21,7 +23,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 249,
+        "observations": 319,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -51,14 +53,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run step build:973e6a37-c47e-4811-9910-64447ef0147a:12.",
+      "cause": "Could not run the todo_checklist self-test; static reading only, no edits, nothing posted.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T00:02:08.794Z",
-      "lastObservedAt": "2026-12-10T00:11:06.548Z",
+      "lastObservedAt": "2026-12-11T00:09:57.430Z",
       "counters": {
-        "observations": 221,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 362,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -71,20 +73,20 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T00:11:06.548Z",
+      "lastTryAt": "2026-12-11T00:09:57.430Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
-    "at": "2026-12-10T00:10:17.902Z",
+    "at": "2026-12-11T00:09:15.454Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -94,7 +96,7 @@
       "D8"
     ],
     "requests": 10,
-    "elapsedMs": 3194,
+    "elapsedMs": 2919,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -139,7 +141,26 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T03:19:31.435Z",
+  "computersAt": "2026-12-10T21:46:46.890Z",
+  "repo": {
+    "at": "2026-12-10T06:00:20.870Z",
+    "files": 71,
+    "bytes": 146669,
+    "code_files": 2,
+    "code_test_files": 1,
+    "code_bytes": 4578,
+    "docs_files": 33,
+    "logs_data_files": 35,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 1,
+    "code_file_share": 0.0282,
+    "code_nonmedia_byte_share": 0.0312,
+    "tools": 1,
+    "problems": [
+      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-09: red · build + live ship 38%, under 50% · 32 commits",
     "flagged": true,
@@ -186,27 +207,6 @@
         "commits": 32,
         "buildShip": 0.375
       }
-    ],
-    "cost": "Last 7 days: 18 steps, $0.00 known, 18 with no cost read.",
-    "noop": "No-op steps 10, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-10T06:00:20.870Z",
-    "files": 71,
-    "bytes": 146669,
-    "code_files": 2,
-    "code_test_files": 1,
-    "code_bytes": 4578,
-    "docs_files": 33,
-    "logs_data_files": 35,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0.0282,
-    "code_nonmedia_byte_share": 0.0312,
-    "tools": 1,
-    "problems": [
-      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -239,6 +239,16 @@
         "reason": "no tool of it has a passing runner self-test",
         "commit": null,
         "at": 1796861455909
+      },
+      {
+        "day": "2026-12-11",
+        "eligible": false,
+        "why": "no tool whose runner passed",
+        "state": "skipped",
+        "tool": null,
+        "reason": "no tool of it has a passing runner self-test",
+        "commit": null,
+        "at": 1796947787025
       }
     ]
   },
@@ -254,8 +264,8 @@
       },
       {
         "id": "rp-21-s-build-tool",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
