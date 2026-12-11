@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T05:03:50.093Z",
-  "step": {
-    "id": "hl-86-t-d5cd42e2",
-    "kind": "selfTest",
-    "tool": "status-note",
-    "play": "build",
-    "action": "Make the self-test of tools/status-note/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-11T05:03:50.093Z"
-  },
+  "at": "2026-12-11T05:35:02.667Z",
+  "step": null,
   "reasons": [
     "rp-86-t-status-note",
     "rp-86-l-presence-audit",
@@ -692,13 +685,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-11T05:04:52.448Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T04:02:49.000Z",
+      "lastTryAt": "2026-12-11T05:04:52.448Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -724,7 +717,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -759,7 +752,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1027,9 +1020,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/status-note/",
         "commit": null,
-        "at": 1796961710740
+        "at": 1796965469499
       }
     ]
   },
