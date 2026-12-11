@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T07:26:39.634Z",
-  "step": {
-    "id": "hl-86-t-f3d7dcad",
-    "kind": "selfTest",
-    "tool": "status-note",
-    "play": "build",
-    "action": "Make the check of tools/status-note/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-11T07:24:31.522Z"
-  },
+  "at": "2026-12-11T07:57:34.807Z",
+  "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-workflow-sync-check"
@@ -729,7 +722,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 7,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -764,7 +757,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 7,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -863,6 +856,51 @@
       "noRepair": [],
       "contradictions": []
     }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-22T00:16:58.208Z",
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
+    "refusals": 5,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
+    "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-11T04:32:47.102Z",
@@ -987,9 +1025,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/status-note/",
         "commit": null,
-        "at": 1796970174839
+        "at": 1796974010025
       }
     ]
   },
