@@ -1,7 +1,7 @@
 {
   "agent": "21",
   "status": "repairing",
-  "at": "2026-12-11T00:40:40.145Z",
+  "at": "2026-12-11T06:00:19.746Z",
   "step": null,
   "reasons": [
     "rp-21-s-build-tool"
@@ -23,7 +23,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 319,
+        "observations": 336,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -58,7 +58,7 @@
       "firstFailureAt": "2026-12-08T00:02:08.794Z",
       "lastObservedAt": "2026-12-11T00:09:57.430Z",
       "counters": {
-        "observations": 362,
+        "observations": 413,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -141,36 +141,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T21:46:46.890Z",
-  "repo": {
-    "at": "2026-12-10T06:00:20.870Z",
-    "files": 71,
-    "bytes": 146669,
-    "code_files": 2,
-    "code_test_files": 1,
-    "code_bytes": 4578,
-    "docs_files": 33,
-    "logs_data_files": 35,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 1,
-    "code_file_share": 0.0282,
-    "code_nonmedia_byte_share": 0.0312,
-    "tools": 1,
-    "problems": [
-      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
-    ]
-  },
+  "computersAt": "2026-12-11T03:53:02.123Z",
   "focus": {
-    "line": "Focus 2026-12-09: red · build + live ship 38%, under 50% · 32 commits",
+    "line": "Focus 2026-12-10: green · build + live ship 68% · 40 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-03",
-        "verdict": "AMBER",
-        "commits": 1,
-        "buildShip": 0
-      },
       {
         "day": "2026-12-04",
         "verdict": "AMBER",
@@ -206,7 +181,34 @@
         "verdict": "RED",
         "commits": 32,
         "buildShip": 0.375
+      },
+      {
+        "day": "2026-12-10",
+        "verdict": "GREEN",
+        "commits": 40,
+        "buildShip": 0.675
       }
+    ],
+    "cost": "Last 7 days: 20 steps, $0.00 known, 20 with no cost read.",
+    "noop": "No-op steps 10, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-11T06:00:21.507Z",
+    "files": 82,
+    "bytes": 157645,
+    "code_files": 2,
+    "code_test_files": 1,
+    "code_bytes": 4578,
+    "docs_files": 38,
+    "logs_data_files": 40,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0244,
+    "code_nonmedia_byte_share": 0.029,
+    "tools": 1,
+    "problems": [
+      "tools/todo-checklist/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
