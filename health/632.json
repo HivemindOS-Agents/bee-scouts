@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-11T18:40:50.460Z",
+  "at": "2026-12-11T18:42:51.960Z",
   "step": null,
   "reasons": [
     "rp-632-t-duration-parse",
@@ -1211,7 +1211,7 @@
       "firstFailureAt": "2026-12-11T10:33:40.000Z",
       "lastObservedAt": "2026-12-11T10:52:14.000Z",
       "counters": {
-        "observations": 50,
+        "observations": 51,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1233,7 +1233,7 @@
         "id": "f86a06b01",
         "check": "fail app_manifest_parses :",
         "field": null,
-        "seen": 50
+        "seen": 51
       },
       "reopenOn": "2026-12-12T10:52:14.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1252,7 +1252,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-11T18:25:27.708Z",
       "counters": {
-        "observations": 236,
+        "observations": 237,
         "failedAttempts": 9,
         "consecutive": 1,
         "sameCause": 1,
@@ -1288,18 +1288,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com).",
-      "firstFailureAt": "2026-12-11T12:01:34.792Z",
-      "lastObservedAt": "2026-12-11T12:01:34.792Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: search.cyberwarex.com, agent402.tools, agentsvc.io, 1gateway.dev, via-router.floot.app). 1gateway.dev gave no price th…",
+      "firstFailureAt": "2026-12-11T18:41:30.921Z",
+      "lastObservedAt": "2026-12-11T18:41:30.921Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1308,8 +1308,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T12:01:34.792Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T12:01:34.792Z",
+      "lastTryAt": "2026-12-11T18:41:30.921Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T18:41:30.921Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1335,6 +1335,13 @@
       "play": "pay-outside",
       "at": "2026-12-11T12:01:34.792Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-11T18:41:30.921Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: search.cyberwarex.com, agent402.tools, agentsvc.io, 1gateway.dev, via-router.floot.app). 1gateway.dev gave no price th…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1477,6 +1484,7 @@
       "opendesign-models-dev-632",
       "opp-632-450",
       "opp-632-462",
+      "opp-632-471",
       "yaml-lint-632"
     ],
     "rejectedPlans": 0
