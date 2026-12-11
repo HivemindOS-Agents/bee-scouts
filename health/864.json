@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-11T10:27:07.378Z",
+  "at": "2026-12-11T10:43:36.785Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -233,7 +233,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-10T21:56:06.753Z",
       "counters": {
-        "observations": 2293,
+        "observations": 2294,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -329,7 +329,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 371,
+        "observations": 372,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +546,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-11T06:59:14.276Z",
       "counters": {
-        "observations": 110,
+        "observations": 111,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -629,7 +629,7 @@
       "firstFailureAt": "2026-12-11T06:59:14.276Z",
       "lastObservedAt": "2026-12-11T06:59:14.276Z",
       "counters": {
-        "observations": 18,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -656,13 +656,13 @@
       "id": "rp-864-t-hf-upload-asis",
       "artifact": "hf-upload-asis",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL cli fetch-only exit0",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T09:24:21.000Z",
-      "lastObservedAt": "2026-12-11T09:56:57.000Z",
+      "lastObservedAt": "2026-12-11T10:27:12.509Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -673,44 +673,27 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-11T09:56:25.269Z"
+        "state": "unknown",
+        "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48758875549)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-11T09:56:57.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "c19b29a8d8238f1cd2f4c4809a31032257848ca6",
-      "fingerprint": {
-        "id": "fda09d090",
-        "check": "fail cli fetch-only exit#",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-11T09:56:57.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48758875549",
-        "ranAt": "2026-12-11T09:56:57.000Z",
-        "sha": "c19b29a8d8238f1cd2f4c4809a31032257848ca6"
-      },
-      "originalAssertion": {
-        "sha256": "813abfe5a5f5b5c80a76f1250b8679dbe6f1ca10d1874f7b6022af2399a71433",
-        "ranAt": "2026-12-11T09:56:57.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-11T09:56:57.000Z",
-        "input": "c19b29a8d8238f1cd2f4c4809a31032257848ca6",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48758875549",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-11T10:27:12.509Z",
+        "receipts": [
+          "rp-864-t-hf-upload-asis--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -968,6 +951,11 @@
         "id": "rp-864-l-dsh-tracing-plugin-skeleton",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-864-t-hf-upload-asis",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
