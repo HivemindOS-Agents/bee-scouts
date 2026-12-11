@@ -1,13 +1,12 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T13:26:05.506Z",
+  "at": "2026-12-11T13:57:47.282Z",
   "step": null,
   "reasons": [
-    "rp-86-l-presence-audit",
-    "rp-86-t-status-json"
+    "rp-86-l-presence-audit"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -270,11 +269,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-10T13:00:40.949Z",
+      "lastObservedAt": "2026-12-11T13:27:02.369Z",
       "counters": {
-        "observations": 129,
-        "failedAttempts": 10,
-        "consecutive": 10,
+        "observations": 130,
+        "failedAttempts": 11,
+        "consecutive": 11,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -287,7 +286,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T13:00:40.949Z",
+      "lastTryAt": "2026-12-11T13:27:02.369Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -722,7 +721,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 19,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -798,7 +797,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 5,
+        "observations": 6,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -857,10 +856,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-11T12:55:37.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -1148,8 +1153,8 @@
       },
       {
         "id": "rp-86-t-status-json",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
