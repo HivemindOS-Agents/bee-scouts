@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T06:00:19.746Z",
+  "at": "2026-12-11T06:57:02.593Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -375,7 +375,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 213,
+        "observations": 217,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -594,7 +594,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-11T01:49:57.345Z",
       "counters": {
-        "observations": 44,
+        "observations": 48,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -629,7 +629,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T01:49:57.345Z",
       "counters": {
-        "observations": 18,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -664,7 +664,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T01:49:57.345Z",
       "counters": {
-        "observations": 18,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -748,14 +748,14 @@
       "firstFailureAt": "2026-12-10T06:46:19.608Z",
       "lastObservedAt": "2026-12-10T06:46:19.608Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -772,13 +772,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-09T06:38:07.022Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, api.agentmercantile.com, quartermaster.surewhynot.app). quartermaster.surewhynot.…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -868,6 +861,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-11T06:00:21.375Z",
+    "files": 652,
+    "bytes": 2125001,
+    "code_files": 60,
+    "code_test_files": 23,
+    "code_bytes": 364536,
+    "docs_files": 285,
+    "logs_data_files": 303,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 4,
+    "code_file_share": 0.092,
+    "code_nonmedia_byte_share": 0.1715,
+    "tools": 23,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-10: red · build + live ship 39%, under 50% · 198 commits",
     "flagged": true,
@@ -914,26 +924,7 @@
         "commits": 198,
         "buildShip": 0.3939393939393939
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-11T06:00:21.375Z",
-    "files": 652,
-    "bytes": 2125001,
-    "code_files": 60,
-    "code_test_files": 23,
-    "code_bytes": 364536,
-    "docs_files": 285,
-    "logs_data_files": 303,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 4,
-    "code_file_share": 0.092,
-    "code_nonmedia_byte_share": 0.1715,
-    "tools": 23,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
