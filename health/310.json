@@ -1,12 +1,19 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-11T01:25:46.282Z",
-  "step": null,
+  "at": "2026-12-11T01:42:10.006Z",
+  "step": {
+    "id": "hl-310-t-0caa4678",
+    "kind": "selfTest",
+    "tool": "qwen-backlog-check",
+    "play": "build",
+    "action": "Make the self-test of tools/qwen-backlog-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-11T01:42:10.006Z"
+  },
   "reasons": [
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -249,19 +256,19 @@
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
       "kind": "selfTest",
-      "state": "OPEN",
-      "failureClass": "TEST_FAILED",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e2). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpvo90a97e/missingcol.json'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T11:47:23.000Z",
-      "lastObservedAt": "2026-12-07T13:23:49.562Z",
+      "lastObservedAt": "2026-12-11T01:11:17.000Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 1,
-        "consecutive": 0,
+        "observations": 4,
+        "failedAttempts": 2,
+        "consecutive": 1,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 1,
         "sameCauseRun": 1
       },
@@ -272,9 +279,15 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T13:56:33.249Z",
+      "lastTryAt": "2026-12-11T01:11:17.000Z",
       "receiver": null,
       "suspended": null,
+      "fingerprint": {
+        "id": "f27a77dbc",
+        "check": "filenotfounderror",
+        "field": null,
+        "seen": 1
+      },
       "originalAssertion": {
         "sha256": "ebddab938ce92865fbb4fd9e423fa0ce16498be7d139e33b420496cd4fd0df2d",
         "ranAt": "2026-12-07T15:35:44.000Z",
@@ -583,7 +596,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-10T20:51:37.176Z",
       "counters": {
-        "observations": 18,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
