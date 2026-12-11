@@ -1,12 +1,12 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-11T01:50:04.809Z",
+  "at": "2026-12-11T06:00:19.746Z",
   "step": null,
   "reasons": [
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -552,7 +552,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T17:21:23.434Z",
       "counters": {
-        "observations": 365,
+        "observations": 392,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -1206,15 +1206,15 @@
       "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-11T01:34:48.051Z",
+      "lastObservedAt": "2026-12-11T04:08:03.197Z",
       "counters": {
-        "observations": 186,
-        "failedAttempts": 6,
-        "consecutive": 3,
-        "sameCause": 2,
+        "observations": 215,
+        "failedAttempts": 8,
+        "consecutive": 5,
+        "sameCause": 4,
         "acknowledgedFailed": 0,
         "recurrences": 4,
-        "sameCauseRun": 2
+        "sameCauseRun": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1223,7 +1223,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (6 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).\n- 2026-12-09T11:38:44.951Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1094]\n- 2026-12-09T13:25:50.016Z passed (not yet delivered):  [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1098]\n- 2026-12-10T17:04:10.514Z failed (not yet delivered): Not committed by the host: README.md (its write did not land in the repository). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1136]\n- 2026-12-11T00:13:22.861Z failed (not yet delivered): Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026). [note:1796948002861]\n- 2026-12-11T01:34:48.051Z failed (not yet delivered): Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026). [note:1796952888051]",
-      "lastTryAt": "2026-12-11T01:34:48.051Z",
+      "lastTryAt": "2026-12-11T04:08:03.197Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1232,7 +1232,7 @@
         "was": "sha:c1f4d099702c534a1686edd318e93ae4b0c530c3ccb4d92d5e02b08e1d18611c"
       },
       "recurredAt": "2026-12-10T17:04:10.514Z",
-      "reopenOn": "2026-12-12T01:34:48.051Z",
+      "reopenOn": "2026-12-12T04:08:03.197Z",
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
@@ -1355,38 +1355,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T23:48:04.724Z",
-  "repo": {
-    "at": "2026-12-10T06:00:21.337Z",
-    "files": 2748,
-    "bytes": 15678454,
-    "code_files": 165,
-    "code_test_files": 67,
-    "code_bytes": 902170,
-    "docs_files": 1506,
-    "logs_data_files": 1015,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 8,
-    "code_file_share": 0.06,
-    "code_nonmedia_byte_share": 0.0971,
-    "tools": 63,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
-    ]
-  },
+  "computersAt": "2026-12-11T06:00:19.120Z",
   "focus": {
-    "line": "Focus 2026-12-09: red · build + live ship 31%, under 50% · 408 commits",
+    "line": "Focus 2026-12-10: red · build + live ship 39%, under 50% · 210 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-03",
-        "verdict": "RED",
-        "commits": 212,
-        "buildShip": 0.4528301886792453
-      },
       {
         "day": "2026-12-04",
         "verdict": "RED",
@@ -1422,7 +1395,36 @@
         "verdict": "RED",
         "commits": 408,
         "buildShip": 0.3137254901960784
+      },
+      {
+        "day": "2026-12-10",
+        "verdict": "RED",
+        "commits": 210,
+        "buildShip": 0.38571428571428573
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 42, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-11T06:00:21.694Z",
+    "files": 2819,
+    "bytes": 15880551,
+    "code_files": 171,
+    "code_test_files": 70,
+    "code_bytes": 943536,
+    "docs_files": 1539,
+    "logs_data_files": 1046,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 9,
+    "code_file_share": 0.0607,
+    "code_nonmedia_byte_share": 0.0994,
+    "tools": 66,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1473,7 +1475,7 @@
         "tool": null,
         "reason": "the app it started in tools/literal-find-632/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796947780148
+        "at": 1796965993527
       }
     ]
   },
