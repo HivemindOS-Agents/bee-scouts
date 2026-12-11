@@ -1,10 +1,18 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-11T09:39:07.215Z",
-  "step": null,
+  "at": "2026-12-11T09:55:27.314Z",
+  "step": {
+    "id": "hl-864-t-d1492560",
+    "kind": "selfTest",
+    "tool": "hf-upload-asis",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-upload-asis/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-11T09:55:27.314Z"
+  },
   "reasons": [
     "rp-864-s-tell-agents",
+    "rp-864-t-hf-upload-asis",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -233,7 +241,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-10T21:56:06.753Z",
       "counters": {
-        "observations": 2290,
+        "observations": 2291,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -329,7 +337,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 368,
+        "observations": 369,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +554,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-11T06:59:14.276Z",
       "counters": {
-        "observations": 107,
+        "observations": 108,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -629,7 +637,7 @@
       "firstFailureAt": "2026-12-11T06:59:14.276Z",
       "lastObservedAt": "2026-12-11T06:59:14.276Z",
       "counters": {
-        "observations": 15,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -651,6 +659,47 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-864-t-hf-upload-asis",
+      "artifact": "hf-upload-asis",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL cli fetch-only exit0",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T09:24:21.000Z",
+      "lastObservedAt": "2026-12-11T09:24:21.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T09:24:21.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fda09d090",
+        "check": "fail cli fetch-only exit#",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -908,6 +957,11 @@
         "id": "rp-864-l-dsh-tracing-plugin-skeleton",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-864-t-hf-upload-asis",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
