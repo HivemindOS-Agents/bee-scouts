@@ -1,11 +1,10 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T09:30:12.358Z",
+  "at": "2026-12-11T11:19:51.627Z",
   "step": null,
   "reasons": [
-    "rp-86-l-presence-audit",
-    "rp-86-l-workflow-sync-check"
+    "rp-86-l-presence-audit"
   ],
   "failures": 0,
   "ignored": 0,
@@ -720,9 +719,9 @@
       "cause": "HiveOS Evidence Lab: the tool presence-audit is claimed (README: self-test passes) but its proof bundle at 77de645: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
-      "lastObservedAt": "2026-12-11T04:32:47.907Z",
+      "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 11,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -749,15 +748,56 @@
       "id": "rp-86-l-workflow-sync-check",
       "artifact": "workflow-sync-check",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool workflow-sync-check is claimed (README: self-test passes) but its proof bundle at d93840d: tried, didn't hold · #864 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
-      "lastObservedAt": "2026-12-11T04:32:47.907Z",
+      "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 11,
+        "observations": 14,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
+      "escalation": null,
+      "lastTryAt": "2026-12-11T10:48:40.743Z",
+      "receiver": null,
+      "suspended": null,
+      "closedAt": "2026-12-11T10:48:40.743Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-11T10:48:40.743Z"
+      },
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-86-l-status-note",
+      "artifact": "status-note",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-11T10:48:40.743Z",
+      "lastObservedAt": "2026-12-11T10:48:40.743Z",
+      "counters": {
+        "observations": 1,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -772,13 +812,13 @@
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T04:32:47.907Z",
+      "lastTryAt": "2026-12-11T10:48:40.743Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -896,7 +936,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-11T04:32:47.102Z",
+  "computersAt": "2026-12-11T10:48:40.177Z",
   "rateLimits": {
     "day": "2026-12-11",
     "hosts": [
@@ -1020,7 +1060,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796977711922
+        "at": 1796986153370
       }
     ]
   },
@@ -1060,9 +1100,9 @@
         "cause_class": "defect"
       },
       {
-        "id": "rp-86-l-workflow-sync-check",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
+        "id": "rp-86-l-status-note",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
