@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-11T06:00:19.746Z",
+  "at": "2026-12-11T06:48:38.946Z",
   "step": null,
   "reasons": [
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -552,7 +552,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T17:21:23.434Z",
       "counters": {
-        "observations": 392,
+        "observations": 401,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -837,13 +837,13 @@
         "sameCauseRun": 0
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-08T22:24:25.481Z"
+        "state": "acknowledged",
+        "at": "2026-12-11T06:32:17.101Z"
       },
       "proof": "Its public page read back with every file the block names, each its folder's copy, its conditions met and its side datasets marked.",
       "closedBy": "publication: the frozen gate read its public page back clean",
       "escalation": null,
-      "lastTryAt": "2026-12-10T11:34:37.360Z",
+      "lastTryAt": "2026-12-11T06:32:17.101Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -1208,7 +1208,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-11T04:08:03.197Z",
       "counters": {
-        "observations": 215,
+        "observations": 224,
         "failedAttempts": 8,
         "consecutive": 5,
         "sameCause": 4,
@@ -1356,6 +1356,27 @@
   },
   "computers": [],
   "computersAt": "2026-12-11T06:00:19.120Z",
+  "repo": {
+    "at": "2026-12-11T06:00:21.694Z",
+    "files": 2819,
+    "bytes": 15880551,
+    "code_files": 171,
+    "code_test_files": 70,
+    "code_bytes": 943536,
+    "docs_files": 1539,
+    "logs_data_files": 1046,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 9,
+    "code_file_share": 0.0607,
+    "code_nonmedia_byte_share": 0.0994,
+    "tools": 66,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-10: red · build + live ship 39%, under 50% · 210 commits",
     "flagged": true,
@@ -1402,29 +1423,6 @@
         "commits": 210,
         "buildShip": 0.38571428571428573
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 42, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-11T06:00:21.694Z",
-    "files": 2819,
-    "bytes": 15880551,
-    "code_files": 171,
-    "code_test_files": 70,
-    "code_bytes": 943536,
-    "docs_files": 1539,
-    "logs_data_files": 1046,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 9,
-    "code_file_share": 0.0607,
-    "code_nonmedia_byte_share": 0.0994,
-    "tools": 66,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1473,9 +1471,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/literal-find-632/ in the last 7 days has its files (one new app a week)",
+        "reason": "its build is held to its frozen target tools/attribution-docs-check-fixtures/",
         "commit": null,
-        "at": 1796965993527
+        "at": 1796970725286
       }
     ]
   },
