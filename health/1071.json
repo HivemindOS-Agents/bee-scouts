@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-10T17:34:20.300Z",
+  "at": "2026-12-11T00:00:27.120Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile"
@@ -1274,7 +1274,7 @@
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
       "lastObservedAt": "2026-12-10T17:32:15.958Z",
       "counters": {
-        "observations": 1,
+        "observations": 82,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1349,60 +1349,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-10T00:12:05.403Z",
+    "at": "2026-12-11T00:00:12.261Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 9,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
       "detail": "Its repair of oak-release-check has 18 failed attempts, 8 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3556,
+    "requests": 23,
+    "elapsedMs": 3888,
     "intake": {
       "mode": "observe",
       "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-1071-D22-tools/mt-data-csv-profile/csv_profile.py",
-          "released": "rp-1071-t-mt-data-csv-profile"
-        }
-      ]
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
+      "contradictions": []
     }
   },
   "computers": [
@@ -1425,18 +1387,12 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-10T17:32:15.004Z",
+  "computersAt": "2026-12-11T00:00:19.906Z",
   "rateLimits": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
-        "today": 0,
-        "week": 1,
-        "rising": false
-      },
-      {
-        "host": "insights4vc.substack.com",
         "today": 0,
         "week": 1,
         "rising": false
@@ -1561,7 +1517,7 @@
         "tool": "json-file-check",
         "reason": null,
         "commit": null,
-        "at": 1796923969177
+        "at": 1796933954822
       }
     ]
   },
