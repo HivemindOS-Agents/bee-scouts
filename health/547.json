@@ -1,13 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-10T20:47:51.437Z",
+  "at": "2026-12-11T00:05:41.674Z",
   "step": null,
   "reasons": [
+    "rp-547-l-artifact-link-lint",
     "rp-547-s-publish-dataset",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1007,6 +1008,41 @@
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
+      "id": "rp-547-l-artifact-link-lint",
+      "artifact": "artifact-link-lint",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool artifact-link-lint is claimed (README: self-test passes) but its proof bundle at c82fd33: tried, didn't hold · #864 could not re-run it on 2026-12-10.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T23:49:10.732Z",
+      "lastObservedAt": "2026-12-10T23:49:10.732Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-10T23:49:10.732Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-547-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1119,21 +1155,24 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-10T00:01:16.499Z",
+    "at": "2026-12-11T00:05:31.952Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 6,
     "top": {
       "check": "D22",
       "subject": "tools/mt-search-vowel-line-search/vowel_line_search.py",
       "detail": "A step said it built tools/mt-search-vowel-line-search/vowel_line_search.py; it is not in the commit."
     },
     "notChecked": [],
-    "requests": 22,
-    "elapsedMs": 3610,
+    "requests": 23,
+    "elapsedMs": 3882,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-547-D22-tools/mt-search-vowel-line-search/vowel_line_search.py",
+        "wd-547-D22-tools/mt-search-uppercase-line-search/uppercase_line_search.py"
+      ],
       "contradictions": []
     }
   },
@@ -1171,7 +1210,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T17:48:15.774Z",
+  "computersAt": "2026-12-10T23:49:09.575Z",
   "repo": {
     "at": "2026-12-10T06:00:21.342Z",
     "files": 2872,
@@ -1246,6 +1285,7 @@
   },
   "publishable": {
     "tools": [
+      "artifact-link-lint",
       "consonant-line-search",
       "digit-line-search",
       "length-line-search",
@@ -1294,7 +1334,7 @@
         "tool": "consonant-line-search",
         "reason": null,
         "commit": null,
-        "at": 1796934725702
+        "at": 1796943571751
       }
     ]
   },
@@ -1317,6 +1357,11 @@
         "id": "rp-547-t-fixed-string-search",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-l-artifact-link-lint",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
