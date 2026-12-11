@@ -1,11 +1,9 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-11T22:36:19.422Z",
+  "status": "degraded",
+  "at": "2026-12-11T22:57:56.590Z",
   "step": null,
   "reasons": [
-    "rp-632-t-duration-parse",
-    "failing: duration-parse x2",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -13,47 +11,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-632-s-media",
-      "artifact": "media",
-      "kind": "step:media",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Judge gave none for this failed media step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-17T03:26:45.397Z",
-      "lastObservedAt": "2026-11-17T03:26:45.397Z",
-      "counters": {
-        "observations": 133,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "host: play paused (B-51: no picture before launch)",
-      "escalation": null,
-      "lastTryAt": "2026-11-17T03:26:45.397Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-18T13:04:17.703Z",
-      "closedRecord": {
-        "kind": "release",
-        "ref": null,
-        "ranAt": "2026-11-18T13:04:17.703Z"
-      },
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
     {
       "id": "rp-632-t-run-record-lint-dataset-export",
       "artifact": "run-record-lint-dataset-export",
@@ -1202,17 +1159,17 @@
       "id": "rp-632-t-duration-parse",
       "artifact": "duration-parse",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL app_manifest_parses :: Expecting value: line 1 column 1 (char 0)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T10:33:40.000Z",
-      "lastObservedAt": "2026-12-11T10:52:14.000Z",
+      "lastObservedAt": "2026-12-11T22:53:52.000Z",
       "counters": {
-        "observations": 70,
+        "observations": 77,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 2,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -1223,18 +1180,37 @@
         "at": "2026-12-11T10:51:43.578Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48893101164)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/duration-parse/. It stays parked until its files change. Latest cause: FAIL app_manifest_parses :: Expecting value: line 1 column 1 (char 0)\n- 2026-12-11T10:33:40.000Z failed (not yet delivered): FAIL app_manifest_parses :: Expecting value: line 1 column 1 (char 0) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48764743390]\n- 2026-12-11T10:52:14.000Z failed: FAIL app_manifest_parses :: Expecting value: line 1 column 1 (char 0) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48767690308]",
-      "lastTryAt": "2026-12-11T10:52:14.000Z",
+      "lastTryAt": "2026-12-11T22:53:52.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "f08c613ced89b8bd8a47b3d8f2052dcdb655a107",
       "fingerprint": {
         "id": "f86a06b01",
         "check": "fail app_manifest_parses :",
         "field": null,
-        "seen": 70
+        "seen": 77
       },
-      "reopenOn": "2026-12-12T10:52:14.000Z",
+      "closedAt": "2026-12-11T22:53:52.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48893101164",
+        "ranAt": "2026-12-11T22:53:52.000Z",
+        "sha": "f08c613ced89b8bd8a47b3d8f2052dcdb655a107"
+      },
+      "originalAssertion": {
+        "sha256": "aac644a34f865bc29f085f2a3a9e314ccd79a13a52606556dcca54d7fcdc8308",
+        "ranAt": "2026-12-11T22:53:52.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-11T22:53:52.000Z",
+        "input": "f08c613ced89b8bd8a47b3d8f2052dcdb655a107",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48893101164",
+        "verdict": "closed"
+      },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1536,7 +1512,7 @@
         "tool": "duration-parse",
         "reason": null,
         "commit": null,
-        "at": 1797028463342
+        "at": 1797029777925
       }
     ]
   },
@@ -1579,11 +1555,6 @@
         "id": "rp-632-t-opp-632-448",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-t-duration-parse",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
