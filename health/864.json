@@ -1,13 +1,14 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-11T18:45:52.058Z",
+  "at": "2026-12-11T18:49:30.305Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-pay-outside",
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -233,7 +234,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-10T21:56:06.753Z",
       "counters": {
-        "observations": 2329,
+        "observations": 2331,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -329,7 +330,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 407,
+        "observations": 409,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +547,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-11T13:09:03.378Z",
       "counters": {
-        "observations": 146,
+        "observations": 148,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -629,7 +630,7 @@
       "firstFailureAt": "2026-12-11T06:59:14.276Z",
       "lastObservedAt": "2026-12-11T13:09:03.378Z",
       "counters": {
-        "observations": 54,
+        "observations": 56,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -704,34 +705,38 @@
       "id": "rp-864-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
-      "firstFailureAt": "2026-12-11T12:20:44.576Z",
-      "lastObservedAt": "2026-12-11T12:20:44.576Z",
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T13:10:08.120Z",
+      "lastObservedAt": "2026-12-11T18:48:04.175Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 23,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 2,
+        "sameCauseRun": 2,
         "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T12:20:44.576Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T12:20:44.576Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-11T18:48:04.175Z",
+      "receiver": null,
+      "suspended": null,
+      "recurredAt": "2026-12-11T18:48:04.175Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -961,6 +966,11 @@
         "id": "rp-864-t-hf-upload-asis",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
