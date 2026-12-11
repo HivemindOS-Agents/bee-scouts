@@ -1,14 +1,13 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T06:00:19.746Z",
+  "at": "2026-12-11T06:05:33.593Z",
   "step": null,
   "reasons": [
-    "rp-86-t-status-note",
     "rp-86-l-presence-audit",
     "rp-86-l-workflow-sync-check"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -700,10 +699,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-11T05:05:30.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-86-l-presence-audit",
@@ -717,7 +722,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -752,7 +757,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T04:32:47.907Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -910,6 +915,25 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-11T06:00:23.923Z",
+    "files": 959,
+    "bytes": 4366232,
+    "code_files": 71,
+    "code_test_files": 28,
+    "code_bytes": 381398,
+    "docs_files": 480,
+    "logs_data_files": 389,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 5,
+    "code_file_share": 0.074,
+    "code_nonmedia_byte_share": 0.129,
+    "tools": 28,
+    "problems": [
+      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-10: red · build + live ship 30%, under 50% · 125 commits",
     "flagged": true,
@@ -956,27 +980,6 @@
         "commits": 125,
         "buildShip": 0.304
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 8, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-11T06:00:23.923Z",
-    "files": 959,
-    "bytes": 4366232,
-    "code_files": 71,
-    "code_test_files": 28,
-    "code_bytes": 381398,
-    "docs_files": 480,
-    "logs_data_files": 389,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 5,
-    "code_file_share": 0.074,
-    "code_nonmedia_byte_share": 0.129,
-    "tools": 28,
-    "problems": [
-      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1055,8 +1058,8 @@
       },
       {
         "id": "rp-86-t-status-note",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-86-l-presence-audit",
