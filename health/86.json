@@ -1,12 +1,20 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T11:19:51.627Z",
-  "step": null,
+  "at": "2026-12-11T12:53:48.570Z",
+  "step": {
+    "id": "hl-86-t-e91016ea",
+    "kind": "selfTest",
+    "tool": "status-json",
+    "play": "build",
+    "action": "Make the self-test of tools/status-json/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-11T12:53:48.570Z"
+  },
   "reasons": [
-    "rp-86-l-presence-audit"
+    "rp-86-l-presence-audit",
+    "rp-86-t-status-json"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -721,7 +729,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 15,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -797,7 +805,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 1,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -819,6 +827,47 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-86-t-status-json",
+      "artifact": "status-json",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL 57. quiet json scan mixed exit1 parse",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T11:52:53.000Z",
+      "lastObservedAt": "2026-12-11T11:52:53.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T11:52:53.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f68afa957",
+        "check": "fail #. quiet json scan mixed exit# parse",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -1060,7 +1109,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796986153370
+        "at": 1796989918177
       }
     ]
   },
@@ -1103,6 +1152,11 @@
         "id": "rp-86-l-status-note",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-86-t-status-json",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
