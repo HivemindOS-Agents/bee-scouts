@@ -1,12 +1,20 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T16:26:02.780Z",
-  "step": null,
+  "at": "2026-12-11T22:05:25.388Z",
+  "step": {
+    "id": "hl-411-t-2bcfde08",
+    "kind": "selfTest",
+    "tool": "hf-tool-inventory",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-tool-inventory/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-11T22:05:25.388Z"
+  },
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
+    "rp-411-t-hf-tool-inventory",
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 12,
@@ -377,7 +385,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 261,
+        "observations": 289,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -594,9 +602,9 @@
       "cause": "HiveOS Evidence Lab: the tool inventory-to-hf-rows is claimed (README: self-test passes) but its proof bundle at b826f99: tried, didn't hold · #1071 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
-      "lastObservedAt": "2026-12-11T14:01:15.604Z",
+      "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 92,
+        "observations": 120,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -629,9 +637,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-bundle-assemble is claimed (README: self-test passes) but its proof bundle at 39b408c: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T14:01:15.604Z",
+      "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 66,
+        "observations": 94,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -664,9 +672,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-dataset-export is claimed (README: self-test passes) but its proof bundle at f65face: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T14:01:15.604Z",
+      "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 66,
+        "observations": 94,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -699,9 +707,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-jsonl-normalize is claimed (README: self-test passes) but its proof bundle at f2ed200: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-11T14:01:15.604Z",
+      "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 40,
+        "observations": 68,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -734,9 +742,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-rows-diff is claimed (README: self-test passes) but its proof bundle at 400fd5e: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-11T14:01:15.604Z",
+      "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 40,
+        "observations": 68,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -810,6 +818,47 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-411-t-hf-tool-inventory",
+      "artifact": "hf-tool-inventory",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL README mentions flags",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T21:34:17.000Z",
+      "lastObservedAt": "2026-12-11T21:34:17.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T21:34:17.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f436e49ed",
+        "check": "fail readme mentions flags",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -820,14 +869,14 @@
       "firstFailureAt": "2026-12-11T13:44:22.490Z",
       "lastObservedAt": "2026-12-11T13:44:22.490Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -844,13 +893,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-09T21:58:15.767Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, x402.iafri.com, tanod.dev). agensi.opendata.best gave no price that matches…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -922,7 +964,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T14:01:13.269Z",
+  "computersAt": "2026-12-11T20:12:22.942Z",
   "rateLimits": {
     "day": "2026-12-11",
     "hosts": [
@@ -1054,7 +1096,7 @@
         "tool": null,
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797004444859
+        "at": 1797024718277
       }
     ]
   },
@@ -1111,6 +1153,11 @@
       {
         "id": "rp-411-l-hf-rows-diff",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-t-hf-tool-inventory",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
