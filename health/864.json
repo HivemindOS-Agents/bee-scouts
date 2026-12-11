@@ -1,11 +1,12 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-11T18:49:30.305Z",
+  "at": "2026-12-11T19:37:29.565Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-s-pay-outside",
+    "rp-864-l-hf-upload-asis",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -234,7 +235,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-10T21:56:06.753Z",
       "counters": {
-        "observations": 2331,
+        "observations": 2334,
         "failedAttempts": 10,
         "consecutive": 10,
         "sameCause": 1,
@@ -330,7 +331,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 409,
+        "observations": 412,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -545,9 +546,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-verify-unified is claimed (README: self-test passes) but its proof bundle at aea7968: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
-      "lastObservedAt": "2026-12-11T13:09:03.378Z",
+      "lastObservedAt": "2026-12-11T19:21:18.426Z",
       "counters": {
-        "observations": 148,
+        "observations": 151,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -628,9 +629,9 @@
       "cause": "HiveOS Evidence Lab: the tool dsh-tracing-plugin-skeleton is claimed (README: self-test passes) but its proof bundle at f2823e0: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T06:59:14.276Z",
-      "lastObservedAt": "2026-12-11T13:09:03.378Z",
+      "lastObservedAt": "2026-12-11T19:21:18.426Z",
       "counters": {
-        "observations": 56,
+        "observations": 59,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -713,7 +714,7 @@
       "firstFailureAt": "2026-12-02T13:10:08.120Z",
       "lastObservedAt": "2026-12-11T18:48:04.175Z",
       "counters": {
-        "observations": 23,
+        "observations": 26,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -737,6 +738,76 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-864-l-herdr-publish-status",
+      "artifact": "herdr-publish-status",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool herdr-publish-status is claimed (README: self-test passes) but its proof bundle at 40a9d2b: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-11T19:21:18.426Z",
+      "lastObservedAt": "2026-12-11T19:21:18.426Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T19:21:18.426Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-864-l-hf-upload-asis",
+      "artifact": "hf-upload-asis",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T19:21:18.426Z",
+      "lastObservedAt": "2026-12-11T19:21:18.426Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T19:21:18.426Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     }
   ],
   "policySkips": [
@@ -970,6 +1041,16 @@
       {
         "id": "rp-864-s-pay-outside",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-l-herdr-publish-status",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
+      },
+      {
+        "id": "rp-864-l-hf-upload-asis",
+        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
