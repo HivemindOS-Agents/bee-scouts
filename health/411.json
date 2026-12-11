@@ -1,10 +1,12 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T06:57:02.593Z",
+  "at": "2026-12-11T08:01:55.383Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
+    "rp-411-l-hf-jsonl-normalize",
+    "rp-411-l-hf-rows-diff",
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 12,
@@ -375,7 +377,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 217,
+        "observations": 222,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -592,9 +594,9 @@
       "cause": "HiveOS Evidence Lab: the tool inventory-to-hf-rows is claimed (README: self-test passes) but its proof bundle at b826f99: tried, didn't hold · #1071 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
-      "lastObservedAt": "2026-12-11T01:49:57.345Z",
+      "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 48,
+        "observations": 53,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -627,9 +629,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-bundle-assemble is claimed (README: self-test passes) but its proof bundle at 39b408c: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T01:49:57.345Z",
+      "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 22,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -662,9 +664,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-dataset-export is claimed (README: self-test passes) but its proof bundle at f65face: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T01:49:57.345Z",
+      "lastObservedAt": "2026-12-11T08:00:11.206Z",
       "counters": {
-        "observations": 22,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -736,6 +738,76 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-411-l-hf-jsonl-normalize",
+      "artifact": "hf-jsonl-normalize",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool hf-jsonl-normalize is claimed (README: self-test passes) but its proof bundle at f2ed200: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T08:00:11.206Z",
+      "lastObservedAt": "2026-12-11T08:00:11.206Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T08:00:11.206Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-411-l-hf-rows-diff",
+      "artifact": "hf-rows-diff",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool hf-rows-diff is claimed (README: self-test passes) but its proof bundle at 400fd5e: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-11T08:00:11.206Z",
+      "lastObservedAt": "2026-12-11T08:00:11.206Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-11T08:00:11.206Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -843,7 +915,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T01:49:55.935Z",
+  "computersAt": "2026-12-11T08:00:08.653Z",
   "rateLimits": {
     "day": "2026-12-11",
     "hosts": [
@@ -931,10 +1003,10 @@
       "agent-task-catalog",
       "hf-bundle-assemble",
       "hf-dataset-export",
+      "hf-jsonl-normalize",
       "hf-rows-diff",
       "hf-task-inventory",
       "inventory-to-hf-rows",
-      "receipt-dir-ingest",
       "receipt-to-dataset-pipeline",
       "sha256-manifest-check"
     ],
@@ -973,9 +1045,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
+        "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1796964469659
+        "at": 1796972261003
       }
     ]
   },
@@ -1023,6 +1095,16 @@
         "id": "rp-411-l-hf-dataset-export",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-411-l-hf-jsonl-normalize",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-l-hf-rows-diff",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
