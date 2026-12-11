@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-11T06:00:19.746Z",
+  "at": "2026-12-11T12:34:11.068Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1273,9 +1273,9 @@
       "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: tried, didn't hold · #411 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
-      "lastObservedAt": "2026-12-11T00:00:20.739Z",
+      "lastObservedAt": "2026-12-11T12:01:36.874Z",
       "counters": {
-        "observations": 164,
+        "observations": 244,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1368,39 +1368,6 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [
     {
       "name": "issue-watch",
@@ -1421,7 +1388,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-11T00:00:19.906Z",
+  "computersAt": "2026-12-11T12:01:36.154Z",
   "rateLimits": {
     "day": "2026-12-11",
     "hosts": [
@@ -1432,6 +1399,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-11T06:00:21.664Z",
+    "files": 2584,
+    "bytes": 10999674,
+    "code_files": 213,
+    "code_test_files": 99,
+    "code_bytes": 1127721,
+    "docs_files": 1379,
+    "logs_data_files": 959,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 8,
+    "code_file_share": 0.0824,
+    "code_nonmedia_byte_share": 0.1403,
+    "tools": 92,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-10: red · build + live ship 49%, under 50% · 380 commits",
@@ -1479,26 +1463,7 @@
         "commits": 380,
         "buildShip": 0.48947368421052634
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 59, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-11T06:00:21.664Z",
-    "files": 2584,
-    "bytes": 10999674,
-    "code_files": 213,
-    "code_test_files": 99,
-    "code_bytes": 1127721,
-    "docs_files": 1379,
-    "logs_data_files": 959,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 8,
-    "code_file_share": 0.0824,
-    "code_nonmedia_byte_share": 0.1403,
-    "tools": 92,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1551,7 +1516,7 @@
         "tool": "gleam-version-guard",
         "reason": null,
         "commit": null,
-        "at": 1796968781936
+        "at": 1796991535406
       }
     ]
   },
