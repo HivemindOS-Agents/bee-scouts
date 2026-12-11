@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T15:31:17.453Z",
-  "step": {
-    "id": "hl-86-t-9b9dd845",
-    "kind": "selfTest",
-    "tool": "status-json",
-    "play": "build",
-    "action": "Make the check of tools/status-json/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-11T15:31:17.453Z"
-  },
+  "at": "2026-12-11T16:03:21.012Z",
+  "step": null,
   "reasons": [
     "rp-86-l-presence-audit"
   ],
@@ -728,7 +721,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 23,
+        "observations": 24,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -804,7 +797,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-11T10:48:40.743Z",
       "counters": {
-        "observations": 9,
+        "observations": 10,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1117,9 +1110,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/status-json/",
         "commit": null,
-        "at": 1796999391326
+        "at": 1797003122289
       }
     ]
   },
