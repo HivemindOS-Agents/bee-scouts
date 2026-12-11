@@ -1,16 +1,15 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T22:21:26.231Z",
+  "at": "2026-12-11T22:37:39.236Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
-    "rp-411-t-hf-tool-inventory",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -378,7 +377,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 290,
+        "observations": 291,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -597,7 +596,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 121,
+        "observations": 122,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -632,7 +631,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 95,
+        "observations": 96,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -667,7 +666,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 95,
+        "observations": 96,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -702,7 +701,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 69,
+        "observations": 70,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -737,7 +736,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 69,
+        "observations": 70,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -814,17 +813,17 @@
       "id": "rp-411-t-hf-tool-inventory",
       "artifact": "hf-tool-inventory",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL README mentions flags",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T21:34:17.000Z",
-      "lastObservedAt": "2026-12-11T21:34:17.000Z",
+      "lastObservedAt": "2026-12-11T22:06:42.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -835,16 +834,35 @@
         "at": "2026-12-11T22:06:14.412Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48885747052)",
       "escalation": null,
-      "lastTryAt": "2026-12-11T22:06:14.412Z",
+      "lastTryAt": "2026-12-11T22:06:42.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "29dd47ca1e49bc359bbbbe125b5f780ee0b69e67",
       "fingerprint": {
         "id": "f436e49ed",
         "check": "fail readme mentions flags",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-11T22:06:42.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48885747052",
+        "ranAt": "2026-12-11T22:06:42.000Z",
+        "sha": "29dd47ca1e49bc359bbbbe125b5f780ee0b69e67"
+      },
+      "originalAssertion": {
+        "sha256": "e815dfa8b6c8ee765c93772a2c74d14e2ef3074daccefb0b381f256842b46d5b",
+        "ranAt": "2026-12-11T22:06:42.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-11T22:06:42.000Z",
+        "input": "29dd47ca1e49bc359bbbbe125b5f780ee0b69e67",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48885747052",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1048,6 +1066,7 @@
       "hf-jsonl-normalize",
       "hf-rows-diff",
       "hf-task-inventory",
+      "hf-tool-inventory",
       "inventory-to-hf-rows",
       "receipt-to-dataset-pipeline",
       "sha256-manifest-check"
@@ -1146,11 +1165,6 @@
       {
         "id": "rp-411-l-hf-rows-diff",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-t-hf-tool-inventory",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
