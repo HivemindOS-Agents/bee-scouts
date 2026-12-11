@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-11T11:09:12.201Z",
+  "at": "2026-12-11T12:02:57.426Z",
   "step": null,
   "reasons": [
     "rp-632-t-duration-parse",
@@ -552,11 +552,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-10T17:21:23.434Z",
+      "lastObservedAt": "2026-12-11T11:10:18.683Z",
       "counters": {
-        "observations": 426,
-        "failedAttempts": 8,
-        "consecutive": 8,
+        "observations": 438,
+        "failedAttempts": 9,
+        "consecutive": 9,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -569,7 +569,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T17:21:23.434Z",
+      "lastTryAt": "2026-12-11T11:10:18.683Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1260,7 +1260,7 @@
       "firstFailureAt": "2026-12-11T10:33:40.000Z",
       "lastObservedAt": "2026-12-11T10:52:14.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 13,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1282,7 +1282,7 @@
         "id": "f86a06b01",
         "check": "fail app_manifest_parses :",
         "field": null,
-        "seen": 2
+        "seen": 13
       },
       "reopenOn": "2026-12-12T10:52:14.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1296,18 +1296,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
-      "firstFailureAt": "2026-12-10T06:49:47.811Z",
-      "lastObservedAt": "2026-12-10T06:49:47.811Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com).",
+      "firstFailureAt": "2026-12-11T12:01:34.792Z",
+      "lastObservedAt": "2026-12-11T12:01:34.792Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1316,8 +1316,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T06:49:47.811Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T06:49:47.811Z",
+      "lastTryAt": "2026-12-11T12:01:34.792Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T12:01:34.792Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1343,6 +1343,13 @@
       "play": "pay-outside",
       "at": "2026-12-10T06:49:47.811Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-11T12:01:34.792Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1407,7 +1414,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T06:00:19.120Z",
+  "computersAt": "2026-12-11T12:01:07.465Z",
   "repo": {
     "at": "2026-12-11T06:00:21.694Z",
     "files": 2819,
@@ -1524,7 +1531,7 @@
         "tool": "duration-parse",
         "reason": null,
         "commit": null,
-        "at": 1796987260076
+        "at": 1796989469797
       }
     ]
   },
