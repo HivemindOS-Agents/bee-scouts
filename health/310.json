@@ -1,9 +1,17 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-11T01:58:20.524Z",
-  "step": null,
+  "at": "2026-12-11T02:13:41.893Z",
+  "step": {
+    "id": "hl-310-t-0caa4678",
+    "kind": "selfTest",
+    "tool": "qwen-backlog-check",
+    "play": "build",
+    "action": "Make the self-test of tools/qwen-backlog-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-11T02:13:41.893Z"
+  },
   "reasons": [
+    "failing: qwen-backlog-check x2",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -252,16 +260,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
-      "cause": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpvo90a97e/missingcol.json'",
+      "cause": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp7h4n01wa/report.json'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T11:47:23.000Z",
-      "lastObservedAt": "2026-12-11T01:11:17.000Z",
+      "lastObservedAt": "2026-12-11T01:43:45.000Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 2,
-        "consecutive": 1,
+        "observations": 5,
+        "failedAttempts": 3,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 1,
         "sameCauseRun": 1
       },
@@ -272,14 +280,14 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T01:11:17.000Z",
+      "lastTryAt": "2026-12-11T01:43:45.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f27a77dbc",
         "check": "filenotfounderror",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "originalAssertion": {
         "sha256": "ebddab938ce92865fbb4fd9e423fa0ce16498be7d139e33b420496cd4fd0df2d",
@@ -589,7 +597,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-10T20:51:37.176Z",
       "counters": {
-        "observations": 20,
+        "observations": 21,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
