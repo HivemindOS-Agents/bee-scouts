@@ -1,12 +1,12 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-10T17:19:43.996Z",
+  "at": "2026-12-11T00:08:57.116Z",
   "step": null,
   "reasons": [
     "rp-632-s-build-tool"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -550,11 +550,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-10T08:46:48.130Z",
+      "lastObservedAt": "2026-12-10T17:21:23.434Z",
       "counters": {
-        "observations": 329,
-        "failedAttempts": 7,
-        "consecutive": 7,
+        "observations": 358,
+        "failedAttempts": 8,
+        "consecutive": 8,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -567,7 +567,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T08:46:48.130Z",
+      "lastTryAt": "2026-12-10T17:21:23.434Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1208,7 +1208,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-10T17:04:10.514Z",
       "counters": {
-        "observations": 148,
+        "observations": 177,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1296,18 +1296,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-10T00:15:13.619Z",
+    "at": "2026-12-11T00:04:21.953Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 10,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 6 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 7 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 26,
-    "elapsedMs": 3058,
+    "requests": 24,
+    "elapsedMs": 3467,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1353,7 +1353,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-10T11:34:38.314Z",
+  "computersAt": "2026-12-10T23:48:04.724Z",
   "repo": {
     "at": "2026-12-10T06:00:21.337Z",
     "files": 2748,
@@ -1430,6 +1430,7 @@
       "mt-frontmatter-lint",
       "opendesign-models-dev-632",
       "opp-632-450",
+      "opp-632-462",
       "wordfreq-632",
       "yaml-lint-632"
     ],
@@ -1442,16 +1443,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-08",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "mt-json-lint",
-        "reason": null,
-        "commit": null,
-        "at": 1796769647503
-      },
       {
         "day": "2026-12-09",
         "eligible": true,
@@ -1470,7 +1461,17 @@
         "tool": "opp-632-462",
         "reason": null,
         "commit": null,
-        "at": 1796922212215
+        "at": 1796927361136
+      },
+      {
+        "day": "2026-12-11",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/literal-find-632/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1796947522205
       }
     ]
   },
