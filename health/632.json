@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-11T09:10:56.848Z",
+  "at": "2026-12-11T09:13:19.637Z",
   "step": null,
   "reasons": [
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -552,7 +552,7 @@
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
       "lastObservedAt": "2026-12-10T17:21:23.434Z",
       "counters": {
-        "observations": 410,
+        "observations": 411,
         "failedAttempts": 8,
         "consecutive": 8,
         "sameCause": 1,
@@ -1200,17 +1200,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "PARKED",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-11T04:08:03.197Z",
+      "lastObservedAt": "2026-12-11T08:55:42.103Z",
       "counters": {
-        "observations": 233,
+        "observations": 234,
         "failedAttempts": 8,
-        "consecutive": 5,
+        "consecutive": 0,
         "sameCause": 4,
         "acknowledgedFailed": 0,
         "recurrences": 4,
@@ -1221,18 +1221,27 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1146); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48749280770)",
       "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (6 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).\n- 2026-12-09T11:38:44.951Z failed (not yet delivered): Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1094]\n- 2026-12-09T13:25:50.016Z passed (not yet delivered):  [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1098]\n- 2026-12-10T17:04:10.514Z failed (not yet delivered): Not committed by the host: README.md (its write did not land in the repository). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1136]\n- 2026-12-11T00:13:22.861Z failed (not yet delivered): Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026). [note:1796948002861]\n- 2026-12-11T01:34:48.051Z failed (not yet delivered): Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026). [note:1796952888051]",
-      "lastTryAt": "2026-12-11T04:08:03.197Z",
+      "lastTryAt": "2026-12-11T08:55:42.103Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:53d87d48bebc9b1dcfed72b4b6a2f86489839573583f5853507e7ad7ac908a86",
       "regressed": {
         "at": "2026-12-10T17:04:10.514Z",
         "input": "sha:2171dfdb402342d169f0e05a9c89aeb343636431daa17cf3244715bfffbdae13",
         "was": "sha:c1f4d099702c534a1686edd318e93ae4b0c530c3ccb4d92d5e02b08e1d18611c"
       },
+      "closedAt": "2026-12-11T08:55:42.103Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48749280770",
+        "ranAt": "2026-12-11T08:55:42.103Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1146"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-10T17:04:10.514Z",
-      "reopenOn": "2026-12-12T04:08:03.197Z",
+      "reopenOn": null,
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
@@ -1427,6 +1436,7 @@
   },
   "publishable": {
     "tools": [
+      "jsonl-window-stats",
       "mt-datacard-lint",
       "mt-frontmatter-lint",
       "opendesign-models-dev-632",
@@ -1472,7 +1482,7 @@
         "tool": "jsonl-window-stats",
         "reason": null,
         "commit": null,
-        "at": 1796979342103
+        "at": 1796980305560
       }
     ]
   },
@@ -1514,11 +1524,6 @@
       {
         "id": "rp-632-t-opp-632-448",
         "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
     ],
