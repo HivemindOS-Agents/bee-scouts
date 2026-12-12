@@ -1,0 +1,35 @@
+{
+  "day": "2026-12-11",
+  "at": "2026-12-12T00:30:20.171Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#86: pass, skipped: the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "#310: FAIL, the wrap of tools/text-json-reconcile-check/ led a step and nothing was committed",
+        "#411: pass, skipped: its health loop holds this step to tools/hf-tool-inventory/",
+        "#547: pass, app wrap of tools/artifact-link-lint/",
+        "#632: pass, app wrap of tools/duration-parse/"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-10 11 alarms, 2026-12-11 19"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
