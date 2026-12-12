@@ -1,14 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T11:06:34.476Z",
+  "at": "2026-12-12T11:22:42.887Z",
   "step": {
-    "id": "hl-547-t-ce982828",
+    "id": "hl-547-t-f213afe6",
     "kind": "selfTest",
-    "tool": "hr-space-lint",
+    "tool": "blank-run-lint",
     "play": "build",
-    "action": "Make the self-test of tools/hr-space-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-12T11:06:34.476Z"
+    "action": "Make the self-test of tools/blank-run-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T11:22:42.887Z"
   },
   "reasons": [
     "rp-547-l-bom-lint",
@@ -16,7 +16,6 @@
     "rp-547-l-final-newline-lint",
     "rp-547-l-crlf-lint",
     "rp-547-l-blank-run-lint",
-    "rp-547-t-heading-space-lint",
     "rp-547-t-hr-space-lint",
     "rp-547-s-publish-dataset"
   ],
@@ -949,7 +948,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 98,
+        "observations": 99,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1025,7 +1024,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 98,
+        "observations": 99,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1060,7 +1059,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 98,
+        "observations": 99,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1130,7 +1129,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 67,
+        "observations": 68,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1165,7 +1164,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T10:35:32.000Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1187,7 +1186,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1212,7 +1211,7 @@
       "firstFailureAt": "2026-12-12T06:16:33.819Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 22,
+        "observations": 23,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1331,10 +1330,16 @@
         "field": null,
         "seen": 2
       },
+      "testEditHold": {
+        "since": "2026-12-12T10:51:46.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-547-t-hr-space-lint",
@@ -1357,13 +1362,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-12T11:07:20.704Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T10:18:48.000Z",
+      "lastTryAt": "2026-12-12T11:07:20.704Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1651,7 +1656,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797072657994
+        "at": 1797073632093
       }
     ]
   },
@@ -1712,8 +1717,8 @@
       },
       {
         "id": "rp-547-t-heading-space-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-t-hr-space-lint",
