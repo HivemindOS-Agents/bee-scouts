@@ -1,13 +1,12 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T11:00:07.145Z",
+  "at": "2026-12-12T11:30:35.301Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
-    "rp-86-l-failure-diff",
-    "rp-86-t-selftest-output"
+    "rp-86-l-failure-diff"
   ],
   "failures": 2,
   "ignored": 0,
@@ -675,7 +674,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 65,
+        "observations": 66,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -751,7 +750,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 51,
+        "observations": 52,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -838,7 +837,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 39,
+        "observations": 40,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -873,7 +872,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1002,17 +1001,17 @@
       "id": "rp-86-t-selftest-output",
       "artifact": "selftest-output",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL 25. temp root normalised to <tmp> in output",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:26:36.000Z",
-      "lastObservedAt": "2026-12-12T09:26:36.000Z",
+      "lastObservedAt": "2026-12-12T10:29:32.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1023,16 +1022,35 @@
         "at": "2026-12-12T10:29:02.942Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48963380961)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T10:29:02.942Z",
+      "lastTryAt": "2026-12-12T10:29:32.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "d5d480d20066e41024107001a57c8ff0e3f46388",
       "fingerprint": {
         "id": "fe7b0a80a",
         "check": "fail #. temp root normalised to <tmp> in output",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-12T10:29:32.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48963380961",
+        "ranAt": "2026-12-12T10:29:32.000Z",
+        "sha": "d5d480d20066e41024107001a57c8ff0e3f46388"
+      },
+      "originalAssertion": {
+        "sha256": "eb0dccba18456110bd07027f13b8ce373f39f3f2df3c868f9aa1d5eab08cbd8f",
+        "ranAt": "2026-12-12T10:29:32.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-12T10:29:32.000Z",
+        "input": "d5d480d20066e41024107001a57c8ff0e3f46388",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48963380961",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1343,11 +1361,6 @@
         "id": "rp-86-t-failure-diff",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-t-selftest-output",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
