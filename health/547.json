@@ -1,8 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T14:39:40.506Z",
-  "step": null,
+  "at": "2026-12-12T16:29:13.934Z",
+  "step": {
+    "id": "hl-547-t-54782cb1",
+    "kind": "selfTest",
+    "tool": "word-frequency-count",
+    "play": "build",
+    "action": "Make the check of tools/word-frequency-count/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-12T16:29:13.934Z"
+  },
   "reasons": [
     "rp-547-l-crlf-lint",
     "rp-547-l-blockquote-space-lint",
@@ -919,7 +926,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 94,
+        "observations": 117,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -954,7 +961,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 55,
+        "observations": 78,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -976,7 +983,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 27
+        "seen": 50
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1222,7 +1229,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 20,
+        "observations": 43,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1257,7 +1264,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 20,
+        "observations": 43,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1319,7 +1326,7 @@
       "testEditHold": {
         "since": "2026-12-12T14:22:25.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-12T16:29:13.934Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1563,14 +1570,13 @@
   "publishable": {
     "tools": [
       "checkbox-space-lint",
-      "double-space-lint",
       "heading-space-lint",
       "hr-space-lint",
+      "line-stats-count",
       "link-reference-space-lint",
       "list-marker-space-lint",
-      "list-space-lint",
       "ordered-list-space-lint",
-      "task-list-space-lint"
+      "tsv-field-count"
     ],
     "rejectedPlans": 0
   },
@@ -1609,7 +1615,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797086286516
+        "at": 1797091991838
       }
     ]
   },
