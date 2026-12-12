@@ -1,10 +1,12 @@
 {
   "agent": "632",
-  "status": "ok",
-  "at": "2026-12-12T08:33:43.488Z",
+  "status": "degraded",
+  "at": "2026-12-12T09:41:22.716Z",
   "step": null,
-  "reasons": [],
-  "failures": 2,
+  "reasons": [
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+  ],
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1337,12 +1339,7 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "parked",
-      "reason": "parked repair: publish-dataset came back for 3 episodes in 14 days (episodes 3, 4, 5, the latest 2026-12-08T11:34Z), so it is not offered until fewer than 3 fall in 14 days",
-      "since": "2026-12-08T11:34:39.782Z",
-      "reopenOn": [
-        "fewer than 3 episodes in 14 days (2026-12-12T09:39:00.891Z)"
-      ]
+      "state": "offered"
     },
     "propose": {
       "state": "offered"
@@ -1503,7 +1500,7 @@
         "tool": "opp-632-472",
         "reason": null,
         "commit": null,
-        "at": 1797064328523
+        "at": 1797068239917
       }
     ]
   },
