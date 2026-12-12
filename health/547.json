@@ -1,8 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T02:40:23.231Z",
-  "step": null,
+  "at": "2026-12-12T04:18:40.086Z",
+  "step": {
+    "id": "hl-547-t-0d9b1a7b",
+    "kind": "selfTest",
+    "tool": "blank-run-lint",
+    "play": "build",
+    "action": "Make the check of tools/blank-run-lint/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-12T04:18:40.086Z"
+  },
   "reasons": [
     "rp-547-l-bom-lint",
     "rp-547-l-consecutive-blank-lines-lint",
@@ -1023,7 +1030,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 42,
+        "observations": 68,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1058,7 +1065,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 42,
+        "observations": 68,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1093,7 +1100,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 42,
+        "observations": 68,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1128,7 +1135,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 42,
+        "observations": 68,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1163,7 +1170,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 28,
+        "observations": 54,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1198,7 +1205,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 11,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1254,7 +1261,7 @@
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-12T04:18:40.086Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1501,11 +1508,11 @@
       "consecutive-blank-lines-lint",
       "crlf-lint",
       "duplicate-line-locate",
+      "final-newline-lint",
       "line-length-search",
-      "markdown-link-lint",
       "mixed-indentation-lint",
+      "punct-space-lint",
       "tab-indent-lint",
-      "text-length-stats",
       "trailing-whitespace-lint"
     ],
     "rejectedPlans": 0
@@ -1545,7 +1552,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797042291194
+        "at": 1797048171790
       }
     ]
   },
