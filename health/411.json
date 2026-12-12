@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T06:00:20.263Z",
+  "at": "2026-12-12T06:33:22.799Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -596,7 +596,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 154,
+        "observations": 157,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -631,7 +631,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 128,
+        "observations": 131,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -666,7 +666,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 128,
+        "observations": 131,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -701,7 +701,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 102,
+        "observations": 105,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -736,7 +736,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 102,
+        "observations": 105,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +881,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 17,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -916,7 +916,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 17,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -946,18 +946,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
-      "firstFailureAt": "2026-12-12T03:31:24.748Z",
-      "lastObservedAt": "2026-12-12T03:31:24.748Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best). x402.opendata.best gave no price that matches its list…",
+      "firstFailureAt": "2026-12-12T06:32:00.003Z",
+      "lastObservedAt": "2026-12-12T06:32:00.003Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -966,8 +966,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T03:31:24.748Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T03:31:24.748Z",
+      "lastTryAt": "2026-12-12T06:32:00.003Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T06:32:00.003Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -993,6 +993,13 @@
       "play": "pay-outside",
       "at": "2026-12-12T03:31:24.748Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-12T06:32:00.003Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best). x402.opendata.best gave no price that matches its list…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1068,6 +1075,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-12T06:00:21.872Z",
+    "files": 705,
+    "bytes": 2288841,
+    "code_files": 69,
+    "code_test_files": 25,
+    "code_bytes": 413789,
+    "docs_files": 305,
+    "logs_data_files": 327,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 4,
+    "code_file_share": 0.0979,
+    "code_nonmedia_byte_share": 0.1808,
+    "tools": 25,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-11: red · build + live ship 19%, under 50% · 172 commits",
     "flagged": true,
@@ -1114,26 +1138,7 @@
         "commits": 172,
         "buildShip": 0.19186046511627908
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 6, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-12T06:00:21.872Z",
-    "files": 705,
-    "bytes": 2288841,
-    "code_files": 69,
-    "code_test_files": 25,
-    "code_bytes": 413789,
-    "docs_files": 305,
-    "logs_data_files": 327,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 4,
-    "code_file_share": 0.0979,
-    "code_nonmedia_byte_share": 0.1808,
-    "tools": 25,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
