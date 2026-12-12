@@ -1,13 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-12T06:00:20.263Z",
+  "at": "2026-12-12T08:55:38.709Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-s-pay-outside",
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1273,9 +1274,9 @@
       "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: tried, didn't hold · #411 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
-      "lastObservedAt": "2026-12-12T00:01:12.943Z",
+      "lastObservedAt": "2026-12-12T06:09:42.858Z",
       "counters": {
-        "observations": 337,
+        "observations": 351,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1302,34 +1303,38 @@
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, research.halowerk.com). x402.opendata.best gave no price that matches its li…",
-      "firstFailureAt": "2026-12-12T05:36:48.975Z",
-      "lastObservedAt": "2026-12-12T05:36:48.975Z",
+      "cause": "No vetted service under the cap was used, and the output did not report that none fits while naming the services compared; it only refused agentsvc.io as not vetted.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T20:19:15.440Z",
+      "lastObservedAt": "2026-12-12T08:54:13.005Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 320,
+        "failedAttempts": 5,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1,
         "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T05:36:48.975Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T05:36:48.975Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-12T08:54:13.005Z",
+      "receiver": null,
+      "suspended": null,
+      "recurredAt": "2026-12-12T08:54:13.005Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1423,7 +1428,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-12T00:01:12.348Z",
+  "computersAt": "2026-12-12T06:09:42.043Z",
   "rateLimits": {
     "day": "2026-12-12",
     "hosts": [
@@ -1434,6 +1439,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-12T06:00:22.023Z",
+    "files": 2659,
+    "bytes": 11208876,
+    "code_files": 221,
+    "code_test_files": 103,
+    "code_bytes": 1186835,
+    "docs_files": 1410,
+    "logs_data_files": 994,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 9,
+    "code_file_share": 0.0831,
+    "code_nonmedia_byte_share": 0.1439,
+    "tools": 96,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-11: red · build + live ship 38%, under 50% · 119 commits",
@@ -1481,26 +1503,7 @@
         "commits": 119,
         "buildShip": 0.37815126050420167
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 46, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-12T06:00:22.023Z",
-    "files": 2659,
-    "bytes": 11208876,
-    "code_files": 221,
-    "code_test_files": 103,
-    "code_bytes": 1186835,
-    "docs_files": 1410,
-    "logs_data_files": 994,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 9,
-    "code_file_share": 0.0831,
-    "code_nonmedia_byte_share": 0.1439,
-    "tools": 96,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1553,7 +1556,7 @@
         "tool": "space-stage-card",
         "reason": null,
         "commit": null,
-        "at": 1797048982010
+        "at": 1797061627158
       }
     ]
   },
@@ -1590,6 +1593,11 @@
       {
         "id": "rp-1071-l-csv-data-profile",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-pay-outside",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
