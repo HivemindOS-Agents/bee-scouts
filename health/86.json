@@ -1,12 +1,20 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T09:24:58.292Z",
-  "step": null,
+  "at": "2026-12-12T10:28:15.342Z",
+  "step": {
+    "id": "hl-86-t-5a3e92fa",
+    "kind": "selfTest",
+    "tool": "selftest-output",
+    "play": "build",
+    "action": "Make the self-test of tools/selftest-output/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T10:28:15.342Z"
+  },
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
-    "rp-86-l-failure-diff"
+    "rp-86-l-failure-diff",
+    "rp-86-t-selftest-output"
   ],
   "failures": 2,
   "ignored": 0,
@@ -674,7 +682,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 62,
+        "observations": 64,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -750,7 +758,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 48,
+        "observations": 50,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -837,7 +845,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 36,
+        "observations": 38,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -872,7 +880,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 24,
+        "observations": 26,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -996,6 +1004,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-86-t-selftest-output",
+      "artifact": "selftest-output",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL 25. temp root normalised to <tmp> in output",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T09:26:36.000Z",
+      "lastObservedAt": "2026-12-12T09:26:36.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T09:26:36.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fe7b0a80a",
+        "check": "fail #. temp root normalised to <tmp> in output",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -1199,7 +1248,6 @@
     "tools": [
       "presence-audit",
       "run-and-record",
-      "selftest-output",
       "workflow-sync-check"
     ],
     "rejectedPlans": 0
@@ -1239,7 +1287,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797063737147
+        "at": 1797067530776
       }
     ]
   },
@@ -1302,6 +1350,11 @@
         "id": "rp-86-t-failure-diff",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-selftest-output",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
