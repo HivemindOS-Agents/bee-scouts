@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-12T04:15:44.972Z",
+  "at": "2026-12-12T05:38:07.297Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1275,7 +1275,7 @@
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
       "lastObservedAt": "2026-12-12T00:01:12.943Z",
       "counters": {
-        "observations": 329,
+        "observations": 336,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1305,18 +1305,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: text; compared: api.aiskills402.com).",
-      "firstFailureAt": "2026-12-10T13:10:49.720Z",
-      "lastObservedAt": "2026-12-10T13:10:49.720Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, research.halowerk.com). x402.opendata.best gave no price that matches its li…",
+      "firstFailureAt": "2026-12-12T05:36:48.975Z",
+      "lastObservedAt": "2026-12-12T05:36:48.975Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1325,8 +1325,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T13:10:49.720Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-12T13:10:49.720Z",
+      "lastTryAt": "2026-12-12T05:36:48.975Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T05:36:48.975Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1338,6 +1338,13 @@
       "play": "pay-outside",
       "at": "2026-12-10T13:10:49.720Z",
       "reason": "No vetted outside service under $1 fits this step (capability: text; compared: api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-12T05:36:48.975Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, research.halowerk.com). x402.opendata.best gave no price that matches its li…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1503,6 +1510,7 @@
       "json-data-profile",
       "ndjson-csv-profile",
       "space-health-check",
+      "space-stage-card",
       "tsv-data-profile",
       "xml-data-profile"
     ],
@@ -1543,7 +1551,7 @@
         "tool": "space-stage-card",
         "reason": null,
         "commit": null,
-        "at": 1797048041158
+        "at": 1797048982010
       }
     ]
   },
