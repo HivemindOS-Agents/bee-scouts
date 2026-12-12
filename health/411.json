@@ -1,15 +1,22 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T06:49:34.610Z",
-  "step": null,
+  "at": "2026-12-12T10:17:40.295Z",
+  "step": {
+    "id": "hl-411-t-83776924",
+    "kind": "selfTest",
+    "tool": "hf-agent-task-inventory",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-agent-task-inventory/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T10:17:40.295Z"
+  },
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -210,19 +217,19 @@
       "id": "rp-411-t-hf-agent-task-inventory",
       "artifact": "hf-agent-task-inventory",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "FAIL README has commands",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
-      "lastObservedAt": "2026-12-07T16:49:24.052Z",
+      "lastObservedAt": "2026-12-12T09:47:19.000Z",
       "counters": {
-        "observations": 39,
-        "failedAttempts": 5,
-        "consecutive": 0,
+        "observations": 40,
+        "failedAttempts": 6,
+        "consecutive": 1,
         "sameCause": 1,
-        "acknowledgedFailed": 4,
+        "acknowledgedFailed": 5,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -233,9 +240,15 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-07T19:19:57.464Z",
+      "lastTryAt": "2026-12-12T09:47:19.000Z",
       "receiver": null,
       "suspended": null,
+      "fingerprint": {
+        "id": "fbfca5b7a",
+        "check": "fail readme has commands",
+        "field": null,
+        "seen": 1
+      },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
         "ranAt": "2026-12-07T21:32:07.000Z",
@@ -594,9 +607,9 @@
       "cause": "HiveOS Evidence Lab: the tool inventory-to-hf-rows is claimed (README: self-test passes) but its proof bundle at b826f99: tried, didn't hold · #1071 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
-      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 158,
+        "observations": 172,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -629,9 +642,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-bundle-assemble is claimed (README: self-test passes) but its proof bundle at 39b408c: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 132,
+        "observations": 146,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -664,9 +677,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-dataset-export is claimed (README: self-test passes) but its proof bundle at f65face: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 132,
+        "observations": 146,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -699,9 +712,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-jsonl-normalize is claimed (README: self-test passes) but its proof bundle at f2ed200: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 106,
+        "observations": 120,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -734,9 +747,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-rows-diff is claimed (README: self-test passes) but its proof bundle at 400fd5e: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 106,
+        "observations": 120,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -879,9 +892,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-tool-inventory is claimed (README: self-test passes) but its proof bundle at 7ac51fa: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
-      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 21,
+        "observations": 35,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -914,9 +927,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-trending-audit is claimed (README: self-test passes) but its proof bundle at e1ed53b: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
-      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 21,
+        "observations": 35,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1050,7 +1063,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T02:24:29.214Z",
+  "computersAt": "2026-12-12T08:24:42.119Z",
   "rateLimits": {
     "day": "2026-12-12",
     "hosts": [
@@ -1143,7 +1156,6 @@
       "hf-task-inventory",
       "hf-tool-inventory",
       "inventory-to-hf-rows",
-      "receipt-to-dataset-pipeline",
       "sha256-manifest-check"
     ],
     "rejectedPlans": 0
@@ -1183,7 +1195,7 @@
         "tool": null,
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797038413874
+        "at": 1797068746718
       }
     ]
   },
