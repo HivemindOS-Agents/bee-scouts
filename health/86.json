@@ -1,13 +1,21 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T11:49:31.946Z",
-  "step": null,
+  "at": "2026-12-12T13:54:57.310Z",
+  "step": {
+    "id": "hl-86-t-4a24580d",
+    "kind": "selfTest",
+    "tool": "selftest-output",
+    "play": "build",
+    "action": "Make the check of tools/selftest-output/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-12T13:54:57.310Z"
+  },
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
     "rp-86-l-failure-diff",
-    "rp-86-l-selftest-output"
+    "rp-86-l-selftest-output",
+    "rp-86-t-selftest-normalizer"
   ],
   "failures": 2,
   "ignored": 0,
@@ -675,7 +683,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 74,
+        "observations": 102,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -751,7 +759,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 60,
+        "observations": 88,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -838,7 +846,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 48,
+        "observations": 76,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -873,7 +881,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 36,
+        "observations": 64,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1033,7 +1041,7 @@
         "receipts": [
           "rp-86-t-selftest-output--e1"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-12T13:54:56.104Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1053,7 +1061,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 1,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1075,6 +1083,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-86-t-selftest-normalizer",
+      "artifact": "selftest-normalizer",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL 10. normalize generic tmp prefix",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T12:53:34.000Z",
+      "lastObservedAt": "2026-12-12T12:53:34.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T12:53:34.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f82ff2175",
+        "check": "fail #. normalize generic tmp prefix",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -1317,7 +1366,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797076054186
+        "at": 1797079942936
       }
     ]
   },
@@ -1389,6 +1438,11 @@
       {
         "id": "rp-86-l-selftest-output",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-t-selftest-normalizer",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
