@@ -1,14 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T10:50:12.394Z",
+  "at": "2026-12-12T11:06:34.476Z",
   "step": {
-    "id": "hl-547-t-6a7cfb88",
+    "id": "hl-547-t-ce982828",
     "kind": "selfTest",
-    "tool": "heading-space-lint",
+    "tool": "hr-space-lint",
     "play": "build",
-    "action": "Make the self-test of tools/heading-space-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-12T10:50:12.394Z"
+    "action": "Make the self-test of tools/hr-space-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T11:06:34.476Z"
   },
   "reasons": [
     "rp-547-l-bom-lint",
@@ -949,7 +949,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 97,
+        "observations": 98,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1025,7 +1025,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 97,
+        "observations": 98,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1060,7 +1060,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 97,
+        "observations": 98,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1095,7 +1095,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 83,
+        "observations": 84,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1130,7 +1130,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 66,
+        "observations": 67,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1157,21 +1157,21 @@
       "id": "rp-547-t-blank-run-lint",
       "artifact": "blank-run-lint",
       "kind": "selfTest",
-      "state": "OPEN",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Its runner passed only on a check this same change edited (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48917361832); the base check failed on it.",
+      "cause": "FAIL: blank-and-bare",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
-      "lastObservedAt": "2026-12-12T02:09:25.000Z",
+      "lastObservedAt": "2026-12-12T10:35:32.000Z",
       "counters": {
-        "observations": 28,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 1,
+        "observations": 29,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "acknowledged",
@@ -1180,9 +1180,15 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T04:19:46.574Z",
+      "lastTryAt": "2026-12-12T10:35:32.000Z",
       "receiver": null,
       "suspended": null,
+      "fingerprint": {
+        "id": "f86917f67",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
         "receipts": [],
@@ -1206,7 +1212,7 @@
       "firstFailureAt": "2026-12-12T06:16:33.819Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 21,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1310,13 +1316,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-12T10:51:08.683Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T10:02:46.000Z",
+      "lastTryAt": "2026-12-12T10:51:08.683Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1342,7 +1348,7 @@
       "firstFailureAt": "2026-12-12T10:18:48.000Z",
       "lastObservedAt": "2026-12-12T10:18:48.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1364,7 +1370,7 @@
         "id": "fadc323c6",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1645,7 +1651,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797071664741
+        "at": 1797072657994
       }
     ]
   },
