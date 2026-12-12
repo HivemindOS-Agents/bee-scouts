@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T10:28:15.342Z",
-  "step": {
-    "id": "hl-86-t-5a3e92fa",
-    "kind": "selfTest",
-    "tool": "selftest-output",
-    "play": "build",
-    "action": "Make the self-test of tools/selftest-output/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-12T10:28:15.342Z"
-  },
+  "at": "2026-12-12T11:00:07.145Z",
+  "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
@@ -682,7 +675,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 64,
+        "observations": 65,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -758,7 +751,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 50,
+        "observations": 51,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -845,7 +838,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 38,
+        "observations": 39,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -880,7 +873,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 26,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1026,13 +1019,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-12T10:29:02.942Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T09:26:36.000Z",
+      "lastTryAt": "2026-12-12T10:29:02.942Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1285,9 +1278,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/selftest-output/",
         "commit": null,
-        "at": 1797067530776
+        "at": 1797071332183
       }
     ]
   },
