@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T13:20:26.754Z",
+  "at": "2026-12-12T13:23:00.463Z",
   "step": null,
   "reasons": [
     "rp-547-l-crlf-lint",
@@ -919,7 +919,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 78,
+        "observations": 79,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -954,7 +954,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 39,
+        "observations": 40,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -976,7 +976,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 11
+        "seen": 12
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1094,17 +1094,17 @@
       "id": "rp-547-t-heading-space-lint",
       "artifact": "heading-space-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: blank-and-bare",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T10:02:46.000Z",
-      "lastObservedAt": "2026-12-12T10:02:46.000Z",
+      "lastObservedAt": "2026-12-12T13:05:29.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1115,27 +1115,40 @@
         "at": "2026-12-12T10:51:08.683Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48977659737)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T10:51:08.683Z",
+      "lastTryAt": "2026-12-12T13:05:29.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "441c5574030598ca7fa5352496160a19d96540dd",
       "fingerprint": {
         "id": "fb6d3fe44",
         "check": "fail",
         "field": null,
         "seen": 2
       },
-      "testEditHold": {
-        "since": "2026-12-12T10:51:46.000Z",
-        "receipts": [],
-        "requeuedAt": "2026-12-12T13:04:06.989Z",
-        "peerAskedAt": null
+      "closedAt": "2026-12-12T13:05:29.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48977659737",
+        "ranAt": "2026-12-12T13:05:29.000Z",
+        "sha": "441c5574030598ca7fa5352496160a19d96540dd"
+      },
+      "originalAssertion": {
+        "sha256": "82f8db514b49b4f8f4d087b4625be748aa0d0ddb9013c76eba1f1f3934502ffa",
+        "ranAt": "2026-12-12T13:05:29.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-12T13:05:29.000Z",
+        "input": "441c5574030598ca7fa5352496160a19d96540dd",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48977659737",
+        "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-t-hr-space-lint",
@@ -1209,7 +1222,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1244,7 +1257,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1504,6 +1517,7 @@
     "tools": [
       "crlf-lint",
       "double-space-lint",
+      "heading-space-lint",
       "hr-space-lint",
       "link-reference-space-lint",
       "list-marker-space-lint",
@@ -1549,7 +1563,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797080678158
+        "at": 1797081672262
       }
     ]
   },
@@ -1585,11 +1599,6 @@
       },
       {
         "id": "rp-547-t-blank-run-lint",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-t-heading-space-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       },
