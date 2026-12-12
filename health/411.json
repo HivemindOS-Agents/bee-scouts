@@ -1,12 +1,20 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T10:33:43.388Z",
-  "step": null,
+  "at": "2026-12-12T10:49:06.227Z",
+  "step": {
+    "id": "hl-411-t-83776924",
+    "kind": "selfTest",
+    "tool": "hf-agent-task-inventory",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-agent-task-inventory/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T10:49:06.227Z"
+  },
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
+    "failing: hf-agent-task-inventory x2",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -213,16 +221,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL README has commands",
+      "cause": "FAIL README commands match real CLI flags",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
-      "lastObservedAt": "2026-12-12T09:47:19.000Z",
+      "lastObservedAt": "2026-12-12T10:18:54.000Z",
       "counters": {
-        "observations": 40,
-        "failedAttempts": 6,
-        "consecutive": 1,
+        "observations": 41,
+        "failedAttempts": 7,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 5,
+        "acknowledgedFailed": 6,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -233,12 +241,12 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T09:47:19.000Z",
+      "lastTryAt": "2026-12-12T10:18:54.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "fbfca5b7a",
-        "check": "fail readme has commands",
+        "id": "f698494c8",
+        "check": "fail readme commands match real cli flags",
         "field": null,
         "seen": 1
       },
@@ -602,7 +610,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 173,
+        "observations": 174,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -637,7 +645,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 147,
+        "observations": 148,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -672,7 +680,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 147,
+        "observations": 148,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -707,7 +715,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 121,
+        "observations": 122,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -742,7 +750,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 121,
+        "observations": 122,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -887,7 +895,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 36,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -922,7 +930,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 36,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
