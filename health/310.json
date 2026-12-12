@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-12T06:00:20.263Z",
+  "at": "2026-12-12T06:36:07.865Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
@@ -502,7 +502,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-12T03:32:10.351Z",
       "counters": {
-        "observations": 142,
+        "observations": 146,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -537,7 +537,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-12T03:32:10.351Z",
       "counters": {
-        "observations": 146,
+        "observations": 150,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -574,7 +574,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-12T03:32:10.351Z",
       "counters": {
-        "observations": 118,
+        "observations": 122,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -609,7 +609,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-12T03:32:10.351Z",
       "counters": {
-        "observations": 65,
+        "observations": 69,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -694,7 +694,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-12T03:32:10.351Z",
       "counters": {
-        "observations": 36,
+        "observations": 40,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -724,18 +724,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: orbit-web.orbit-builder.workers.dev, horizonpulse.dev, x402.freeq.one).",
-      "firstFailureAt": "2026-12-11T18:34:51.254Z",
-      "lastObservedAt": "2026-12-11T18:34:51.254Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com).",
+      "firstFailureAt": "2026-12-12T06:34:35.516Z",
+      "lastObservedAt": "2026-12-12T06:34:35.516Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -744,8 +744,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T18:34:51.254Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T18:34:51.254Z",
+      "lastTryAt": "2026-12-12T06:34:35.516Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T06:34:35.516Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -764,6 +764,13 @@
       "play": "pay-outside",
       "at": "2026-12-11T18:34:51.254Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: orbit-web.orbit-builder.workers.dev, horizonpulse.dev, x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-12T06:34:35.516Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -833,6 +840,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-12T06:00:23.219Z",
+    "files": 598,
+    "bytes": 2117503,
+    "code_files": 57,
+    "code_test_files": 21,
+    "code_bytes": 449273,
+    "docs_files": 250,
+    "logs_data_files": 287,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 4,
+    "code_file_share": 0.0953,
+    "code_nonmedia_byte_share": 0.2122,
+    "tools": 19,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-11: red · build + live ship 26%, under 50% · 168 commits",
     "flagged": true,
@@ -879,26 +903,7 @@
         "commits": 168,
         "buildShip": 0.2619047619047619
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 3, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-12T06:00:23.219Z",
-    "files": 598,
-    "bytes": 2117503,
-    "code_files": 57,
-    "code_test_files": 21,
-    "code_bytes": 449273,
-    "docs_files": 250,
-    "logs_data_files": 287,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 4,
-    "code_file_share": 0.0953,
-    "code_nonmedia_byte_share": 0.2122,
-    "tools": 19,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -908,8 +913,8 @@
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
       "hf-package-reconcile",
-      "receipt-index",
       "selftest-run-record",
+      "selftest-summary",
       "text-json-reconcile-check"
     ],
     "rejectedPlans": 0
