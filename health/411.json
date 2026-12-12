@@ -1,16 +1,16 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-11T23:11:56.045Z",
+  "at": "2026-12-12T01:36:34.651Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
     "rp-411-s-pay-outside",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -378,7 +378,7 @@
       "firstFailureAt": "2026-12-09T01:26:11.000Z",
       "lastObservedAt": "2026-12-09T05:16:12.000Z",
       "counters": {
-        "observations": 294,
+        "observations": 302,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -597,7 +597,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 125,
+        "observations": 134,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -632,7 +632,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 99,
+        "observations": 108,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -667,7 +667,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 99,
+        "observations": 108,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -702,7 +702,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 73,
+        "observations": 82,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -737,7 +737,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-11T20:12:23.471Z",
       "counters": {
-        "observations": 73,
+        "observations": 82,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -882,7 +882,7 @@
       "firstFailureAt": "2026-12-09T18:40:12.870Z",
       "lastObservedAt": "2026-12-11T23:10:43.956Z",
       "counters": {
-        "observations": 19,
+        "observations": 37,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -926,10 +926,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-11T00:13:38.003Z",
+    "at": "2026-12-12T00:15:37.663Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -937,12 +937,10 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3690,
+    "elapsedMs": 3308,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-411-D22-tools/agent-task-catalog/expected_output.txt"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -982,7 +980,7 @@
   "computers": [],
   "computersAt": "2026-12-11T20:12:22.942Z",
   "rateLimits": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "hosts": [
       {
         "host": "api.bittuitive.ai",
@@ -1086,16 +1084,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-09",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/hive-receipt-validator/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1796856495239
-      },
-      {
         "day": "2026-12-10",
         "eligible": true,
         "why": null,
@@ -1114,6 +1102,16 @@
         "reason": "its health loop holds this step to tools/hf-tool-inventory/",
         "commit": null,
         "at": 1797026761079
+      },
+      {
+        "day": "2026-12-12",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797038413874
       }
     ]
   },
