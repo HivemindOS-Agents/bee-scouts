@@ -1,12 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T14:50:08.516Z",
+  "at": "2026-12-12T18:39:34.218Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
+    "rp-411-s-pay-outside",
     "failing: hf-agent-task-inventory x3",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -219,7 +220,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 58,
+        "observations": 76,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -241,7 +242,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 18
+        "seen": 36
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -603,7 +604,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 192,
+        "observations": 210,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -638,7 +639,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 166,
+        "observations": 184,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -673,7 +674,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 166,
+        "observations": 184,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -708,7 +709,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 140,
+        "observations": 158,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -743,7 +744,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 140,
+        "observations": 158,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -888,7 +889,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 55,
+        "observations": 73,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -923,7 +924,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 55,
+        "observations": 73,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -958,7 +959,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-12T14:34:48.852Z",
       "counters": {
-        "observations": 1,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -985,34 +986,38 @@
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best). x402.opendata.best gave no price that matches its list…",
-      "firstFailureAt": "2026-12-12T06:32:00.003Z",
-      "lastObservedAt": "2026-12-12T06:32:00.003Z",
+      "cause": "No vetted service under the cap was used, and the output did not report that none fits while naming the services it compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T18:40:12.870Z",
+      "lastObservedAt": "2026-12-12T18:38:13.242Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 59,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1,
         "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T06:32:00.003Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T06:32:00.003Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-12T18:38:13.242Z",
+      "receiver": null,
+      "suspended": null,
+      "recurredAt": "2026-12-12T18:38:13.242Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1096,6 +1101,12 @@
   "rateLimits": {
     "day": "2026-12-12",
     "hosts": [
+      {
+        "host": "huggingface.co",
+        "today": 2,
+        "week": 2,
+        "rising": false
+      },
       {
         "host": "api.bittuitive.ai",
         "today": 0,
@@ -1224,7 +1235,7 @@
         "tool": null,
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797080230221
+        "at": 1797096721886
       }
     ]
   },
@@ -1297,6 +1308,11 @@
         "id": "rp-411-l-hf-benchmark-catalog",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-411-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
