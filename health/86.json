@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T14:27:25.076Z",
-  "step": {
-    "id": "hl-86-t-3255155a",
-    "kind": "selfTest",
-    "tool": "selftest-normalizer",
-    "play": "build",
-    "action": "Make the self-test of tools/selftest-normalizer/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-12T14:27:25.076Z"
-  },
+  "at": "2026-12-12T14:59:29.147Z",
+  "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
@@ -683,7 +676,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 103,
+        "observations": 104,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -759,7 +752,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 89,
+        "observations": 90,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -846,7 +839,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 77,
+        "observations": 78,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +874,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 65,
+        "observations": 66,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1036,6 +1029,11 @@
       "lastTryAt": "2026-12-12T13:56:10.702Z",
       "receiver": null,
       "suspended": null,
+      "originalAssertion": {
+        "sha256": "eb0dccba18456110bd07027f13b8ce373f39f3f2df3c868f9aa1d5eab08cbd8f",
+        "ranAt": "2026-12-12T13:56:39.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-12T11:30:38.846Z",
         "receipts": [
@@ -1061,7 +1059,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 30,
+        "observations": 31,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1105,13 +1103,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-12T14:29:01.974Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T12:53:34.000Z",
+      "lastTryAt": "2026-12-12T14:29:01.974Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1221,7 +1219,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "limit_used: its on-chain daily limit is used for today",
+      "reopenOn": [
+        "next UTC day",
+        "daily limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -1364,9 +1367,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/selftest-output/",
+        "reason": "its health loop holds this step to tools/selftest-normalizer/",
         "commit": null,
-        "at": 1797083735834
+        "at": 1797085727357
       }
     ]
   },
