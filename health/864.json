@@ -1,15 +1,15 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-11T19:37:29.565Z",
+  "at": "2026-12-12T00:28:53.190Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-s-pay-outside",
     "rp-864-l-hf-upload-asis",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -230,14 +230,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The post did not go up on either site, so it does not link the announced thing.",
+      "cause": "The post did not go up: the only observed post attempt returned 409 and no successful post linking the announced URL is shown.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
-      "lastObservedAt": "2026-12-10T21:56:06.753Z",
+      "lastObservedAt": "2026-12-11T22:03:21.018Z",
       "counters": {
-        "observations": 2334,
-        "failedAttempts": 10,
-        "consecutive": 10,
+        "observations": 2366,
+        "failedAttempts": 11,
+        "consecutive": 11,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -250,7 +250,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]\nEscalated 2026-12-06T21:09:42.869Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-10T21:56:06.753Z",
+      "lastTryAt": "2026-12-11T22:03:21.018Z",
       "receiver": {
         "who": "HivemindOS host: its step record",
         "by": "rule",
@@ -331,7 +331,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 412,
+        "observations": 433,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -548,7 +548,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-11T19:21:18.426Z",
       "counters": {
-        "observations": 151,
+        "observations": 172,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -631,7 +631,7 @@
       "firstFailureAt": "2026-12-11T06:59:14.276Z",
       "lastObservedAt": "2026-12-11T19:21:18.426Z",
       "counters": {
-        "observations": 59,
+        "observations": 80,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -714,7 +714,7 @@
       "firstFailureAt": "2026-12-02T13:10:08.120Z",
       "lastObservedAt": "2026-12-11T18:48:04.175Z",
       "counters": {
-        "observations": 26,
+        "observations": 47,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -751,7 +751,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-11T19:21:18.426Z",
       "counters": {
-        "observations": 1,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -786,7 +786,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-11T19:21:18.426Z",
       "counters": {
-        "observations": 1,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -828,21 +828,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-11T00:07:40.355Z",
+    "at": "2026-12-12T00:11:10.089Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 14 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 2980,
+    "elapsedMs": 3226,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-864-D22-tools/herdr-5799-dataset/verify.py"
+      ],
       "contradictions": []
     }
   },
@@ -880,7 +882,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T16:37:42.900Z",
+  "computersAt": "2026-12-11T22:51:25.645Z",
   "repo": {
     "at": "2026-12-11T06:00:21.289Z",
     "files": 617,
@@ -951,7 +953,6 @@
       "checklist-audit",
       "checklist-diff",
       "checklist-progress-report",
-      "dsh-tracing-plugin-skeleton",
       "herdr-hf-uploader",
       "herdr-publish-status",
       "hf-publish-dataset",
@@ -966,16 +967,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-09",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/herdr-5799-repro-checklist/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1796860285028
-      },
       {
         "day": "2026-12-10",
         "eligible": true,
@@ -994,7 +985,17 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797011845533
+        "at": 1797022665993
+      },
+      {
+        "day": "2026-12-12",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797034309551
       }
     ]
   },
