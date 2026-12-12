@@ -1,14 +1,12 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T12:01:13.932Z",
+  "at": "2026-12-12T12:33:08.381Z",
   "step": null,
   "reasons": [
-    "rp-547-l-bom-lint",
-    "rp-547-l-duplicate-line-locate",
-    "rp-547-l-final-newline-lint",
     "rp-547-l-crlf-lint",
-    "rp-547-l-blank-run-lint",
+    "rp-547-l-blockquote-space-lint",
+    "rp-547-l-double-space-lint",
     "rp-547-s-publish-dataset",
     "failing: blank-run-lint x2"
   ],
@@ -17,129 +15,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-microduck-stated-facts",
-      "artifact": "microduck-stated-facts",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: facts.csv does not match the built rows; rerun build_facts.py",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-20T19:40:09.000Z",
-      "lastObservedAt": "2026-11-20T20:44:57.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-20T20:11:28.327Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44814109707)",
-      "escalation": null,
-      "lastTryAt": "2026-11-20T20:44:57.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-20T20:44:57.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44814109707",
-        "ranAt": "2026-11-20T20:44:57.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-547-t-uniswap-v4-upgrade-watch",
-      "artifact": "uniswap-v4-upgrade-watch",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": "assertion_failure",
-      "cause": "FAIL: verify_upload.py must not contain the word upload",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-25T20:27:53.000Z",
-      "lastObservedAt": "2026-11-26T09:33:56.000Z",
-      "counters": {
-        "observations": 51,
-        "failedAttempts": 3,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 2,
-        "recurrences": 1,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-25T20:58:46.294Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45793099066)",
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/uniswap-v4-upgrade-watch/. It stays parked until its files change. Latest cause: FAIL: verify_upload.py must not contain the word upload\n- 2026-11-25T20:27:53.000Z failed (not yet delivered): FAIL: verify_upload.py must not contain upload code [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45695133520]\n- 2026-11-25T20:59:31.000Z failed: FAIL: verify_upload.py must not contain the word upload [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45700066822]\n- 2026-11-25T21:32:15.000Z failed: FAIL: verify_upload.py must not contain the word upload [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45705175756]",
-      "lastTryAt": "2026-11-26T09:33:56.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-26T09:33:56.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45793099066",
-        "ranAt": "2026-11-26T09:33:56.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-547-t-opp-547-824-uniswap-v4-upgrade-watch",
-      "artifact": "opp-547-824-uniswap-v4-upgrade-watch",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "Closed fixed-verified on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-22T16:16:53.000Z",
-      "lastObservedAt": "2026-11-23T03:23:42.000Z",
-      "counters": {
-        "observations": 32,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45105693886)",
-      "escalation": null,
-      "lastTryAt": "2026-11-23T03:23:42.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-23T03:23:42.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/45105693886",
-        "ranAt": "2026-11-23T03:23:42.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
     {
       "id": "rp-547-t-opp-547-38-gfx950-mi355x-summary",
       "artifact": "opp-547-38-gfx950-mi355x-summary",
@@ -187,61 +62,6 @@
       "cause_code": "selftest-missing-input",
       "cause_class": "defect",
       "cause_line": "A self-test could not find a file or input it needs."
-    },
-    {
-      "id": "rp-547-t-gfx950-mi355x-publish-note",
-      "artifact": "gfx950-mi355x-publish-note",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: card names 'hivepunk-547-db38b7a4/gfx950-mi355x-vllm-summary'",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T15:55:05.000Z",
-      "lastObservedAt": "2026-12-01T16:26:52.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-01T16:26:13.168Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46691171339)",
-      "escalation": null,
-      "lastTryAt": "2026-12-01T16:26:52.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "7d94361507fea3d490f67faefe5bd89f30b3ced3",
-      "fingerprint": {
-        "id": "f25dfdaa1",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-01T16:26:52.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46691171339",
-        "ranAt": "2026-12-01T16:26:52.000Z",
-        "sha": "7d94361507fea3d490f67faefe5bd89f30b3ced3"
-      },
-      "rejudged": {
-        "at": "2026-12-01T16:26:52.000Z",
-        "input": "7d94361507fea3d490f67faefe5bd89f30b3ced3",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46691171339",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-t-gfx950-step-headings-check",
@@ -892,17 +712,17 @@
       "id": "rp-547-l-bom-lint",
       "artifact": "bom-lint",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool bom-lint is claimed (README: self-test passes) but its proof bundle at 5b17916: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-12T06:16:33.819Z",
+      "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 104,
+        "observations": 105,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -913,11 +733,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-11T18:00:41.974Z",
+      "lastTryAt": "2026-12-12T12:16:55.547Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-12T12:16:55.547Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-12T12:16:55.547Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -968,17 +794,17 @@
       "id": "rp-547-l-duplicate-line-locate",
       "artifact": "duplicate-line-locate",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool duplicate-line-locate is claimed (README: self-test passes) but its proof bundle at 554ded3: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-12T06:16:33.819Z",
+      "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 104,
+        "observations": 105,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -989,11 +815,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-11T18:00:41.974Z",
+      "lastTryAt": "2026-12-12T12:16:55.547Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-12T12:16:55.547Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-12T12:16:55.547Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1003,17 +835,17 @@
       "id": "rp-547-l-final-newline-lint",
       "artifact": "final-newline-lint",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test passes) but its proof bundle at 567855f: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-12T06:16:33.819Z",
+      "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 104,
+        "observations": 105,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1024,11 +856,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-11T18:00:41.974Z",
+      "lastTryAt": "2026-12-12T12:16:55.547Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-12T12:16:55.547Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-12T12:16:55.547Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1079,9 +917,9 @@
       "cause": "HiveOS Evidence Lab: the tool crlf-lint is claimed (README: self-test passes) but its proof bundle at f0528c4: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
-      "lastObservedAt": "2026-12-12T06:16:33.819Z",
+      "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 73,
+        "observations": 75,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1116,7 +954,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 34,
+        "observations": 36,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -1138,7 +976,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 6
+        "seen": 8
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1155,17 +993,17 @@
       "id": "rp-547-l-blank-run-lint",
       "artifact": "blank-run-lint",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool blank-run-lint is claimed (README: self-test passes) but its proof bundle at 4de75bf: tried, didn't hold · #310 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T06:16:33.819Z",
-      "lastObservedAt": "2026-12-12T06:16:33.819Z",
+      "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 28,
+        "observations": 29,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1176,11 +1014,17 @@
         "at": "2026-12-12T10:34:46.799Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-12T10:34:46.799Z",
+      "lastTryAt": "2026-12-12T12:16:55.547Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-12T12:16:55.547Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-12T12:16:55.547Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1354,6 +1198,76 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-547-l-blockquote-space-lint",
+      "artifact": "blockquote-space-lint",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool blockquote-space-lint is claimed (README: self-test passes) but its proof bundle at d964f2c: tried, didn't hold · #310 could not re-run it on 2026-12-12.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T12:16:55.547Z",
+      "lastObservedAt": "2026-12-12T12:16:55.547Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T12:16:55.547Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-547-l-double-space-lint",
+      "artifact": "double-space-lint",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool double-space-lint is claimed (README: self-test passes) but its proof bundle at cfcbb33: tried, didn't hold · #864 could not re-run it on 2026-12-12.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T12:16:55.547Z",
+      "lastObservedAt": "2026-12-12T12:16:55.547Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T12:16:55.547Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-547-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1513,7 +1427,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T06:16:33.139Z",
+  "computersAt": "2026-12-12T12:16:55.067Z",
   "repo": {
     "at": "2026-12-12T06:00:21.906Z",
     "files": 3137,
@@ -1660,21 +1574,6 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-547-l-bom-lint",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-l-duplicate-line-locate",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-l-final-newline-lint",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-547-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
@@ -1690,14 +1589,19 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-547-l-blank-run-lint",
+        "id": "rp-547-t-heading-space-lint",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-l-blockquote-space-lint",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       },
       {
-        "id": "rp-547-t-heading-space-lint",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
+        "id": "rp-547-l-double-space-lint",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
