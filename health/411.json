@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T11:05:36.800Z",
+  "at": "2026-12-12T11:20:54.563Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
-    "failing: hf-agent-task-inventory x2",
+    "failing: hf-agent-task-inventory x3",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -211,21 +211,21 @@
       "id": "rp-411-t-hf-agent-task-inventory",
       "artifact": "hf-agent-task-inventory",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL README commands match real CLI flags",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
-      "lastObservedAt": "2026-12-12T10:18:54.000Z",
+      "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 41,
-        "failedAttempts": 7,
-        "consecutive": 2,
-        "sameCause": 1,
-        "acknowledgedFailed": 6,
+        "observations": 42,
+        "failedAttempts": 8,
+        "consecutive": 3,
+        "sameCause": 2,
+        "acknowledgedFailed": 7,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -233,15 +233,15 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-12T10:18:54.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (8 in all, 7 after it was delivered) on the self-test of tools/hf-agent-task-inventory/. It stays parked until its files change. Latest cause: FAIL README commands match real CLI flags\n- 2026-12-07T13:03:00.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47826254607]\n- 2026-12-07T16:17:45.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192]\n- 2026-12-12T09:47:19.000Z failed: FAIL README has commands [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48959565586]\n- 2026-12-12T10:18:54.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48962422582]\n- 2026-12-12T10:50:12.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48965254843]",
+      "lastTryAt": "2026-12-12T10:50:12.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -256,7 +256,7 @@
         "requeuedAt": "2026-12-07T19:02:51.376Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-13T10:50:12.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -603,7 +603,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 175,
+        "observations": 176,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -638,7 +638,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 149,
+        "observations": 150,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -673,7 +673,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 149,
+        "observations": 150,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -708,7 +708,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 123,
+        "observations": 124,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -743,7 +743,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 123,
+        "observations": 124,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -888,7 +888,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 38,
+        "observations": 39,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -923,7 +923,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T08:24:43.602Z",
       "counters": {
-        "observations": 38,
+        "observations": 39,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
