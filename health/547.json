@@ -1,14 +1,22 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T08:45:05.465Z",
-  "step": null,
+  "at": "2026-12-12T09:03:52.363Z",
+  "step": {
+    "id": "hl-547-t-ef86c114",
+    "kind": "selfTest",
+    "tool": "blockquote-space-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/blockquote-space-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T09:03:52.363Z"
+  },
   "reasons": [
     "rp-547-l-bom-lint",
     "rp-547-l-duplicate-line-locate",
     "rp-547-l-final-newline-lint",
     "rp-547-l-crlf-lint",
     "rp-547-l-blank-run-lint",
+    "rp-547-t-blockquote-space-lint",
     "rp-547-s-publish-dataset"
   ],
   "failures": 2,
@@ -981,7 +989,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 85,
+        "observations": 87,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1057,7 +1065,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 85,
+        "observations": 87,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1092,7 +1100,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 85,
+        "observations": 87,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1127,7 +1135,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 71,
+        "observations": 73,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1162,7 +1170,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 54,
+        "observations": 56,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1238,7 +1246,7 @@
       "firstFailureAt": "2026-12-12T06:16:33.819Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 9,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1260,6 +1268,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-547-t-blockquote-space-lint",
+      "artifact": "blockquote-space-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "SyntaxError: unterminated string literal (detected at line 49)",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T08:47:06.000Z",
+      "lastObservedAt": "2026-12-12T08:47:06.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T08:47:06.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f007b6f7e",
+        "check": "syntaxerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1489,9 +1538,9 @@
   },
   "publishable": {
     "tools": [
-      "blockquote-space-lint",
       "crlf-lint",
       "double-space-lint",
+      "heading-space-lint",
       "link-reference-space-lint",
       "list-marker-space-lint",
       "list-space-lint",
@@ -1537,7 +1586,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797064148612
+        "at": 1797065170316
       }
     ]
   },
@@ -1594,6 +1643,11 @@
       {
         "id": "rp-547-l-blank-run-lint",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-blockquote-space-lint",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
