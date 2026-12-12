@@ -1,12 +1,11 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-12T06:23:49.953Z",
+  "at": "2026-12-12T06:39:13.682Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
-    "rp-864-t-selftest-capture",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -235,7 +234,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-11T22:03:21.018Z",
       "counters": {
-        "observations": 2402,
+        "observations": 2403,
         "failedAttempts": 11,
         "consecutive": 11,
         "sameCause": 1,
@@ -331,7 +330,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 459,
+        "observations": 460,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -548,7 +547,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-12T01:32:44.024Z",
       "counters": {
-        "observations": 198,
+        "observations": 199,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -720,7 +719,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-12T01:32:44.024Z",
       "counters": {
-        "observations": 48,
+        "observations": 49,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -755,7 +754,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-12T01:32:44.024Z",
       "counters": {
-        "observations": 48,
+        "observations": 49,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -814,10 +813,16 @@
         "field": null,
         "seen": 1
       },
+      "testEditHold": {
+        "since": "2026-12-12T06:09:19.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -830,14 +835,14 @@
       "firstFailureAt": "2026-12-12T02:39:05.260Z",
       "lastObservedAt": "2026-12-12T02:39:05.260Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -854,13 +859,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-10T06:39:12.531Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com, agent-data-tools.revmesh2074.workers.dev, paket.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -1096,8 +1094,8 @@
       },
       {
         "id": "rp-864-t-selftest-capture",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
