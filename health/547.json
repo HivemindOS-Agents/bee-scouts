@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T04:35:48.698Z",
+  "at": "2026-12-12T06:00:20.263Z",
   "step": null,
   "reasons": [
     "rp-547-l-bom-lint",
@@ -1023,7 +1023,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 69,
+        "observations": 75,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1058,7 +1058,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 69,
+        "observations": 75,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1093,7 +1093,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 69,
+        "observations": 75,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1128,7 +1128,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 69,
+        "observations": 75,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1163,7 +1163,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 55,
+        "observations": 61,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1198,7 +1198,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 38,
+        "observations": 44,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1423,40 +1423,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-12T00:12:12.702Z",
-  "repo": {
-    "at": "2026-12-11T06:00:22.005Z",
-    "files": 2916,
-    "bytes": 13724010,
-    "code_files": 212,
-    "code_test_files": 89,
-    "code_bytes": 1029234,
-    "docs_files": 1611,
-    "logs_data_files": 1053,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 6,
-    "code_file_share": 0.0727,
-    "code_nonmedia_byte_share": 0.1015,
-    "tools": 94,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-10: red · build + live ship 27%, under 50% · 189 commits",
+    "line": "Focus 2026-12-11: red · build + live ship 30%, under 50% · 420 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-04",
-        "verdict": "GREEN",
-        "commits": 392,
-        "buildShip": 0.6275510204081632
-      },
       {
         "day": "2026-12-05",
         "verdict": "RED",
@@ -1492,20 +1462,51 @@
         "verdict": "RED",
         "commits": 189,
         "buildShip": 0.2698412698412698
+      },
+      {
+        "day": "2026-12-11",
+        "verdict": "RED",
+        "commits": 420,
+        "buildShip": 0.3047619047619048
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 26, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-12T06:00:21.906Z",
+    "files": 3137,
+    "bytes": 14270354,
+    "code_files": 255,
+    "code_test_files": 108,
+    "code_bytes": 1232630,
+    "docs_files": 1716,
+    "logs_data_files": 1125,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 7,
+    "code_file_share": 0.0813,
+    "code_nonmedia_byte_share": 0.1153,
+    "tools": 113,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
     "tools": [
       "bom-lint",
-      "consecutive-blank-lines-lint",
       "crlf-lint",
       "double-space-lint",
       "duplicate-line-locate",
       "final-newline-lint",
-      "line-length-search",
-      "mixed-indentation-lint",
+      "heading-space-lint",
       "punct-space-lint",
+      "quote-balance-lint",
       "tab-indent-lint",
       "trailing-whitespace-lint"
     ],
@@ -1546,7 +1547,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797049159006
+        "at": 1797055235991
       }
     ]
   },
