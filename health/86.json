@@ -1,12 +1,13 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T11:33:39.333Z",
+  "at": "2026-12-12T11:49:31.946Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
-    "rp-86-l-failure-diff"
+    "rp-86-l-failure-diff",
+    "rp-86-l-selftest-output"
   ],
   "failures": 2,
   "ignored": 0,
@@ -672,9 +673,9 @@
       "cause": "HiveOS Evidence Lab: the tool presence-audit is claimed (README: self-test passes) but its proof bundle at 77de645: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
-      "lastObservedAt": "2026-12-12T05:44:57.793Z",
+      "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 67,
+        "observations": 74,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -748,9 +749,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
-      "lastObservedAt": "2026-12-12T05:44:57.793Z",
+      "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 53,
+        "observations": 60,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -835,9 +836,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-json is claimed (README: self-test passes) but its proof bundle at 8fef3fd: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
-      "lastObservedAt": "2026-12-12T05:44:57.793Z",
+      "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 41,
+        "observations": 48,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -870,9 +871,9 @@
       "cause": "HiveOS Evidence Lab: the tool failure-diff is claimed (README: self-test passes) but its proof bundle at 9fc010d: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
-      "lastObservedAt": "2026-12-12T05:44:57.793Z",
+      "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 29,
+        "observations": 36,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1041,6 +1042,41 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-86-l-selftest-output",
+      "artifact": "selftest-output",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool selftest-output is claimed (README: self-test passes) but its proof bundle at 522ceed: tried, didn't hold · #632 could not re-run it on 2026-12-12.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T11:47:06.533Z",
+      "lastObservedAt": "2026-12-12T11:47:06.533Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T11:47:06.533Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1158,7 +1194,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-12T05:44:57.111Z",
+  "computersAt": "2026-12-12T11:47:05.948Z",
   "rateLimits": {
     "day": "2026-12-12",
     "hosts": [
@@ -1281,7 +1317,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797075073433
+        "at": 1797076054186
       }
     ]
   },
@@ -1349,6 +1385,11 @@
         "id": "rp-86-t-selftest-output",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-l-selftest-output",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
