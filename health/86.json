@@ -1,14 +1,14 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T13:54:57.310Z",
+  "at": "2026-12-12T14:27:25.076Z",
   "step": {
-    "id": "hl-86-t-4a24580d",
+    "id": "hl-86-t-3255155a",
     "kind": "selfTest",
-    "tool": "selftest-output",
+    "tool": "selftest-normalizer",
     "play": "build",
-    "action": "Make the check of tools/selftest-output/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-12T13:54:57.310Z"
+    "action": "Make the self-test of tools/selftest-normalizer/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T14:27:25.076Z"
   },
   "reasons": [
     "rp-86-l-presence-audit",
@@ -683,7 +683,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 102,
+        "observations": 103,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -759,7 +759,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 88,
+        "observations": 89,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -846,7 +846,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 76,
+        "observations": 77,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +881,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 64,
+        "observations": 65,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1027,13 +1027,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-12T11:30:55.335Z"
+        "state": "acknowledged",
+        "at": "2026-12-12T13:56:10.702Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T11:30:55.335Z",
+      "lastTryAt": "2026-12-12T13:56:10.702Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -1061,7 +1061,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1070,13 +1070,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-12T13:56:10.702Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T11:47:06.533Z",
+      "lastTryAt": "2026-12-12T13:56:10.702Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1096,7 +1096,7 @@
       "firstFailureAt": "2026-12-12T12:53:34.000Z",
       "lastObservedAt": "2026-12-12T12:53:34.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1118,7 +1118,7 @@
         "id": "f82ff2175",
         "check": "fail #. normalize generic tmp prefix",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1364,9 +1364,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/selftest-output/",
         "commit": null,
-        "at": 1797079942936
+        "at": 1797083735834
       }
     ]
   },
