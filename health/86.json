@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T11:30:35.301Z",
+  "at": "2026-12-12T11:33:39.333Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
@@ -674,7 +674,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 66,
+        "observations": 67,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -750,7 +750,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 52,
+        "observations": 53,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -837,7 +837,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 40,
+        "observations": 41,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -872,7 +872,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 28,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1001,13 +1001,13 @@
       "id": "rp-86-t-selftest-output",
       "artifact": "selftest-output",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL 25. temp root normalised to <tmp> in output",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:26:36.000Z",
-      "lastObservedAt": "2026-12-12T10:29:32.000Z",
+      "lastObservedAt": "2026-12-12T11:30:38.846Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -1018,44 +1018,27 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-12T10:29:02.942Z"
+        "state": "delivered",
+        "at": "2026-12-12T11:30:55.335Z"
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48963380961)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T10:29:32.000Z",
+      "lastTryAt": "2026-12-12T11:30:55.335Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "d5d480d20066e41024107001a57c8ff0e3f46388",
-      "fingerprint": {
-        "id": "fe7b0a80a",
-        "check": "fail #. temp root normalised to <tmp> in output",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-12T10:29:32.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48963380961",
-        "ranAt": "2026-12-12T10:29:32.000Z",
-        "sha": "d5d480d20066e41024107001a57c8ff0e3f46388"
-      },
-      "originalAssertion": {
-        "sha256": "eb0dccba18456110bd07027f13b8ce373f39f3f2df3c868f9aa1d5eab08cbd8f",
-        "ranAt": "2026-12-12T10:29:32.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-12T10:29:32.000Z",
-        "input": "d5d480d20066e41024107001a57c8ff0e3f46388",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48963380961",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-12T11:30:38.846Z",
+        "receipts": [
+          "rp-86-t-selftest-output--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -1296,9 +1279,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/selftest-output/",
+        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797071332183
+        "at": 1797075073433
       }
     ]
   },
@@ -1359,6 +1342,11 @@
       },
       {
         "id": "rp-86-t-failure-diff",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-selftest-output",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
