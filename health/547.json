@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T00:28:10.520Z",
+  "at": "2026-12-12T00:31:50.790Z",
   "step": null,
   "reasons": [
     "rp-547-l-bom-lint",
@@ -1025,7 +1025,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 32,
+        "observations": 34,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1060,7 +1060,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 32,
+        "observations": 34,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1095,7 +1095,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 32,
+        "observations": 34,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1130,7 +1130,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 32,
+        "observations": 34,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1165,7 +1165,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-11T20:18:25.000Z",
       "counters": {
-        "observations": 20,
+        "observations": 22,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1187,7 +1187,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 20
+        "seen": 22
       },
       "reopenOn": "2026-12-12T20:18:25.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1206,7 +1206,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 18,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1241,7 +1241,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 1,
+        "observations": 3,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1271,18 +1271,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: paket.halowerk.com).",
-      "firstFailureAt": "2026-12-11T18:23:13.888Z",
-      "lastObservedAt": "2026-12-11T18:23:13.888Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
+      "firstFailureAt": "2026-12-12T00:30:29.882Z",
+      "lastObservedAt": "2026-12-12T00:30:29.882Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1291,8 +1291,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-11T18:23:13.888Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-13T18:23:13.888Z",
+      "lastTryAt": "2026-12-12T00:30:29.882Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T00:30:29.882Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1344,6 +1344,13 @@
       "play": "pay-outside",
       "at": "2026-12-11T18:23:13.888Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: paket.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-12T00:30:29.882Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
       "filter": "hb141:no-fit"
     },
     {
