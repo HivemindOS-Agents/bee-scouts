@@ -1,12 +1,20 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T13:23:00.463Z",
-  "step": null,
+  "at": "2026-12-12T14:20:47.271Z",
+  "step": {
+    "id": "hl-547-t-3848a068",
+    "kind": "selfTest",
+    "tool": "word-frequency-count",
+    "play": "build",
+    "action": "Make the self-test of tools/word-frequency-count/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T14:20:47.271Z"
+  },
   "reasons": [
     "rp-547-l-crlf-lint",
     "rp-547-l-blockquote-space-lint",
     "rp-547-l-double-space-lint",
+    "rp-547-t-word-frequency-count",
     "rp-547-s-publish-dataset",
     "failing: blank-run-lint x2"
   ],
@@ -919,7 +927,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 79,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -954,7 +962,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 40,
+        "observations": 53,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -976,7 +984,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 12
+        "seen": 25
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1222,7 +1230,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 5,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1257,7 +1265,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 5,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1279,6 +1287,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-547-t-word-frequency-count",
+      "artifact": "word-frequency-count",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: totals {'tool': 'word-frequency-count', 'file': 't.txt', 'case_sensitive': False, 'total': 9, 'distinct': 6, 'counts': {'cat': 2, 'sat': 2, 'the': 2, 'dog': 1, \"dog's\": 1, 'toy': 1}, 'words': [{",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T14:03:22.000Z",
+      "lastObservedAt": "2026-12-12T14:03:22.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T14:03:22.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fe20dcc74",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1515,7 +1564,7 @@
   },
   "publishable": {
     "tools": [
-      "crlf-lint",
+      "checkbox-space-lint",
       "double-space-lint",
       "heading-space-lint",
       "hr-space-lint",
@@ -1523,7 +1572,6 @@
       "list-marker-space-lint",
       "list-space-lint",
       "ordered-list-space-lint",
-      "tab-indent-lint",
       "task-list-space-lint"
     ],
     "rejectedPlans": 0
@@ -1563,7 +1611,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797081672262
+        "at": 1797085122269
       }
     ]
   },
@@ -1610,6 +1658,11 @@
       {
         "id": "rp-547-l-double-space-lint",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-word-frequency-count",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
