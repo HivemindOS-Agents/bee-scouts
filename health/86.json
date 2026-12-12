@@ -1,14 +1,15 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-11T23:49:01.330Z",
+  "at": "2026-12-12T00:52:13.755Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
-    "rp-86-l-failure-diff"
+    "rp-86-l-failure-diff",
+    "rp-86-s-build-tool"
   ],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -616,55 +617,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-86-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: self_test_inventory.py (its write did not land in the repository); self_test.py (its write did not land in the repository).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T14:25:51.308Z",
-      "lastObservedAt": "2026-12-10T04:05:09.633Z",
-      "counters": {
-        "observations": 63,
-        "failedAttempts": 4,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 8,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:295); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48476976740)",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T04:05:09.633Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:ac28f8454aea86d168689c8b3718f1f30feb706f9c1ad640f9c89936fc27a59c",
-      "regressed": {
-        "at": "2026-12-10T03:02:35.157Z",
-        "input": "sha:236a958fd7657705ed5c587e07c05a8dda7fe3ba5ddfd218e78feabcafbfe347",
-        "was": "sha:9540326b7fdfe286d9a69c64faab0ee5552b643e152db10da13d68b382e90673"
-      },
-      "closedAt": "2026-12-10T04:05:09.633Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48476976740",
-        "ranAt": "2026-12-10T04:05:09.633Z",
-        "judgeId": "build:1393e853-8b1c-4bd7-b3ff-5006e8464c63:295"
-      },
-      "recurredAt": "2026-12-10T03:02:35.157Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-86-t-status-note",
       "artifact": "status-note",
       "kind": "selfTest",
@@ -723,7 +675,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 39,
+        "observations": 41,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -799,7 +751,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 25,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -886,7 +838,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 13,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -921,7 +873,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 1,
+        "observations": 3,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -943,6 +895,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-86-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T14:25:51.308Z",
+      "lastObservedAt": "2026-12-12T00:21:49.024Z",
+      "counters": {
+        "observations": 65,
+        "failedAttempts": 5,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 9,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T00:21:49.024Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-12T00:21:49.024Z",
+        "input": "sha:827839fa38de392a2a98b6a08bba25603aff4aa8440e4b83fc1620838e5a5ccd",
+        "was": "sha:ac28f8454aea86d168689c8b3718f1f30feb706f9c1ad640f9c89936fc27a59c"
+      },
+      "recurredAt": "2026-12-12T00:21:49.024Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -989,21 +982,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-11T00:21:50.827Z",
+    "at": "2026-12-12T00:20:18.519Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 11 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 4439,
+    "elapsedMs": 3122,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-86-D22-tools/self-test-inventory/self_test_inventory.py"
+      ],
       "contradictions": []
     }
   },
@@ -1055,7 +1050,7 @@
   "computers": [],
   "computersAt": "2026-12-11T23:18:04.651Z",
   "rateLimits": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
@@ -1134,7 +1129,6 @@
   },
   "publishable": {
     "tools": [
-      "failure-diff",
       "presence-audit",
       "rfc-v7-hive-lite",
       "run-and-record",
@@ -1149,16 +1143,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-09",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "run-and-record",
-        "reason": null,
-        "commit": null,
-        "at": 1796854917232
-      },
       {
         "day": "2026-12-10",
         "eligible": true,
@@ -1178,6 +1162,16 @@
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797010658266
+      },
+      {
+        "day": "2026-12-12",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797034866881
       }
     ]
   },
@@ -1234,6 +1228,11 @@
       {
         "id": "rp-86-l-failure-diff",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
