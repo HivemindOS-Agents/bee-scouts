@@ -1,13 +1,12 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T02:26:37.428Z",
+  "at": "2026-12-12T03:32:53.179Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
-    "rp-411-s-pay-outside",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -597,7 +596,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 138,
+        "observations": 144,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -632,7 +631,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 112,
+        "observations": 118,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -667,7 +666,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 112,
+        "observations": 118,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -702,7 +701,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 86,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -737,7 +736,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 86,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -871,43 +870,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-411-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service under the cap was used, and the output did not report that none fits while naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T18:40:12.870Z",
-      "lastObservedAt": "2026-12-11T23:10:43.956Z",
-      "counters": {
-        "observations": 45,
-        "failedAttempts": 2,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1,
-        "policySkips": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-11T23:10:43.956Z",
-      "receiver": null,
-      "suspended": null,
-      "recurredAt": "2026-12-11T23:10:43.956Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-411-l-hf-tool-inventory",
       "artifact": "hf-tool-inventory",
       "kind": "lab",
@@ -919,7 +881,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 1,
+        "observations": 7,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -954,7 +916,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 1,
+        "observations": 7,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -976,6 +938,39 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-411-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
+      "firstFailureAt": "2026-12-12T03:31:24.748Z",
+      "lastObservedAt": "2026-12-12T03:31:24.748Z",
+      "counters": {
+        "observations": 3,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 3
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T03:31:24.748Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T03:31:24.748Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -991,6 +986,13 @@
       "play": "pay-outside",
       "at": "2026-12-11T13:44:22.490Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best). agensi.opendata.best gave no price that matches its listing. Nothing was pa…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-12T03:31:24.748Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1238,11 +1240,6 @@
       {
         "id": "rp-411-l-hf-rows-diff",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-s-pay-outside",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
