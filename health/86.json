@@ -1,14 +1,13 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T14:59:29.147Z",
+  "at": "2026-12-12T15:30:43.421Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
     "rp-86-l-failure-diff",
-    "rp-86-l-selftest-output",
-    "rp-86-t-selftest-normalizer"
+    "rp-86-l-selftest-output"
   ],
   "failures": 2,
   "ignored": 0,
@@ -273,11 +272,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-12T04:05:01.457Z",
+      "lastObservedAt": "2026-12-12T15:00:17.508Z",
       "counters": {
-        "observations": 131,
-        "failedAttempts": 12,
-        "consecutive": 12,
+        "observations": 132,
+        "failedAttempts": 13,
+        "consecutive": 13,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -290,7 +289,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T04:05:01.457Z",
+      "lastTryAt": "2026-12-12T15:00:17.508Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -676,7 +675,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 104,
+        "observations": 105,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -752,7 +751,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 90,
+        "observations": 91,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -839,7 +838,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 78,
+        "observations": 79,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -874,7 +873,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 66,
+        "observations": 67,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1059,7 +1058,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 31,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1086,17 +1085,17 @@
       "id": "rp-86-t-selftest-normalizer",
       "artifact": "selftest-normalizer",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL 10. normalize generic tmp prefix",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T12:53:34.000Z",
-      "lastObservedAt": "2026-12-12T12:53:34.000Z",
+      "lastObservedAt": "2026-12-12T14:29:27.000Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1107,16 +1106,35 @@
         "at": "2026-12-12T14:29:01.974Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48985675800)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T14:29:01.974Z",
+      "lastTryAt": "2026-12-12T14:29:27.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "0ad83b97711ee9e55ab87a1cfc07924684b58091",
       "fingerprint": {
         "id": "f82ff2175",
         "check": "fail #. normalize generic tmp prefix",
         "field": null,
         "seen": 2
+      },
+      "closedAt": "2026-12-12T14:29:27.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48985675800",
+        "ranAt": "2026-12-12T14:29:27.000Z",
+        "sha": "0ad83b97711ee9e55ab87a1cfc07924684b58091"
+      },
+      "originalAssertion": {
+        "sha256": "3d8a4de0c3b3801f5c77785da90043d63975f8f67d782ed7a251b198fa452e33",
+        "ranAt": "2026-12-12T14:29:27.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-12T14:29:27.000Z",
+        "input": "0ad83b97711ee9e55ab87a1cfc07924684b58091",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48985675800",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1330,6 +1348,7 @@
     "tools": [
       "presence-audit",
       "run-and-record",
+      "selftest-normalizer",
       "workflow-sync-check"
     ],
     "rejectedPlans": 0
@@ -1441,11 +1460,6 @@
       {
         "id": "rp-86-l-selftest-output",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-86-t-selftest-normalizer",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
