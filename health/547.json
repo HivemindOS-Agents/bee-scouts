@@ -1,14 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T06:00:20.263Z",
+  "at": "2026-12-12T06:33:11.993Z",
   "step": null,
   "reasons": [
     "rp-547-l-bom-lint",
-    "rp-547-l-consecutive-blank-lines-lint",
     "rp-547-l-duplicate-line-locate",
     "rp-547-l-final-newline-lint",
     "rp-547-l-crlf-lint",
+    "rp-547-l-blank-run-lint",
     "rp-547-s-publish-dataset",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -17,47 +17,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-stated-facts-check",
-      "artifact": "stated-facts-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: blank skipped: 0",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-19T14:03:18.000Z",
-      "lastObservedAt": "2026-11-19T14:36:14.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-19T14:35:55.721Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44545508770)",
-      "escalation": null,
-      "lastTryAt": "2026-11-19T14:36:14.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-19T14:36:14.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44545508770",
-        "ranAt": "2026-11-19T14:36:14.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-547-t-dataset-card-licence",
       "artifact": "dataset-card-licence",
@@ -1021,9 +980,9 @@
       "cause": "HiveOS Evidence Lab: the tool bom-lint is claimed (README: self-test passes) but its proof bundle at 5b17916: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-12T00:12:15.102Z",
+      "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 75,
+        "observations": 77,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1050,17 +1009,17 @@
       "id": "rp-547-l-consecutive-blank-lines-lint",
       "artifact": "consecutive-blank-lines-lint",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool consecutive-blank-lines-lint is claimed (README: self-test passes) but its proof bundle at 4a3c63e: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-12T00:12:15.102Z",
+      "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 75,
+        "observations": 76,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1071,11 +1030,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-11T18:00:41.974Z",
+      "lastTryAt": "2026-12-12T06:16:33.819Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-12T06:16:33.819Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-12T06:16:33.819Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1091,9 +1056,9 @@
       "cause": "HiveOS Evidence Lab: the tool duplicate-line-locate is claimed (README: self-test passes) but its proof bundle at 554ded3: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-12T00:12:15.102Z",
+      "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 75,
+        "observations": 77,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1126,9 +1091,9 @@
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test passes) but its proof bundle at 567855f: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-12T00:12:15.102Z",
+      "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 75,
+        "observations": 77,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1163,7 +1128,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 61,
+        "observations": 63,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1196,9 +1161,9 @@
       "cause": "HiveOS Evidence Lab: the tool crlf-lint is claimed (README: self-test passes) but its proof bundle at f0528c4: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
-      "lastObservedAt": "2026-12-12T00:12:15.102Z",
+      "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 44,
+        "observations": 46,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1261,6 +1226,41 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-547-l-blank-run-lint",
+      "artifact": "blank-run-lint",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool blank-run-lint is claimed (README: self-test passes) but its proof bundle at 4de75bf: tried, didn't hold · #310 could not re-run it on 2026-12-12.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T06:16:33.819Z",
+      "lastObservedAt": "2026-12-12T06:16:33.819Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T06:16:33.819Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1422,7 +1422,31 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T00:12:12.702Z",
+  "computersAt": "2026-12-12T06:16:33.139Z",
+  "repo": {
+    "at": "2026-12-12T06:00:21.906Z",
+    "files": 3137,
+    "bytes": 14270354,
+    "code_files": 255,
+    "code_test_files": 108,
+    "code_bytes": 1232630,
+    "docs_files": 1716,
+    "logs_data_files": 1125,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 7,
+    "code_file_share": 0.0813,
+    "code_nonmedia_byte_share": 0.1153,
+    "tools": 113,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-11: red · build + live ship 30%, under 50% · 420 commits",
     "flagged": true,
@@ -1469,32 +1493,6 @@
         "commits": 420,
         "buildShip": 0.3047619047619048
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 26, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-12T06:00:21.906Z",
-    "files": 3137,
-    "bytes": 14270354,
-    "code_files": 255,
-    "code_test_files": 108,
-    "code_bytes": 1232630,
-    "docs_files": 1716,
-    "logs_data_files": 1125,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 7,
-    "code_file_share": 0.0813,
-    "code_nonmedia_byte_share": 0.1153,
-    "tools": 113,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1505,10 +1503,10 @@
       "duplicate-line-locate",
       "final-newline-lint",
       "heading-space-lint",
+      "list-marker-space-lint",
       "punct-space-lint",
       "quote-balance-lint",
-      "tab-indent-lint",
-      "trailing-whitespace-lint"
+      "tab-indent-lint"
     ],
     "rejectedPlans": 0
   },
@@ -1547,7 +1545,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797055235991
+        "at": 1797056234700
       }
     ]
   },
@@ -1577,11 +1575,6 @@
         "cause_class": "defect"
       },
       {
-        "id": "rp-547-l-consecutive-blank-lines-lint",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-547-l-duplicate-line-locate",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
@@ -1605,6 +1598,11 @@
         "id": "rp-547-t-blank-run-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-l-blank-run-lint",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
