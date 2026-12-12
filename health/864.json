@@ -1,15 +1,8 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-12T06:07:37.364Z",
-  "step": {
-    "id": "hl-864-t-b5fdb664",
-    "kind": "selfTest",
-    "tool": "selftest-capture",
-    "play": "build",
-    "action": "Make the self-test of tools/selftest-capture/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-12T06:07:37.364Z"
-  },
+  "at": "2026-12-12T06:23:49.953Z",
+  "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
@@ -242,7 +235,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-11T22:03:21.018Z",
       "counters": {
-        "observations": 2401,
+        "observations": 2402,
         "failedAttempts": 11,
         "consecutive": 11,
         "sameCause": 1,
@@ -338,7 +331,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 458,
+        "observations": 459,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -555,7 +548,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-12T01:32:44.024Z",
       "counters": {
-        "observations": 197,
+        "observations": 198,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -727,7 +720,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-12T01:32:44.024Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -762,7 +755,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-12T01:32:44.024Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -806,13 +799,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-12T06:08:34.494Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T05:37:36.000Z",
+      "lastTryAt": "2026-12-12T06:08:34.494Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1050,9 +1043,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/selftest-capture/",
         "commit": null,
-        "at": 1797053787488
+        "at": 1797055690543
       }
     ]
   },
