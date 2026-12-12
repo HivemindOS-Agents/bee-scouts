@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "ok",
-  "at": "2026-12-12T07:00:48.472Z",
+  "at": "2026-12-12T08:33:43.488Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -1217,17 +1217,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed build-tool step; run step build:b26d7421-cb40-483b-bbc4-8f392121ca26:1166.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-12T03:25:37.821Z",
+      "lastObservedAt": "2026-12-12T08:15:40.273Z",
       "counters": {
-        "observations": 278,
+        "observations": 295,
         "failedAttempts": 10,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 6,
@@ -1238,16 +1238,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1169); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48951277799)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T03:25:37.821Z",
+      "lastTryAt": "2026-12-12T08:15:40.273Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:bd31b28ce3727172b4ce1c63d58750c7bd7b90b181b48ab255fcda92cc7c97f7",
       "regressed": {
         "at": "2026-12-12T03:25:37.821Z",
         "input": "steps-2026-11-30",
         "was": "sha:0fd5f30258f4c84f2cc9402da43d470aad98c0c3e039a352650fc2a0c61a9944"
       },
+      "closedAt": "2026-12-12T08:15:40.273Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48951277799",
+        "ranAt": "2026-12-12T08:15:40.273Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1169"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-12T03:25:37.821Z",
       "reopenOn": null,
       "cause_code": "host-record-gap",
@@ -1494,7 +1503,7 @@
         "tool": "opp-632-472",
         "reason": null,
         "commit": null,
-        "at": 1797054848611
+        "at": 1797064328523
       }
     ]
   },
@@ -1536,11 +1545,6 @@
       {
         "id": "rp-632-t-opp-632-448",
         "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
     ],
