@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-12T00:01:20.664Z",
+  "at": "2026-12-12T00:02:52.980Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile",
@@ -1273,9 +1273,9 @@
       "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: tried, didn't hold · #411 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
-      "lastObservedAt": "2026-12-11T12:01:36.874Z",
+      "lastObservedAt": "2026-12-12T00:01:12.943Z",
       "counters": {
-        "observations": 280,
+        "observations": 281,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1361,6 +1361,39 @@
         "wd-1071-D22-tools/mt-data-geojson-profile/self_test.py"
       ],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [
