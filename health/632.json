@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "ok",
-  "at": "2026-12-12T06:00:20.263Z",
+  "at": "2026-12-12T07:00:48.472Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -1225,7 +1225,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-12T03:25:37.821Z",
       "counters": {
-        "observations": 272,
+        "observations": 278,
         "failedAttempts": 10,
         "consecutive": 1,
         "sameCause": 1,
@@ -1265,14 +1265,14 @@
       "firstFailureAt": "2026-12-11T18:41:30.921Z",
       "lastObservedAt": "2026-12-11T18:41:30.921Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1289,13 +1289,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-10T06:49:47.811Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -1372,7 +1365,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T00:08:37.611Z",
+  "computersAt": "2026-12-12T06:09:44.934Z",
   "rateLimits": {
     "day": "2026-12-12",
     "hosts": [
@@ -1382,6 +1375,27 @@
         "week": 6,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-12T06:00:22.070Z",
+    "files": 2918,
+    "bytes": 16170911,
+    "code_files": 177,
+    "code_test_files": 74,
+    "code_bytes": 993749,
+    "docs_files": 1581,
+    "logs_data_files": 1095,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 11,
+    "code_file_share": 0.0607,
+    "code_nonmedia_byte_share": 0.1015,
+    "tools": 70,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1430,29 +1444,6 @@
         "commits": 238,
         "buildShip": 0.31512605042016806
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 53, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-12T06:00:22.070Z",
-    "files": 2918,
-    "bytes": 16170911,
-    "code_files": 177,
-    "code_test_files": 74,
-    "code_bytes": 993749,
-    "docs_files": 1581,
-    "logs_data_files": 1095,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 11,
-    "code_file_share": 0.0607,
-    "code_nonmedia_byte_share": 0.1015,
-    "tools": 70,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
