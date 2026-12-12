@@ -1,13 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-12T15:01:50.030Z",
+  "at": "2026-12-12T18:46:25.010Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-s-pay-outside",
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1223,9 +1224,9 @@
       "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: tried, didn't hold · #411 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
-      "lastObservedAt": "2026-12-12T12:11:10.632Z",
+      "lastObservedAt": "2026-12-12T18:12:24.721Z",
       "counters": {
-        "observations": 379,
+        "observations": 414,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1302,34 +1303,38 @@
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: claim-quote-checker.fmf-x402.workers.dev).",
-      "firstFailureAt": "2026-12-12T12:12:16.542Z",
-      "lastObservedAt": "2026-12-12T12:12:16.542Z",
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the vetted services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T20:19:15.440Z",
+      "lastObservedAt": "2026-12-12T18:44:58.597Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 336,
+        "failedAttempts": 6,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 3,
+        "sameCauseRun": 1,
         "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T12:12:16.542Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T12:12:16.542Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-12T18:44:58.597Z",
+      "receiver": null,
+      "suspended": null,
+      "recurredAt": "2026-12-12T18:44:58.597Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1423,7 +1428,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-12T12:11:10.055Z",
+  "computersAt": "2026-12-12T18:12:22.892Z",
   "rateLimits": {
     "day": "2026-12-12",
     "hosts": [
@@ -1551,7 +1556,7 @@
         "tool": "space-stage-card",
         "reason": null,
         "commit": null,
-        "at": 1797087608292
+        "at": 1797098189669
       }
     ]
   },
@@ -1588,6 +1593,11 @@
       {
         "id": "rp-1071-l-csv-data-profile",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-pay-outside",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
