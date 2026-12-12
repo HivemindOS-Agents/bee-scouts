@@ -1,8 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T16:45:35.761Z",
-  "step": null,
+  "at": "2026-12-12T16:47:51.208Z",
+  "step": {
+    "id": "hl-547-t-3848a068",
+    "kind": "selfTest",
+    "tool": "word-frequency-count",
+    "play": "build",
+    "action": "Make the self-test of tools/word-frequency-count/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T16:47:51.208Z"
+  },
   "reasons": [
     "rp-547-l-crlf-lint",
     "rp-547-l-blockquote-space-lint",
@@ -919,7 +926,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 118,
+        "observations": 119,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -954,7 +961,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 79,
+        "observations": 80,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -976,7 +983,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 51
+        "seen": 52
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1222,7 +1229,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 44,
+        "observations": 45,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1257,7 +1264,7 @@
       "firstFailureAt": "2026-12-12T12:16:55.547Z",
       "lastObservedAt": "2026-12-12T12:16:55.547Z",
       "counters": {
-        "observations": 44,
+        "observations": 45,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1287,16 +1294,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: totals {'tool': 'word-frequency-count', 'file': 't.txt', 'case_sensitive': False, 'total': 9, 'distinct': 6, 'counts': {'cat': 2, 'sat': 2, 'the': 2, 'dog': 1, \"dog's\": 1, 'toy': 1}, 'words': [{",
+      "cause": "FAIL: totals-case {'tool': 'word-frequency-count', 'file': 't.txt', 'strict': False, 'valid': True, 'total': 8, 'total_words': 8, 'distinct': 5, 'distinct_words': 5, 'counts': {'cat': 2, 'sat': 2, 'th",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T14:03:22.000Z",
-      "lastObservedAt": "2026-12-12T14:03:22.000Z",
+      "lastObservedAt": "2026-12-12T16:30:52.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1307,14 +1314,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T14:21:48.985Z",
+      "lastTryAt": "2026-12-12T16:30:52.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fe20dcc74",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "testEditHold": {
         "since": "2026-12-12T14:22:25.000Z",
@@ -1609,7 +1616,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797092993884
+        "at": 1797093975863
       }
     ]
   },
