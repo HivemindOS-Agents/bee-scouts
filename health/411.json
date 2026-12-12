@@ -1,13 +1,21 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T22:32:19.585Z",
-  "step": null,
+  "at": "2026-12-12T22:48:47.714Z",
+  "step": {
+    "id": "hl-411-t-6c5af528",
+    "kind": "selfTest",
+    "tool": "hf-dataset-export",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-dataset-export/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T22:48:47.714Z"
+  },
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
     "rp-411-s-pay-outside",
+    "rp-411-t-hf-dataset-export",
     "failing: hf-agent-task-inventory x3",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -220,7 +228,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 94,
+        "observations": 95,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -242,7 +250,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 54
+        "seen": 55
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -604,7 +612,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 228,
+        "observations": 229,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -639,7 +647,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 202,
+        "observations": 203,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -674,7 +682,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 202,
+        "observations": 203,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -709,7 +717,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 176,
+        "observations": 177,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -744,7 +752,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 176,
+        "observations": 177,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -889,7 +897,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 91,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -924,7 +932,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 91,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -959,7 +967,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 37,
+        "observations": 38,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -994,7 +1002,7 @@
       "firstFailureAt": "2026-12-09T18:40:12.870Z",
       "lastObservedAt": "2026-12-12T18:38:13.242Z",
       "counters": {
-        "observations": 113,
+        "observations": 116,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1018,6 +1026,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-411-t-hf-dataset-export",
+      "artifact": "hf-dataset-export",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL empty sections lines point at headings",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T22:17:42.000Z",
+      "lastObservedAt": "2026-12-12T22:17:42.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T22:17:42.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "ff4175785",
+        "check": "fail empty sections lines point at headings",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1311,6 +1360,11 @@
       {
         "id": "rp-411-s-pay-outside",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-t-hf-dataset-export",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
