@@ -1,13 +1,21 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T00:52:13.755Z",
-  "step": null,
+  "at": "2026-12-12T01:23:55.397Z",
+  "step": {
+    "id": "hl-86-t-3f3e980c",
+    "kind": "selfTest",
+    "tool": "failure-diff",
+    "play": "build",
+    "action": "Make the self-test of tools/failure-diff/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T01:23:55.397Z"
+  },
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
     "rp-86-l-failure-diff",
-    "rp-86-s-build-tool"
+    "rp-86-s-build-tool",
+    "rp-86-t-failure-diff"
   ],
   "failures": 1,
   "ignored": 0,
@@ -675,7 +683,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 41,
+        "observations": 42,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -751,7 +759,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 27,
+        "observations": 28,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -838,7 +846,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 15,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -873,7 +881,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-11T23:18:05.215Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -908,7 +916,7 @@
       "firstFailureAt": "2026-12-07T14:25:51.308Z",
       "lastObservedAt": "2026-12-12T00:21:49.024Z",
       "counters": {
-        "observations": 65,
+        "observations": 69,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -936,6 +944,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-t-failure-diff",
+      "artifact": "failure-diff",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "FAIL 56. failing_lines char cap missing/timeout synth",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T00:22:29.000Z",
+      "lastObservedAt": "2026-12-12T00:22:29.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T00:22:29.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fee74623c",
+        "check": "fail #. failing_lines char cap missing/timeout synth",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
     },
     {
       "id": "rp-86-s-pay-outside",
@@ -1233,6 +1282,11 @@
       {
         "id": "rp-86-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-t-failure-diff",
+        "cause_code": "selftest-missing-input",
         "cause_class": "defect"
       }
     ],
