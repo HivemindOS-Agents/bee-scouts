@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T11:39:27.390Z",
+  "at": "2026-12-12T11:56:02.389Z",
   "step": null,
   "reasons": [
     "rp-547-l-bom-lint",
@@ -9,9 +9,10 @@
     "rp-547-l-final-newline-lint",
     "rp-547-l-crlf-lint",
     "rp-547-l-blank-run-lint",
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "failing: blank-run-lint x2"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -899,7 +900,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 100,
+        "observations": 101,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -975,7 +976,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 100,
+        "observations": 101,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1010,7 +1011,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 100,
+        "observations": 101,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1080,7 +1081,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 69,
+        "observations": 70,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1107,21 +1108,21 @@
       "id": "rp-547-t-blank-run-lint",
       "artifact": "blank-run-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: blank-and-bare",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
-      "lastObservedAt": "2026-12-12T10:35:32.000Z",
+      "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 30,
-        "failedAttempts": 3,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 2,
+        "observations": 31,
+        "failedAttempts": 4,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 3,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1129,15 +1130,15 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-12T10:35:32.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 3 after it was delivered) on the self-test of tools/blank-run-lint/. It stays parked until its files change. Latest cause: FAIL: blank-and-bare\n- 2026-12-11T19:45:04.000Z failed (not yet delivered): FAIL: findings-second-run {'tool': 'blank-run-lint', 'file': 'two.txt', 'strict': False, 'valid': False, 'allow_all': False, 'max_blank': 2, 'finding_count': 1, 'findings': [{'file': 'two.txt', 'line' [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48861412750]\n- 2026-12-11T20:18:25.000Z failed: FAIL: findings-second-run {'tool': 'blank-run-lint', 'file': 'two.txt', 'strict': False, 'valid': False, 'allow_all': False, 'max_blank': 2, 'finding_count': 1, 'findings': [{'file': 'two.txt', 'line' [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48867302694]\n- 2026-12-12T10:35:32.000Z failed: FAIL: blank-and-bare [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48963913655]\n- 2026-12-12T11:24:41.000Z failed: FAIL: blank-and-bare [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48968383952]",
+      "lastTryAt": "2026-12-12T11:24:41.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1145,7 +1146,7 @@
         "requeuedAt": "2026-12-12T04:18:40.086Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-13T11:24:41.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1162,7 +1163,7 @@
       "firstFailureAt": "2026-12-12T06:16:33.819Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 24,
+        "observations": 25,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1627,7 +1628,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797074597649
+        "at": 1797075610205
       }
     ]
   },
