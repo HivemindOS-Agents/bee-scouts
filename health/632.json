@@ -1,12 +1,12 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-11T22:57:56.590Z",
+  "at": "2026-12-12T01:44:31.098Z",
   "step": null,
   "reasons": [
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1324,22 +1324,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-11T00:04:21.953Z",
+    "at": "2026-12-12T00:08:27.951Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 9,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 7 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 9 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3467,
+    "elapsedMs": 3497,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-632-D22-tools/mt-code-masscheck/mass_check.py"
+        "wd-632-D22-tools/mt-code-attrib-docs/attrib_docs.py"
       ],
       "contradictions": []
     }
@@ -1383,15 +1383,15 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T18:06:33.419Z",
+  "computersAt": "2026-12-12T00:08:37.611Z",
   "rateLimits": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "hosts": [
       {
         "host": "github.com",
-        "today": 6,
+        "today": 0,
         "week": 6,
-        "rising": true
+        "rising": false
       }
     ]
   },
@@ -1472,8 +1472,7 @@
       "opendesign-models-dev-632",
       "opp-632-450",
       "opp-632-462",
-      "opp-632-471",
-      "opp-632-472"
+      "opp-632-471"
     ],
     "rejectedPlans": 0
   },
@@ -1484,16 +1483,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-09",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "opp-632-448",
-        "reason": null,
-        "commit": null,
-        "at": 1796859761653
-      },
       {
         "day": "2026-12-10",
         "eligible": true,
@@ -1512,7 +1501,17 @@
         "tool": "duration-parse",
         "reason": null,
         "commit": null,
-        "at": 1797029777925
+        "at": 1797030314665
+      },
+      {
+        "day": "2026-12-12",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "opp-632-472",
+        "reason": null,
+        "commit": null,
+        "at": 1797038957036
       }
     ]
   },
