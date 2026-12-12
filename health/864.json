@@ -1,14 +1,22 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-12T10:26:19.144Z",
-  "step": null,
+  "at": "2026-12-12T16:16:24.479Z",
+  "step": {
+    "id": "hl-864-t-d3f4fa6e",
+    "kind": "selfTest",
+    "tool": "herdr5799-record-capture",
+    "play": "build",
+    "action": "Make the self-test of tools/herdr5799-record-capture/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-12T16:16:24.479Z"
+  },
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-t-herdr5799-record-capture",
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -234,7 +242,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-11T22:03:21.018Z",
       "counters": {
-        "observations": 2421,
+        "observations": 2446,
         "failedAttempts": 11,
         "consecutive": 11,
         "sameCause": 1,
@@ -330,7 +338,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-08T07:43:56.000Z",
       "counters": {
-        "observations": 478,
+        "observations": 501,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -545,9 +553,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-verify-unified is claimed (README: self-test passes) but its proof bundle at aea7968: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
-      "lastObservedAt": "2026-12-12T07:42:25.992Z",
+      "lastObservedAt": "2026-12-12T13:54:15.547Z",
       "counters": {
-        "observations": 217,
+        "observations": 242,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -717,9 +725,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-publish-status is claimed (README: self-test passes) but its proof bundle at 40a9d2b: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-12T07:42:25.992Z",
+      "lastObservedAt": "2026-12-12T13:54:15.547Z",
       "counters": {
-        "observations": 67,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -752,9 +760,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-12T07:42:25.992Z",
+      "lastObservedAt": "2026-12-12T13:54:15.547Z",
       "counters": {
-        "observations": 67,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -828,6 +836,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-864-t-herdr5799-record-capture",
+      "artifact": "herdr5799-record-capture",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL not-clean exit1 no artifacts",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T15:45:40.000Z",
+      "lastObservedAt": "2026-12-12T15:45:40.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T15:45:40.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fe324b07d",
+        "check": "fail not-clean exit# no artifacts",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -942,7 +991,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T05:03:41.380Z",
+  "computersAt": "2026-12-12T11:12:09.027Z",
   "repo": {
     "at": "2026-12-12T06:00:23.794Z",
     "files": 674,
@@ -1053,9 +1102,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/selftest-capture/",
+        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797063323756
+        "at": 1797090283750
       }
     ]
   },
@@ -1108,6 +1157,11 @@
         "id": "rp-864-t-selftest-capture",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-t-herdr5799-record-capture",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
