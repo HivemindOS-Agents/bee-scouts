@@ -1,14 +1,22 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-12T09:24:02.180Z",
-  "step": null,
+  "at": "2026-12-12T10:33:40.702Z",
+  "step": {
+    "id": "hl-547-t-0d9b1a7b",
+    "kind": "selfTest",
+    "tool": "blank-run-lint",
+    "play": "build",
+    "action": "Make the check of tools/blank-run-lint/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-12T10:33:40.702Z"
+  },
   "reasons": [
     "rp-547-l-bom-lint",
     "rp-547-l-duplicate-line-locate",
     "rp-547-l-final-newline-lint",
     "rp-547-l-crlf-lint",
     "rp-547-l-blank-run-lint",
+    "rp-547-t-heading-space-lint",
     "rp-547-s-publish-dataset"
   ],
   "failures": 1,
@@ -940,7 +948,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 90,
+        "observations": 96,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1016,7 +1024,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 90,
+        "observations": 96,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1051,7 +1059,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 90,
+        "observations": 96,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1086,7 +1094,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 76,
+        "observations": 82,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1121,7 +1129,7 @@
       "firstFailureAt": "2026-12-12T00:12:15.102Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 59,
+        "observations": 65,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1197,7 +1205,7 @@
       "firstFailureAt": "2026-12-12T06:16:33.819Z",
       "lastObservedAt": "2026-12-12T06:16:33.819Z",
       "counters": {
-        "observations": 14,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1274,6 +1282,47 @@
         "input": "b2de18b27fc2b5131abaaaf18d29800d486eb394",
         "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48955849792",
         "verdict": "closed"
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-547-t-heading-space-lint",
+      "artifact": "heading-space-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: blank-and-bare",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T10:02:46.000Z",
+      "lastObservedAt": "2026-12-12T10:02:46.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T10:02:46.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fb6d3fe44",
+        "check": "fail",
+        "field": null,
+        "seen": 1
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1510,7 +1559,6 @@
     "tools": [
       "crlf-lint",
       "double-space-lint",
-      "heading-space-lint",
       "link-reference-space-lint",
       "list-marker-space-lint",
       "list-space-lint",
@@ -1556,7 +1604,7 @@
         "tool": "bom-lint",
         "reason": null,
         "commit": null,
-        "at": 1797067346933
+        "at": 1797070681093
       }
     ]
   },
@@ -1613,6 +1661,11 @@
       {
         "id": "rp-547-l-blank-run-lint",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-heading-space-lint",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
