@@ -1,14 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-12T08:55:38.709Z",
+  "at": "2026-12-12T11:22:47.981Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile",
     "rp-1071-s-pay-outside",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1215,56 +1215,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Could not fix oak-release-check: its files are not in my input and the folder is closed; no test run, no pass claimed; listed likely causes and next step.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-10T02:43:00.950Z",
-      "counters": {
-        "observations": 337,
-        "failedAttempts": 9,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 9,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:904); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48458710347)",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T02:43:00.950Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:bc4f2828107f4fd539a2ad0f489b8b5aba7e70220344936bc86feebe2f2fe834",
-      "regressed": {
-        "at": "2026-12-10T02:26:00.599Z",
-        "input": "steps-2026-11-30",
-        "was": "sha:59ee50c2fecc93e6756821454730c855aa2beab74cc5de1e3747b26d2b945afb"
-      },
-      "closedAt": "2026-12-10T02:43:00.950Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48458710347",
-        "ranAt": "2026-12-10T02:43:00.950Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:904"
-      },
-      "closedNote": "The closing step ran no test on oak-release-check. Its self-test was for properties-file-profile. Artifact repair rp-1071-t-oak-release-check remained open.",
-      "recurredAt": "2026-12-10T02:26:00.599Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-l-csv-data-profile",
       "artifact": "csv-data-profile",
       "kind": "lab",
@@ -1276,7 +1226,7 @@
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
       "lastObservedAt": "2026-12-12T06:09:42.858Z",
       "counters": {
-        "observations": 351,
+        "observations": 361,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1311,7 +1261,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-12T08:54:13.005Z",
       "counters": {
-        "observations": 320,
+        "observations": 330,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1335,6 +1285,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Judge gave none for this failed build-tool step; run step build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:961.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-12T11:06:37.404Z",
+      "counters": {
+        "observations": 339,
+        "failedAttempts": 10,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 10,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T11:06:37.404Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-12T11:06:37.404Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:bc4f2828107f4fd539a2ad0f489b8b5aba7e70220344936bc86feebe2f2fe834"
+      },
+      "recurredAt": "2026-12-12T11:06:37.404Z",
+      "reopenOn": null,
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     }
   ],
   "policySkips": [
@@ -1556,7 +1547,7 @@
         "tool": "space-stage-card",
         "reason": null,
         "commit": null,
-        "at": 1797061627158
+        "at": 1797073569693
       }
     ]
   },
@@ -1599,6 +1590,11 @@
         "id": "rp-1071-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
