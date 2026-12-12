@@ -1,9 +1,40 @@
 {
   "version": 1,
-  "at": "2026-12-11T18:30:20.085Z",
+  "at": "2026-12-12T06:30:19.771Z",
   "writer": "host",
   "rule": "Written only by HivemindOS's host job. A service enters as candidate after unpaid quote reads; only a paid host trial (the host test wallet, never an agent's) with its receipt makes it checked, and only an entry whose hostSig verifies with the Evidence Lab key is read as checked. Exact push transfers on Base only, at most $0.99 a quote; market, price, swap and prediction-market services never enter.",
   "entries": [
+    {
+      "host": "1gateway.dev",
+      "url": "https://1gateway.dev/v1/dev/package",
+      "payee": "0x6246eee0355Dd7A93C888fE59e1151388A0cC5a1",
+      "capability": {
+        "name": "code",
+        "source": "host"
+      },
+      "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-19T06:30:19.771Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "231NXsu39+YmXyZaXRHu0VgodYkyzSAyp2bt1rEN1CqzStElUuZ9G4U64GHCMhf4YYhKJQktjLvQIe3co5mbBw=="
+      }
+    },
     {
       "host": "agensi.opendata.best",
       "url": "https://agensi.opendata.best/s/huggingface-co/v1/search",
@@ -22,17 +53,17 @@
       "recheck_by": "2026-12-10T18:30:19.713Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-17T18:30:20.137Z"
+        "until": "2026-12-19T06:30:19.771Z"
       },
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "LmqqbJW121kecesvyCVVdr2mufzKwDtNi4/xoPjGpoidfB/LroeW8qfbqHryy5cLSBWiafkRzcV5Jsvu4wr3Cw=="
+        "sig": "tOpqEyagLuXGxxq/ey7G8hf0wVA8DZXdESZNMQs2YjQ4ujpr4syoni4gQv3tGj3RBvuMw0yUYVsvLo2/zi4LDA=="
       }
     },
     {
@@ -53,20 +84,25 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.002,
           "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.002,
+          "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "xeI9aY8i+Jx7LNGln+uFAkHeQIBWRaOi32RCegJebfscKdEY4KkSIpSz+N09VyMYNeE1Nm+mXB7gPA09nEMkCw=="
+        "sig": "Myukh6K4kqthFFecP8ziBZP8IbZO3LTvjVVFEomeLZLei669xmcZKEseh0W+wGdySX5w8VooO+9eKlafHkXJBQ=="
       }
     },
     {
@@ -83,11 +119,6 @@
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
-        {
-          "at": "2026-12-08T06:30:19.728Z",
-          "quoteUsd": 0.004,
-          "hash": "ab025ba425acd250f34216861c3297e7bc524b01d62587d22798157eddf5c192"
-        },
         {
           "at": "2026-12-08T18:30:19.760Z",
           "quoteUsd": 0.004,
@@ -112,20 +143,25 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.004,
           "hash": "ab025ba425acd250f34216861c3297e7bc524b01d62587d22798157eddf5c192"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.004,
+          "hash": "ab025ba425acd250f34216861c3297e7bc524b01d62587d22798157eddf5c192"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "OIwh/xKcMvdGUViIj6pJbNT+c5ea2onON8fTStQsM8X4THdrjhDRP/RbixRgvr94oofRxmfSQkjwtI6eYLvRDQ=="
+        "sig": "xPEcn5e4lR+3soP6ZwptLLeEub8gWBaqWjrl9Jd4zzuKpoATtXyFQUSAmG8DLrIId819L2C5zczU1Cx/Yl6jAA=="
       }
     },
     {
@@ -164,12 +200,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "iuYbAT2FCPoiELC+x31uJBg08roNNeCI3gfagRNpQN+8dScLDKVKg80Co5sZfKrjPhWhIyFeOf8dlp+K7WeIDA=="
+        "sig": "QQF9CKLekSduT9bjxpM9os5Y8Smg6kZ68VXPEvs5IqcZqmXfBm4OrRBkp5I5t4bnyjAXCqKkoY7gS+YJSlzxBA=="
       }
     },
     {
@@ -213,12 +249,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "8chI1jIHvad48uo3R598mtxedjAFv8h2k47lqo5NvS4vgF/qy2uTu35FqaGgYW9JcI8vta53XVEHIgm6WAO5Aw=="
+        "sig": "VVg6T9ur2m3DGGNcpdd1fKQU18TLCQcGyCt9AbdrcHo083I9WOkraRqcJnDAS8uuUiVaB0nbStVdjVHlXx31CA=="
       }
     },
     {
@@ -247,12 +283,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "hw2KkihmFn6Ax+s+i9lpSvTnh264m0H8aMyKccHbqhP0L6IiPOfxc+gQ5a3EebMx7PWRhRpzRpukGJcB/tZyCA=="
+        "sig": "tGQc7SjElN/ZQWlWw2spm04vR23XFmsar/0KwaUmyEZWcIJ178f4cIDKPhvLYEggjomLL93ar2ZlRWnfs7sMBA=="
       }
     },
     {
@@ -278,12 +314,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "ToEUHQ4PNcHQVdyZk+EmYAQcX0mX7cjJRoZ2bTR4FpOqbMvwtcOmIqGx9a10dQIoJ7+7WzpGxASZkjrShDQVDQ=="
+        "sig": "ukTqZY5odLKgw6PawypPkOOmTGg5lRni6tPpAfFu7rr50dLfij4SZEWDY+Iiz82KlZJnw0mP77VJysHz4Ys1Dg=="
       }
     },
     {
@@ -309,12 +345,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "K114Vv9KisNXKFu860vNBAoY+7BQMTPrbfvm5WrClZjAR5mLVwceCZ+0aWyQxBbuflqgKfPm3L6SFJcy5/hlCg=="
+        "sig": "BjXkyse7MscOhQv4/HysAv1zyxHR+b8vvYpiHh+dQchkN3J0I58JsXzrhcoJi6UtYSxy58RkN/dmbsih0XJfDg=="
       }
     },
     {
@@ -340,12 +376,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "UoE/6NI1pmG5+pvlmBAPdnDGPUs1Tydzx5J7OA9UMJeLRs4qoaaz5/4R1/M91voomqs6P/Rs3CMbE+8jS8ykBA=="
+        "sig": "PDnri2q+9HBTngKeDYtQWfuliYUME053QHevtXuW9csVHqfawP6T5r7MfiFzr8g7MbdmZrVaPYKSUkLppnXDBA=="
       }
     },
     {
@@ -399,12 +435,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "fvlkHynsrlii2YGR5EGMMh86bYIN+TXBbljR6Awf/J/lH8Q7V9QULSgmOAkIv+e1T9goHiyBT4YK1DClvEsrCQ=="
+        "sig": "IhQpbnN3mrN3BVqnm5q4ulcSgCVNb2SUINEFdzxEqdLSwv622TTCEdPr4dQf2Y+QZLefuitUCIuYp3PqlsReBg=="
       }
     },
     {
@@ -430,12 +466,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "BLmfZqYd2Pr42T0gmPX3RIk5F4yCC/Xxaxfx6oDexwO1D7SFIMycIPZI7o/fnNTVKK2Whmom+lnFwvIdGviIBg=="
+        "sig": "vJ/iML7HdEbXtU0yeKBgNQaALInSE17hSUYVQBn7Jg5xIVuF7fP62gXvVdJPIOvKYS+ZXGc1e58+C+gpCBJ+DA=="
       }
     },
     {
@@ -464,12 +500,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "aNO81gmBJW3NogJjJxxd7XmMfsRKrVQgSGFaqN3LtNqzX/KTIEehBhcUbxIfEabnn5SVWL0tNtY2sI24YbuwDg=="
+        "sig": "XnJWZ/gY+tO+33x2GtirR29sm+76XKsyg3wGNU/UZQTp14iB9FaSqz8ViTtZ5lKvsd+sPz1gXF0YvLpZhPegAg=="
       }
     },
     {
@@ -495,12 +531,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "tvV99xOR3zliGhYP4WsLnkgqJCX3CjDxPmDxWbDwbzCMNiII1tDT41+qpm2k7U28u8nl+wBa77vj3ZvmzTZpBg=="
+        "sig": "7dvfQleh2PEShXqOdQjLlbmRfsYOs93hLXl2UoJdwGKXaJ1uGiIVCZVE4bTJ1sQgCUo7+SeDWU8oFwQWmL2uDg=="
       }
     },
     {
@@ -526,12 +562,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "vCTlndGGAPSMkCQZdmIhpfBiXJiqwwf0XMztAA0htpNQDgPw0wZ+BDFDGp8eD6mwdw4UwEfoR/lEFDA3+i/yBA=="
+        "sig": "CGfM43Q2ZtSSYl3OTr8R84wSKhAb/RYn2NAsg3SzK87n+LB4Ps/pq92QGFerqaDg8BxfTTaxlaGS1AYJTW6ECA=="
       }
     },
     {
@@ -557,12 +593,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "/+1rilwNhR3RHFEkvPPjJKU3oGwAKPV+FWzKmlnGvffJmhPvnAmBy2tpXMtgcNWOP0kxnqIed4TpofHIXQo+DQ=="
+        "sig": "iDQDKCldoh4A/t8z0sOux26nLUy4QTwa2ykK9ecFXNSx/SgHTdAJ0Iefb048lkbRHjtbFHDY1ZVRp0SXnLoEAg=="
       }
     },
     {
@@ -591,12 +627,43 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "bfRsPEpIBoFQvKMLQsh3cn2r6TnXLYazx+OaYawNBaQ4Xg4G+XnzVTrknVAMFzj4AnGHx6mqsuJ1fJOW5eg/Cg=="
+        "sig": "KdMWo7VNuCkjaHxnVfMxTP+fupFjwYSqRy9LvgVOhWg9HnNEslzjeHZkMBSJ0MlsionHlf6axapqRicCcZngDA=="
+      }
+    },
+    {
+      "host": "1gateway.dev",
+      "url": "https://1gateway.dev/v1/web/audit",
+      "payee": "0x6246eee0355Dd7A93C888fE59e1151388A0cC5a1",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
+      "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-19T06:30:19.771Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "TkU78z/o4yn/vMNfy9a7AfyXEYZ7fab/5xXgsnY2VOiprG6Tzo+A70pQqeW+8gUYv/HlYSgIApiGNrUG1kkHDQ=="
       }
     },
     {
@@ -650,12 +717,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "rXuszPK/x7XRZ5J8mXI5jB7dEZHWx3sV02IYH1zirgTxlpxjbv6knEB9TYH/9EzoUn2qWgES2Nmg76qN6daNBg=="
+        "sig": "bJGW7bNeCXAvrMzseAotbqL6azYFd115RtLdYDGpznBmBrTdQjihBh/BDNzS+drkRv+xV3/pS49ewlcQoqDsAQ=="
       }
     },
     {
@@ -694,12 +761,43 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "RHck7uB61ph9BrujqcuUK/HafO+CAvbw3eHssJvjKLEAhFTeAuZ4nAWyNTeXDelSZKtdK7Gh192JT6WsPFsZAg=="
+        "sig": "Fuse92Z2+2DtN/WCfSBPKqSWm+10jzbIsjBGvF0K00GrpILmG2UHW7/paHbVX8Mf2dhv/LmERC+F06Q+PEqVBQ=="
+      }
+    },
+    {
+      "host": "agentsvc.io",
+      "url": "https://agentsvc.io/api/v1/proxy/defi-tvl",
+      "payee": "0x622efA6Ceb83a5b6EdBC931332f4db68B7f74F27",
+      "capability": {
+        "name": "data",
+        "source": "host"
+      },
+      "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": {
+        "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
+        "until": "2026-12-19T06:30:19.771Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "Cv6OPzi3u+u9lDD6BmK6fgozRTsXuiPa13xtxWqePjbQAoNg3uhtjRCbPKyfX04cven7TLuudSvoQUwYq5DrAQ=="
       }
     },
     {
@@ -725,33 +823,28 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "BJGj6mgQXuUGRSqRzfsfYmaotuiENW/TNJh6vyeUFIbbO0d4oaPxfuwaU15C/iaFe9KsqLgVBb8NUOsJBu62AA=="
+        "sig": "F/AYv4x6bX21RFqPYOwn23Wua5+hPFYcLtHswb+Ai+fx6he1cDE74FM0BByOGsIbZHwACDBwaw6vbK2Ofb3BCQ=="
       }
     },
     {
       "host": "api.aiskills402.com",
-      "url": "https://api.aiskills402.com/v1/run/csv-repair",
+      "url": "https://api.aiskills402.com/v1/run/jsonl-repair",
       "payee": "0xbc0dcc70d8b5d85541d86ffc68d988fd59c22e68",
       "capability": {
         "name": "data",
         "source": "host"
       },
-      "quote_usd": 0.004,
+      "quote_usd": 0.003,
       "quote_scheme": "exact",
       "transfer_style": "push",
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
-        {
-          "at": "2026-12-08T06:30:19.728Z",
-          "quoteUsd": 0.004,
-          "hash": "ab025ba425acd250f34216861c3297e7bc524b01d62587d22798157eddf5c192"
-        },
         {
           "at": "2026-12-08T18:30:19.760Z",
           "quoteUsd": 0.004,
@@ -776,20 +869,25 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.004,
           "hash": "ab025ba425acd250f34216861c3297e7bc524b01d62587d22798157eddf5c192"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.003,
+          "hash": "4320deb5365df5151c9674dd22fd17b870c4220d5d31e8ab3083b51d4e59a0ba"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "pJmKvWP04ZNf6zzSSQs1EQx15X7VkJjY2Ac4ArN9v1vQnnnspwABokyOAqP2Df7KIgTRt/W753gqMlcUAsVeCg=="
+        "sig": "vsWAzmXYL98f5eM7qk7jYgq8ALUJKWOIM3RFrhowmzKCUi85Dg2GeeiPkVOD1pWlUdGjDh0NsvRttAfts0/5Aw=="
       }
     },
     {
@@ -828,12 +926,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "7h9kgOzYKYg8oRCjgkI6jyNJQ1b7JoXgY/Vwy9ZbwT/QMYZp7eDsUhbue7ggiXF0H7fbFGLUI67qDlQ2j36FAQ=="
+        "sig": "CgRe8QJk+eaLTQgBm/Goo6eoXIU+4XUAEcs0rraGRSzmLC1HOnQGdj/ny1Zpy5b2NPCTlIw+kP4xH+IbfJWwBQ=="
       }
     },
     {
@@ -877,12 +975,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "xHEkt7gOpzblZDU8rYj//6J6wfPZuN5PkG9EVNToLcQr7H/5X5fSYcdZv67PMFb20k4kOvLvO1vXq4MGXDFKDg=="
+        "sig": "Me1r9BkNNlaQ3HyTIMW5pxZF3e6XeKZrm4MFoZjIkzS/mUCJ+zc9sRFNx1GFcBsQI71jyi5iBbfHFA+qVnw1Dg=="
       }
     },
     {
@@ -908,12 +1006,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "3M98WTukzGgtVf7KKH2EgLcebLQ/Wfr5wZgU/iTgAaI4+4SvNB7UII0qzfdu0Hl1ngr4hLOrNdGFQreVP8PyBw=="
+        "sig": "FvQZQDou4K7TKScUs/aSniEC1T2x2vvB7zrqtjAtYkl3FBccE9cMKcgLpEkOJvnIfDxQ/uyCoB7OGWXbaSz1AA=="
       }
     },
     {
@@ -939,12 +1037,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "20nE/kEH9K9eO+niQFP45tkc+YhqaHBlyDai5EB7NNKWafp2h1KuHgO8mdmVOwXOiO5QJsP2093tSOhHnXm3Dw=="
+        "sig": "YJwMxEnZwLAfdvsDYHdmmqE+H9kH/e3p5oRR609v+VKLS8eOkPVDgMz6Sc2SsnmsKr4lqHV5zEjDoEUG7xf6AA=="
       }
     },
     {
@@ -970,12 +1068,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "bfpe+38w4gg/xAi9ElrbzElesxom4w0FZxeAuigcgsYRyg6huEXwcEunBDaXb3zdXdy8onCtAfx9Cx/LOhgtDA=="
+        "sig": "doMtScDzurPKQQ/F+hBmsUmzXZduR7JTFbo2CYFEX/pKj7vY/KVqkYUcHPg5xHfBA6aqu7sxJ7p9jzmz1aIWAA=="
       }
     },
     {
@@ -1001,12 +1099,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "PvcwzePOCRpti9g9u27fFvznAZB0aibRpz+jUV6ge7RjZJ6kyLppMQY8R67RUK6jiPYsvJ+4Wm6obGVe9yiFDA=="
+        "sig": "6nPSXV3Y6PvcsNYDUh4EW5d9RDy9oQ1qglsz/r77r8nrMOY6gezx1EYcT9u3+m8wE55FNWWM37Qg0Q8DBP2KBg=="
       }
     },
     {
@@ -1060,12 +1158,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "IbRCFDLao1hQF4crO+gAhRwDAAqYr+U/1lkhi2GXlw9LlCkh9Fxk+paybQI9Y90V8OdaTZgiBDBUvtN1RHuBAQ=="
+        "sig": "vl1AyUidU6/nzJQ/6KrfDIu7DXhB6zEj3w/0keVOPh7U86OZN8VamWyABGKjhO4F5WivSp4jCW6Lgir65IdNAA=="
       }
     },
     {
@@ -1091,12 +1189,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "ILbX0aPhz9Ickf5QsWsx/fGkqqJ6f1Qw4g/ywYK9HlHULNENQnlRUA13nnAv3Yk0L/+KuETgsFe+sO6UjDqkAQ=="
+        "sig": "YVICXdB9AifAqCYQUkAU3yzav0XMqQsOXrkt5BMp4snY/vyx4kWqYXeHvBG6TRU61ECXJxC4NfHRNb81Y97QAw=="
       }
     },
     {
@@ -1122,12 +1220,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "dvN84FpPuHuU6nluiemN76SROpzdCfFiXUI8FMGrbylQfC51nBkRRfxWL9uovU2bcJQC5/WKJI6K+H9cyY7sDA=="
+        "sig": "/qBJjY1tSbq16QUVehFEO6EfNGez/iGGAZNtSXm1SV8dlsq6mktsUH2sYopcd3emdD8qQP3gcd5cLtCfvX6+CA=="
       }
     },
     {
@@ -1153,12 +1251,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "dS2zb7KiIZWq6ixrQEg57LxJ+EjDLiqSFnPqAhqy97Dx/Gl43Vu5kWE9i82VD7QqGUtNF8p/6+EvhT7pU/QPCQ=="
+        "sig": "0i+GrplzdL8mfNqot5lNYcSGWRBHVEY46avqOK31PdLhkSIfSe3orzt6N8Oin4e0KEnMvy23txnFG3eCBqijDw=="
       }
     },
     {
@@ -1184,12 +1282,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "AxB9Y6pJxJ6AnxVw57g7bkj82EiCHqPxgM9WE09cJG4uQu75T1S+mrVN0lAz9Xit/qbb3zRZqWrYdUClBR2dCQ=="
+        "sig": "G8oS/c4sXwLTxQuF+5PNVb9rG4MP+n21sSoOSZ0eb8edfqk0osMqeBx0A2UxaapguJERCFE0kyYzkW6U/dmzBw=="
       }
     },
     {
@@ -1215,12 +1313,43 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "D1/ESBH8Onn6OfONPvzCcW+trXJDd2hi6zOxS6bADR73gqkmds6t7DUt+JoxA8mjt26J33QgWa/Cc2hRnGt+Ag=="
+        "sig": "lBGBM28ARc0Ftscnpsm7ztz9sUt6+K+PqGmOsp4fikyVrS1RJCbqDzX12xJdotpXwdLaOklsXl5qgplrVPVgDQ=="
+      }
+    },
+    {
+      "host": "1gateway.dev",
+      "url": "https://1gateway.dev/v1/web/metadata",
+      "payee": "0x6246eee0355Dd7A93C888fE59e1151388A0cC5a1",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
+      "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-19T06:30:19.771Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "ast5+VjOVcaoMszF6tOQYF1T9/5qufDcDv0k5OElfXS4v33BJiSzcVXJBL8FA9D1qWoG0ZXueeClbQhBNW3PAw=="
       }
     },
     {
@@ -1237,11 +1366,6 @@
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
-        {
-          "at": "2026-12-08T06:30:19.728Z",
-          "quoteUsd": 0.05,
-          "hash": "32d398d21db76fdaa083d8e514ed203ad9235e571103a9e2a85373ae3eb150d5"
-        },
         {
           "at": "2026-12-08T18:30:19.760Z",
           "quoteUsd": 0.01,
@@ -1266,20 +1390,59 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.05,
           "hash": "32d398d21db76fdaa083d8e514ed203ad9235e571103a9e2a85373ae3eb150d5"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.05,
+          "hash": "32d398d21db76fdaa083d8e514ed203ad9235e571103a9e2a85373ae3eb150d5"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "dX9QllDQOc7tOE+YpYK6hd+AvPEnKV03WHEadU1LSeAQSktWs5TblVBy/Dot1ufMuWAfvymZxNH7DE+ZLbidBQ=="
+        "sig": "LJjFT8SVAGLQZNcQnoO+d2AB2OQ4dBGQ2wAf9fxEhiFvT7km/IM95h7ptHCdItRPlZRTjaW23h5oe82NewdDAg=="
+      }
+    },
+    {
+      "host": "agentsvc.io",
+      "url": "https://agentsvc.io/api/v1/proxy/audio-transcribe",
+      "payee": "0x622efA6Ceb83a5b6EdBC931332f4db68B7f74F27",
+      "capability": {
+        "name": "media",
+        "source": "host"
+      },
+      "quote_usd": 0.015,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "candidate",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.015,
+          "hash": "6b557bf8be520e53b656767062134f0a1a9b5bb2fc3092f3a7dc8fc565e4b968"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "QSbBv0HiHS+iQM106RwczJrFZoJqamaDINYRbj0p+DJjjgcsCgX1zbuaHTWQiewPXphLb7qmqljrP6phyJe2DQ=="
       }
     },
     {
@@ -1296,11 +1459,6 @@
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
-        {
-          "at": "2026-12-08T06:30:19.728Z",
-          "quoteUsd": 0.005,
-          "hash": "3067aec98151d17ff550184d6a999e11775caf159b0b87aec70ce87694c5d8a4"
-        },
         {
           "at": "2026-12-08T18:30:19.760Z",
           "quoteUsd": 0.005,
@@ -1325,20 +1483,25 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.005,
           "hash": "3067aec98151d17ff550184d6a999e11775caf159b0b87aec70ce87694c5d8a4"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.005,
+          "hash": "3067aec98151d17ff550184d6a999e11775caf159b0b87aec70ce87694c5d8a4"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "XfzGqPOk71E1+xclD+4i4+ySvR+ZgZcF8tfxP2mhCh9CIOfrWFBbbNY0RxqyMYe8RNM/eNV8c61rdk7ew2OHBg=="
+        "sig": "EVVj1wx/jg6FoCTDa3WBsvRgyaw497sJlcs1Pq2yum7OewB27qlmfDq+qWeLrl4kKWjPS9s/mj3nRPWHx5HbCg=="
       }
     },
     {
@@ -1382,12 +1545,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "neYuCkLp78V7aLB4Y0tFDKaIHto9v1urgKfq4H4NXsztAjfn5bOHWI/oJPyQMvoScupytYHF0b10vFvDHmiZAg=="
+        "sig": "EbGj2JonQGz/5HVjSKdWJ4Ug/xlzXR4MeDnSNWi//Ao9oxDygjweGVODfAu5QpI7IH+Xge9KaTbc9e4YqBPHDg=="
       }
     },
     {
@@ -1413,12 +1576,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "Wg+WK/vR519Rpu09PccXFeu8wJZL/LnXsuNeAbplWYy6b8gz3mrx3/LkBxNce2d45SXvszsLy9HF8yF3oIqSAg=="
+        "sig": "87Q6EJl4+UFNQJ2aShyyjvdLQAbY2SdBC3iMgQ9RI4Y1vX1eiGTWG8vMxTRBRo0hWKB2KBcEOIhKt+J8zrI+Cw=="
       }
     },
     {
@@ -1444,12 +1607,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "c5j/kEdYHXze20fl1WUwhRJuNLGeVL4iOZyWpfb0hODYiMqTn5WBVGXYI36zL+f3nnK4QjLc4y7s+ZkXVCofDQ=="
+        "sig": "W0EOs1IwPIneUFcD6mXsqG/U1Rmsa6vjiuQwLp/QWIYJnyr/pd9EzGyJHiRYD7heyYY+yEMmF1Zb2iCoQ8scDg=="
       }
     },
     {
@@ -1503,12 +1666,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "dDA4uyEk0cgS1BOtEdYtCvCA65BOszofdl0Aiiydz3KZkNzhYaE6/SMeGIoH9v9Z71cxhcPkZBlLhYmB6U1QCQ=="
+        "sig": "p2mVkbvvk5bIsaFjNDtvDiQZRt4M23rS4OTULoS9m5A9clP6ZeL+znV88xQxRKLDsulzCXTlERd+XOgz8zuKAA=="
       }
     },
     {
@@ -1534,12 +1697,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "bqenV/Gm+rwoQ/dR7cMb7tL0lY6lGG7ebtShOETiLLcD1tt9rgQBICZaSCHEhb4D1D1QSHxnKGeMbd+S3GRSAw=="
+        "sig": "jxYkQVg4Z4qCD5V9mc66QZ+sbEEb+FsDy1hzONLfvPxTzzt9EpOT/NdbU8CTKAonQA9afJ0Gjy4gIaM+gg0CCg=="
       }
     },
     {
@@ -1571,12 +1734,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "/8gE/BBTmVvYLpa/OfeyjHERlmvTnYnHhxXki/2t7SpV76VYQULeDW7IZYj4BnRZtyN5iogQqBQyatoQiHJRCw=="
+        "sig": "asVTNWIRFQghFnqK61rMqMeksBDU3ef+QEaBoVq4SCYnXo2Ec0p3lSblZm/TkdIVHjbS/LDFiXDB0b2sim6FAw=="
       }
     },
     {
@@ -1605,12 +1768,46 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "lfmfbSc2rKcP3HfN1FX2wRwcAVZPfTLFbSi3TBqlMYZBI8oAzo+Q6VsCxWH9heI2S+/RX/1wV5BUOkcJxO9eAA=="
+        "sig": "3deMSM+yR3R4aUJYK6uAdUiznq3bsqlpfSr1hT8yO5PPtqem+aENhQippvD/oJc56gMwjoh43Z8ubpCIGyJaBg=="
+      }
+    },
+    {
+      "host": "1gateway.dev",
+      "url": "https://1gateway.dev/v1/agent/webhook",
+      "payee": "0x6246eee0355Dd7A93C888fE59e1151388A0cC5a1",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
+      "quote_usd": 0.01,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "candidate",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.01,
+          "hash": "eba9c337bb0fda14c3874a58473cc235abd232f7aa5cb97bfea28af6973a1578"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "v6+j//mT0UsHSzigRAhgVzx3hVqMvcH/JNrDT/RR3vzn8HujA/uCzhvTmTEon3hWEXJuedwCcPJLgmeJS4o0Cw=="
       }
     },
     {
@@ -1627,11 +1824,6 @@
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
-        {
-          "at": "2026-12-03T18:30:19.713Z",
-          "quoteUsd": 0.005,
-          "hash": "9c0312d616981914dfd02d4df5b152a7605837410ed301e3863ce3a0d9508ebc"
-        },
         {
           "at": "2026-12-04T06:30:20.130Z",
           "quoteUsd": 0.005,
@@ -1656,20 +1848,59 @@
           "at": "2026-12-09T18:30:20.116Z",
           "quoteUsd": 0.005,
           "hash": "741ecb126e802fa59ae1d716eb8fe2d311c2c5bbf20e091b63fbaafcdb9f00fa"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.005,
+          "hash": "741ecb126e802fa59ae1d716eb8fe2d311c2c5bbf20e091b63fbaafcdb9f00fa"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-16T18:30:20.116Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "J24ZkZ9C++HLXeO3LZZVdN3diFq8jmbg1MT61RcKUEbObxtLf17XPju0ZXORtA5S0QZ2koW3IVISD7QMlZByAQ=="
+        "sig": "tm4KkRFmC3P7fRrCfFvA7Lwcr+Qno9zwffIq7XeSbH4l6Umaz025r7k+o9XzGuQtbBpdPIQ8DNFM5N197977Bw=="
+      }
+    },
+    {
+      "host": "agentsvc.io",
+      "url": "https://agentsvc.io/api/v1/proxy/agent-memory",
+      "payee": "0x622efA6Ceb83a5b6EdBC931332f4db68B7f74F27",
+      "capability": {
+        "name": "other",
+        "source": "host"
+      },
+      "quote_usd": 0.002,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "candidate",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.002,
+          "hash": "6b45c4062c561a00c9ff0f25576d8218fbebce04142b7c1e3d810d3426cbe916"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "vfTP8RBpqNMwM3W7VjJ3vnt3cHkjea1mS7eDAtamWIRqsg8R7x1o/REvwV42GvByxgik64houmLosBp/9MyeAA=="
       }
     },
     {
@@ -1695,12 +1926,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "gwWFDhXkyB0ZRlPP4nfh7DtxEl/Ok6SesHTrPkYezzBhRq+/CXRICs1dZ4YAV5ImNBCHblBDhKWAVUj8pGlkAw=="
+        "sig": "kgWzJ7PsSjehmZWHQo69IaWMyy/+a40fAM+b2riMAKOnkiUbD0t8YFLCKrwRduTuJQrBl2BhD6Mu823wejlvBw=="
       }
     },
     {
@@ -1729,12 +1960,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "kbK7+6+/9w9kMNFIaW8j7xNBw8NY8OL02nXMkMs15c5tbAtYcPhtjdqIRF0b0RgDW18U4JNBrLkyD75iU/IVBw=="
+        "sig": "oPwycZQsz9yBGjmUfT9vzMze5xsB2PkiMTIKXWH+v05/UzxVADdLAqMnDJ9uTE6v2zT1/Ck9SLPJdtJUiuOlBw=="
       }
     },
     {
@@ -1773,12 +2004,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "ArGGQ42gzbVFMyh9oC4aV0sMBblkdwsWOr2tiKiOX3Y8HSJV+zXuarObPcIVIY1OYSPQsbM89y5nSUrE/yQADA=="
+        "sig": "d54ZAkwvts+MoHlnCoyZHEAAYh1NmuKxiLXQxsSzWgapXs2IK+LhWg0CJeCGrLOb5TTxJJJdxYbCiAFAoYfSBw=="
       }
     },
     {
@@ -1822,12 +2053,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "nnRiU8ty22vH2Heh0e76mBqKBJZzL9P4oRwFb6h47VKuzjfLqvBzYy+S0y5dKYuJz8P28gPccbH8O1zf7Uj5BA=="
+        "sig": "JO9nGJwbc2O+MQA+0rSWw8woFs31++xcg8w73gXsHUQl1yBfNF01AsaPODPv3S37FYlkgNnyoErrSU1aiwkmDw=="
       }
     },
     {
@@ -1866,12 +2097,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "APAyvlg8E/2NOU+H7l4dAKXezQ67pv2GGOcmigO2pL0ZMAxiuV9e6hNifPSXg7z7VIrLPKTcKW3S2JF2bMdtDg=="
+        "sig": "1HYc1pOFQ4nd/CGDWVP8rKMYr63jSpSEpAEUxtkVEpaCzan3T/aGSXLsjIqQKhmmT1N3e+BGcr4o8b7pg3/kBQ=="
       }
     },
     {
@@ -1897,12 +2128,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "Ef3/LNUiZPaG6uytenEt4PA+9jgg2TsxeyHcBIYU/RVN5wYQtI7JnjDiUkhArTyYWGwmM6C+MKOQPUqozV76Bg=="
+        "sig": "gUaMwi6kS2z5RoJFre6JJ7TQd/xHwU4Oee6nqiuQlXgA715loH+rlrpH+tMdSLHiXmEhfxH0RL9ADr6sP8H+Bg=="
       }
     },
     {
@@ -1928,12 +2159,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "ZfanT1zrGLfBtmW/gwfJ6eyItZOPXvYYRJdua4cwQnKuXTqxMGb68UctuaXewSHawrTh/MUiEGEi+fpoTA+eAw=="
+        "sig": "QKJwsUcYSFIDCjkQg54mMIXTn4qs/eS+DECpyphvgAEydLlHLWTWEQjr3wOp+HLJ+Cfp+kZ16pj1YP2uEhL6DQ=="
       }
     },
     {
@@ -1959,12 +2190,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "cY3erS/GeQv20zkV/PHiAB95+wy9W/VxKVW6+PRUJgyCnoLNDscFguAjTjoqiy9EjgIazEP23PmlOz71jU/cDg=="
+        "sig": "MOoZSXd71G4P+imRur+DKyShln9bKswN2idBUQLJI2bPbeibzgrtXKF59GJheSyvR9Wa5slp0DsgYFphlHE0BA=="
       }
     },
     {
@@ -1985,17 +2216,17 @@
       "recheck_by": "2026-12-09T19:49:45.147Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-18T18:30:20.085Z"
+        "until": "2026-12-19T06:30:19.771Z"
       },
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "ArO5lbwz8bk44nNq8/ZmwHVxprNW4aB6DrJ1c1l/5relSE+t5CJdDjyFhGEX6RqoVkfeX7xBsBdK5Dqx9oT1BQ=="
+        "sig": "bfTUz0QhvMHq0gfI1qwHext38m5T3G4VPlfswpWItR3hgFKpVfC5mvMpoKGQgoeESDoJ4pcEDA+8uYry9kKMBA=="
       }
     },
     {
@@ -2049,12 +2280,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "07eEUNK4mhy6AzjfDC6rUwMgGKyzz84MLG/ogjGQz4QUqN4wJNc2QwGnS2Ruji86fUYYVXqJKQEM6hkfsCwaCw=="
+        "sig": "k9+D7j7HLEyXzyYQcHcEc29SQkiiLP1N3u+Jy2p9GOa2AjMT6W/q82MNoh3G96agre3itkIC7V+nhjfCYrX4Aw=="
       }
     },
     {
@@ -2111,12 +2342,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "MOVtT1MZN6Dwt6HOsGv2B5DHUJ4G0VpSdAwrMQk9EUwHLOHHyAEocfREgF7y1TiTKNt+gXYClnrB3YzweAzYBQ=="
+        "sig": "xoLXqwL/FiBrc5D+E87IXMykiZSikrAMe7JGLeHIU08Wj45i69IhH65dbWCk4lWVqOLOYSRuVXDNFUmprHjsBw=="
       }
     },
     {
@@ -2145,12 +2376,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "cmaqMqDtVZi4w4b/nYamlYOkImTxyl3oCdEBlTcmSO0Cuw4jk1sTceJGknVyyfPHK4auE2KQSZOtdKdrrU3YCQ=="
+        "sig": "5qSaXhtFvJ/rmfmksRimFQLU7086mgFJYHmk1U8WT4J6murwmIabBYkFvkOg8VMuXJd+Bn8QuCPKCR6i0pS+Bg=="
       }
     },
     {
@@ -2176,12 +2407,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "vJSk6d/MxMeMrtetnA4g7W5WkktQFhKOuyRKVjUbuatdx/NEZUc1ivBVGNPPjlJEavAKTEbMcKBuaG+uVPdQAQ=="
+        "sig": "WC/fLadojNfYA35PxhmB0HHKOZYEDcfsniV9q+SYGJc3z387QWaxvNBHuePlCUd5VoIhuz7pk+Nreg9TEyc3CQ=="
       }
     },
     {
@@ -2207,12 +2438,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "2g+IPSnZJYWPqclY2M2fLxImkT2jCZtDN/PCYeqOCCEHwIB3+WVhIsz04xpGdw/YaWZz53IFABkbPNJXUD0jCA=="
+        "sig": "HTe8icYXK+iPbn9ye6yTobtC2FY4oCyFAjtNUpQ3FZfxQgXQP2/1M2pcCuUKZVq5jYaVYWIXxKxDZ3gaudOIDg=="
       }
     },
     {
@@ -2241,12 +2472,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "dNcvM1i5+R/lyEbOVz4BYjMaSsaK4QKwjcRiwRl+5rOvx5gE41Xp9t1kv6IpUyKXOv5sghLYlNjQvqsFvNkFCg=="
+        "sig": "7Huy0ExPP9EnLI1gPt9IkJcj7NiiVdKjZKJZqUtgkCl1LL8a9FZlzmy3YPAjj613/WQEaWgVWXpwNVrQR58/DA=="
       }
     },
     {
@@ -2272,12 +2503,43 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "y+2HOqJyLBhnDjDB8gFtWwzjmJ2stJ7xS4BkdvTOcONcFkNQgcVGNxDaJc7AnpzmaN29BzmMvIrwnHTCtU8YCw=="
+        "sig": "u/2uL8HZS2Ak6oAlhGRca3tQe4c8kmYbRzMK1glGhLwoTb1AN/WEWtdD6u5dHlI0y0raT1TIaFCWIVkyEX6jBw=="
+      }
+    },
+    {
+      "host": "1gateway.dev",
+      "url": "https://1gateway.dev/v1/web/check",
+      "payee": "0x6246eee0355Dd7A93C888fE59e1151388A0cC5a1",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
+      "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-19T06:30:19.771Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "JQixhWg/gouROqZnUl+D2MSdzvvviTNwJLy2lat0HAD37Ef78snVHJzXNXtD619hbPIx8qcbYBgkYQRs23DwDg=="
       }
     },
     {
@@ -2298,17 +2560,17 @@
       "recheck_by": "2026-12-10T18:30:19.713Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-17T18:30:20.137Z"
+        "until": "2026-12-19T06:30:19.771Z"
       },
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "fQFrpz4r98sE96hthOxmWebmUu9LDmc5c0nD/qWaBauEQ8Y3DH7eZDn33+xyc968uHiTBaSinc7C2WggjE23BA=="
+        "sig": "A76uw+bXWkCFLe/Y9OHh49BsURQih6tdI72WaLTUbYx0P8fGPEwMGIh8XtqUMjxiwPiIaE4/KRyYyg2wf9+ADA=="
       }
     },
     {
@@ -2344,20 +2606,25 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.002,
           "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.002,
+          "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "UQWQOk35iahUraQib57FW2ecYsnyRQ72xzqZAEm5Ya3ew/RBaoLXIKKxtgHVMt1OyzZSawqAwnp1WHDt5eP1DA=="
+        "sig": "2q5fhMZpAuD+40O2t5NB8KDH3vQt0JYoe8q0HdfuPSDMuZ71L3FGVrT/FZUZhiVQ3/7wt2gYKOIzh/qE6AVyBA=="
       }
     },
     {
@@ -2396,12 +2663,43 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "4szwhL/5zJqEHHJamNz7WeVsKtXtm8uPJO2z4hcABbyKHPG+A9CArgrQpRrrd+KegfOkBo0x8ioN/OAme3kTCQ=="
+        "sig": "99OdH9M1YkBR8arS8aVLpOti7SBd3A52NdoJdS3eHzOWamqrYmbbafJbjnapbXFveXufczJsmr4ZsQzpkjJGCA=="
+      }
+    },
+    {
+      "host": "agentsvc.io",
+      "url": "https://agentsvc.io/api/v1/proxy/agent-run",
+      "payee": "0x622efA6Ceb83a5b6EdBC931332f4db68B7f74F27",
+      "capability": {
+        "name": "search",
+        "source": "host"
+      },
+      "quote_usd": 0.5,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": {
+        "reason": "a market, price, swap or prediction-market service: a scout never leads to a trade",
+        "until": "2026-12-19T06:30:19.771Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "5wAkRdUwekvEcHUZUhzdlPID8ThWSvzAUbJ8xJMHG6qJrdzWMg5mrSYSC6bJOzEKKv11QINN7fHyjy5YpTK6Cw=="
       }
     },
     {
@@ -2427,12 +2725,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "tY1JaW1hVjFI3KuRzyrUwVlfWJM+vLXbXIlSJ3OU82h1iKgx+f7cQiTB3gkXmfXVksvZ9jQv/fb7p/66ifc6Aw=="
+        "sig": "pnBD78CWvIkQm1XBL7Sksl1mWkiZISRMP2kzemiLXQb7aA70+3V3uCNW6FWvtSwNWXpO6ae+GKmhrHm/Yfg9DQ=="
       }
     },
     {
@@ -2449,11 +2747,6 @@
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
-        {
-          "at": "2026-12-08T06:30:19.728Z",
-          "quoteUsd": 0.01,
-          "hash": "9cc4515b568aa92bf67fa396c483231455b29adbd3d65c1f1cbafa1cf6c34c8b"
-        },
         {
           "at": "2026-12-08T18:30:19.760Z",
           "quoteUsd": 0.01,
@@ -2478,20 +2771,25 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.01,
           "hash": "9cc4515b568aa92bf67fa396c483231455b29adbd3d65c1f1cbafa1cf6c34c8b"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.01,
+          "hash": "9cc4515b568aa92bf67fa396c483231455b29adbd3d65c1f1cbafa1cf6c34c8b"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "P1n2zp2bTZrtzcAJWPz9N60ppbbvBG+4BKFVeA9xAQ3TaBwMcDah5SAW1IdOkDw2oXZqoT7BzU5127FHyA0uCw=="
+        "sig": "0SOc//w9ORI4HBAyBTc6x/pIWQd3p9NT21IdumEEIKKnng054vSJjJvYdpmLiiJ7eyD9cmo30ES38eN7DszzCA=="
       }
     },
     {
@@ -2520,12 +2818,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "UtbavoJsDMy1UReRgL1HJ4BbcW8fFLtZKaao2+NotCtDgV3nm0MbVHiD0wALit7g0cQtEVkRrHSEO04NJ1XSCQ=="
+        "sig": "ck7rR54B3GCHgO9rmY308I6XLiHkFZInwFFxPubZSQnVxn1yrb8NhAqXwt8x4zatB00RSRyzcwTIflg+4tf0Bg=="
       }
     },
     {
@@ -2551,12 +2849,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "lxqv/N7vrYkm5b4EzF5BQaTI63YP4XBFTg57y/4TPbPn4iwskklCqT9sw3nMbVg4w2xGyvZ1v1HH9kYY85NUDg=="
+        "sig": "WzixhFQCfbWTK1hZFmjXg82Ls0KkHaEubgiM4EVsTl0VPUgnnAhJFwi75rrr60DnCOIRYdTJ9YfdSCbqJcBwBQ=="
       }
     },
     {
@@ -2600,12 +2898,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "8U1q9JyBxzzeXXL2iQ31JxZFeeDvtU1Hsj0UXdntb0ZE5FF6tv7EQc0w63Sgvbp4f/lAmxkvRA8lkJHntTXlBA=="
+        "sig": "U7qkN2dwNYu8DNMS4HAu5ZeIGS7X1jJQGdT7HmYgitKulH2++9urs13I63E0ysIX8RTmLtVq91ZFoWq5iM4MBg=="
       }
     },
     {
@@ -2631,12 +2929,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "jF2zaHdZ1dMbrcbWLObK6VNYFFsNUNjaKZROcpbhTYV0gtYoB5a85tClRwF7zG+btCDArooG8KRG7uQgprQaBA=="
+        "sig": "3uwyH66Th3h7gu86GLwVLf8R7Watax/ZOWLqpSWvpERD44aqZwl0eVA+mBWVRX9BCbC36cqA8hDbYTdj4CcJAw=="
       }
     },
     {
@@ -2662,12 +2960,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "tFgPJ3YpD9tHXYI7fVYUi3YrBrT9c1Rc6cnOb6rGqNsIi3vJjOdLwGTZkPyXaEa9n7MA3mMk8Y/M5Ca6/GEqBQ=="
+        "sig": "e7qktNGCVOZBUTYJcIuYry80dRN7FONkTJQ9esa/Lf2ibRfMXWHV6lZ6dOhcTdbLrWna8xpgNXogWJMw0VAQDg=="
       }
     },
     {
@@ -2693,12 +2991,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "AzX+OpTUqRp+16q6f5pwiTu4SGS2x3s9z8x14RaQ1N6nwdY3/+pIxi9x37EPQsRJQncvImFy5NVze4UH4pyTCA=="
+        "sig": "CU2sFJbnCc3c/Iq+awA2AXJfR/0pgue+V/qBTCYBFpNhT3hy5MQqJfvMcpBB1KiyzilP4i8wf0uJa/TaeTzjBA=="
       }
     },
     {
@@ -2724,12 +3022,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "yQXbHZA407KqRttVlQ2yke4AONgKqLdZN14pK4ihNwMrcT8rjLzlDmSqChRQr07yYAQfqpng6Gvpi0AuLTV1AQ=="
+        "sig": "8XxJkBWUR83/tjs4btegmc/LUwKIXcOOXe9H3UfeO7FEbfCoO5cqxmYTSx5rIUycDLMLjIR+amB2jXey8ZzUCA=="
       }
     },
     {
@@ -2783,12 +3081,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "nKes0VIreAnQ5nXUZ6gHFZ8DjRJLCXnsux9/oQN/R2dxruEq0OodE2Ds+IA0WW6JQeki1VDdOKuN8qm5OgudBA=="
+        "sig": "lVB5v3c0uOEYDHaVTZnFVYYDrNi6BHJoDH4tfHL5wfo0WTjEl9Yoq73oXX//wNSiReeEzBIwG6acQljYMT0PBA=="
       }
     },
     {
@@ -2809,17 +3107,17 @@
       "recheck_by": "2026-12-09T19:49:45.147Z",
       "rejected": {
         "reason": "it gave no exact quote under $1 on Base when read",
-        "until": "2026-12-18T18:30:20.085Z"
+        "until": "2026-12-19T06:30:19.771Z"
       },
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "QtBTdNs1d8cnHC3u79+4SUY94pcJULRWF3DyDvg6TRbZDhOtgXB0dZfw5NVFdKc102kEIZvLDnNtaEuzIT9XAg=="
+        "sig": "ma0Z0xXOfqACu8mDgOFvj+600+HciGfI2oU8zL5l1419D0ZhhfhIkRx1HsQb1sqYhsDFTIKmPj10oB4QzKMoCQ=="
       }
     },
     {
@@ -2848,12 +3146,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "Ke/CFl01jH+NbtzpI2cOncKUCdmiP0oxJNQvzRMCvSVxcRAFSoR/18/irjFRyWg48CG/qp1mzwAjgfq7QHzQCA=="
+        "sig": "VHdpa1ucwx2HH2RmDZkgiozS65o73NwohCIMrOihM7Zb2BfGolLkt9TiD2941paqaU6j44G+Z8H+aSV+xw/aAA=="
       }
     },
     {
@@ -2879,12 +3177,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "/iWLrPm9cNZHHeNQ9oVncWSWY9XXemPI4zapAZ0+vuvoajXypWLWjMP7gtlMzrcj3872R07Fd6cObWoiQHYgBQ=="
+        "sig": "31TN5kNwhJSVFta5k/LEiu79kR3FakhQYoK+3hjOcpj480xf3dI9QvwkQVsGTPf+HSbEy1JHhP2n+qIjqv0nAw=="
       }
     },
     {
@@ -2913,12 +3211,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "XkA4xIzNvMR3KhDW+HCbHP0v3c0IMepeMw2EGZUnH2YJzuRwJbnN6+aWeY1ya72KAGPWn7XliUT4CIOF6at9CA=="
+        "sig": "pxxQfAo7BKtZmgVC/r9QtlHmc3+H+hBSJ/PAqkdf4E9DKtcTk1EiMVwx+sxTa+R059db+8yUWApuD8VZqfJyBA=="
       }
     },
     {
@@ -2947,12 +3245,43 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "o3hUvbo5iP/c50h+i7EsIhoU54a+GkZ7GAqRNB25nPjufXhxf5KhRPvCWqEQsaXeC55YluK10DWJU2bz5BB5AA=="
+        "sig": "ChyfoGCCrrBOcnMzAQeJ3P59RQFgKJoNK72DMfQgMw/aAtkLlHsFgV8kEPmL874/znZG7HvufYqASqDgfJx2CA=="
+      }
+    },
+    {
+      "host": "1gateway.dev",
+      "url": "https://1gateway.dev/v1/agent/inbox",
+      "payee": "0x6246eee0355Dd7A93C888fE59e1151388A0cC5a1",
+      "capability": {
+        "name": "text",
+        "source": "host"
+      },
+      "quote_usd": 0,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "removed",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": {
+        "reason": "it gave no exact quote under $1 on Base when read",
+        "until": "2026-12-19T06:30:19.771Z"
+      },
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "r5AcAuEvdxUGIZ5kAWEsKZ4IITcABtTG+II5iNJ6rYUJwsYnaFYHbn/PypYVWjThT8XHBeMuMaywVk7FJInECw=="
       }
     },
     {
@@ -2978,12 +3307,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "ppfQL/PvWWvZ486FPnbp577+ggt122bOC5uDiLExh7k9hp/SRKr9Dhjn4CHLVxB12XiHAh/tdL40k8gmdmXPBw=="
+        "sig": "PawXkHwP6wLIBLoqQU1BsBRdmO/qhgGkjgAmbz7nkDv17lTREeQCQqUoKIx4TMidRSNzgTxvq5UQFAJsv+iAAg=="
       }
     },
     {
@@ -3000,11 +3329,6 @@
       "state": "candidate",
       "since": "2026-12-02T19:49:45.147Z",
       "probes": [
-        {
-          "at": "2026-12-08T06:30:19.728Z",
-          "quoteUsd": 0.002,
-          "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
-        },
         {
           "at": "2026-12-08T18:30:19.760Z",
           "quoteUsd": 0.002,
@@ -3029,20 +3353,59 @@
           "at": "2026-12-11T18:30:20.085Z",
           "quoteUsd": 0.002,
           "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
+        },
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.002,
+          "hash": "f3bd4063cf37581659f0cf424d214adc410438af4d705ff0e5996337d0a723ee"
         }
       ],
       "trial_receipt": null,
-      "recheck_by": "2026-12-18T18:30:20.085Z",
+      "recheck_by": "2026-12-19T06:30:19.771Z",
       "rejected": null,
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "cpElm4YkKzCaD/6WXlSKXwgdbgwjN53cs8oAUeGjgAlu+h9nIpIQl2n/Z0U48Ky1RxMFkFl+YUJtquyIq5q6Aw=="
+        "sig": "Coh/DlcXhLa0IzUZbXwE+pAa/0wLIPCK+P+Coxaai//SvV/Q2xEzXCGBN0vOqZZZNKeWIX/qsrbjd2u3sxE5BA=="
+      }
+    },
+    {
+      "host": "agentsvc.io",
+      "url": "https://agentsvc.io/api/v1/proxy/page-watch",
+      "payee": "0x622efA6Ceb83a5b6EdBC931332f4db68B7f74F27",
+      "capability": {
+        "name": "text",
+        "source": "host"
+      },
+      "quote_usd": 0.003,
+      "quote_scheme": "exact",
+      "transfer_style": "push",
+      "state": "candidate",
+      "since": "2026-12-12T06:30:19.771Z",
+      "probes": [
+        {
+          "at": "2026-12-12T06:30:19.771Z",
+          "quoteUsd": 0.003,
+          "hash": "2fe35fcc1bde753721689ddad1659d82eb7f235c1e486c2a4eb0ebc7d745e210"
+        }
+      ],
+      "trial_receipt": null,
+      "recheck_by": "2026-12-19T06:30:19.771Z",
+      "rejected": null,
+      "trial": null,
+      "writtenBy": {
+        "workflow": "hivepunkz-agents/checked-services",
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
+      },
+      "hostSig": {
+        "keyid": "a74a5deda85b995e",
+        "sig": "yXdt9S7nSLvQcWbLJBUn9kdlTuCRGMyCZ9k7+b1RDp9mLh5tLgCZErG43vKK5dwJ3gzUM34ZsXQUBgXpzk7pDA=="
       }
     },
     {
@@ -3068,12 +3431,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "cYSBPE0X/tlsGEuFvsJpE/MBGbGDT1Vx9ADtNUPS4S0qlDgRYTsKFliq3dSQpaSiMPY10luVhUfLtKCVajjCBQ=="
+        "sig": "GAjXu24CRsH8i4eqS8L4lrscE8cM/yFlcvd/BOORyc70mWyqu5Hz8uOMIF3oI0NNMia2tW4suWizxkQ4Ugc4Aw=="
       }
     },
     {
@@ -3112,12 +3475,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "X0Z4KmGNfHqRKKo85LjwEGmrWfayu0Roo8yKgG3wkpj5VZydNRX9l4BlaCFi8QrCG2f9gmaLjyXPWonRTNNEBw=="
+        "sig": "Yq8795DMDQ4jjyT9dbcgs+3LxCXIdb4lsc7fIzLNW7qveWm5V576FBkcihgQPyVEuUhcDAr56mZi18kaxxJ6CA=="
       }
     },
     {
@@ -3161,12 +3524,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "AkSe0XUnZM+Xect649CaoNUKNxoCgShTlqTwSDNqpoGr5VxQFdO4u3UhyfsiwtPETHnSiWAVa59H6r3HbJpLCw=="
+        "sig": "4glhqrku1W9Y5xJapce+wxreQ//kc9HF6GXO+ab576tcPXAbUz8Fo/pKrxFxEP6Z5KyjKDznICo+CJa2IjtjBQ=="
       }
     },
     {
@@ -3192,12 +3555,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "rjbCEtTll+y3HjZlWYlofop/PIzVSNJh/7pgqv5ho5rt4BrsqXcaem05MiaaBaIpV7Ar4/5fk2QfYCL89lylBw=="
+        "sig": "j5naNtnz83r6Owl7b0sIDn+tC6xiq11fbntQbROpqlSqQHeSLa3jUAdvAYRngpDTFmCkypLCyGvp1k+rPQOCCQ=="
       }
     },
     {
@@ -3251,12 +3614,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "8CRquyxZzNa0+H8+Jh0fHAnvVBjFqxKkI+EoRMpHXM/UeMoQHmhakZEzxXcToMPSC0Uio5jCYUp7mCq/SZ2ABA=="
+        "sig": "YZ48+RZy62hH6U+6mfz+vERI2FCfJnW3TtMZN4gwnKBVSriDytjQl0XNF0er10X6eWgMu9BlgZY95Cq448xLAg=="
       }
     },
     {
@@ -3285,12 +3648,12 @@
       "trial": null,
       "writtenBy": {
         "workflow": "hivepunkz-agents/checked-services",
-        "runId": "checked-services:2026-12-11T18:30:20.085Z",
-        "startedAt": "2026-12-11T18:30:20.085Z"
+        "runId": "checked-services:2026-12-12T06:30:19.771Z",
+        "startedAt": "2026-12-12T06:30:19.771Z"
       },
       "hostSig": {
         "keyid": "a74a5deda85b995e",
-        "sig": "fwNW7naArjynpVvGzk0uMkAW/OZXfYl58zVWHoBxgeNH2L+vWKHlioiVUQfGbEwuktIpieRfS1jFpLLiW2QZDw=="
+        "sig": "nganI0Vlj3iq+sv9mC5mCo/7Fsavc1Kzw6VWVHt96ehyFAIX3xYKosjP7woVeZ+tJOhG4NkGa7oz3hSVgHFADQ=="
       }
     }
   ]
