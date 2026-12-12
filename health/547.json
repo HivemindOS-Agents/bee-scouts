@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-11T23:03:53.525Z",
+  "at": "2026-12-12T00:28:10.520Z",
   "step": null,
   "reasons": [
     "rp-547-l-bom-lint",
@@ -9,6 +9,7 @@
     "rp-547-l-duplicate-line-locate",
     "rp-547-l-final-newline-lint",
     "rp-547-t-blank-run-lint",
+    "rp-547-l-crlf-lint",
     "rp-547-s-publish-dataset",
     "failing: blank-run-lint x3",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1022,9 +1023,9 @@
       "cause": "HiveOS Evidence Lab: the tool bom-lint is claimed (README: self-test passes) but its proof bundle at 5b17916: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-11T18:00:41.974Z",
+      "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 25,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1057,9 +1058,9 @@
       "cause": "HiveOS Evidence Lab: the tool consecutive-blank-lines-lint is claimed (README: self-test passes) but its proof bundle at 4a3c63e: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-11T18:00:41.974Z",
+      "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 25,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1092,9 +1093,9 @@
       "cause": "HiveOS Evidence Lab: the tool duplicate-line-locate is claimed (README: self-test passes) but its proof bundle at 554ded3: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-11T18:00:41.974Z",
+      "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 25,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1127,9 +1128,9 @@
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test passes) but its proof bundle at 567855f: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-11T18:00:41.974Z",
+      "lastObservedAt": "2026-12-12T00:12:15.102Z",
       "counters": {
-        "observations": 25,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1164,7 +1165,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-11T20:18:25.000Z",
       "counters": {
-        "observations": 13,
+        "observations": 20,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1186,7 +1187,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 13
+        "seen": 20
       },
       "reopenOn": "2026-12-12T20:18:25.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1205,7 +1206,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-11T20:51:07.516Z",
       "counters": {
-        "observations": 11,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1227,6 +1228,41 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-547-l-crlf-lint",
+      "artifact": "crlf-lint",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool crlf-lint is claimed (README: self-test passes) but its proof bundle at f0528c4: tried, didn't hold · #310 could not re-run it on 2026-12-11.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T00:12:15.102Z",
+      "lastObservedAt": "2026-12-12T00:12:15.102Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T00:12:15.102Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1327,7 +1363,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-11T00:05:31.952Z",
+    "at": "2026-12-12T00:12:02.096Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 6,
@@ -1337,13 +1373,12 @@
       "detail": "A step said it built tools/mt-search-vowel-line-search/vowel_line_search.py; it is not in the commit."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3882,
+    "requests": 24,
+    "elapsedMs": 4949,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-547-D22-tools/mt-search-vowel-line-search/vowel_line_search.py",
-        "wd-547-D22-tools/mt-search-uppercase-line-search/uppercase_line_search.py"
+        "wd-547-D22-tools/mt-search-vowel-line-search/vowel_line_search.py"
       ],
       "contradictions": []
     }
@@ -1382,7 +1417,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T18:00:40.625Z",
+  "computersAt": "2026-12-12T00:12:12.702Z",
   "repo": {
     "at": "2026-12-11T06:00:22.005Z",
     "files": 2916,
@@ -1559,6 +1594,11 @@
         "id": "rp-547-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-l-crlf-lint",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
