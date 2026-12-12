@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T06:00:20.263Z",
+  "at": "2026-12-12T07:20:31.789Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
@@ -672,9 +672,9 @@
       "cause": "HiveOS Evidence Lab: the tool presence-audit is claimed (README: self-test passes) but its proof bundle at 77de645: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
-      "lastObservedAt": "2026-12-11T23:18:05.215Z",
+      "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 54,
+        "observations": 58,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -748,9 +748,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
-      "lastObservedAt": "2026-12-11T23:18:05.215Z",
+      "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 40,
+        "observations": 44,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -835,9 +835,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-json is claimed (README: self-test passes) but its proof bundle at 8fef3fd: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
-      "lastObservedAt": "2026-12-11T23:18:05.215Z",
+      "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 28,
+        "observations": 32,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -870,9 +870,9 @@
       "cause": "HiveOS Evidence Lab: the tool failure-diff is claimed (README: self-test passes) but its proof bundle at 9fc010d: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
-      "lastObservedAt": "2026-12-11T23:18:05.215Z",
+      "lastObservedAt": "2026-12-12T05:44:57.793Z",
       "counters": {
-        "observations": 16,
+        "observations": 20,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1004,18 +1004,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools, forge.fizzl.eu, api.aiskills402.com).",
-      "firstFailureAt": "2026-12-12T01:56:52.057Z",
-      "lastObservedAt": "2026-12-12T01:56:52.057Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, api.oldcolonyweb.com).",
+      "firstFailureAt": "2026-12-12T07:19:08.478Z",
+      "lastObservedAt": "2026-12-12T07:19:08.478Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1024,8 +1024,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T01:56:52.057Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T01:56:52.057Z",
+      "lastTryAt": "2026-12-12T07:19:08.478Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-14T07:19:08.478Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1044,6 +1044,13 @@
       "play": "pay-outside",
       "at": "2026-12-12T01:56:52.057Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools, forge.fizzl.eu, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-86-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-12T07:19:08.478Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, api.oldcolonyweb.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1127,6 +1134,26 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-12T06:00:23.825Z",
+    "files": 1024,
+    "bytes": 4571994,
+    "code_files": 77,
+    "code_test_files": 31,
+    "code_bytes": 446455,
+    "docs_files": 509,
+    "logs_data_files": 419,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 5,
+    "code_file_share": 0.0752,
+    "code_nonmedia_byte_share": 0.1412,
+    "tools": 31,
+    "problems": [
+      "tools/self-test-inventory/ has no self_test.py and no recorded waiver",
+      "README's tools index omits tools/selftest-output/"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-11: red · build + live ship 34%, under 50% · 202 commits",
     "flagged": true,
@@ -1173,34 +1200,13 @@
         "commits": 202,
         "buildShip": 0.33663366336633666
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 5, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-12T06:00:23.825Z",
-    "files": 1024,
-    "bytes": 4571994,
-    "code_files": 77,
-    "code_test_files": 31,
-    "code_bytes": 446455,
-    "docs_files": 509,
-    "logs_data_files": 419,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 5,
-    "code_file_share": 0.0752,
-    "code_nonmedia_byte_share": 0.1412,
-    "tools": 31,
-    "problems": [
-      "tools/self-test-inventory/ has no self_test.py and no recorded waiver",
-      "README's tools index omits tools/selftest-output/"
     ]
   },
   "publishable": {
     "tools": [
       "presence-audit",
       "run-and-record",
+      "selftest-output",
       "workflow-sync-check"
     ],
     "rejectedPlans": 0
@@ -1240,7 +1246,7 @@
         "tool": null,
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797052471965
+        "at": 1797056214428
       }
     ]
   },
