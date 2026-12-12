@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-12T01:36:34.651Z",
+  "at": "2026-12-12T02:26:37.428Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -150,7 +150,7 @@
       },
       "originalAssertion": {
         "sha256": "7bf0f0567ac02099bbb0b572430d17f94756b6833191fbcbc34cd4cd431d2946",
-        "ranAt": "2026-12-05T23:00:16.000Z",
+        "ranAt": "2026-12-12T01:21:08.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -595,9 +595,9 @@
       "cause": "HiveOS Evidence Lab: the tool inventory-to-hf-rows is claimed (README: self-test passes) but its proof bundle at b826f99: tried, didn't hold · #1071 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
-      "lastObservedAt": "2026-12-11T20:12:23.471Z",
+      "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 134,
+        "observations": 138,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -630,9 +630,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-bundle-assemble is claimed (README: self-test passes) but its proof bundle at 39b408c: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T20:12:23.471Z",
+      "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 108,
+        "observations": 112,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -665,9 +665,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-dataset-export is claimed (README: self-test passes) but its proof bundle at f65face: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-11T20:12:23.471Z",
+      "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 108,
+        "observations": 112,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -700,9 +700,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-jsonl-normalize is claimed (README: self-test passes) but its proof bundle at f2ed200: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-11T20:12:23.471Z",
+      "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 82,
+        "observations": 86,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -735,9 +735,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-rows-diff is claimed (README: self-test passes) but its proof bundle at 400fd5e: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-11T20:12:23.471Z",
+      "lastObservedAt": "2026-12-12T02:24:29.803Z",
       "counters": {
-        "observations": 82,
+        "observations": 86,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -882,7 +882,7 @@
       "firstFailureAt": "2026-12-09T18:40:12.870Z",
       "lastObservedAt": "2026-12-11T23:10:43.956Z",
       "counters": {
-        "observations": 37,
+        "observations": 45,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -906,6 +906,76 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-411-l-hf-tool-inventory",
+      "artifact": "hf-tool-inventory",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool hf-tool-inventory is claimed (README: self-test passes) but its proof bundle at 7ac51fa: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T02:24:29.803Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-411-l-hf-trending-audit",
+      "artifact": "hf-trending-audit",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool hf-trending-audit is claimed (README: self-test passes) but its proof bundle at e1ed53b: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-12T02:24:29.803Z",
+      "lastObservedAt": "2026-12-12T02:24:29.803Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T02:24:29.803Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     }
   ],
   "policySkips": [
@@ -978,7 +1048,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-11T20:12:22.942Z",
+  "computersAt": "2026-12-12T02:24:29.214Z",
   "rateLimits": {
     "day": "2026-12-12",
     "hosts": [
@@ -1174,6 +1244,16 @@
         "id": "rp-411-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-l-hf-tool-inventory",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
+      },
+      {
+        "id": "rp-411-l-hf-trending-audit",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
