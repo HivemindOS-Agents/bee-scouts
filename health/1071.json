@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-12T02:20:04.433Z",
+  "at": "2026-12-12T02:37:47.745Z",
   "step": null,
   "reasons": [
     "rp-1071-l-csv-data-profile",
@@ -1275,7 +1275,7 @@
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
       "lastObservedAt": "2026-12-12T00:01:12.943Z",
       "counters": {
-        "observations": 307,
+        "observations": 309,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1361,6 +1361,39 @@
         "wd-1071-D22-tools/mt-data-geojson-profile/self_test.py"
       ],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [
@@ -1465,7 +1498,6 @@
       "csv-data-profile",
       "diff-data-profile",
       "gleam-version-guard",
-      "hf-space-stage-dataset",
       "html-data-profile",
       "ics-data-profile",
       "json-data-profile",
@@ -1508,10 +1540,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "space-health-check",
+        "tool": "hf-space-stage-dataset",
         "reason": null,
         "commit": null,
-        "at": 1797041791576
+        "at": 1797042158094
       }
     ]
   },
