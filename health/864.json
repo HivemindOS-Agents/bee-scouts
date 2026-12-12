@@ -1,12 +1,11 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-12T16:32:32.569Z",
+  "at": "2026-12-12T16:47:59.989Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
-    "rp-864-t-herdr5799-record-capture",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 9,
@@ -235,7 +234,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-11T22:03:21.018Z",
       "counters": {
-        "observations": 2447,
+        "observations": 2448,
         "failedAttempts": 11,
         "consecutive": 11,
         "sameCause": 1,
@@ -548,7 +547,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-12T13:54:15.547Z",
       "counters": {
-        "observations": 243,
+        "observations": 244,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -720,7 +719,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-12T13:54:15.547Z",
       "counters": {
-        "observations": 93,
+        "observations": 94,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -755,7 +754,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-12T13:54:15.547Z",
       "counters": {
-        "observations": 93,
+        "observations": 94,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -834,17 +833,17 @@
       "id": "rp-864-t-herdr5799-record-capture",
       "artifact": "herdr5799-record-capture",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL not-clean exit1 no artifacts",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T15:45:40.000Z",
-      "lastObservedAt": "2026-12-12T15:45:40.000Z",
+      "lastObservedAt": "2026-12-12T16:17:40.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -855,16 +854,35 @@
         "at": "2026-12-12T16:17:13.121Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48996584369)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T16:17:13.121Z",
+      "lastTryAt": "2026-12-12T16:17:40.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "c4b8252e5342865b85e369159fe5a55b617028d9",
       "fingerprint": {
         "id": "fe324b07d",
         "check": "fail not-clean exit# no artifacts",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-12T16:17:40.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48996584369",
+        "ranAt": "2026-12-12T16:17:40.000Z",
+        "sha": "c4b8252e5342865b85e369159fe5a55b617028d9"
+      },
+      "originalAssertion": {
+        "sha256": "b845f81ba4bc4c96eed4adcf06fb6ddbc19e808bb034c11034e59d957db561ce",
+        "ranAt": "2026-12-12T16:17:40.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-12T16:17:40.000Z",
+        "input": "c4b8252e5342865b85e369159fe5a55b617028d9",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48996584369",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1057,6 +1075,7 @@
       "checklist-progress-report",
       "herdr-hf-uploader",
       "herdr-publish-status",
+      "herdr5799-record-capture",
       "hf-publish-dataset",
       "publish-dataset-usage-guide"
     ],
@@ -1150,11 +1169,6 @@
         "id": "rp-864-t-selftest-capture",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-864-t-herdr5799-record-capture",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
