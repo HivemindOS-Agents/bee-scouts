@@ -1,12 +1,20 @@
 {
   "agent": "632",
-  "status": "degraded",
-  "at": "2026-12-13T12:09:04.271Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-13T16:21:17.969Z",
+  "step": {
+    "id": "hl-632-t-94a66d79",
+    "kind": "selfTest",
+    "tool": "mt-jsonl-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/mt-jsonl-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T16:21:17.969Z"
+  },
   "reasons": [
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-632-t-mt-jsonl-lint",
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1266,6 +1274,47 @@
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
+      "id": "rp-632-t-mt-jsonl-lint",
+      "artifact": "mt-jsonl-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL scan_paths_v2 :: {'source': '/tmp/tmp_eztvzot/types.jsonl', 'ok': False, 'lines': 2, 'blank_lines': 0, 'records': 2, 'objects': 1, 'max_line_chars': 10, 'issues': [{'source': '/tmp/tmp_eztvzot/ty",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T16:03:50.000Z",
+      "lastObservedAt": "2026-12-13T16:03:50.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T16:03:50.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "ffc7e89db",
+        "check": "fail scan_paths_v# :",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1369,7 +1418,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T06:11:13.517Z",
+  "computersAt": "2026-12-13T12:24:39.170Z",
   "rateLimits": {
     "day": "2026-12-13",
     "hosts": [
@@ -1455,7 +1504,6 @@
       "jsonl-window-stats",
       "mt-datacard-lint",
       "mt-frontmatter-lint",
-      "opendesign-models-dev-632",
       "opp-632-450",
       "opp-632-462",
       "opp-632-471",
@@ -1498,7 +1546,7 @@
         "tool": "opp-632-471",
         "reason": null,
         "commit": null,
-        "at": 1797156843343
+        "at": 1797178760859
       }
     ]
   },
@@ -1541,6 +1589,11 @@
         "id": "rp-632-t-opp-632-448",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-mt-jsonl-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
