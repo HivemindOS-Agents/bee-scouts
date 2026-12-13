@@ -1,11 +1,9 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2026-12-13T17:15:51.328Z",
+  "status": "degraded",
+  "at": "2026-12-13T17:18:20.923Z",
   "step": null,
   "reasons": [
-    "rp-632-t-mt-jsonl-lint",
-    "failing: mt-jsonl-lint x3",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -13,47 +11,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-632-t-run-record-lint-dataset-export",
-      "artifact": "run-record-lint-dataset-export",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL self_test.py source contains no network string: ['urllib', 'requests', 'socket']",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-19T00:26:48.000Z",
-      "lastObservedAt": "2026-11-19T00:59:26.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-19T00:59:09.405Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44433370334)",
-      "escalation": null,
-      "lastTryAt": "2026-11-19T00:59:26.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-19T00:59:26.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44433370334",
-        "ranAt": "2026-11-19T00:59:26.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-632-t-call-home-repro-test",
       "artifact": "call-home-repro-test",
@@ -1271,17 +1228,17 @@
       "id": "rp-632-t-mt-jsonl-lint",
       "artifact": "mt-jsonl-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "SyntaxError: unterminated string literal (detected at line 120)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T16:03:50.000Z",
-      "lastObservedAt": "2026-12-13T16:42:30.000Z",
+      "lastObservedAt": "2026-12-13T17:00:48.000Z",
       "counters": {
         "observations": 3,
         "failedAttempts": 3,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 2,
         "recurrences": 0,
@@ -1292,16 +1249,35 @@
         "at": "2026-12-13T16:22:53.182Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49137624240)",
       "escalation": null,
-      "lastTryAt": "2026-12-13T16:42:30.000Z",
+      "lastTryAt": "2026-12-13T17:00:48.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "5ea5aeecaa3a36143433effc73d7f62fab76510b",
       "fingerprint": {
         "id": "f92929efc",
         "check": "syntaxerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-13T17:00:48.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49137624240",
+        "ranAt": "2026-12-13T17:00:48.000Z",
+        "sha": "5ea5aeecaa3a36143433effc73d7f62fab76510b"
+      },
+      "originalAssertion": {
+        "sha256": "adc6a55392d2509e587daa7bb8c9c58f70456565d07ea04f6d02fcfb1e7b0660",
+        "ranAt": "2026-12-13T17:00:48.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-13T17:00:48.000Z",
+        "input": "5ea5aeecaa3a36143433effc73d7f62fab76510b",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49137624240",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1540,7 +1516,7 @@
         "tool": "opp-632-471",
         "reason": null,
         "commit": null,
-        "at": 1797181201718
+        "at": 1797182200622
       }
     ]
   },
@@ -1583,11 +1559,6 @@
         "id": "rp-632-t-opp-632-448",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-t-mt-jsonl-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
