@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-13T06:12:08.521Z",
+  "at": "2026-12-13T09:15:03.907Z",
   "step": {
     "id": "hl-547-t-60226900",
     "kind": "selfTest",
@@ -16,9 +16,9 @@
     "rp-547-s-publish-dataset",
     "failing: blank-run-lint x2",
     "failing: trailing-space-lint x2",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -487,55 +487,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-547-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1153.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-10T10:17:01.255Z",
-      "counters": {
-        "observations": 59,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 6,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1156); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48526203504)",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T10:17:01.255Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:3c86a7391eb7bd553655b4f09527f3df3d4b6ab7fe17238cadf14f56363c5207",
-      "regressed": {
-        "at": "2026-12-10T04:23:37.644Z",
-        "input": "steps-2026-11-30",
-        "was": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1025@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-10T10:17:01.255Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48526203504",
-        "ranAt": "2026-12-10T10:17:01.255Z",
-        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1156"
-      },
-      "recurredAt": "2026-12-10T04:23:37.644Z",
-      "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
-    },
-    {
       "id": "rp-547-l-artifact-link-lint",
       "artifact": "artifact-link-lint",
       "kind": "lab",
@@ -750,11 +701,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-12T20:58:11.651Z",
+      "lastObservedAt": "2026-12-13T06:28:55.117Z",
       "counters": {
-        "observations": 85,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 86,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -767,7 +718,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T20:58:11.651Z",
+      "lastTryAt": "2026-12-13T06:28:55.117Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -828,7 +779,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 196,
+        "observations": 210,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -850,7 +801,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 168
+        "seen": 182
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1223,9 +1174,9 @@
       "cause": "HiveOS Evidence Lab: the tool checkbox-space-lint is claimed (README: self-test passes) but its proof bundle at 9183c72: tried, didn't hold · #310 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
-      "lastObservedAt": "2026-12-13T00:27:03.561Z",
+      "lastObservedAt": "2026-12-13T06:27:21.377Z",
       "counters": {
-        "observations": 87,
+        "observations": 101,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1260,7 +1211,7 @@
       "firstFailureAt": "2026-12-13T05:22:21.000Z",
       "lastObservedAt": "2026-12-13T05:40:08.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1282,12 +1233,53 @@
         "id": "fc9094a3c",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 15
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-547-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "Cannot start: tools/opp-547-2002-artifact-link-lint/ is not in my repository (my tools are trailing-space-lint, repair-log-rows, sentence-space-lint).",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-06T23:56:19.043Z",
+      "lastObservedAt": "2026-12-13T08:59:50.531Z",
+      "counters": {
+        "observations": 61,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 7,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T08:59:50.531Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-13T08:59:50.531Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:3c86a7391eb7bd553655b4f09527f3df3d4b6ab7fe17238cadf14f56363c5207"
+      },
+      "recurredAt": "2026-12-13T08:59:50.531Z",
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1454,7 +1446,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T00:27:03.009Z",
+  "computersAt": "2026-12-13T06:27:20.853Z",
   "repo": {
     "at": "2026-12-13T06:00:21.988Z",
     "files": 3341,
@@ -1576,7 +1568,7 @@
         "tool": "trailing-space-lint",
         "reason": null,
         "commit": null,
-        "at": 1797141351330
+        "at": 1797152347169
       }
     ]
   },
@@ -1624,6 +1616,11 @@
         "id": "rp-547-t-trailing-space-lint",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-s-build-tool",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       },
       {
         "id": "rp-547-s-publish-dataset",
