@@ -1,11 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-12T23:57:15.626Z",
-  "step": null,
+  "at": "2026-12-13T00:31:44.531Z",
+  "step": {
+    "id": "hl-1071-t-7a83dc95",
+    "kind": "selfTest",
+    "tool": "signal-rows",
+    "play": "build",
+    "action": "Make the self-test of tools/signal-rows/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T00:31:44.531Z"
+  },
   "reasons": [
-    "rp-1071-l-csv-data-profile",
     "rp-1071-s-pay-outside",
+    "rp-1071-t-signal-rows",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -1218,17 +1225,17 @@
       "id": "rp-1071-l-csv-data-profile",
       "artifact": "csv-data-profile",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: tried, didn't hold · #411 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
-      "lastObservedAt": "2026-12-12T18:12:24.721Z",
+      "lastObservedAt": "2026-12-13T00:14:46.702Z",
       "counters": {
-        "observations": 442,
+        "observations": 443,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1239,11 +1246,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-10T17:32:15.958Z",
+      "lastTryAt": "2026-12-13T00:14:46.702Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-13T00:14:46.702Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-13T00:14:46.702Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1311,7 +1324,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-12T18:44:58.597Z",
       "counters": {
-        "observations": 392,
+        "observations": 396,
         "failedAttempts": 6,
         "consecutive": 1,
         "sameCause": 1,
@@ -1335,6 +1348,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-t-signal-rows",
+      "artifact": "signal-rows",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: prefix+min_num combined: got [] want ['SIGTERM']",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-12T23:58:55.000Z",
+      "lastObservedAt": "2026-12-12T23:58:55.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-12T23:58:55.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "ff42ceebf",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1355,22 +1409,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-12T00:01:05.657Z",
+    "at": "2026-12-13T00:14:36.246Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
       "detail": "Its repair of oak-release-check has 18 failed attempts, 8 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3489,
+    "requests": 24,
+    "elapsedMs": 3200,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-1071-D22-tools/mt-data-geojson-profile/self_test.py"
+        "wd-1071-D22-tools/mt-data-ndjson-profile/mt_data_ndjson_profile.py",
+        "wd-1071-D22-tools/markdown-link-profile/markdown_link_profile.py"
       ],
       "contradictions": []
     }
@@ -1428,9 +1483,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-12T18:12:22.892Z",
+  "computersAt": "2026-12-13T00:14:44.457Z",
   "rateLimits": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
@@ -1513,7 +1568,6 @@
       "http-status-rows",
       "keyword-rows",
       "mimetypes-rows",
-      "space-health-check",
       "space-stage-card",
       "stdlib-module-rows",
       "tzdata-rows"
@@ -1527,16 +1581,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-10",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "json-file-check",
-        "reason": null,
-        "commit": null,
-        "at": 1796933954822
-      },
       {
         "day": "2026-12-11",
         "eligible": true,
@@ -1555,7 +1599,17 @@
         "tool": "space-stage-card",
         "reason": null,
         "commit": null,
-        "at": 1797118896613
+        "at": 1797119878826
+      },
+      {
+        "day": "2026-12-13",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "zoneinfo-rows",
+        "reason": null,
+        "commit": null,
+        "at": 1797120981567
       }
     ]
   },
@@ -1590,13 +1644,13 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-1071-l-csv-data-profile",
-        "cause_code": "lab-mismatch",
+        "id": "rp-1071-s-pay-outside",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
-        "id": "rp-1071-s-pay-outside",
-        "cause_code": "step-failed",
+        "id": "rp-1071-t-signal-rows",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
