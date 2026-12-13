@@ -1,16 +1,15 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-13T00:00:41.561Z",
+  "at": "2026-12-13T00:33:15.518Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
     "rp-86-l-failure-diff",
-    "rp-86-l-selftest-output",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-86-l-selftest-output"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -275,7 +274,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 133,
+        "observations": 134,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -674,9 +673,9 @@
       "cause": "HiveOS Evidence Lab: the tool presence-audit is claimed (README: self-test passes) but its proof bundle at 77de645: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
-      "lastObservedAt": "2026-12-12T11:47:06.533Z",
+      "lastObservedAt": "2026-12-13T00:00:38.846Z",
       "counters": {
-        "observations": 109,
+        "observations": 110,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -750,9 +749,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
-      "lastObservedAt": "2026-12-12T11:47:06.533Z",
+      "lastObservedAt": "2026-12-13T00:00:38.846Z",
       "counters": {
-        "observations": 95,
+        "observations": 96,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -837,9 +836,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-json is claimed (README: self-test passes) but its proof bundle at 8fef3fd: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
-      "lastObservedAt": "2026-12-12T11:47:06.533Z",
+      "lastObservedAt": "2026-12-13T00:00:38.846Z",
       "counters": {
-        "observations": 83,
+        "observations": 84,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -872,9 +871,9 @@
       "cause": "HiveOS Evidence Lab: the tool failure-diff is claimed (README: self-test passes) but its proof bundle at 9fc010d: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
-      "lastObservedAt": "2026-12-12T11:47:06.533Z",
+      "lastObservedAt": "2026-12-13T00:00:38.846Z",
       "counters": {
-        "observations": 71,
+        "observations": 72,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1057,9 +1056,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-output is claimed (README: self-test passes) but its proof bundle at 522ceed: tried, didn't hold · #632 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
-      "lastObservedAt": "2026-12-12T11:47:06.533Z",
+      "lastObservedAt": "2026-12-13T00:00:38.846Z",
       "counters": {
-        "observations": 36,
+        "observations": 37,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1342,7 +1341,6 @@
     "tools": [
       "presence-audit",
       "run-and-record",
-      "selftest-normalizer",
       "workflow-sync-check"
     ],
     "rejectedPlans": 0
@@ -1354,16 +1352,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-10",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/space-id-normalize/",
-        "commit": null,
-        "at": 1796913214566
-      },
       {
         "day": "2026-12-11",
         "eligible": true,
@@ -1383,6 +1371,16 @@
         "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797091330615
+      },
+      {
+        "day": "2026-12-13",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797120090765
       }
     ]
   },
