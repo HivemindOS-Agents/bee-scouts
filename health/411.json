@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-13T07:30:00.598Z",
+  "at": "2026-12-13T10:57:43.309Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -168,7 +168,7 @@
       "id": "rp-411-t-hf-agent-task-inventory",
       "artifact": "hf-agent-task-inventory",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL README commands match real CLI flags",
@@ -176,7 +176,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 131,
+        "observations": 146,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -190,15 +190,21 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (8 in all, 7 after it was delivered) on the self-test of tools/hf-agent-task-inventory/. It stays parked until its files change. Latest cause: FAIL README commands match real CLI flags\n- 2026-12-07T13:03:00.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47826254607]\n- 2026-12-07T16:17:45.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192]\n- 2026-12-12T09:47:19.000Z failed: FAIL README has commands [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48959565586]\n- 2026-12-12T10:18:54.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48962422582]\n- 2026-12-12T10:50:12.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48965254843]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (8 in all, 7 after it was delivered) on the self-test of tools/hf-agent-task-inventory/. It stays parked until its files change. Latest cause: FAIL README commands match real CLI flags\n- 2026-12-07T13:03:00.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47826254607]\n- 2026-12-07T16:17:45.000Z passed:  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47864561192]\n- 2026-12-12T09:47:19.000Z failed: FAIL README has commands [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48959565586]\n- 2026-12-12T10:18:54.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48962422582]\n- 2026-12-12T10:50:12.000Z failed: FAIL README commands match real CLI flags [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48965254843]\nEscalated 2026-12-13T10:57:42.824Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-12T10:50:12.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-13T10:57:42.824Z",
+        "returned": "Escalated with its reason: FAIL README commands match real CLI flags The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-13T10:57:42.824Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 91
+        "seen": 106
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -560,7 +566,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 265,
+        "observations": 280,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -595,7 +601,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 239,
+        "observations": 254,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -671,7 +677,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 213,
+        "observations": 228,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -706,7 +712,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 213,
+        "observations": 228,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -801,7 +807,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 128,
+        "observations": 143,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -836,7 +842,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 128,
+        "observations": 143,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -871,7 +877,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 74,
+        "observations": 89,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1016,7 +1022,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-13T07:14:33.768Z",
       "counters": {
-        "observations": 494,
+        "observations": 539,
         "failedAttempts": 8,
         "consecutive": 1,
         "sameCause": 1,
@@ -1166,7 +1172,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T02:52:16.862Z",
+  "computersAt": "2026-12-13T09:04:42.722Z",
   "rateLimits": {
     "day": "2026-12-13",
     "hosts": [
@@ -1298,7 +1304,7 @@
         "tool": null,
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797145965744
+        "at": 1797153695482
       }
     ]
   },
