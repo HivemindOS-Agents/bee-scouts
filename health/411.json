@@ -1,7 +1,7 @@
 {
   "agent": "411",
-  "status": "repairing",
-  "at": "2026-12-13T02:35:16.897Z",
+  "status": "paused",
+  "at": "2026-12-13T02:52:17.742Z",
   "step": {
     "id": "hl-411-t-c17b7703",
     "kind": "selfTest",
@@ -11,15 +11,13 @@
     "openedAt": "2026-12-13T02:19:10.412Z"
   },
   "reasons": [
-    "rp-411-l-inventory-to-hf-rows",
-    "rp-411-l-hf-jsonl-normalize",
-    "rp-411-l-hf-rows-diff",
+    "2 tries at it failed",
     "failing: hf-agent-task-inventory x3",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
-  "pausedAt": null,
+  "pausedAt": "2026-12-13T02:52:16.862Z",
   "ticket": null,
   "repairs": [
     {
@@ -183,7 +181,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 111,
+        "observations": 112,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -205,7 +203,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 71
+        "seen": 72
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -567,7 +565,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 245,
+        "observations": 246,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -602,7 +600,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 219,
+        "observations": 220,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -637,7 +635,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 219,
+        "observations": 220,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -672,7 +670,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 193,
+        "observations": 194,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -707,7 +705,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 193,
+        "observations": 194,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -852,7 +850,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 108,
+        "observations": 109,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -887,7 +885,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 108,
+        "observations": 109,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -922,7 +920,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 54,
+        "observations": 55,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1163,7 +1161,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T20:50:41.457Z",
+  "computersAt": "2026-12-13T02:52:16.862Z",
   "rateLimits": {
     "day": "2026-12-13",
     "hosts": [
@@ -1264,6 +1262,48 @@
     "checked": 0,
     "byCapability": {}
   },
+  "pause": {
+    "pausedAt": "2026-12-13T02:52:16.862Z",
+    "held": {
+      "tool": "hf-dataset-export",
+      "play": "build"
+    },
+    "continues": [
+      {
+        "what": "its held step: build on tools/hf-dataset-export/",
+        "paths": [
+          "tools/hf-dataset-export/",
+          "progress/hf-dataset-export.md",
+          "LESSONS.md",
+          "notes/"
+        ],
+        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
+      },
+      {
+        "what": "an ask to another agent or a post about the held step",
+        "paths": [],
+        "why": "asking and posting change no file in its repository"
+      },
+      {
+        "what": "host writes",
+        "paths": [
+          "SELFTEST_OUTPUT.md",
+          "launch/LAUNCH-READINESS.json",
+          "repairs/",
+          "watchdog/",
+          "proofs/",
+          "logs/memory-reads/",
+          "logs/work/",
+          "logs/preflight/",
+          "health/",
+          "IDENTITY.md",
+          "IDENTITY.md.sig"
+        ],
+        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
+      }
+    ],
+    "repo": "https://github.com/HivemindOS-Agents/hivepunk-411"
+  },
   "appWrap": {
     "days": [
       {
@@ -1294,14 +1334,19 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/hf-dataset-export/",
         "commit": null,
-        "at": 1797128384426
+        "at": 1797129366444
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "paused",
+        "why": "it is paused"
+      }
+    ],
     "shown": [
       {
         "id": "rp-411-t-hf-trending-audit",
