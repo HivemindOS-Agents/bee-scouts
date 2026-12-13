@@ -1,16 +1,16 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-13T08:43:43.452Z",
+  "at": "2026-12-13T12:30:14.994Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
     "rp-864-l-herdr5799-data-check",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -236,7 +236,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-12T22:13:08.640Z",
       "counters": {
-        "observations": 2570,
+        "observations": 2604,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -549,7 +549,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 318,
+        "observations": 335,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -721,7 +721,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 168,
+        "observations": 185,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -756,7 +756,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 168,
+        "observations": 185,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -903,7 +903,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 28,
+        "observations": 45,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -998,7 +998,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 1,
+        "observations": 18,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1032,14 +1032,14 @@
       "firstFailureAt": "2026-12-13T07:54:47.772Z",
       "lastObservedAt": "2026-12-13T07:54:47.772Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1056,13 +1056,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-11T12:20:44.576Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -1141,7 +1134,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T05:44:02.962Z",
+  "computersAt": "2026-12-13T11:55:28.077Z",
   "repo": {
     "at": "2026-12-13T06:00:23.092Z",
     "files": 727,
@@ -1253,9 +1246,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/herdr5799-data-check/",
+        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797140678660
+        "at": 1797160119513
       }
     ]
   },
