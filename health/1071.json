@@ -1,12 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T17:43:54.664Z",
+  "at": "2026-12-13T21:26:44.951Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
+    "rp-1071-s-pay-outside",
     "failing: skill-pin-checker x19",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 19,
   "ignored": 0,
@@ -417,7 +418,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-13T17:12:13.000Z",
       "counters": {
-        "observations": 32,
+        "observations": 62,
         "failedAttempts": 21,
         "consecutive": 21,
         "sameCause": 2,
@@ -439,7 +440,7 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 5
+        "seen": 35
       },
       "originalAssertion": {
         "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
@@ -1326,9 +1327,9 @@
       "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: tried, didn't hold · #411 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
-      "lastObservedAt": "2026-12-13T12:33:22.047Z",
+      "lastObservedAt": "2026-12-13T18:35:02.254Z",
       "counters": {
-        "observations": 123,
+        "observations": 153,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1355,34 +1356,38 @@
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402.freeq.one).",
-      "firstFailureAt": "2026-12-13T04:52:46.418Z",
-      "lastObservedAt": "2026-12-13T04:52:46.418Z",
+      "cause": "No vetted service under the cap was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T20:19:15.440Z",
+      "lastObservedAt": "2026-12-13T21:25:20.699Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 436,
+        "failedAttempts": 7,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 4,
+        "sameCauseRun": 1,
         "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T04:52:46.418Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-15T04:52:46.418Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-13T21:25:20.699Z",
+      "receiver": null,
+      "suspended": null,
+      "recurredAt": "2026-12-13T21:25:20.699Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1484,7 +1489,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-13T12:33:21.116Z",
+  "computersAt": "2026-12-13T18:35:01.392Z",
   "rateLimits": {
     "day": "2026-12-13",
     "hosts": [
@@ -1611,7 +1616,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797182858836
+        "at": 1797189137263
       }
     ]
   },
@@ -1653,6 +1658,11 @@
       {
         "id": "rp-1071-l-errno-rows",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-pay-outside",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
