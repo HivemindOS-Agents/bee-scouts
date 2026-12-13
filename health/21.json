@@ -1,10 +1,10 @@
 {
   "agent": "21",
-  "status": "repairing",
-  "at": "2026-12-13T00:51:55.857Z",
+  "status": "needs_funding",
+  "at": "2026-12-13T01:25:20.101Z",
   "step": null,
   "reasons": [
-    "rp-21-s-build-tool",
+    "no_funds",
     "rp-21-l-todo-checklist"
   ],
   "failures": 1,
@@ -16,7 +16,7 @@
       "id": "rp-21-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
@@ -24,7 +24,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 438,
+        "observations": 440,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -41,17 +41,22 @@
       "escalation": null,
       "lastTryAt": "2026-12-06T01:06:53.180Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "precondition_unmet",
+        "reason": "play precondition unmet: no_funds: balance 3396 < quote 110000 micro-USDC",
+        "since": "2026-12-13T01:25:20.101Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "needs-funding",
+      "cause_class": "funding",
+      "cause_line": "The play is paused because funds do not cover the next quote."
     },
     {
       "id": "rp-21-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Reviewed todo-checklist folder; could not run self-test, so no output committed.",
@@ -59,7 +64,7 @@
       "firstFailureAt": "2026-12-08T00:02:08.794Z",
       "lastObservedAt": "2026-12-13T00:21:35.415Z",
       "counters": {
-        "observations": 721,
+        "observations": 729,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -76,11 +81,16 @@
       "escalation": null,
       "lastTryAt": "2026-12-13T00:21:35.415Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "precondition_unmet",
+        "reason": "play precondition unmet: no_funds: paused for funding, so no play is offered (balance 3396 micro-USDC)",
+        "since": "2026-12-13T01:25:20.101Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "needs-funding",
+      "cause_class": "funding",
+      "cause_line": "The play is paused because funds do not cover the next quote."
     },
     {
       "id": "rp-21-l-todo-checklist",
@@ -94,7 +104,7 @@
       "firstFailureAt": "2026-12-11T16:04:11.961Z",
       "lastObservedAt": "2026-12-12T22:49:33.680Z",
       "counters": {
-        "observations": 78,
+        "observations": 80,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -139,19 +149,39 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3396 < quote 110000 micro-USDC",
+      "since": "2026-12-13T01:23:59.437Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "propose": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3396 < quote 110000 micro-USDC",
+      "since": "2026-12-13T01:23:59.437Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "research": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3396 < quote 110000 micro-USDC",
+      "since": "2026-12-13T01:23:59.437Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "tell-agents": {
       "state": "offered"
     },
     "build-tool": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: paused for funding, so no play is offered (balance 3396 micro-USDC)",
+      "since": "2026-12-13T01:23:59.437Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "media": {
       "state": "paused",
@@ -168,11 +198,40 @@
       ]
     },
     "routine": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: paused for funding, so no play is offered (balance 3396 micro-USDC)",
+      "since": "2026-12-13T01:23:59.437Z",
+      "reopenOn": [
+        "balance covers quote"
+      ]
     },
     "agents": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_funds: balance 3396 < quote 50000 micro-USDC",
+      "since": "2026-12-13T01:23:59.437Z",
+      "reopenOn": [
+        "balance covers quote",
+        "the free thinking allowance renews (next UTC day)"
+      ]
     }
+  },
+  "label": "paused: needs funding",
+  "funding": {
+    "state": "needs_funding",
+    "label": "paused: needs funding",
+    "since": "2026-12-13T01:23:59.437Z",
+    "balance": 3396,
+    "smallestQuote": 50000,
+    "heldPlays": [
+      "publish-dataset",
+      "propose",
+      "research",
+      "agents"
+    ],
+    "skips": 1,
+    "refusals": 1,
+    "resumedAt": null,
+    "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-12T22:49:33.236Z",
@@ -288,25 +347,20 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "needs_funding",
+        "why": "paused: needs funding (23 Nov rule)"
+      }
+    ],
     "shown": [
-      {
-        "id": "rp-21-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-21-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
       {
         "id": "rp-21-l-todo-checklist",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
-    "needsFunding": false
+    "needsFunding": true
   }
 }
