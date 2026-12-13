@@ -1,11 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T12:12:57.639Z",
-  "step": null,
+  "at": "2026-12-13T12:15:13.642Z",
+  "step": {
+    "id": "hl-1071-t-f8e328e9",
+    "kind": "selfTest",
+    "tool": "skill-pin-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/skill-pin-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T12:15:13.642Z"
+  },
   "reasons": [
     "rp-1071-l-errno-rows",
-    "failing: skill-pin-checker x2",
+    "failing: skill-pin-checker x3",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -412,16 +419,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "KeyError: 'has_package_json'",
+      "cause": "FAIL: bad json -> UNKNOWN: got 'none' want 'UNKNOWN'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
-      "lastObservedAt": "2026-12-13T11:39:30.000Z",
+      "lastObservedAt": "2026-12-13T11:58:07.000Z",
       "counters": {
-        "observations": 15,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 16,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
-        "acknowledgedFailed": 3,
+        "acknowledgedFailed": 4,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -432,12 +439,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T11:39:30.000Z",
+      "lastTryAt": "2026-12-13T11:58:07.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f3629f601",
-        "check": "keyerror",
+        "id": "faf667b7e",
+        "check": "fail",
         "field": null,
         "seen": 1
       },
@@ -1328,7 +1335,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-13T06:16:21.261Z",
       "counters": {
-        "observations": 90,
+        "observations": 91,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1611,7 +1618,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797163017076
+        "at": 1797164020283
       }
     ]
   },
