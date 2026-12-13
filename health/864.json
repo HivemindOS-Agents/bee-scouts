@@ -1,16 +1,17 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-13T12:30:14.994Z",
+  "at": "2026-12-13T18:41:15.636Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
     "rp-864-l-herdr5799-data-check",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-build-tool",
+    "13 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 13,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -199,11 +200,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-12T17:04:34.251Z",
+      "lastObservedAt": "2026-12-13T17:21:01.449Z",
       "counters": {
-        "observations": 2369,
-        "failedAttempts": 16,
-        "consecutive": 16,
+        "observations": 2375,
+        "failedAttempts": 17,
+        "consecutive": 17,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -216,7 +217,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T17:04:34.251Z",
+      "lastTryAt": "2026-12-13T17:21:01.449Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -236,7 +237,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-12T22:13:08.640Z",
       "counters": {
-        "observations": 2604,
+        "observations": 2660,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -429,55 +430,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-864-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T18:14:28.442Z",
-      "lastObservedAt": "2026-12-09T21:07:07.604Z",
-      "counters": {
-        "observations": 171,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 5,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:143); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48408756272)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T21:07:07.604Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:a0b1f706eb7bb563ab73ec3665c7151a4762ff6bf45482cdb2e6914b6ea65bcb",
-      "regressed": {
-        "at": "2026-12-09T17:35:08.709Z",
-        "input": "sha:4a518743fa161efff43f1a6089fe5e5ad95df530fd0fe81ff51963e6635b901c",
-        "was": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:121@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-09T21:07:07.604Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48408756272",
-        "ranAt": "2026-12-09T21:07:07.604Z",
-        "judgeId": "build:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:143"
-      },
-      "recurredAt": "2026-12-09T17:35:08.709Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-864-t-publish-dataset-usage-guide",
       "artifact": "publish-dataset-usage-guide",
       "kind": "selfTest",
@@ -547,9 +499,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-verify-unified is claimed (README: self-test passes) but its proof bundle at aea7968: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
-      "lastObservedAt": "2026-12-13T08:27:30.636Z",
+      "lastObservedAt": "2026-12-13T14:38:40.999Z",
       "counters": {
-        "observations": 335,
+        "observations": 363,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -719,9 +671,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-publish-status is claimed (README: self-test passes) but its proof bundle at 40a9d2b: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-13T08:27:30.636Z",
+      "lastObservedAt": "2026-12-13T14:38:40.999Z",
       "counters": {
-        "observations": 185,
+        "observations": 213,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -754,9 +706,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-13T08:27:30.636Z",
+      "lastObservedAt": "2026-12-13T14:38:40.999Z",
       "counters": {
-        "observations": 185,
+        "observations": 213,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -901,9 +853,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-record-capture is claimed (README: self-test passes) but its proof bundle at 434e433: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
-      "lastObservedAt": "2026-12-13T08:27:30.636Z",
+      "lastObservedAt": "2026-12-13T14:38:40.999Z",
       "counters": {
-        "observations": 45,
+        "observations": 73,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -996,9 +948,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
-      "lastObservedAt": "2026-12-13T08:27:30.636Z",
+      "lastObservedAt": "2026-12-13T14:38:40.999Z",
       "counters": {
-        "observations": 18,
+        "observations": 46,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1020,6 +972,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-864-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T18:14:28.442Z",
+      "lastObservedAt": "2026-12-13T18:25:55.681Z",
+      "counters": {
+        "observations": 173,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 6,
+        "sameCauseRun": 2
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T18:25:55.681Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-13T18:25:55.681Z",
+        "input": "sha:ac3b076c67897cc9312db851baba3c7353b0cf3f61eccfa6133c73a8447bd0ed",
+        "was": "sha:a0b1f706eb7bb563ab73ec3665c7151a4762ff6bf45482cdb2e6914b6ea65bcb"
+      },
+      "recurredAt": "2026-12-13T18:25:55.681Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -1134,7 +1127,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T11:55:28.077Z",
+  "computersAt": "2026-12-13T18:09:32.546Z",
   "repo": {
     "at": "2026-12-13T06:00:23.092Z",
     "files": 727,
@@ -1208,7 +1201,6 @@
       "herdr5799-data-check",
       "herdr5799-record-capture",
       "hf-publish-dataset",
-      "json-sidecar-check",
       "publish-dataset-usage-guide"
     ],
     "rejectedPlans": 0
@@ -1248,7 +1240,7 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797160119513
+        "at": 1797186312251
       }
     ]
   },
@@ -1310,6 +1302,11 @@
       {
         "id": "rp-864-l-herdr5799-data-check",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
