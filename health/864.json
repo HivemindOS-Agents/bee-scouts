@@ -1,16 +1,24 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-13T02:33:30.898Z",
-  "step": null,
+  "at": "2026-12-13T05:44:05.513Z",
+  "step": {
+    "id": "hl-864-t-d522b9b0",
+    "kind": "selfTest",
+    "tool": "herdr5799-data-check",
+    "play": "build",
+    "action": "Make the self-test of tools/herdr5799-data-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T05:44:02.962Z"
+  },
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
     "rp-864-s-pay-outside",
     "rp-864-l-herdr5799-record-capture",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-t-herdr5799-data-check",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -236,7 +244,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-12T22:13:08.640Z",
       "counters": {
-        "observations": 2516,
+        "observations": 2544,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -549,7 +557,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-13T02:18:07.141Z",
       "counters": {
-        "observations": 291,
+        "observations": 305,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -721,7 +729,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-13T02:18:07.141Z",
       "counters": {
-        "observations": 141,
+        "observations": 155,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -756,7 +764,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-13T02:18:07.141Z",
       "counters": {
-        "observations": 141,
+        "observations": 155,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -898,14 +906,14 @@
       "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted service was used, and the output did not report that none fits while naming the vetted services compared; it only refused an unvetted service and paid nothing.",
+      "cause": "It did not use a vetted service under the cap, nor report that none fits while naming the services it compared; it only stated the unvetted service was refused.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T13:10:08.120Z",
-      "lastObservedAt": "2026-12-13T01:13:19.436Z",
+      "lastObservedAt": "2026-12-13T04:07:36.558Z",
       "counters": {
-        "observations": 107,
-        "failedAttempts": 4,
-        "consecutive": 1,
+        "observations": 156,
+        "failedAttempts": 5,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 4,
@@ -919,7 +927,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T01:13:19.436Z",
+      "lastTryAt": "2026-12-13T04:07:36.558Z",
       "receiver": null,
       "suspended": null,
       "recurredAt": "2026-12-13T01:13:19.436Z",
@@ -940,7 +948,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-13T02:18:07.141Z",
       "counters": {
-        "observations": 1,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -962,6 +970,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-864-t-herdr5799-data-check",
+      "artifact": "herdr5799-data-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL --checklist-value/--fact-value ok exit0",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T05:12:53.000Z",
+      "lastObservedAt": "2026-12-13T05:12:53.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T05:12:53.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f2ea12fb8",
+        "check": "fail --checklist-value/--fact-value ok exit#",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1043,7 +1092,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T23:34:12.238Z",
+  "computersAt": "2026-12-13T05:44:02.962Z",
   "repo": {
     "at": "2026-12-12T06:00:23.794Z",
     "files": 674,
@@ -1111,7 +1160,6 @@
   },
   "publishable": {
     "tools": [
-      "checklist-audit",
       "checklist-diff",
       "herdr-hf-uploader",
       "herdr-publish-status",
@@ -1157,7 +1205,7 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797127329986
+        "at": 1797138663045
       }
     ]
   },
@@ -1219,6 +1267,11 @@
       {
         "id": "rp-864-l-herdr5799-record-capture",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-herdr5799-data-check",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
