@@ -1,14 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T13:30:54.300Z",
-  "step": null,
+  "at": "2026-12-13T13:33:31.248Z",
+  "step": {
+    "id": "hl-1071-t-f8e328e9",
+    "kind": "selfTest",
+    "tool": "skill-pin-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/skill-pin-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T13:33:31.248Z"
+  },
   "reasons": [
     "rp-1071-l-errno-rows",
-    "failing: skill-pin-checker x6",
+    "failing: skill-pin-checker x7",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -412,16 +419,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: report keys: got ['checks', 'checks_by_name', 'failures', 'folder', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'parse_errors', 'passed', 'path', 'results",
+      "cause": "FAIL: no package.json -> none: got 'none' want 'none'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
-      "lastObservedAt": "2026-12-13T12:56:52.000Z",
+      "lastObservedAt": "2026-12-13T13:16:07.000Z",
       "counters": {
-        "observations": 19,
-        "failedAttempts": 8,
-        "consecutive": 8,
+        "observations": 20,
+        "failedAttempts": 9,
+        "consecutive": 9,
         "sameCause": 1,
-        "acknowledgedFailed": 7,
+        "acknowledgedFailed": 8,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -432,14 +439,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T12:56:52.000Z",
+      "lastTryAt": "2026-12-13T13:16:07.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
       "originalAssertion": {
         "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
@@ -1328,7 +1335,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-13T12:33:22.047Z",
       "counters": {
-        "observations": 98,
+        "observations": 99,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1611,7 +1618,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797167664925
+        "at": 1797168698644
       }
     ]
   },
