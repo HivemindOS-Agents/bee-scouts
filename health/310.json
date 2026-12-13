@@ -1,15 +1,8 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-13T00:06:35.041Z",
-  "step": {
-    "id": "hl-310-t-c7de632e",
-    "kind": "selfTest",
-    "tool": "prepublish-gate",
-    "play": "build",
-    "action": "Make the self-test of tools/prepublish-gate/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-13T00:04:54.459Z"
-  },
+  "at": "2026-12-13T00:23:50.096Z",
+  "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
     "rp-310-l-text-json-reconcile-check",
@@ -511,7 +504,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-12T22:06:57.828Z",
       "counters": {
-        "observations": 226,
+        "observations": 227,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -546,7 +539,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-12T22:06:57.828Z",
       "counters": {
-        "observations": 230,
+        "observations": 231,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -583,7 +576,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-12T22:06:57.828Z",
       "counters": {
-        "observations": 202,
+        "observations": 203,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -618,7 +611,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-12T22:06:57.828Z",
       "counters": {
-        "observations": 149,
+        "observations": 150,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -703,7 +696,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-12T22:06:57.828Z",
       "counters": {
-        "observations": 120,
+        "observations": 121,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -738,7 +731,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-12T22:06:57.828Z",
       "counters": {
-        "observations": 66,
+        "observations": 67,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -773,7 +766,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-12T22:06:57.828Z",
       "counters": {
-        "observations": 10,
+        "observations": 11,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1047,16 +1040,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-10",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/qwen-backlog-check/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1796939725561
-      },
-      {
         "day": "2026-12-11",
         "eligible": true,
         "why": null,
@@ -1075,6 +1058,16 @@
         "reason": null,
         "commit": null,
         "at": 1797119177815
+      },
+      {
+        "day": "2026-12-13",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/prepublish-gate/",
+        "commit": null,
+        "at": 1797120432037
       }
     ]
   },
