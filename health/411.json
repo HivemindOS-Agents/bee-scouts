@@ -1,16 +1,24 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-13T13:54:51.431Z",
-  "step": null,
+  "at": "2026-12-13T16:18:24.925Z",
+  "step": {
+    "id": "hl-411-t-08493238",
+    "kind": "selfTest",
+    "tool": "dataset-dedup-check",
+    "play": "build",
+    "action": "Make the self-test of tools/dataset-dedup-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T16:18:24.925Z"
+  },
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
+    "rp-411-t-dataset-dedup-check",
     "failing: hf-agent-task-inventory x3",
-    "19 of its steps failed in the last 24 hours (LESSONS.md)"
+    "18 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 19,
+  "failures": 18,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -176,7 +184,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 159,
+        "observations": 169,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -204,7 +212,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 119
+        "seen": 129
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -566,7 +574,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-13T12:01:26.883Z",
       "counters": {
-        "observations": 293,
+        "observations": 303,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -601,7 +609,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-13T12:01:26.883Z",
       "counters": {
-        "observations": 267,
+        "observations": 277,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -677,7 +685,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T12:01:26.883Z",
       "counters": {
-        "observations": 241,
+        "observations": 251,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -712,7 +720,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T12:01:26.883Z",
       "counters": {
-        "observations": 241,
+        "observations": 251,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -807,7 +815,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T12:01:26.883Z",
       "counters": {
-        "observations": 156,
+        "observations": 166,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -842,7 +850,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T12:01:26.883Z",
       "counters": {
-        "observations": 156,
+        "observations": 166,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -877,7 +885,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-13T12:01:26.883Z",
       "counters": {
-        "observations": 102,
+        "observations": 112,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1061,6 +1069,47 @@
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
+      "id": "rp-411-t-dataset-dedup-check",
+      "artifact": "dataset-dedup-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL jsonl whole dup",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T15:48:19.000Z",
+      "lastObservedAt": "2026-12-13T15:48:19.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T15:48:19.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f6b9738a5",
+        "check": "fail jsonl whole dup",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1174,7 +1223,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T09:04:42.722Z",
+  "computersAt": "2026-12-13T15:15:22.247Z",
   "rateLimits": {
     "day": "2026-12-13",
     "hosts": [
@@ -1267,8 +1316,7 @@
       "hf-rows-diff",
       "hf-task-inventory",
       "hf-tool-inventory",
-      "inventory-to-hf-rows",
-      "sha256-manifest-check"
+      "inventory-to-hf-rows"
     ],
     "rejectedPlans": 0
   },
@@ -1307,7 +1355,7 @@
         "tool": null,
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797169101575
+        "at": 1797176856440
       }
     ]
   },
@@ -1375,6 +1423,11 @@
         "id": "rp-411-l-hf-benchmark-catalog",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-411-t-dataset-dedup-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
