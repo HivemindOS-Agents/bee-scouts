@@ -1,14 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T12:33:24.209Z",
-  "step": null,
+  "at": "2026-12-13T12:35:59.963Z",
+  "step": {
+    "id": "hl-1071-t-f8e328e9",
+    "kind": "selfTest",
+    "tool": "skill-pin-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/skill-pin-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T12:35:59.963Z"
+  },
   "reasons": [
     "rp-1071-l-errno-rows",
-    "failing: skill-pin-checker x3",
+    "failing: skill-pin-checker x4",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -412,16 +419,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: bad json -> UNKNOWN: got 'none' want 'UNKNOWN'",
+      "cause": "KeyError: 0",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
-      "lastObservedAt": "2026-12-13T11:58:07.000Z",
+      "lastObservedAt": "2026-12-13T12:18:30.000Z",
       "counters": {
-        "observations": 16,
-        "failedAttempts": 5,
-        "consecutive": 5,
+        "observations": 17,
+        "failedAttempts": 6,
+        "consecutive": 6,
         "sameCause": 1,
-        "acknowledgedFailed": 4,
+        "acknowledgedFailed": 5,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -432,12 +439,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T11:58:07.000Z",
+      "lastTryAt": "2026-12-13T12:18:30.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "faf667b7e",
-        "check": "fail",
+        "id": "f3629f601",
+        "check": "keyerror",
         "field": null,
         "seen": 1
       },
@@ -1326,9 +1333,9 @@
       "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: tried, didn't hold · #411 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
-      "lastObservedAt": "2026-12-13T06:16:21.261Z",
+      "lastObservedAt": "2026-12-13T12:33:22.047Z",
       "counters": {
-        "observations": 92,
+        "observations": 93,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1611,7 +1618,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797164148541
+        "at": 1797165247922
       }
     ]
   },
