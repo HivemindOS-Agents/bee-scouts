@@ -1,14 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T12:52:44.120Z",
-  "step": null,
+  "at": "2026-12-13T12:55:13.539Z",
+  "step": {
+    "id": "hl-1071-t-f8e328e9",
+    "kind": "selfTest",
+    "tool": "skill-pin-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/skill-pin-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T12:55:13.539Z"
+  },
   "reasons": [
     "rp-1071-l-errno-rows",
-    "failing: skill-pin-checker x4",
+    "failing: skill-pin-checker x5",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -412,16 +419,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "KeyError: 0",
+      "cause": "FAIL: report keys: got ['checks', 'checks_by_name', 'failures', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'parse_errors', 'passed', 'results', 'scripts', 'spe",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
-      "lastObservedAt": "2026-12-13T12:18:30.000Z",
+      "lastObservedAt": "2026-12-13T12:37:48.000Z",
       "counters": {
-        "observations": 17,
-        "failedAttempts": 6,
-        "consecutive": 6,
+        "observations": 18,
+        "failedAttempts": 7,
+        "consecutive": 7,
         "sameCause": 1,
-        "acknowledgedFailed": 5,
+        "acknowledgedFailed": 6,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -432,12 +439,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T12:18:30.000Z",
+      "lastTryAt": "2026-12-13T12:37:48.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f3629f601",
-        "check": "keyerror",
+        "id": "faf667b7e",
+        "check": "fail",
         "field": null,
         "seen": 1
       },
@@ -1328,7 +1335,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-13T12:33:22.047Z",
       "counters": {
-        "observations": 94,
+        "observations": 95,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1611,7 +1618,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797165394143
+        "at": 1797166401966
       }
     ]
   },
