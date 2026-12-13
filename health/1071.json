@@ -1,13 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T21:26:44.951Z",
-  "step": null,
+  "at": "2026-12-13T23:16:49.638Z",
+  "step": {
+    "id": "hl-1071-t-b2fca1d9",
+    "kind": "selfTest",
+    "tool": "selftest-runner-alone",
+    "play": "build",
+    "action": "Make the self-test of tools/selftest-runner-alone/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T23:16:49.638Z"
+  },
   "reasons": [
     "rp-1071-l-errno-rows",
     "rp-1071-s-pay-outside",
+    "rp-1071-t-selftest-runner-alone",
     "failing: skill-pin-checker x19",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 19,
   "ignored": 0,
@@ -418,7 +426,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-13T17:12:13.000Z",
       "counters": {
-        "observations": 62,
+        "observations": 72,
         "failedAttempts": 21,
         "consecutive": 21,
         "sameCause": 2,
@@ -440,7 +448,7 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 35
+        "seen": 45
       },
       "originalAssertion": {
         "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
@@ -1329,7 +1337,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-13T18:35:02.254Z",
       "counters": {
-        "observations": 153,
+        "observations": 163,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1364,7 +1372,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-13T21:25:20.699Z",
       "counters": {
-        "observations": 436,
+        "observations": 446,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1388,6 +1396,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-t-selftest-runner-alone",
+      "artifact": "selftest-runner-alone",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: ran in copy, not source folder -- /tmp/selftest-runner-bqwmcfdr/ok-tool",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T22:43:26.000Z",
+      "lastObservedAt": "2026-12-13T22:43:26.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T22:43:26.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f66354b72",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1572,9 +1621,7 @@
       "folder-alone-selftest-runner",
       "html-entity-rows",
       "kda-dsa-pr-scan",
-      "keyword-rows",
       "mime-type-rows",
-      "mimetypes-rows",
       "stdlib-module-rows",
       "tzdata-rows",
       "zoneinfo-rows"
@@ -1616,7 +1663,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797189137263
+        "at": 1797202797299
       }
     ]
   },
@@ -1663,6 +1710,11 @@
       {
         "id": "rp-1071-s-pay-outside",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-selftest-runner-alone",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
