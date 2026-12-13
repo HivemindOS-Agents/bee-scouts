@@ -1,12 +1,21 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-13T06:00:19.951Z",
-  "step": null,
+  "at": "2026-12-13T06:12:08.521Z",
+  "step": {
+    "id": "hl-547-t-60226900",
+    "kind": "selfTest",
+    "tool": "trailing-space-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/trailing-space-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T06:12:08.521Z"
+  },
   "reasons": [
     "rp-547-l-checkbox-space-lint",
+    "rp-547-t-trailing-space-lint",
     "rp-547-s-publish-dataset",
     "failing: blank-run-lint x2",
+    "failing: trailing-space-lint x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -819,7 +828,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 195,
+        "observations": 196,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -841,7 +850,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 167
+        "seen": 168
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1216,7 +1225,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-13T00:27:03.561Z",
       "counters": {
-        "observations": 86,
+        "observations": 87,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1238,6 +1247,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-547-t-trailing-space-lint",
+      "artifact": "trailing-space-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: cli-fixture-matches-app-output (0, 'FOUND: input.txt (4 lines, 1 findings)\\ninput.txt:4:6 trailing_space x3 (trailing whitespace (3 char(s)))\\n', 'FOUND: input.txt (5 lines, 1 finding)\\ninput.tx",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T05:22:21.000Z",
+      "lastObservedAt": "2026-12-13T05:40:08.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T05:40:08.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fc9094a3c",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1405,6 +1455,30 @@
   },
   "computers": [],
   "computersAt": "2026-12-13T00:27:03.009Z",
+  "repo": {
+    "at": "2026-12-13T06:00:21.988Z",
+    "files": 3341,
+    "bytes": 14768554,
+    "code_files": 283,
+    "code_test_files": 121,
+    "code_bytes": 1360036,
+    "docs_files": 1805,
+    "logs_data_files": 1211,
+    "media_files": 34,
+    "media_bytes": 3580573,
+    "other_files": 8,
+    "code_file_share": 0.0847,
+    "code_nonmedia_byte_share": 0.1216,
+    "tools": 126,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-12: red · build + live ship 28%, under 50% · 522 commits",
     "flagged": true,
@@ -1451,32 +1525,6 @@
         "commits": 522,
         "buildShip": 0.2835249042145594
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 46, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-13T06:00:21.988Z",
-    "files": 3341,
-    "bytes": 14768554,
-    "code_files": 283,
-    "code_test_files": 121,
-    "code_bytes": 1360036,
-    "docs_files": 1805,
-    "logs_data_files": 1211,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 8,
-    "code_file_share": 0.0847,
-    "code_nonmedia_byte_share": 0.1216,
-    "tools": 126,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1570,6 +1618,11 @@
       {
         "id": "rp-547-l-checkbox-space-lint",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-trailing-space-lint",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
