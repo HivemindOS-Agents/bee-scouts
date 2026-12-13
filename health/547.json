@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-13T11:28:05.755Z",
+  "at": "2026-12-13T12:32:53.249Z",
   "step": {
     "id": "hl-547-t-60226900",
     "kind": "selfTest",
@@ -13,6 +13,7 @@
   "reasons": [
     "rp-547-l-checkbox-space-lint",
     "rp-547-t-trailing-space-lint",
+    "rp-547-t-artifact-link-lint",
     "rp-547-s-publish-dataset",
     "failing: blank-run-lint x2",
     "failing: trailing-space-lint x2",
@@ -779,7 +780,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 220,
+        "observations": 224,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -807,7 +808,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 192
+        "seen": 196
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1182,7 +1183,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-13T06:27:21.377Z",
       "counters": {
-        "observations": 111,
+        "observations": 115,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1217,7 +1218,7 @@
       "firstFailureAt": "2026-12-13T05:22:21.000Z",
       "lastObservedAt": "2026-12-13T05:40:08.000Z",
       "counters": {
-        "observations": 25,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1239,7 +1240,7 @@
         "id": "fc9094a3c",
         "check": "fail",
         "field": null,
-        "seen": 25
+        "seen": 29
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1258,7 +1259,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-13T08:59:50.531Z",
       "counters": {
-        "observations": 71,
+        "observations": 75,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1286,6 +1287,47 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-547-t-artifact-link-lint",
+      "artifact": "artifact-link-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "Sorry: IndentationError: unindent does not match any outer indentation level (artifact_link_lint.py, line 115)",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T12:02:07.000Z",
+      "lastObservedAt": "2026-12-13T12:02:07.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T12:02:07.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f4fefd2f1",
+        "check": "sorry",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1452,7 +1494,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T06:27:20.853Z",
+  "computersAt": "2026-12-13T12:32:49.980Z",
   "repo": {
     "at": "2026-12-13T06:00:21.988Z",
     "files": 3341,
@@ -1531,7 +1573,6 @@
       "heading-space-lint",
       "hr-space-lint",
       "line-stats-count",
-      "ordered-list-space-lint",
       "paren-balance-check",
       "repair-log-rows",
       "sentence-space-lint",
@@ -1574,7 +1615,7 @@
         "tool": "trailing-space-lint",
         "reason": null,
         "commit": null,
-        "at": 1797152347169
+        "at": 1797163224459
       }
     ]
   },
@@ -1627,6 +1668,11 @@
         "id": "rp-547-s-build-tool",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-547-t-artifact-link-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
