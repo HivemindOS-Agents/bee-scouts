@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-13T18:02:37.562Z",
+  "at": "2026-12-13T18:18:59.224Z",
   "step": {
     "id": "hl-547-t-a366b6f8",
     "kind": "selfTest",
@@ -12,11 +12,9 @@
   },
   "reasons": [
     "rp-547-l-checkbox-space-lint",
-    "rp-547-t-trailing-space-lint",
     "rp-547-t-artifact-link-lint",
     "rp-547-s-publish-dataset",
     "failing: blank-run-lint x2",
-    "failing: trailing-space-lint x2",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -780,7 +778,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 248,
+        "observations": 249,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -808,7 +806,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 220
+        "seen": 221
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1183,7 +1181,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-13T12:32:50.862Z",
       "counters": {
-        "observations": 139,
+        "observations": 140,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1210,17 +1208,17 @@
       "id": "rp-547-t-trailing-space-lint",
       "artifact": "trailing-space-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: cli-fixture-matches-app-output (0, 'FOUND: input.txt (4 lines, 1 findings)\\ninput.txt:4:6 trailing_space x3 (trailing whitespace (3 char(s)))\\n', 'FOUND: input.txt (5 lines, 1 finding)\\ninput.tx",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T05:22:21.000Z",
-      "lastObservedAt": "2026-12-13T05:40:08.000Z",
+      "lastObservedAt": "2026-12-13T17:47:20.000Z",
       "counters": {
         "observations": 52,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1231,16 +1229,35 @@
         "at": null
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49142602053)",
       "escalation": null,
-      "lastTryAt": "2026-12-13T05:40:08.000Z",
+      "lastTryAt": "2026-12-13T17:47:20.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "fed5bf326c446885b9ebaa0ebfbd1e076db8371a",
       "fingerprint": {
         "id": "fc9094a3c",
         "check": "fail",
         "field": null,
         "seen": 52
+      },
+      "closedAt": "2026-12-13T17:47:20.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49142602053",
+        "ranAt": "2026-12-13T17:47:20.000Z",
+        "sha": "fed5bf326c446885b9ebaa0ebfbd1e076db8371a"
+      },
+      "originalAssertion": {
+        "sha256": "fafcba31930ed1336faa5657f2de35f9c34d8cf2b9c0ff31109f3775d8e90cbf",
+        "ranAt": "2026-12-13T17:47:20.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-13T17:47:20.000Z",
+        "input": "fed5bf326c446885b9ebaa0ebfbd1e076db8371a",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49142602053",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1259,7 +1276,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-13T08:59:50.531Z",
       "counters": {
-        "observations": 99,
+        "observations": 100,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1300,7 +1317,7 @@
       "firstFailureAt": "2026-12-13T12:02:07.000Z",
       "lastObservedAt": "2026-12-13T12:02:07.000Z",
       "counters": {
-        "observations": 25,
+        "observations": 26,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1322,7 +1339,7 @@
         "id": "f4fefd2f1",
         "check": "sorry",
         "field": null,
-        "seen": 25
+        "seen": 26
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1657,11 +1674,6 @@
       {
         "id": "rp-547-l-checkbox-space-lint",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-t-trailing-space-lint",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       },
       {
