@@ -1,9 +1,10 @@
 {
   "agent": "21",
   "status": "repairing",
-  "at": "2026-12-12T06:00:20.263Z",
+  "at": "2026-12-13T00:51:55.857Z",
   "step": null,
   "reasons": [
+    "rp-21-s-build-tool",
     "rp-21-l-todo-checklist"
   ],
   "failures": 1,
@@ -23,7 +24,7 @@
       "firstFailureAt": "2026-12-07T00:34:39.489Z",
       "lastObservedAt": "2026-12-07T00:34:39.489Z",
       "counters": {
-        "observations": 397,
+        "observations": 438,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -53,14 +54,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "Reviewed todo-checklist folder; could not run self-test, so no output committed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T00:02:08.794Z",
-      "lastObservedAt": "2026-12-12T00:18:14.788Z",
+      "lastObservedAt": "2026-12-13T00:21:35.415Z",
       "counters": {
-        "observations": 597,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 721,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -73,13 +74,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T00:18:14.788Z",
+      "lastTryAt": "2026-12-13T00:21:35.415Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-21-l-todo-checklist",
@@ -91,9 +92,9 @@
       "cause": "HiveOS Evidence Lab: the tool todo-checklist is claimed (README: self-test passes) but its proof bundle at 9908cd1: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T16:04:11.961Z",
-      "lastObservedAt": "2026-12-12T04:18:49.857Z",
+      "lastObservedAt": "2026-12-12T22:49:33.680Z",
       "counters": {
-        "observations": 37,
+        "observations": 78,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -118,18 +119,18 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-12T00:17:27.702Z",
+    "at": "2026-12-13T00:20:49.171Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 4,
+    "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 3 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 10,
-    "elapsedMs": 1991,
+    "requests": 12,
+    "elapsedMs": 2761,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -174,7 +175,24 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-12T04:18:48.533Z",
+  "computersAt": "2026-12-12T22:49:33.236Z",
+  "repo": {
+    "at": "2026-12-12T06:00:22.011Z",
+    "files": 89,
+    "bytes": 164575,
+    "code_files": 2,
+    "code_test_files": 1,
+    "code_bytes": 4578,
+    "docs_files": 41,
+    "logs_data_files": 44,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 2,
+    "code_file_share": 0.0225,
+    "code_nonmedia_byte_share": 0.0278,
+    "tools": 1,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-11: red · build + live ship 41%, under 50% · 39 commits",
     "flagged": true,
@@ -221,26 +239,7 @@
         "commits": 39,
         "buildShip": 0.41025641025641024
       }
-    ],
-    "cost": "Last 7 days: 22 steps, $0.00 known, 22 with no cost read.",
-    "noop": "No-op steps 12, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-12T06:00:22.011Z",
-    "files": 89,
-    "bytes": 164575,
-    "code_files": 2,
-    "code_test_files": 1,
-    "code_bytes": 4578,
-    "docs_files": 41,
-    "logs_data_files": 44,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 2,
-    "code_file_share": 0.0225,
-    "code_nonmedia_byte_share": 0.0278,
-    "tools": 1,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -255,16 +254,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-09",
-        "eligible": false,
-        "why": "no tool whose runner passed",
-        "state": "skipped",
-        "tool": null,
-        "reason": "no tool of it has a passing runner self-test",
-        "commit": null,
-        "at": 1796775252585
-      },
       {
         "day": "2026-12-10",
         "eligible": false,
@@ -284,6 +273,16 @@
         "reason": "no tool of it has a passing runner self-test",
         "commit": null,
         "at": 1796947787025
+      },
+      {
+        "day": "2026-12-13",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "todo-checklist",
+        "reason": null,
+        "commit": null,
+        "at": 1797121286782
       }
     ]
   },
@@ -299,8 +298,8 @@
       },
       {
         "id": "rp-21-s-build-tool",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-21-l-todo-checklist",
