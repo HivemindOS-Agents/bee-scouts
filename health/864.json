@@ -1,12 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-13T07:56:07.052Z",
+  "at": "2026-12-13T08:43:43.452Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
+    "rp-864-l-herdr5799-data-check",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 11,
@@ -235,7 +236,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-12T22:13:08.640Z",
       "counters": {
-        "observations": 2564,
+        "observations": 2570,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -546,9 +547,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-verify-unified is claimed (README: self-test passes) but its proof bundle at aea7968: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
-      "lastObservedAt": "2026-12-13T02:18:07.141Z",
+      "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 315,
+        "observations": 318,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -718,9 +719,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr-publish-status is claimed (README: self-test passes) but its proof bundle at 40a9d2b: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-13T02:18:07.141Z",
+      "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 165,
+        "observations": 168,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -753,9 +754,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-13T02:18:07.141Z",
+      "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 165,
+        "observations": 168,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -900,9 +901,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-record-capture is claimed (README: self-test passes) but its proof bundle at 434e433: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
-      "lastObservedAt": "2026-12-13T02:18:07.141Z",
+      "lastObservedAt": "2026-12-13T08:27:30.636Z",
       "counters": {
-        "observations": 25,
+        "observations": 28,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -984,6 +985,41 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-864-l-herdr5799-data-check",
+      "artifact": "herdr5799-data-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T08:27:30.636Z",
+      "lastObservedAt": "2026-12-13T08:27:30.636Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T08:27:30.636Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -1275,6 +1311,11 @@
       },
       {
         "id": "rp-864-l-herdr5799-record-capture",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-l-herdr5799-data-check",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
