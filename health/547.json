@@ -1,14 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-13T00:42:53.138Z",
+  "at": "2026-12-13T04:27:26.885Z",
   "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
     "rp-547-s-publish-dataset",
-    "failing: blank-run-lint x2"
+    "failing: blank-run-lint x2",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -818,7 +819,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 174,
+        "observations": 190,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -840,7 +841,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 146
+        "seen": 162
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1215,7 +1216,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-13T00:27:03.561Z",
       "counters": {
-        "observations": 65,
+        "observations": 81,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1486,7 +1487,6 @@
       "ordered-list-space-lint",
       "paren-balance-check",
       "sentence-space-lint",
-      "trailing-space-lint",
       "tsv-field-count"
     ],
     "rejectedPlans": 0
@@ -1498,16 +1498,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-10",
-        "eligible": true,
-        "why": null,
-        "state": "led",
-        "tool": "consonant-line-search",
-        "reason": null,
-        "commit": null,
-        "at": 1796943571751
-      },
       {
         "day": "2026-12-11",
         "eligible": true,
@@ -1527,6 +1517,16 @@
         "reason": null,
         "commit": null,
         "at": 1797119642320
+      },
+      {
+        "day": "2026-12-13",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "trailing-space-lint",
+        "reason": null,
+        "commit": null,
+        "at": 1797135131101
       }
     ]
   },
