@@ -1,15 +1,16 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-12T15:30:43.421Z",
+  "at": "2026-12-13T00:00:41.561Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
     "rp-86-l-failure-diff",
-    "rp-86-l-selftest-output"
+    "rp-86-l-selftest-output",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -269,14 +270,14 @@
       "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "the thinking call failed and no issue or pull request was opened.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-12T15:00:17.508Z",
+      "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 132,
-        "failedAttempts": 13,
-        "consecutive": 13,
+        "observations": 133,
+        "failedAttempts": 14,
+        "consecutive": 14,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -289,14 +290,14 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T15:00:17.508Z",
+      "lastTryAt": "2026-12-12T17:04:31.260Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-86-t-hf-space-mcp-config",
@@ -675,7 +676,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 105,
+        "observations": 109,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -751,7 +752,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 91,
+        "observations": 95,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -838,7 +839,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 79,
+        "observations": 83,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -873,7 +874,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 67,
+        "observations": 71,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1058,7 +1059,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-12T11:47:06.533Z",
       "counters": {
-        "observations": 32,
+        "observations": 36,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1193,23 +1194,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-12T00:20:18.519Z",
+    "at": "2026-12-13T00:00:26.743Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 11 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 13 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3122,
+    "elapsedMs": 3711,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-86-D22-tools/self-test-inventory/self_test_inventory.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1237,12 +1236,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -1264,14 +1258,14 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-12T11:47:05.948Z",
+  "computersAt": "2026-12-13T00:00:37.049Z",
   "rateLimits": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
         "today": 0,
-        "week": 2,
+        "week": 1,
         "rising": false
       }
     ]
@@ -1386,9 +1380,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/selftest-normalizer/",
+        "reason": "the app it started in tools/run-and-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797085727357
+        "at": 1797091330615
       }
     ]
   },
@@ -1399,7 +1393,7 @@
     "shown": [
       {
         "id": "rp-86-s-propose",
-        "cause_code": "host-record-gap",
+        "cause_code": "model-output",
         "cause_class": "host-cause"
       },
       {
