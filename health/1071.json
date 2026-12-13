@@ -1,14 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T17:27:00.661Z",
+  "at": "2026-12-13T17:43:54.664Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
-    "failing: skill-pin-checker x18",
+    "failing: skill-pin-checker x19",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 18,
+  "failures": 19,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -409,21 +409,21 @@
       "id": "rp-1071-t-skill-pin-checker",
       "artifact": "skill-pin-checker",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: cli reports none: got False want True",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
-      "lastObservedAt": "2026-12-13T16:53:06.000Z",
+      "lastObservedAt": "2026-12-13T17:12:13.000Z",
       "counters": {
-        "observations": 31,
-        "failedAttempts": 20,
-        "consecutive": 20,
-        "sameCause": 1,
-        "acknowledgedFailed": 19,
+        "observations": 32,
+        "failedAttempts": 21,
+        "consecutive": 21,
+        "sameCause": 2,
+        "acknowledgedFailed": 20,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -431,15 +431,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-13T16:53:06.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (21 in all, 20 after it was delivered) on the self-test of tools/skill-pin-checker/. It stays parked until its files change. Latest cause: FAIL: cli reports none: got False want True\n- 2026-12-13T15:52:53.000Z failed: FAIL: report keys: got ['checks', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'status', 'summary', 'target'] want ['folder', 'has_package_json', 'npm_hooks', 'o [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49130420760]\n- 2026-12-13T16:12:25.000Z failed: FAIL: report keys: got ['checks', 'folder', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'status', 'summary'] want ['folder', 'has_package_json', 'npm_hooks', 'o [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49132494606]\n- 2026-12-13T16:33:41.000Z failed: FAIL: report keys: got ['folder', 'has_package_json', 'npm_hooks', 'ok', 'package_json_problems', 'status', 'summary'] want ['folder', 'has_package_json', 'npm_hooks', 'ok', 'reason'] [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49134788807]\n- 2026-12-13T16:53:06.000Z failed: FAIL: cli reports none: got False want True [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49136838903]\n- 2026-12-13T17:12:13.000Z failed: FAIL: cli reports none: got False want True [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49138853911]",
+      "lastTryAt": "2026-12-13T17:12:13.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 4
+        "seen": 5
       },
       "originalAssertion": {
         "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
@@ -452,7 +452,7 @@
         "requeuedAt": "2026-12-04T23:49:45.826Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-14T17:12:13.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1328,7 +1328,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-13T12:33:22.047Z",
       "counters": {
-        "observations": 122,
+        "observations": 123,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1611,7 +1611,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797181837845
+        "at": 1797182858836
       }
     ]
   },
