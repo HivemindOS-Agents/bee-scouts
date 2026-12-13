@@ -1,9 +1,11 @@
 {
   "agent": "1071",
-  "status": "ok",
-  "at": "2026-12-13T06:00:19.951Z",
+  "status": "repairing",
+  "at": "2026-12-13T06:19:13.490Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "rp-1071-l-errno-rows"
+  ],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -1313,6 +1315,41 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-1071-l-errno-rows",
+      "artifact": "errno-rows",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: tried, didn't hold · #411 could not re-run it on 2026-12-13.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T06:16:21.261Z",
+      "lastObservedAt": "2026-12-13T06:16:21.261Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T06:16:21.261Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1445,7 +1482,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-13T00:14:44.457Z",
+  "computersAt": "2026-12-13T06:16:20.794Z",
   "rateLimits": {
     "day": "2026-12-13",
     "hosts": [
@@ -1456,6 +1493,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-13T06:00:21.510Z",
+    "files": 2815,
+    "bytes": 11654828,
+    "code_files": 245,
+    "code_test_files": 115,
+    "code_bytes": 1364402,
+    "docs_files": 1493,
+    "logs_data_files": 1042,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 10,
+    "code_file_share": 0.087,
+    "code_nonmedia_byte_share": 0.157,
+    "tools": 108,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-12: red · build + live ship 33%, under 50% · 266 commits",
@@ -1503,26 +1557,7 @@
         "commits": 266,
         "buildShip": 0.32706766917293234
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 30, 130834 tokens."
-  },
-  "repo": {
-    "at": "2026-12-13T06:00:21.510Z",
-    "files": 2815,
-    "bytes": 11654828,
-    "code_files": 245,
-    "code_test_files": 115,
-    "code_bytes": 1364402,
-    "docs_files": 1493,
-    "logs_data_files": 1042,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 10,
-    "code_file_share": 0.087,
-    "code_nonmedia_byte_share": 0.157,
-    "tools": 108,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1575,7 +1610,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797141598456
+        "at": 1797142633797
       }
     ]
   },
@@ -1613,6 +1648,11 @@
         "id": "rp-1071-t-signal-rows",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-l-errno-rows",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
