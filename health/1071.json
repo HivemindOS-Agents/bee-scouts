@@ -1,10 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-13T03:41:14.405Z",
-  "step": null,
+  "at": "2026-12-13T03:57:44.621Z",
+  "step": {
+    "id": "hl-1071-t-7a83dc95",
+    "kind": "selfTest",
+    "tool": "signal-rows",
+    "play": "build",
+    "action": "Make the self-test of tools/signal-rows/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T03:57:44.621Z"
+  },
   "reasons": [
     "rp-1071-s-pay-outside",
+    "failing: signal-rows x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -1316,7 +1324,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-12T18:44:58.597Z",
       "counters": {
-        "observations": 426,
+        "observations": 427,
         "failedAttempts": 6,
         "consecutive": 1,
         "sameCause": 1,
@@ -1348,16 +1356,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "TypeError: build_rows() got an unexpected keyword argument 'members'",
+      "cause": "IndexError: list index out of range",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T23:58:55.000Z",
-      "lastObservedAt": "2026-12-13T02:52:15.000Z",
+      "lastObservedAt": "2026-12-13T03:25:45.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 3,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1368,12 +1376,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T02:52:15.000Z",
+      "lastTryAt": "2026-12-13T03:25:45.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "fbc30fdc3",
-        "check": "typeerror",
+        "id": "feb06fb7d",
+        "check": "indexerror",
         "field": null,
         "seen": 1
       },
@@ -1569,7 +1577,6 @@
       "mime-type-rows",
       "mimetypes-rows",
       "stdlib-module-rows",
-      "tzdata-rows",
       "zoneinfo-rows"
     ],
     "rejectedPlans": 0
@@ -1609,7 +1616,7 @@
         "tool": "zoneinfo-rows",
         "reason": null,
         "commit": null,
-        "at": 1797132289447
+        "at": 1797133313615
       }
     ]
   },
