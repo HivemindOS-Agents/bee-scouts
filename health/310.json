@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-13T18:44:56.136Z",
+  "at": "2026-12-13T19:35:44.085Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
@@ -12,9 +12,10 @@
     "rp-310-l-prepublish-gate",
     "rp-310-l-fixture-parity",
     "rp-310-l-inference-license-dataset",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-310-s-build-tool",
+    "13 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 13,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -506,7 +507,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 306,
+        "observations": 316,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -541,7 +542,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 310,
+        "observations": 320,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -578,7 +579,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 282,
+        "observations": 292,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -613,7 +614,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 229,
+        "observations": 239,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -637,56 +638,6 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
-      "id": "rp-310-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all); GOAL.md (the host commits at most 4 files a step).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-11T21:52:58.893Z",
-      "counters": {
-        "observations": 508,
-        "failedAttempts": 9,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 9,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:138); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48883628129)",
-      "escalation": null,
-      "lastTryAt": "2026-12-11T21:52:58.893Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:4dfcdc74bd80d095c941942c6923875464eaca9970d8405bf80684812119eaa3",
-      "regressed": {
-        "at": "2026-12-11T19:42:08.119Z",
-        "input": "sha:f71eece64b9ef2b25d2d8133170a812c918965f5f7e34fea55b4955d94853fcc",
-        "was": "sha:cae7a015e654d91a0dc4d55a448f5295ebb9a5e9794c33520406af2ca5f84b6a"
-      },
-      "closedAt": "2026-12-11T21:52:58.893Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48883628129",
-        "ranAt": "2026-12-11T21:52:58.893Z",
-        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:138"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-11T19:42:08.119Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-310-l-selftest-run-record",
       "artifact": "selftest-run-record",
       "kind": "lab",
@@ -698,7 +649,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 200,
+        "observations": 210,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -733,7 +684,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 146,
+        "observations": 156,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -768,7 +719,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 90,
+        "observations": 100,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -863,7 +814,7 @@
       "firstFailureAt": "2026-12-13T10:23:51.021Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 36,
+        "observations": 46,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -958,7 +909,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 9,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -993,7 +944,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-13T16:37:11.107Z",
       "counters": {
-        "observations": 9,
+        "observations": 19,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1015,6 +966,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-310-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: cli.out (file kind .out is not committed by the host).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T02:42:18.890Z",
+      "lastObservedAt": "2026-12-13T19:20:27.034Z",
+      "counters": {
+        "observations": 510,
+        "failedAttempts": 10,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 10,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T19:20:27.034Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-13T19:20:27.034Z",
+        "input": "sha:2aafc8ccf832b3ff2c45b07fe334b5c842e2233d64511d4f3cea20ce8e0934be",
+        "was": "sha:4dfcdc74bd80d095c941942c6923875464eaca9970d8405bf80684812119eaa3"
+      },
+      "recurredAt": "2026-12-13T19:20:27.034Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -1200,7 +1192,6 @@
   "publishable": {
     "tools": [
       "backlog-hf-export",
-      "fixture-parity",
       "hf-dataset-publish-check",
       "hf-mcp-spaces-inventory",
       "hf-package-reconcile",
@@ -1247,7 +1238,7 @@
         "tool": "inference-license-dataset",
         "reason": null,
         "commit": null,
-        "at": 1797180799794
+        "at": 1797189607834
       }
     ]
   },
@@ -1314,6 +1305,11 @@
       {
         "id": "rp-310-l-inference-license-dataset",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
