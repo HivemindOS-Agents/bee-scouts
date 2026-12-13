@@ -1,13 +1,14 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-13T06:00:19.951Z",
+  "at": "2026-12-13T06:24:20.600Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
     "rp-86-l-status-json",
     "rp-86-l-failure-diff",
-    "rp-86-l-selftest-output"
+    "rp-86-l-selftest-output",
+    "rp-86-l-selftest-normalizer"
   ],
   "failures": 2,
   "ignored": 0,
@@ -274,7 +275,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 148,
+        "observations": 150,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -673,9 +674,9 @@
       "cause": "HiveOS Evidence Lab: the tool presence-audit is claimed (README: self-test passes) but its proof bundle at 77de645: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
-      "lastObservedAt": "2026-12-13T00:00:38.846Z",
+      "lastObservedAt": "2026-12-13T06:21:57.442Z",
       "counters": {
-        "observations": 124,
+        "observations": 126,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -749,9 +750,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
-      "lastObservedAt": "2026-12-13T00:00:38.846Z",
+      "lastObservedAt": "2026-12-13T06:21:57.442Z",
       "counters": {
-        "observations": 110,
+        "observations": 112,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -836,9 +837,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-json is claimed (README: self-test passes) but its proof bundle at 8fef3fd: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
-      "lastObservedAt": "2026-12-13T00:00:38.846Z",
+      "lastObservedAt": "2026-12-13T06:21:57.442Z",
       "counters": {
-        "observations": 98,
+        "observations": 100,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -871,9 +872,9 @@
       "cause": "HiveOS Evidence Lab: the tool failure-diff is claimed (README: self-test passes) but its proof bundle at 9fc010d: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
-      "lastObservedAt": "2026-12-13T00:00:38.846Z",
+      "lastObservedAt": "2026-12-13T06:21:57.442Z",
       "counters": {
-        "observations": 86,
+        "observations": 88,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1056,9 +1057,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-output is claimed (README: self-test passes) but its proof bundle at 522ceed: tried, didn't hold · #632 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
-      "lastObservedAt": "2026-12-13T00:00:38.846Z",
+      "lastObservedAt": "2026-12-13T06:21:57.442Z",
       "counters": {
-        "observations": 51,
+        "observations": 53,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1202,6 +1203,41 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-86-l-selftest-normalizer",
+      "artifact": "selftest-normalizer",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool selftest-normalizer is claimed (README: self-test passes) but its proof bundle at 8424bc6: tried, didn't hold · #632 could not re-run it on 2026-12-13.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T06:21:57.442Z",
+      "lastObservedAt": "2026-12-13T06:21:57.442Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T06:21:57.442Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1317,7 +1353,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-13T00:00:37.049Z",
+  "computersAt": "2026-12-13T06:21:56.770Z",
   "rateLimits": {
     "day": "2026-12-13",
     "hosts": [
@@ -1327,6 +1363,25 @@
         "week": 1,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-13T06:00:21.587Z",
+    "files": 1078,
+    "bytes": 4731284,
+    "code_files": 81,
+    "code_test_files": 33,
+    "code_bytes": 475902,
+    "docs_files": 530,
+    "logs_data_files": 447,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0751,
+    "code_nonmedia_byte_share": 0.1433,
+    "tools": 33,
+    "problems": [
+      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1375,31 +1430,11 @@
         "commits": 146,
         "buildShip": 0.2808219178082192
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 41, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-13T06:00:21.587Z",
-    "files": 1078,
-    "bytes": 4731284,
-    "code_files": 81,
-    "code_test_files": 33,
-    "code_bytes": 475902,
-    "docs_files": 530,
-    "logs_data_files": 447,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0751,
-    "code_nonmedia_byte_share": 0.1433,
-    "tools": 33,
-    "problems": [
-      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
     "tools": [
+      "normalize-tmp-paths",
       "presence-audit",
       "selftest-normalizer",
       "workflow-sync-check"
@@ -1512,6 +1547,11 @@
       },
       {
         "id": "rp-86-l-selftest-output",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-l-selftest-normalizer",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
