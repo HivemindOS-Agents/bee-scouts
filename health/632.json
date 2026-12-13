@@ -1,10 +1,18 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-13T16:38:00.907Z",
-  "step": null,
+  "at": "2026-12-13T16:40:46.899Z",
+  "step": {
+    "id": "hl-632-t-94a66d79",
+    "kind": "selfTest",
+    "tool": "mt-jsonl-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/mt-jsonl-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-13T16:40:46.899Z"
+  },
   "reasons": [
     "rp-632-t-mt-jsonl-lint",
+    "failing: mt-jsonl-lint x2",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -1273,16 +1281,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL scan_paths_v2 :: {'source': '/tmp/tmp_eztvzot/types.jsonl', 'ok': False, 'lines': 2, 'blank_lines': 0, 'records': 2, 'objects': 1, 'max_line_chars': 10, 'issues': [{'source': '/tmp/tmp_eztvzot/ty",
+      "cause": "FAIL scan_paths_v2 :: {'source': '/tmp/tmpaewlapq4/types.jsonl', 'ok': False, 'lines': 2, 'blank_lines': 0, 'records': 2, 'objects': 1, 'max_line_chars': 10, 'issues': [{'source': '/tmp/tmpaewlapq4/ty",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T16:03:50.000Z",
-      "lastObservedAt": "2026-12-13T16:03:50.000Z",
+      "lastObservedAt": "2026-12-13T16:23:28.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1293,14 +1301,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T16:22:53.182Z",
+      "lastTryAt": "2026-12-13T16:23:28.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "ffc7e89db",
         "check": "fail scan_paths_v# :",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1539,7 +1547,7 @@
         "tool": "opp-632-471",
         "reason": null,
         "commit": null,
-        "at": 1797178914192
+        "at": 1797179921747
       }
     ]
   },
