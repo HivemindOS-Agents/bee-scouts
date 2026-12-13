@@ -1,0 +1,33 @@
+{
+  "day": "2026-12-12",
+  "at": "2026-12-13T00:30:19.778Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#310: pass, app wrap of tools/selftest-run-record/",
+        "#411: pass, skipped: the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
+        "#1071: pass, app wrap of tools/space-stage-card/"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-11 19 alarms, 2026-12-12 38"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
