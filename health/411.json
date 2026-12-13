@@ -1,13 +1,12 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-13T00:42:52.483Z",
+  "at": "2026-12-13T00:44:45.257Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
-    "rp-411-s-pay-outside",
     "failing: hf-agent-task-inventory x3",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -177,7 +176,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 103,
+        "observations": 104,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -199,7 +198,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 63
+        "seen": 64
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -561,7 +560,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 237,
+        "observations": 238,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -596,7 +595,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 211,
+        "observations": 212,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -631,7 +630,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 211,
+        "observations": 212,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -666,7 +665,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 185,
+        "observations": 186,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -701,7 +700,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 185,
+        "observations": 186,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -846,7 +845,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 100,
+        "observations": 101,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +880,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 100,
+        "observations": 101,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -916,7 +915,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-12T20:50:41.977Z",
       "counters": {
-        "observations": 46,
+        "observations": 47,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -940,43 +939,6 @@
       "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
-      "id": "rp-411-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service under the cap was used, and the output did not report that none fits while naming the services it compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T18:40:12.870Z",
-      "lastObservedAt": "2026-12-12T18:38:13.242Z",
-      "counters": {
-        "observations": 140,
-        "failedAttempts": 3,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 2,
-        "sameCauseRun": 1,
-        "policySkips": 3
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-12T18:38:13.242Z",
-      "receiver": null,
-      "suspended": null,
-      "recurredAt": "2026-12-12T18:38:13.242Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-411-t-hf-dataset-export",
       "artifact": "hf-dataset-export",
       "kind": "selfTest",
@@ -997,13 +959,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-13T00:43:07.666Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-12T22:17:42.000Z",
+      "lastTryAt": "2026-12-13T00:43:07.666Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1072,6 +1034,39 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-411-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
+      "firstFailureAt": "2026-12-13T00:43:24.167Z",
+      "lastObservedAt": "2026-12-13T00:43:24.167Z",
+      "counters": {
+        "observations": 4,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 4
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T00:43:24.167Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-15T00:43:24.167Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -1095,6 +1090,13 @@
       "at": "2026-12-12T06:32:00.003Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best). x402.opendata.best gave no price that matches its list…",
       "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-13T00:43:24.167Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
+      "filter": "hb141:no-fit"
     }
   ],
   "notices": [],
@@ -1114,6 +1116,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [
+        "wd-411-D2-undelivered:pay-outside",
         "wd-411-D22-tools/hf-jsonl-sample/hf_jsonl_sample.py"
       ],
       "contradictions": []
@@ -1357,11 +1360,6 @@
         "id": "rp-411-l-hf-benchmark-catalog",
         "cause_code": "service-unavailable",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-411-s-pay-outside",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-411-t-hf-dataset-export",
