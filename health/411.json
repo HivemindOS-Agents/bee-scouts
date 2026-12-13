@@ -1,16 +1,16 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-13T06:06:12.508Z",
+  "at": "2026-12-13T07:30:00.598Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
     "rp-411-l-hf-rows-diff",
     "failing: hf-agent-task-inventory x3",
-    "17 of its steps failed in the last 24 hours (LESSONS.md)"
+    "18 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 17,
+  "failures": 18,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -176,7 +176,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 124,
+        "observations": 131,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -198,7 +198,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 84
+        "seen": 91
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -560,7 +560,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 258,
+        "observations": 265,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -595,7 +595,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 232,
+        "observations": 239,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -671,7 +671,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 206,
+        "observations": 213,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -706,7 +706,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 206,
+        "observations": 213,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -728,56 +728,6 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-411-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Could not read hf-trending-audit files (not in input, no fetch); wrote no guess, changed no files, claimed no pass.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-11T15:54:32.881Z",
-      "counters": {
-        "observations": 492,
-        "failedAttempts": 7,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 8,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:173); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48818907309)",
-      "escalation": null,
-      "lastTryAt": "2026-12-11T15:54:32.881Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:80eb07e597bf6b9fb8eb63f93fb8099f1e26b45d435cb19105f34b15bf4edc81",
-      "regressed": {
-        "at": "2026-12-11T13:28:39.484Z",
-        "input": "steps-2026-11-30",
-        "was": "sha:7429e199765dd95ac032b361ce8bbcbf325242098204a90a011db7aefef96426"
-      },
-      "closedAt": "2026-12-11T15:54:32.881Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48818907309",
-        "ranAt": "2026-12-11T15:54:32.881Z",
-        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:173"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-11T13:28:39.484Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-411-t-hf-tool-inventory",
@@ -851,7 +801,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 121,
+        "observations": 128,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -886,7 +836,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 121,
+        "observations": 128,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -921,7 +871,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-13T05:49:31.428Z",
       "counters": {
-        "observations": 67,
+        "observations": 74,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1053,6 +1003,47 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-411-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Judge gave none for this failed build-tool step; run step build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:208.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T05:27:49.916Z",
+      "lastObservedAt": "2026-12-13T07:14:33.768Z",
+      "counters": {
+        "observations": 494,
+        "failedAttempts": 8,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 9,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-13T07:14:33.768Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-13T07:14:33.768Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:80eb07e597bf6b9fb8eb63f93fb8099f1e26b45d435cb19105f34b15bf4edc81"
+      },
+      "recurredAt": "2026-12-13T07:14:33.768Z",
+      "reopenOn": null,
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -1305,9 +1296,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/hf-dataset-export/",
+        "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797140033105
+        "at": 1797145965744
       }
     ]
   },
@@ -1375,6 +1366,11 @@
         "id": "rp-411-l-hf-benchmark-catalog",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-411-s-build-tool",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
