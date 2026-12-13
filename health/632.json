@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-13T17:18:20.923Z",
+  "at": "2026-12-13T17:21:14.575Z",
   "step": null,
   "reasons": [
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1228,13 +1228,13 @@
       "id": "rp-632-t-mt-jsonl-lint",
       "artifact": "mt-jsonl-lint",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "SyntaxError: unterminated string literal (detected at line 120)",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T16:03:50.000Z",
-      "lastObservedAt": "2026-12-13T17:00:48.000Z",
+      "lastObservedAt": "2026-12-13T17:18:24.246Z",
       "counters": {
         "observations": 3,
         "failedAttempts": 3,
@@ -1245,44 +1245,27 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-13T16:22:53.182Z"
+        "state": "unknown",
+        "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49137624240)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-13T17:00:48.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "5ea5aeecaa3a36143433effc73d7f62fab76510b",
-      "fingerprint": {
-        "id": "f92929efc",
-        "check": "syntaxerror",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-13T17:00:48.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49137624240",
-        "ranAt": "2026-12-13T17:00:48.000Z",
-        "sha": "5ea5aeecaa3a36143433effc73d7f62fab76510b"
-      },
-      "originalAssertion": {
-        "sha256": "adc6a55392d2509e587daa7bb8c9c58f70456565d07ea04f6d02fcfb1e7b0660",
-        "ranAt": "2026-12-13T17:00:48.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-13T17:00:48.000Z",
-        "input": "5ea5aeecaa3a36143433effc73d7f62fab76510b",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49137624240",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-13T17:18:24.246Z",
+        "receipts": [
+          "rp-632-t-mt-jsonl-lint--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1516,7 +1499,7 @@
         "tool": "opp-632-471",
         "reason": null,
         "commit": null,
-        "at": 1797182200622
+        "at": 1797182340935
       }
     ]
   },
@@ -1557,6 +1540,11 @@
       },
       {
         "id": "rp-632-t-opp-632-448",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-mt-jsonl-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
