@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-14T00:38:40.081Z",
+  "at": "2026-12-14T01:29:20.998Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -12,9 +12,9 @@
     "rp-411-s-pay-outside",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
-    "15 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 15,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -180,7 +180,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 210,
+        "observations": 213,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -208,7 +208,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 170
+        "seen": 173
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -570,7 +570,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 344,
+        "observations": 347,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -605,7 +605,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 318,
+        "observations": 321,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -681,7 +681,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 292,
+        "observations": 295,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -716,7 +716,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 292,
+        "observations": 295,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -811,7 +811,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 207,
+        "observations": 210,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -846,7 +846,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 207,
+        "observations": 210,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +881,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 153,
+        "observations": 156,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1076,7 +1076,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 41,
+        "observations": 44,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1098,7 +1098,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 41
+        "seen": 44
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1117,7 +1117,7 @@
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 30,
+        "observations": 33,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1152,7 +1152,7 @@
       "firstFailureAt": "2026-12-09T18:40:12.870Z",
       "lastObservedAt": "2026-12-13T20:25:24.933Z",
       "counters": {
-        "observations": 202,
+        "observations": 211,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1336,12 +1336,12 @@
   },
   "publishable": {
     "tools": [
+      "dataset-schema-infer",
       "hf-benchmark-catalog",
       "hf-bundle-assemble",
       "hf-dataset-export",
       "hf-jsonl-normalize",
       "hf-rows-diff",
-      "hf-task-inventory",
       "hf-tool-inventory",
       "inventory-to-hf-rows"
     ],
@@ -1382,7 +1382,7 @@
         "tool": "dataset-schema-infer",
         "reason": null,
         "commit": null,
-        "at": 1797207807479
+        "at": 1797210813758
       }
     ]
   },
