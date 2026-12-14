@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-14T06:46:01.321Z",
+  "at": "2026-12-14T07:04:18.273Z",
   "step": null,
   "reasons": [
     "rp-411-l-hf-jsonl-normalize",
@@ -178,7 +178,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 235,
+        "observations": 236,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -206,7 +206,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 195
+        "seen": 196
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -609,7 +609,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-14T06:28:43.234Z",
       "counters": {
-        "observations": 343,
+        "observations": 344,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -685,7 +685,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T06:28:43.234Z",
       "counters": {
-        "observations": 317,
+        "observations": 318,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -720,7 +720,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T06:28:43.234Z",
       "counters": {
-        "observations": 317,
+        "observations": 318,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -815,7 +815,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T06:28:43.234Z",
       "counters": {
-        "observations": 232,
+        "observations": 233,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -850,7 +850,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T06:28:43.234Z",
       "counters": {
-        "observations": 232,
+        "observations": 233,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -885,7 +885,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-14T06:28:43.234Z",
       "counters": {
-        "observations": 178,
+        "observations": 179,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1080,7 +1080,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 66,
+        "observations": 67,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1102,7 +1102,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 66
+        "seen": 67
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1121,7 +1121,7 @@
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
       "lastObservedAt": "2026-12-14T06:28:43.234Z",
       "counters": {
-        "observations": 55,
+        "observations": 56,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1217,39 +1217,6 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
   "computersAt": "2026-12-14T03:44:01.758Z",
   "rateLimits": {
@@ -1330,6 +1297,7 @@
   },
   "publishable": {
     "tools": [
+      "beast-harness-config-check",
       "dataset-schema-infer",
       "hf-benchmark-catalog",
       "hf-bundle-assemble",
