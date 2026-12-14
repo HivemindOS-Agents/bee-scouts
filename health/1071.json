@@ -1,14 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T05:25:16.882Z",
+  "at": "2026-12-14T05:44:45.746Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
     "rp-1071-s-pay-outside",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1334,7 +1334,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-14T00:37:18.565Z",
       "counters": {
-        "observations": 259,
+        "observations": 261,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1364,19 +1364,19 @@
       "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted service under the cap was used, and the output did not report that none fits while naming the services compared.",
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
-      "lastObservedAt": "2026-12-13T21:25:20.699Z",
+      "lastObservedAt": "2026-12-14T05:25:54.127Z",
       "counters": {
-        "observations": 499,
-        "failedAttempts": 7,
-        "consecutive": 1,
+        "observations": 501,
+        "failedAttempts": 8,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 4,
         "sameCauseRun": 1,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1385,7 +1385,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T21:25:20.699Z",
+      "lastTryAt": "2026-12-14T05:25:54.127Z",
       "receiver": null,
       "suspended": null,
       "recurredAt": "2026-12-13T21:25:20.699Z",
@@ -1448,13 +1448,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-12T05:36:48.975Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, research.halowerk.com). x402.opendata.best gave no price that matches its li…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
