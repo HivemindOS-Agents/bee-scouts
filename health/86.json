@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-14T03:36:38.847Z",
+  "at": "2026-12-14T06:00:20.028Z",
   "step": null,
   "reasons": [
     "rp-86-l-presence-audit",
@@ -277,7 +277,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 210,
+        "observations": 219,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -678,7 +678,7 @@
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 186,
+        "observations": 195,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -754,7 +754,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 172,
+        "observations": 181,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -841,7 +841,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 160,
+        "observations": 169,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -876,7 +876,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 148,
+        "observations": 157,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1061,7 +1061,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 113,
+        "observations": 122,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1216,7 +1216,7 @@
       "firstFailureAt": "2026-12-13T06:21:57.442Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 61,
+        "observations": 70,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1251,7 +1251,7 @@
       "firstFailureAt": "2026-12-13T12:44:04.640Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 45,
+        "observations": 54,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1286,7 +1286,7 @@
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 25,
+        "observations": 34,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1321,7 +1321,7 @@
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-14T01:16:51.600Z",
       "counters": {
-        "observations": 25,
+        "observations": 34,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1414,37 +1414,57 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-22T00:16:58.208Z",
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
+    "refusals": 5,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
+    "unit": "micro-USDC"
+  },
   "computers": [],
   "computersAt": "2026-12-14T01:16:50.103Z",
-  "repo": {
-    "at": "2026-12-13T06:00:21.587Z",
-    "files": 1078,
-    "bytes": 4731284,
-    "code_files": 81,
-    "code_test_files": 33,
-    "code_bytes": 475902,
-    "docs_files": 530,
-    "logs_data_files": 447,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0751,
-    "code_nonmedia_byte_share": 0.1433,
-    "tools": 33,
-    "problems": [
-      "tools/self-test-inventory/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-12: red · build + live ship 28%, under 50% · 146 commits",
+    "line": "Focus 2026-12-13: red · build + live ship 23%, under 50% · 151 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-06",
-        "verdict": "RED",
-        "commits": 186,
-        "buildShip": 0.41935483870967744
-      },
       {
         "day": "2026-12-07",
         "verdict": "RED",
@@ -1480,8 +1500,33 @@
         "verdict": "RED",
         "commits": 146,
         "buildShip": 0.2808219178082192
+      },
+      {
+        "day": "2026-12-13",
+        "verdict": "RED",
+        "commits": 151,
+        "buildShip": 0.2251655629139073
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 40, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-14T06:00:22.745Z",
+    "files": 1123,
+    "bytes": 4845040,
+    "code_files": 87,
+    "code_test_files": 36,
+    "code_bytes": 499673,
+    "docs_files": 545,
+    "logs_data_files": 471,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0775,
+    "code_nonmedia_byte_share": 0.1454,
+    "tools": 35,
+    "problems": []
   },
   "publishable": {
     "tools": [
