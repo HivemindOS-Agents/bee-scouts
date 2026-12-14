@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-14T06:00:20.028Z",
+  "at": "2026-12-14T06:49:43.960Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
@@ -13,9 +13,9 @@
     "rp-310-l-fixture-parity",
     "rp-310-l-inference-license-dataset",
     "rp-310-l-backlog-csv-lint",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -507,7 +507,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 358,
+        "observations": 361,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -542,7 +542,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 362,
+        "observations": 365,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -579,7 +579,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 334,
+        "observations": 337,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -614,7 +614,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 281,
+        "observations": 284,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -649,7 +649,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 252,
+        "observations": 255,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -684,7 +684,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 198,
+        "observations": 201,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -719,7 +719,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 142,
+        "observations": 145,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -814,7 +814,7 @@
       "firstFailureAt": "2026-12-13T10:23:51.021Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 88,
+        "observations": 91,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -849,7 +849,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 61,
+        "observations": 64,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -884,7 +884,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 61,
+        "observations": 64,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -977,17 +977,17 @@
       "id": "rp-310-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed build-tool step; run step build:cd901660-8c49-49be-a27d-a8f49a8f4751:166.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-14T03:56:31.115Z",
+      "lastObservedAt": "2026-12-14T06:15:01.135Z",
       "counters": {
-        "observations": 579,
+        "observations": 600,
         "failedAttempts": 11,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 11,
@@ -998,16 +998,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:167); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49225510689)",
       "escalation": null,
-      "lastTryAt": "2026-12-14T03:56:31.115Z",
+      "lastTryAt": "2026-12-14T06:15:01.135Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:f6470402e3e52fa1eca27f3a080e4d4e0b15d436f8d42aa6087f7d282fb49170",
       "regressed": {
         "at": "2026-12-14T03:56:31.115Z",
         "input": "steps-2026-11-30",
         "was": "sha:4af7ed6fe9c80bb1eaec92a9333baa1726d44ec3e06712ccc30600f00ffdc34c"
       },
+      "closedAt": "2026-12-14T06:15:01.135Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49225510689",
+        "ranAt": "2026-12-14T06:15:01.135Z",
+        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:167"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-14T03:56:31.115Z",
       "reopenOn": null,
       "cause_code": "host-record-gap",
@@ -1026,7 +1035,7 @@
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
       "lastObservedAt": "2026-12-14T04:46:50.919Z",
       "counters": {
-        "observations": 5,
+        "observations": 8,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1060,14 +1069,14 @@
       "firstFailureAt": "2026-12-13T23:18:04.611Z",
       "lastObservedAt": "2026-12-13T23:18:04.611Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1084,13 +1093,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-310-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-12T06:34:35.516Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: ontarioprotocol.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-310-s-pay-outside",
       "play": "pay-outside",
@@ -1161,6 +1163,23 @@
   },
   "computers": [],
   "computersAt": "2026-12-14T04:46:50.180Z",
+  "repo": {
+    "at": "2026-12-14T06:00:21.747Z",
+    "files": 702,
+    "bytes": 2414180,
+    "code_files": 67,
+    "code_test_files": 25,
+    "code_bytes": 508865,
+    "docs_files": 294,
+    "logs_data_files": 335,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0954,
+    "code_nonmedia_byte_share": 0.2108,
+    "tools": 23,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-13: red · build + live ship 22%, under 50% · 158 commits",
     "flagged": true,
@@ -1207,26 +1226,7 @@
         "commits": 158,
         "buildShip": 0.21518987341772153
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 9, 56153 tokens."
-  },
-  "repo": {
-    "at": "2026-12-14T06:00:21.747Z",
-    "files": 702,
-    "bytes": 2414180,
-    "code_files": 67,
-    "code_test_files": 25,
-    "code_bytes": 508865,
-    "docs_files": 294,
-    "logs_data_files": 335,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0954,
-    "code_nonmedia_byte_share": 0.2108,
-    "tools": 23,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1279,7 +1279,7 @@
         "tool": null,
         "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797220573149
+        "at": 1797228880349
       }
     ]
   },
@@ -1347,11 +1347,6 @@
         "id": "rp-310-l-inference-license-dataset",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-s-build-tool",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
       },
       {
         "id": "rp-310-l-backlog-csv-lint",
