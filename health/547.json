@@ -1,10 +1,18 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-14T02:24:14.805Z",
-  "step": null,
+  "at": "2026-12-14T02:45:00.529Z",
+  "step": {
+    "id": "hl-547-t-66089918",
+    "kind": "selfTest",
+    "tool": "final-newline-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/final-newline-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-14T02:45:00.529Z"
+  },
   "reasons": [
     "rp-547-l-checkbox-space-lint",
+    "rp-547-t-final-newline-lint",
     "rp-547-s-publish-dataset",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -1107,7 +1115,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T00:51:08.665Z",
       "counters": {
-        "observations": 173,
+        "observations": 175,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1286,6 +1294,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-547-t-final-newline-lint",
+      "artifact": "final-newline-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: fixture-finding-count",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-14T02:26:12.000Z",
+      "lastObservedAt": "2026-12-14T02:26:12.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-14T02:26:12.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f9af0c220",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1522,7 +1571,7 @@
     "tools": [
       "checkbox-space-lint",
       "duplicate-heading-lint",
-      "heading-space-lint",
+      "fence-close-lint",
       "line-stats-count",
       "paren-balance-check",
       "repair-log-rows",
@@ -1566,7 +1615,7 @@
         "tool": "repair-log-rows",
         "reason": null,
         "commit": null,
-        "at": 1797213980829
+        "at": 1797216176759
       }
     ]
   },
@@ -1614,6 +1663,11 @@
         "id": "rp-547-t-artifact-link-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-final-newline-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
