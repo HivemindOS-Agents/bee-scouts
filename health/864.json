@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-14T10:37:57.299Z",
+  "at": "2026-12-14T10:40:14.048Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -201,7 +201,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-14T07:53:16.037Z",
       "counters": {
-        "observations": 2441,
+        "observations": 2442,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -236,7 +236,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-13T22:15:34.039Z",
       "counters": {
-        "observations": 2837,
+        "observations": 2840,
         "failedAttempts": 13,
         "consecutive": 13,
         "sameCause": 1,
@@ -500,7 +500,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-14T09:05:54.896Z",
       "counters": {
-        "observations": 427,
+        "observations": 428,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -672,7 +672,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T09:05:54.896Z",
       "counters": {
-        "observations": 277,
+        "observations": 278,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -707,7 +707,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T09:05:54.896Z",
       "counters": {
-        "observations": 277,
+        "observations": 278,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -854,7 +854,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-14T09:05:54.896Z",
       "counters": {
-        "observations": 137,
+        "observations": 138,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -949,7 +949,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-14T09:05:54.896Z",
       "counters": {
-        "observations": 110,
+        "observations": 111,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1029,18 +1029,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
-      "firstFailureAt": "2026-12-13T07:54:47.772Z",
-      "lastObservedAt": "2026-12-13T07:54:47.772Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com).",
+      "firstFailureAt": "2026-12-14T10:38:45.391Z",
+      "lastObservedAt": "2026-12-14T10:38:45.391Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1049,8 +1049,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T07:54:47.772Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-15T07:54:47.772Z",
+      "lastTryAt": "2026-12-14T10:38:45.391Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T10:38:45.391Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1062,6 +1062,13 @@
       "play": "pay-outside",
       "at": "2026-12-13T07:54:47.772Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-14T10:38:45.391Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1187,6 +1194,7 @@
   },
   "publishable": {
     "tools": [
+      "harness-config-draft",
       "herdr-5799-dataset-check",
       "herdr-hf-uploader",
       "herdr-publish-status",
