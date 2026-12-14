@@ -1,15 +1,8 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T01:20:00.608Z",
-  "step": {
-    "id": "hl-1071-t-604ea7fa",
-    "kind": "selfTest",
-    "tool": "selftest-runner-alone",
-    "play": "build",
-    "action": "Make the check of tools/selftest-runner-alone/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-14T01:20:00.608Z"
-  },
+  "at": "2026-12-14T01:37:40.449Z",
+  "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
     "rp-1071-s-pay-outside",
@@ -425,7 +418,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-13T17:12:13.000Z",
       "counters": {
-        "observations": 99,
+        "observations": 100,
         "failedAttempts": 21,
         "consecutive": 21,
         "sameCause": 2,
@@ -447,7 +440,7 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 72
+        "seen": 73
       },
       "originalAssertion": {
         "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
@@ -1336,7 +1329,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-14T00:37:18.565Z",
       "counters": {
-        "observations": 190,
+        "observations": 191,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1371,7 +1364,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-13T21:25:20.699Z",
       "counters": {
-        "observations": 473,
+        "observations": 474,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1664,9 +1657,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/zoneinfo-rows/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/selftest-runner-alone/",
         "commit": null,
-        "at": 1797211118825
+        "at": 1797211244066
       }
     ]
   },
