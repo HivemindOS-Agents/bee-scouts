@@ -1,8 +1,15 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-14T15:24:54.524Z",
-  "step": null,
+  "at": "2026-12-14T16:01:34.955Z",
+  "step": {
+    "id": "hl-864-t-d8380baa",
+    "kind": "selfTest",
+    "tool": "herdr-5799-dataset-check",
+    "play": "build",
+    "action": "Make the self-test of tools/herdr-5799-dataset-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-14T16:01:34.955Z"
+  },
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
@@ -10,6 +17,7 @@
     "rp-864-l-herdr5799-data-check",
     "rp-864-l-harness-config-draft",
     "rp-864-l-herdr-5799-dataset-check",
+    "rp-864-t-herdr-5799-dataset-check",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -203,7 +211,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-14T07:53:16.037Z",
       "counters": {
-        "observations": 2463,
+        "observations": 2466,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -238,7 +246,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-13T22:15:34.039Z",
       "counters": {
-        "observations": 2903,
+        "observations": 2912,
         "failedAttempts": 13,
         "consecutive": 13,
         "sameCause": 1,
@@ -502,7 +510,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 449,
+        "observations": 452,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -674,7 +682,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 299,
+        "observations": 302,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -709,7 +717,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 299,
+        "observations": 302,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -856,7 +864,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 159,
+        "observations": 162,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -951,7 +959,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 132,
+        "observations": 135,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1036,7 +1044,7 @@
       "firstFailureAt": "2026-12-14T15:08:13.438Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 1,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1071,7 +1079,7 @@
       "firstFailureAt": "2026-12-14T15:08:13.438Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 1,
+        "observations": 4,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1093,6 +1101,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-864-t-herdr-5799-dataset-check",
+      "artifact": "herdr-5799-dataset-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL fail no 5799 fact row",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-14T15:29:05.000Z",
+      "lastObservedAt": "2026-12-14T15:29:05.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-14T15:29:05.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fc85c9b27",
+        "check": "fail fail no # fact row",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -1267,7 +1316,6 @@
   "publishable": {
     "tools": [
       "harness-config-draft",
-      "herdr-5799-dataset-check",
       "herdr-hf-uploader",
       "herdr-publish-status",
       "herdr5799-data-check",
@@ -1313,7 +1361,7 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797253621681
+        "at": 1797262069314
       }
     ]
   },
@@ -1385,6 +1433,11 @@
       {
         "id": "rp-864-l-herdr-5799-dataset-check",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-t-herdr-5799-dataset-check",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
