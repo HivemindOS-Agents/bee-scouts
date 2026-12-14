@@ -1,15 +1,8 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-14T00:12:30.336Z",
-  "step": {
-    "id": "hl-547-t-a366b6f8",
-    "kind": "selfTest",
-    "tool": "artifact-link-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/artifact-link-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-13T18:02:37.562Z"
-  },
+  "at": "2026-12-14T00:30:49.537Z",
+  "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
     "rp-547-t-artifact-link-lint",
@@ -778,7 +771,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 272,
+        "observations": 273,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -806,7 +799,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 244
+        "seen": 245
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1181,7 +1174,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-13T18:35:57.881Z",
       "counters": {
-        "observations": 163,
+        "observations": 164,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1276,7 +1269,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-13T08:59:50.531Z",
       "counters": {
-        "observations": 123,
+        "observations": 124,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1326,13 +1319,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-14T00:14:25.600Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T12:02:07.000Z",
+      "lastTryAt": "2026-12-14T00:14:25.600Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1357,14 +1350,14 @@
       "firstFailureAt": "2026-12-12T20:39:32.525Z",
       "lastObservedAt": "2026-12-12T20:39:32.525Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1414,13 +1407,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-12T00:30:29.882Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1598,16 +1584,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-11",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "artifact-link-lint",
-        "reason": null,
-        "commit": null,
-        "at": 1797021216945
-      },
-      {
         "day": "2026-12-12",
         "eligible": true,
         "why": null,
@@ -1626,6 +1602,16 @@
         "reason": null,
         "commit": null,
         "at": 1797174224055
+      },
+      {
+        "day": "2026-12-14",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/artifact-link-lint/",
+        "commit": null,
+        "at": 1797207195417
       }
     ]
   },
