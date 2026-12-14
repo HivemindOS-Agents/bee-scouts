@@ -20,9 +20,9 @@
       "label": "xAXIOM staking vault"
     }
   ],
-  "status": null,
-  "shipped30d": null,
-  "rawCommits30d": null,
+  "status": "Dormant",
+  "shipped30d": 0,
+  "rawCommits30d": 59,
   "lastShip": null,
   "ships": [],
   "contractVerified": true,
@@ -35,11 +35,14 @@
   },
   "liquidityUsd": null,
   "tokenOwnershipConfirmed": "yes",
-  "agentIdentity": null,
+  "agentIdentity": {
+    "erc8004Id": "8453:1183",
+    "adapterscanRating": null
+  },
   "signals": {
-    "skillFiles": null,
-    "selfTests": null,
-    "x402": "unknown"
+    "skillFiles": 0,
+    "selfTests": 0,
+    "x402": "yes"
   },
   "claims": [
     {
@@ -92,46 +95,88 @@
     },
     {
       "id": "c7",
-      "label": "UNKNOWN",
-      "text": "Its ERC-8004 agent 8453:1183",
+      "label": "FACT",
+      "text": "8004scan lists ERC-8004 agent 8453:1183.",
       "check": "identity",
-      "missing": "8004scan answered 429.",
+      "source": "https://api.8004scan.io/api/v1/agents/8453/1183",
       "field": "erc8004Id"
     },
     {
       "id": "c8",
-      "label": "UNKNOWN",
-      "text": "The skills, self-tests and x402 use in its own code",
-      "check": "identity",
-      "missing": "It names no official repository, so its tree was not read.",
-      "field": "skillFiles"
+      "label": "FACT",
+      "text": "0xAxiom/axiom-toolpass has 29 raw commits in the last 30 days (context, not a rank).",
+      "check": "shipping",
+      "source": "https://github.com/0xAxiom/axiom-toolpass/commits/main",
+      "field": "rawCommits30d",
+      "context": true
     },
     {
       "id": "c9",
-      "label": "UNKNOWN",
-      "text": "Ships in the last 30 days",
+      "label": "FACT",
+      "text": "0xAxiom/opensea-tools has 30 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
-      "missing": "Its GitHub lists no public repository. Blockscout gave no deploy of its named contracts.",
-      "field": "shipped30d"
+      "source": "https://github.com/0xAxiom/opensea-tools/commits/main",
+      "field": "rawCommits30d",
+      "context": true
     },
     {
       "id": "c10",
-      "label": "UNKNOWN",
-      "text": "Its shipping status",
+      "label": "FACT",
+      "text": "0xAxiom/axiom-toolpass publishes no skill as skills/<slug>/SKILL.md.",
+      "check": "identity",
+      "source": "https://github.com/0xAxiom/axiom-toolpass/tree/main",
+      "field": "skillFiles"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "No folder of its keeps a SELFTEST_OUTPUT.md.",
+      "check": "identity",
+      "source": "https://github.com/0xAxiom/axiom-toolpass/tree/main",
+      "field": "selfTests"
+    },
+    {
+      "id": "c12",
+      "label": "FACT",
+      "text": "A path in 0xAxiom/axiom-toolpass names x402.",
+      "check": "identity",
+      "source": "https://github.com/0xAxiom/axiom-toolpass/tree/main",
+      "field": "x402"
+    },
+    {
+      "id": "c13",
+      "label": "DERIVED",
+      "text": "0 real-work ships in the last 30 UTC days.",
       "check": "shipping",
-      "missing": "Its GitHub lists no public repository. Blockscout gave no deploy of its named contracts.",
-      "field": "status"
+      "field": "shipped30d",
+      "source": "https://hivemindos.app/builders/#rules",
+      "inputs": [
+        "none"
+      ],
+      "math": "count of the cited ships dated on or after 2026-11-15"
+    },
+    {
+      "id": "c14",
+      "label": "DERIVED",
+      "text": "Status: Dormant.",
+      "check": "shipping",
+      "field": "status",
+      "source": "https://hivemindos.app/builders/#rules",
+      "inputs": [
+        "none"
+      ],
+      "math": "no counted ship in the last 90 days with a readable builder source → Dormant: a builder source was readable and shows no ship in 90 days."
     }
   ],
-  "researchedBy": "310",
-  "reviewedBy": "547",
-  "receiptHash": "0x8e77246046c6ae1aa776ded0c5b569aeab15b802907afc7fc3cbe4e543304ee9",
-  "lastChecked": "2026-12-07T01:32:20.093Z",
-  "nextCheck": "2026-12-14T01:32:20.093Z",
+  "researchedBy": "411",
+  "reviewedBy": "632",
+  "receiptHash": "0xb7a57bf4aa21b23b1697a06c33ea0993c753e22d616458ad2d44b7e954f4e470",
+  "lastChecked": "2026-12-14T00:07:19.851Z",
+  "nextCheck": "2026-12-21T00:07:19.851Z",
   "receipt": {
-    "agent": "547",
-    "lineAt": 1796612915426,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/axiom-clawbots.json",
+    "agent": "632",
+    "lineAt": 1797207204170,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-632/blob/main/builder-index/axiom-clawbots.json",
     "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
     "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
