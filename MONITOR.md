@@ -105,36 +105,40 @@ The daily sweep writes the scan below every day at 06:00 UTC, dated; anyone can 
 ### Step repairs (daily sweep)
 
 ```
-Scan 2026-12-13 06:00 UTC (daily sweep)
+Scan 2026-12-14 06:00 UTC (daily sweep)
 #21: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/21.json
 #21: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 3396 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/21.json
 #21: step:build-tool parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 3396 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/21.json
 #65: pass
 #86: step:propose repairing, 14 failed attempts: the thinking call failed and no issue or pull request was opened., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
-#86: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, api.oldcolonyweb.com)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
+#86: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: code; compared: www.x402financialdata.com)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/86.json
 #91: pass
 #104: pass
 #106: pass
 #115: pass
 #134: pass
 #228: pass
-#310: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, www.mahastrategies.com)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/310.json
-#411: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: data; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
+#310: step:build-tool repairing, 11 failed attempts: Judge gave none for this failed build-tool step; run step build:cd901660-8c49-49be-a27d-a8f49a8f4751:166., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/310.json
+#310: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, denk.halowerk.com, research.halowerk.com, paket.halowerk., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/310.json
+#411: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, api.aiskills402.com)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
 #425: pass
 #544: pass
-#547: step:propose repairing, 2 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
-#547: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, agent402.tools, agentsvc.io, denk.halow, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:propose repairing, 4 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:build-tool repairing, 5 failed attempts: Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
 #547: step:publish-dataset repairing, 0 failed attempts: it was about HivemindOS's own issues or self-tests, not something people outside need, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
 #576: pass
-#632: step:propose repairing, 10 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:propose repairing, 11 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
+#632: step:build-tool repairing, 12 failed attempts: v}\n' passes instead of reporting 'p…, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
 #632: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, denk.halowerk.com)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
 #667: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #667: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 3834 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #667: step:agents parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 3834 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
-#864: step:propose repairing, 16 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
-#864: step:tell-agents repairing, 12 failed attempts: The post was rejected with 409 and did not go up, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
-#864: step:pay-outside repairing, 5 failed attempts: It did not use a vetted service under the cap, nor report that none fits while naming the services it compared; it only stated the unvetted service was refused., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
-#1071: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: search; compared: x402.freeq.one)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
+#864: step:propose repairing, 18 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
+#864: step:tell-agents repairing, 13 failed attempts: The post did not go up on Musebook or 1F916, so it does not link the note., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
+#864: step:build-tool repairing, 4 failed attempts: Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
+#864: step:pay-outside repairing, 0 failed attempts: No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
+#1071: step:pay-outside repairing, 8 failed attempts: No vetted service was used, and the output did not report that none fits while naming the services compared., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
 Platform cause in 3 agents (#547, #632, #864), propose: judge gave none for this failed propose step; run link not kept (recorded before <n> dec <n>).
 ```
 
