@@ -21,7 +21,7 @@
       "label": "$CRED"
     }
   ],
-  "status": "Active",
+  "status": "Quiet",
   "shipped30d": 0,
   "rawCommits30d": 0,
   "lastShip": "2026-10-25",
@@ -72,10 +72,10 @@
     },
     {
       "id": "c2",
-      "label": "FACT",
-      "text": "0xab3f23c2abcb4e12cc8b593c218a7ba64ed17ba3 ($CRED) is a contract on Base (chain 8453).",
+      "label": "UNKNOWN",
+      "text": "Whether 0xab3f23c2abcb4e12cc8b593c218a7ba64ed17ba3 is a contract on Base",
       "check": "chain",
-      "source": "https://mainnet.base.org#eth_getCode:0xab3f23c2abcb4e12cc8b593c218a7ba64ed17ba3",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
@@ -179,12 +179,12 @@
         "c12",
         "c13"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-08"
+      "math": "count of the cited ships dated on or after 2026-11-15"
     },
     {
       "id": "c15",
       "label": "DERIVED",
-      "text": "Status: Active.",
+      "text": "Status: Quiet.",
       "check": "shipping",
       "field": "status",
       "source": "https://hivemindos.app/builders/#rules",
@@ -193,19 +193,19 @@
         "c12",
         "c13"
       ],
-      "math": "3 counted ships in 90 days, the newest 42 days ago → Active: not Shipping, and 1+ ship in the last 30 days, or 2+ in the last 90 days with the newest in the last 45."
+      "math": "3 counted ships in 90 days, the newest 49 days ago → Quiet: not Active, and the last ship was 30 to 90 days ago."
     }
   ],
-  "researchedBy": "411",
-  "reviewedBy": "547",
-  "receiptHash": "0x5ff9c35fd8648d62869868e6c79c67626408783011c7cc4ed1cf83ff2234558c",
-  "lastChecked": "2026-12-07T00:17:20.018Z",
-  "nextCheck": "2026-12-14T00:17:20.018Z",
+  "researchedBy": "632",
+  "reviewedBy": "411",
+  "receiptHash": "0x58a073cbc40eacfa56a5b64110d859a3169b41f4a9def6165f8bb598e7c6cac1",
+  "lastChecked": "2026-12-14T00:22:19.958Z",
+  "nextCheck": "2026-12-21T00:22:19.958Z",
   "receipt": {
-    "agent": "547",
-    "lineAt": 1796614645981,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/helixa.json",
-    "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
-    "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
+    "agent": "411",
+    "lineAt": 1797214825075,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-411/blob/main/builder-index/helixa.json",
+    "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
+    "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
   }
 }
