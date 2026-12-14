@@ -1,14 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T06:00:20.028Z",
+  "at": "2026-12-14T08:52:10.743Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
-    "rp-1071-s-pay-outside",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1332,9 +1331,9 @@
       "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: tried, didn't hold · #411 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
-      "lastObservedAt": "2026-12-14T00:37:18.565Z",
+      "lastObservedAt": "2026-12-14T06:51:21.066Z",
       "counters": {
-        "observations": 261,
+        "observations": 275,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1356,43 +1355,6 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-1071-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T20:19:15.440Z",
-      "lastObservedAt": "2026-12-14T05:25:54.127Z",
-      "counters": {
-        "observations": 501,
-        "failedAttempts": 8,
-        "consecutive": 2,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 4,
-        "sameCauseRun": 1,
-        "policySkips": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-14T05:25:54.127Z",
-      "receiver": null,
-      "suspended": null,
-      "recurredAt": "2026-12-13T21:25:20.699Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-1071-t-selftest-runner-alone",
@@ -1445,6 +1407,39 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-1071-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
+      "firstFailureAt": "2026-12-14T08:50:46.200Z",
+      "lastObservedAt": "2026-12-14T08:50:46.200Z",
+      "counters": {
+        "observations": 3,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 3
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-14T08:50:46.200Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T08:50:46.200Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -1460,6 +1455,13 @@
       "play": "pay-outside",
       "at": "2026-12-13T04:52:46.418Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-14T08:50:46.200Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1479,7 +1481,9 @@
     "elapsedMs": 3380,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-1071-D2-undelivered:pay-outside"
+      ],
       "contradictions": []
     }
   },
@@ -1536,7 +1540,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-14T00:37:17.861Z",
+  "computersAt": "2026-12-14T06:51:19.349Z",
   "rateLimits": {
     "day": "2026-12-14",
     "hosts": [
@@ -1547,6 +1551,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-14T06:00:21.897Z",
+    "files": 2900,
+    "bytes": 11960232,
+    "code_files": 250,
+    "code_test_files": 116,
+    "code_bytes": 1428943,
+    "docs_files": 1531,
+    "logs_data_files": 1084,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 10,
+    "code_file_share": 0.0862,
+    "code_nonmedia_byte_share": 0.1588,
+    "tools": 109,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-13: red · build + live ship 30%, under 50% · 375 commits",
@@ -1594,26 +1615,7 @@
         "commits": 375,
         "buildShip": 0.296
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 58, 287710 tokens."
-  },
-  "repo": {
-    "at": "2026-12-14T06:00:21.897Z",
-    "files": 2900,
-    "bytes": 11960232,
-    "code_files": 250,
-    "code_test_files": 116,
-    "code_bytes": 1428943,
-    "docs_files": 1531,
-    "logs_data_files": 1084,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 10,
-    "code_file_share": 0.0862,
-    "code_nonmedia_byte_share": 0.1588,
-    "tools": 109,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1664,7 +1666,7 @@
         "tool": null,
         "reason": "the app it started in tools/zoneinfo-rows/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797221661241
+        "at": 1797230053617
       }
     ]
   },
@@ -1706,11 +1708,6 @@
       {
         "id": "rp-1071-l-errno-rows",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-s-pay-outside",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
