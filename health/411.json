@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-14T00:22:20.795Z",
+  "at": "2026-12-14T00:38:40.081Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -11,9 +11,10 @@
     "rp-411-l-dataset-schema-infer",
     "rp-411-s-pay-outside",
     "failing: hf-agent-task-inventory x3",
-    "16 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: dataset-dedup-check x2",
+    "15 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 16,
+  "failures": 15,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -179,7 +180,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 209,
+        "observations": 210,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -207,7 +208,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 169
+        "seen": 170
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -567,9 +568,9 @@
       "cause": "HiveOS Evidence Lab: the tool inventory-to-hf-rows is claimed (README: self-test passes) but its proof bundle at b826f99: tried, didn't hold · #1071 could not re-run it on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 343,
+        "observations": 344,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -602,9 +603,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-bundle-assemble is claimed (README: self-test passes) but its proof bundle at 39b408c: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 317,
+        "observations": 318,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -678,9 +679,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-jsonl-normalize is claimed (README: self-test passes) but its proof bundle at f2ed200: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 291,
+        "observations": 292,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -713,9 +714,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-rows-diff is claimed (README: self-test passes) but its proof bundle at 400fd5e: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 291,
+        "observations": 292,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -808,9 +809,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-tool-inventory is claimed (README: self-test passes) but its proof bundle at 7ac51fa: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 206,
+        "observations": 207,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -843,9 +844,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-trending-audit is claimed (README: self-test passes) but its proof bundle at e1ed53b: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 206,
+        "observations": 207,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -878,9 +879,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-benchmark-catalog is claimed (README: self-test passes) but its proof bundle at 26787c8: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 152,
+        "observations": 153,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1067,21 +1068,21 @@
       "id": "rp-411-t-dataset-dedup-check",
       "artifact": "dataset-dedup-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL jsonl whole dup",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
-      "lastObservedAt": "2026-12-13T15:48:19.000Z",
+      "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 40,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 41,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1089,17 +1090,17 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-14T00:06:37.786Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/dataset-dedup-check/. It stays parked until its files change. Latest cause: FAIL jsonl whole dup\n- 2026-12-13T15:48:19.000Z failed (not yet delivered): FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49129944614]\n- 2026-12-14T00:07:03.000Z failed: FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49182813275]",
+      "lastTryAt": "2026-12-14T00:07:03.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 40
+        "seen": 41
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1114,9 +1115,9 @@
       "cause": "HiveOS Evidence Lab: the tool dataset-schema-infer is claimed (README: self-test passes) but its proof bundle at 475ce5e: tried, didn't hold · #21 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
-      "lastObservedAt": "2026-12-13T18:15:05.379Z",
+      "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1151,7 +1152,7 @@
       "firstFailureAt": "2026-12-09T18:40:12.870Z",
       "lastObservedAt": "2026-12-13T20:25:24.933Z",
       "counters": {
-        "observations": 199,
+        "observations": 202,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1335,7 +1336,6 @@
   },
   "publishable": {
     "tools": [
-      "dataset-schema-infer",
       "hf-benchmark-catalog",
       "hf-bundle-assemble",
       "hf-dataset-export",
@@ -1378,11 +1378,11 @@
         "day": "2026-12-14",
         "eligible": true,
         "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/dataset-dedup-check/",
+        "state": "wrapped",
+        "tool": "dataset-schema-infer",
+        "reason": null,
         "commit": null,
-        "at": 1797206756340
+        "at": 1797207807479
       }
     ]
   },
