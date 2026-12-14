@@ -1,15 +1,8 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-14T01:11:25.744Z",
-  "step": {
-    "id": "hl-547-t-a366b6f8",
-    "kind": "selfTest",
-    "tool": "artifact-link-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/artifact-link-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-14T00:52:34.497Z"
-  },
+  "at": "2026-12-14T01:29:00.224Z",
+  "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
     "rp-547-t-artifact-link-lint",
@@ -23,71 +16,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-547-t-opp-547-1233-nomad-release-checker",
-      "artifact": "opp-547-1233-nomad-release-checker",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": "assertion_failure",
-      "cause": "FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '')",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T09:20:59.000Z",
-      "lastObservedAt": "2026-12-05T22:23:09.000Z",
-      "counters": {
-        "observations": 48,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 0,
-        "recurrences": 2,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47576562603)",
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-547-1233-nomad-release-checker/. It stays parked until its files change. Latest cause: FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '')\n- 2026-12-05T09:20:59.000Z failed (not yet delivered): FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47503753705]\n- 2026-12-05T10:10:22.000Z failed (not yet delivered): FAIL: goal-artifacts-dataset-prep ('# GOAL\\n\\nDataset: hivepunk-547-db38b7a4/opp-547-1233-nomad-release-checker-v1\\n\\nPublish the data and README.md of tools/op', '') [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47507945672]",
-      "lastTryAt": "2026-12-05T22:23:09.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "cba26cc4c3dd5815dc04a549b1bdbef07081a92c",
-      "regressed": {
-        "at": "2026-12-05T09:20:59.000Z",
-        "input": "df8e55d95657f852ba5adb9a244e8483dc6316d2",
-        "was": "022fef41c1e629ab180a8add9c8b36410bbf0092"
-      },
-      "fingerprint": {
-        "id": "f6d286a5f",
-        "check": "fail",
-        "field": null,
-        "seen": 48
-      },
-      "closedAt": "2026-12-05T22:23:09.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47576562603",
-        "ranAt": "2026-12-05T22:23:09.000Z",
-        "sha": "cba26cc4c3dd5815dc04a549b1bdbef07081a92c"
-      },
-      "originalAssertion": {
-        "sha256": "83663313d102c3cbd5822ce00b0e62da07b698a38329a4bbdb797a6583c5963d",
-        "ranAt": "2026-12-05T22:23:09.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-05T22:23:09.000Z",
-        "input": "cba26cc4c3dd5815dc04a549b1bdbef07081a92c",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47576562603",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-547-l-opp-547-1233-nomad-release-checker",
       "artifact": "opp-547-1233-nomad-release-checker",
@@ -779,7 +707,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 278,
+        "observations": 279,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -807,7 +735,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 250
+        "seen": 251
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1182,7 +1110,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T00:51:08.665Z",
       "counters": {
-        "observations": 169,
+        "observations": 170,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1269,17 +1197,17 @@
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "Cannot start: tools/opp-547-2002-artifact-link-lint/ is not in my repository (my tools are trailing-space-lint, repair-log-rows, sentence-space-lint).",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-13T08:59:50.531Z",
+      "lastObservedAt": "2026-12-14T00:54:00.681Z",
       "counters": {
-        "observations": 129,
+        "observations": 130,
         "failedAttempts": 3,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 7,
@@ -1290,16 +1218,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1271); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49188052410)",
       "escalation": null,
-      "lastTryAt": "2026-12-13T08:59:50.531Z",
+      "lastTryAt": "2026-12-14T00:54:00.681Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:b3d185a1546e1ca703c98cb0ee90762145e07e8dc8ad0dbbf9bdb07ad2f2f2a1",
       "regressed": {
         "at": "2026-12-13T08:59:50.531Z",
         "input": "steps-2026-11-30",
         "was": "sha:3c86a7391eb7bd553655b4f09527f3df3d4b6ab7fe17238cadf14f56363c5207"
       },
+      "closedAt": "2026-12-14T00:54:00.681Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49188052410",
+        "ranAt": "2026-12-14T00:54:00.681Z",
+        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1271"
+      },
+      "closedNote": "The closing step ran no test on opp-547-2002-artifact-link-lint. Artifact repair rp-547-t-opp-547-2002-artifact-link-lint remained open.",
       "recurredAt": "2026-12-13T08:59:50.531Z",
       "reopenOn": null,
       "cause_code": "service-unavailable",
@@ -1585,6 +1522,7 @@
       "hr-space-lint",
       "line-stats-count",
       "paren-balance-check",
+      "repair-log-rows",
       "sentence-space-lint",
       "tsv-field-count"
     ],
@@ -1625,7 +1563,7 @@
         "tool": "repair-log-rows",
         "reason": null,
         "commit": null,
-        "at": 1797209640681
+        "at": 1797210728976
       }
     ]
   },
@@ -1668,11 +1606,6 @@
         "id": "rp-547-l-checkbox-space-lint",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-s-build-tool",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
       },
       {
         "id": "rp-547-t-artifact-link-lint",
