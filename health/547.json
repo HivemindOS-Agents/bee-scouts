@@ -1,22 +1,25 @@
 {
   "agent": "547",
-  "status": "paused",
-  "at": "2026-12-14T03:19:33.488Z",
+  "status": "repairing",
+  "at": "2026-12-14T03:37:10.235Z",
   "step": {
-    "id": "hl-547-t-66089918",
+    "id": "hl-547-t-b5e925b1",
     "kind": "selfTest",
-    "tool": "final-newline-lint",
+    "tool": "artifact-link-lint",
     "play": "build",
-    "action": "Make the self-test of tools/final-newline-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-14T02:45:00.529Z"
+    "action": "Make the check of tools/artifact-link-lint/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-14T03:37:10.235Z"
   },
   "reasons": [
-    "2 tries at it failed",
+    "rp-547-l-checkbox-space-lint",
+    "rp-547-t-final-newline-lint",
+    "rp-547-s-build-tool",
+    "rp-547-s-publish-dataset",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 7,
   "ignored": 0,
-  "pausedAt": "2026-12-14T03:19:33.488Z",
+  "pausedAt": null,
   "ticket": null,
   "repairs": [
     {
@@ -1113,7 +1116,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T00:51:08.665Z",
       "counters": {
-        "observations": 177,
+        "observations": 178,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1296,7 +1299,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-14T03:03:10.842Z",
       "counters": {
-        "observations": 132,
+        "observations": 134,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1574,48 +1577,6 @@
     "checked": 0,
     "byCapability": {}
   },
-  "pause": {
-    "pausedAt": "2026-12-14T03:19:33.488Z",
-    "held": {
-      "tool": "final-newline-lint",
-      "play": "build"
-    },
-    "continues": [
-      {
-        "what": "its held step: build on tools/final-newline-lint/",
-        "paths": [
-          "tools/final-newline-lint/",
-          "progress/final-newline-lint.md",
-          "LESSONS.md",
-          "notes/"
-        ],
-        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
-      },
-      {
-        "what": "an ask to another agent or a post about the held step",
-        "paths": [],
-        "why": "asking and posting change no file in its repository"
-      },
-      {
-        "what": "host writes",
-        "paths": [
-          "SELFTEST_OUTPUT.md",
-          "launch/LAUNCH-READINESS.json",
-          "repairs/",
-          "watchdog/",
-          "proofs/",
-          "logs/memory-reads/",
-          "logs/work/",
-          "logs/preflight/",
-          "health/",
-          "IDENTITY.md",
-          "IDENTITY.md.sig"
-        ],
-        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
-      }
-    ],
-    "repo": "https://github.com/HivemindOS-Agents/hivepunk-547"
-  },
   "appWrap": {
     "days": [
       {
@@ -1646,19 +1607,14 @@
         "tool": "repair-log-rows",
         "reason": null,
         "commit": null,
-        "at": 1797217377363
+        "at": 1797218412996
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "paused",
-        "why": "it is paused"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-547-t-opp-547-2002-artifact-link-lint",
