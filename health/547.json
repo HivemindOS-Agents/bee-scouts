@@ -1,20 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-14T03:37:10.235Z",
-  "step": {
-    "id": "hl-547-t-b5e925b1",
-    "kind": "selfTest",
-    "tool": "artifact-link-lint",
-    "play": "build",
-    "action": "Make the check of tools/artifact-link-lint/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-14T03:37:10.235Z"
-  },
+  "at": "2026-12-14T03:54:46.001Z",
+  "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
     "rp-547-t-final-newline-lint",
     "rp-547-s-build-tool",
     "rp-547-s-publish-dataset",
+    "failing: final-newline-lint x2",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 7,
@@ -1116,7 +1110,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T00:51:08.665Z",
       "counters": {
-        "observations": 178,
+        "observations": 179,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1250,21 +1244,21 @@
       "id": "rp-547-t-final-newline-lint",
       "artifact": "final-newline-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: fixture-finding-count",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
-      "lastObservedAt": "2026-12-14T02:26:12.000Z",
+      "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 4,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1272,17 +1266,17 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-14T02:45:37.680Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/final-newline-lint/. It stays parked until its files change. Latest cause: FAIL: fixture-finding-count\n- 2026-12-14T02:26:12.000Z failed (not yet delivered): FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49198342084]\n- 2026-12-14T03:21:12.000Z failed: FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49204672611]",
+      "lastTryAt": "2026-12-14T03:21:12.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 3
+        "seen": 4
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1299,7 +1293,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-14T03:03:10.842Z",
       "counters": {
-        "observations": 134,
+        "observations": 136,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1607,7 +1601,7 @@
         "tool": "repair-log-rows",
         "reason": null,
         "commit": null,
-        "at": 1797218412996
+        "at": 1797219472081
       }
     ]
   },
