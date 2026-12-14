@@ -1,15 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T01:58:04.500Z",
+  "at": "2026-12-14T05:25:16.882Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
     "rp-1071-s-pay-outside",
-    "failing: skill-pin-checker x19",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 19,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -413,12 +412,12 @@
       "state": "PARKED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "FAIL: cli reports none: got False want True",
+      "cause": "Re-judged 2026-12-14 05:21 UTC: its runner passed at 006645d (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49218793515), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
-      "lastObservedAt": "2026-12-13T17:12:13.000Z",
+      "lastObservedAt": "2026-12-14T05:21:58.000Z",
       "counters": {
-        "observations": 102,
+        "observations": 166,
         "failedAttempts": 21,
         "consecutive": 21,
         "sameCause": 2,
@@ -440,18 +439,24 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 75
+        "seen": 139
       },
       "originalAssertion": {
         "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
-        "ranAt": "2026-12-12T14:44:38.000Z",
+        "ranAt": "2026-12-14T05:21:58.000Z",
         "passed": false
       },
       "testEditHold": {
         "since": "2026-12-04T21:38:54.000Z",
         "receipts": [],
-        "requeuedAt": "2026-12-04T23:49:45.826Z",
+        "requeuedAt": "2026-12-14T05:21:58.000Z",
         "peerAskedAt": null
+      },
+      "rejudged": {
+        "at": "2026-12-14T05:21:58.000Z",
+        "input": "006645d39a52b98bbbe0f0dfedc37af05cfaf467",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49218793515",
+        "verdict": "held"
       },
       "reopenOn": "2026-12-14T17:12:13.000Z",
       "cause_code": "test-edit-green",
@@ -1329,7 +1334,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-14T00:37:18.565Z",
       "counters": {
-        "observations": 193,
+        "observations": 259,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1364,7 +1369,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-13T21:25:20.699Z",
       "counters": {
-        "observations": 476,
+        "observations": 499,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1664,7 +1669,7 @@
         "tool": null,
         "reason": "the app it started in tools/zoneinfo-rows/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797213362968
+        "at": 1797221661241
       }
     ]
   },
