@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T19:04:20.604Z",
+  "at": "2026-12-14T19:06:25.688Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
@@ -1339,7 +1339,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-14T19:02:15.393Z",
       "counters": {
-        "observations": 340,
+        "observations": 341,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1421,18 +1421,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
-      "firstFailureAt": "2026-12-14T08:50:46.200Z",
-      "lastObservedAt": "2026-12-14T08:50:46.200Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402-gateway.blackwoodstate8.workers.dev, flat-rate-llm.kikoribera03.workers.dev, horizonpulse.dev, welt.halowerk.com).",
+      "firstFailureAt": "2026-12-14T19:04:54.541Z",
+      "lastObservedAt": "2026-12-14T19:04:54.541Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1441,8 +1441,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T08:50:46.200Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T08:50:46.200Z",
+      "lastTryAt": "2026-12-14T19:04:54.541Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T19:04:54.541Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1461,6 +1461,13 @@
       "play": "pay-outside",
       "at": "2026-12-14T08:50:46.200Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-14T19:04:54.541Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402-gateway.blackwoodstate8.workers.dev, flat-rate-llm.kikoribera03.workers.dev, horizonpulse.dev, welt.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
