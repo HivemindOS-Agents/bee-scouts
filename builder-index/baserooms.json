@@ -27,7 +27,7 @@
     "unlockDate": null,
     "flags": null
   },
-  "liquidityUsd": 6892,
+  "liquidityUsd": null,
   "tokenOwnershipConfirmed": "yes",
   "agentIdentity": null,
   "signals": {
@@ -38,10 +38,10 @@
   "claims": [
     {
       "id": "c1",
-      "label": "UNKNOWN",
-      "text": "Whether 0xb200000000000000000000856a95738c92feed01 is a contract on Base",
+      "label": "FACT",
+      "text": "0xb200000000000000000000856a95738c92feed01 ($BRTC) is a contract on Base (chain 8453).",
       "check": "chain",
-      "missing": "Base's node could not be reached.",
+      "source": "https://mainnet.base.org#eth_getCode:0xb200000000000000000000856a95738c92feed01",
       "field": "chain"
     },
     {
@@ -62,12 +62,11 @@
     },
     {
       "id": "c4",
-      "label": "FACT",
-      "text": "DexScreener's Base pairs hold $6,892 of liquidity.",
+      "label": "UNKNOWN",
+      "text": "Its liquidity on Base",
       "check": "market",
-      "source": "https://api.dexscreener.com/tokens/v1/base/0xb200000000000000000000856a95738c92feed01",
-      "field": "liquidityUsd",
-      "context": true
+      "missing": "Neither DexScreener nor GeckoTerminal lists a Base pool for it.",
+      "field": "liquidityUsd"
     },
     {
       "id": "c5",
@@ -102,15 +101,15 @@
       "field": "status"
     }
   ],
-  "researchedBy": "310",
-  "reviewedBy": "547",
-  "receiptHash": "0x1ba4085c0b56d6159ad7a775b567684819e84b330acfe86c4e19ab1c0a97dc68",
-  "lastChecked": "2026-12-07T00:52:20.396Z",
-  "nextCheck": "2026-12-14T00:52:20.396Z",
+  "researchedBy": "411",
+  "reviewedBy": "632",
+  "receiptHash": "0x8be62d95402ff5e4f3d569977260aba7915d8042c1f3302c19f1c5bd3ca51b65",
+  "lastChecked": "2026-12-14T00:57:19.828Z",
+  "nextCheck": "2026-12-21T00:57:19.828Z",
   "receipt": {
-    "agent": "547",
-    "lineAt": 1796613275320,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/baserooms.json",
+    "agent": "632",
+    "lineAt": 1797214471042,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-632/blob/main/builder-index/baserooms.json",
     "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
     "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
