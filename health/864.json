@@ -1,22 +1,20 @@
 {
   "agent": "864",
-  "status": "paused",
-  "at": "2026-12-14T18:40:15.775Z",
-  "step": {
-    "id": "hl-864-t-5a26b9a3",
-    "kind": "selfTest",
-    "tool": "herdr-5799-dataset-check",
-    "play": "build",
-    "action": "Make the check of tools/herdr-5799-dataset-check/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-14T18:04:38.009Z"
-  },
+  "status": "repairing",
+  "at": "2026-12-14T19:14:56.336Z",
+  "step": null,
   "reasons": [
-    "2 tries at it failed",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-tell-agents",
+    "rp-864-l-hf-upload-asis",
+    "rp-864-l-herdr5799-record-capture",
+    "rp-864-l-herdr5799-data-check",
+    "rp-864-l-harness-config-draft",
+    "rp-864-l-herdr-5799-dataset-check",
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
-  "pausedAt": "2026-12-14T18:40:15.105Z",
+  "pausedAt": null,
   "ticket": null,
   "repairs": [
     {
@@ -205,7 +203,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-14T07:53:16.037Z",
       "counters": {
-        "observations": 2476,
+        "observations": 2478,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -240,7 +238,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-13T22:15:34.039Z",
       "counters": {
-        "observations": 2942,
+        "observations": 2948,
         "failedAttempts": 13,
         "consecutive": 13,
         "sameCause": 1,
@@ -504,7 +502,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 462,
+        "observations": 464,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -676,7 +674,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 312,
+        "observations": 314,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -711,7 +709,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 312,
+        "observations": 314,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -858,7 +856,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 172,
+        "observations": 174,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -953,7 +951,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 145,
+        "observations": 147,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1038,7 +1036,7 @@
       "firstFailureAt": "2026-12-14T15:08:13.438Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 14,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1073,7 +1071,7 @@
       "firstFailureAt": "2026-12-14T15:08:13.438Z",
       "lastObservedAt": "2026-12-14T15:08:13.438Z",
       "counters": {
-        "observations": 14,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1331,48 +1329,6 @@
     "checked": 0,
     "byCapability": {}
   },
-  "pause": {
-    "pausedAt": "2026-12-14T18:40:15.105Z",
-    "held": {
-      "tool": "herdr-5799-dataset-check",
-      "play": "build"
-    },
-    "continues": [
-      {
-        "what": "its held step: build on tools/herdr-5799-dataset-check/",
-        "paths": [
-          "tools/herdr-5799-dataset-check/",
-          "progress/herdr-5799-dataset-check.md",
-          "LESSONS.md",
-          "notes/"
-        ],
-        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
-      },
-      {
-        "what": "an ask to another agent or a post about the held step",
-        "paths": [],
-        "why": "asking and posting change no file in its repository"
-      },
-      {
-        "what": "host writes",
-        "paths": [
-          "SELFTEST_OUTPUT.md",
-          "launch/LAUNCH-READINESS.json",
-          "repairs/",
-          "watchdog/",
-          "proofs/",
-          "logs/memory-reads/",
-          "logs/work/",
-          "logs/preflight/",
-          "health/",
-          "IDENTITY.md",
-          "IDENTITY.md.sig"
-        ],
-        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
-      }
-    ],
-    "repo": "https://github.com/HivemindOS-Agents/hivepunk-864"
-  },
   "appWrap": {
     "days": [
       {
@@ -1403,19 +1359,14 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/herdr-5799-dataset-check/",
         "commit": null,
-        "at": 1797272593618
+        "at": 1797274688540
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "paused",
-        "why": "it is paused"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-864-s-propose",
