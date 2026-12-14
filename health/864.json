@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-14T08:46:38.198Z",
+  "at": "2026-12-14T09:05:58.361Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -201,7 +201,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-14T07:53:16.037Z",
       "counters": {
-        "observations": 2433,
+        "observations": 2435,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -236,7 +236,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-13T22:15:34.039Z",
       "counters": {
-        "observations": 2813,
+        "observations": 2819,
         "failedAttempts": 13,
         "consecutive": 13,
         "sameCause": 1,
@@ -500,7 +500,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-14T02:56:03.261Z",
       "counters": {
-        "observations": 419,
+        "observations": 421,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -672,7 +672,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T02:56:03.261Z",
       "counters": {
-        "observations": 269,
+        "observations": 271,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -707,7 +707,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T02:56:03.261Z",
       "counters": {
-        "observations": 269,
+        "observations": 271,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -854,7 +854,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-14T02:56:03.261Z",
       "counters": {
-        "observations": 129,
+        "observations": 131,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -949,7 +949,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-14T02:56:03.261Z",
       "counters": {
-        "observations": 102,
+        "observations": 104,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -984,7 +984,7 @@
       "firstFailureAt": "2026-12-07T18:14:28.442Z",
       "lastObservedAt": "2026-12-14T02:38:59.777Z",
       "counters": {
-        "observations": 230,
+        "observations": 232,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1083,6 +1083,39 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-14T06:26:34.661Z",
   "repo": {
@@ -1152,7 +1185,6 @@
   },
   "publishable": {
     "tools": [
-      "checklist-diff",
       "herdr-hf-uploader",
       "herdr-publish-status",
       "herdr5799-data-check",
@@ -1170,16 +1202,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-11",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797022665993
-      },
       {
         "day": "2026-12-12",
         "eligible": true,
@@ -1199,6 +1221,16 @@
         "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797194046826
+      },
+      {
+        "day": "2026-12-14",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797238128973
       }
     ]
   },
