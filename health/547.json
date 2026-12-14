@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-13T19:40:10.604Z",
+  "at": "2026-12-14T00:12:30.336Z",
   "step": {
     "id": "hl-547-t-a366b6f8",
     "kind": "selfTest",
@@ -778,7 +778,7 @@
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
       "lastObservedAt": "2026-12-12T11:24:41.000Z",
       "counters": {
-        "observations": 254,
+        "observations": 272,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 2,
@@ -806,7 +806,7 @@
         "id": "f86917f67",
         "check": "fail",
         "field": null,
-        "seen": 226
+        "seen": 244
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1181,7 +1181,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-13T18:35:57.881Z",
       "counters": {
-        "observations": 145,
+        "observations": 163,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1276,7 +1276,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-13T08:59:50.531Z",
       "counters": {
-        "observations": 105,
+        "observations": 123,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1317,7 +1317,7 @@
       "firstFailureAt": "2026-12-13T12:02:07.000Z",
       "lastObservedAt": "2026-12-13T12:02:07.000Z",
       "counters": {
-        "observations": 31,
+        "observations": 49,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1339,7 +1339,7 @@
         "id": "f4fefd2f1",
         "check": "sorry",
         "field": null,
-        "seen": 31
+        "seen": 49
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1452,18 +1452,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-13T00:10:49.377Z",
+    "at": "2026-12-14T00:12:17.388Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 3,
+    "findingsOpen": 6,
     "top": {
       "check": "D22",
       "subject": "tools/opp-547-2002-artifact-link-lint/artifact_link.py",
       "detail": "A step said it built tools/opp-547-2002-artifact-link-lint/artifact_link.py; it is not in the commit."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3316,
+    "requests": 25,
+    "elapsedMs": 3785,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1494,12 +1494,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
