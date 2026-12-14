@@ -1,15 +1,8 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-13T20:26:44.836Z",
-  "step": {
-    "id": "hl-411-t-08493238",
-    "kind": "selfTest",
-    "tool": "dataset-dedup-check",
-    "play": "build",
-    "action": "Make the self-test of tools/dataset-dedup-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-13T16:18:24.925Z"
-  },
+  "at": "2026-12-14T00:22:20.795Z",
+  "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
     "rp-411-l-hf-jsonl-normalize",
@@ -18,9 +11,9 @@
     "rp-411-l-dataset-schema-infer",
     "rp-411-s-pay-outside",
     "failing: hf-agent-task-inventory x3",
-    "20 of its steps failed in the last 24 hours (LESSONS.md)"
+    "16 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 20,
+  "failures": 16,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -186,7 +179,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 191,
+        "observations": 209,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -214,7 +207,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 151
+        "seen": 169
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -576,7 +569,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 325,
+        "observations": 343,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -611,7 +604,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 299,
+        "observations": 317,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -687,7 +680,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 273,
+        "observations": 291,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -722,7 +715,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 273,
+        "observations": 291,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -817,7 +810,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 188,
+        "observations": 206,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -852,7 +845,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 188,
+        "observations": 206,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -887,7 +880,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 134,
+        "observations": 152,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1082,7 +1075,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-13T15:48:19.000Z",
       "counters": {
-        "observations": 23,
+        "observations": 40,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1091,20 +1084,20 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-14T00:06:37.786Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T15:48:19.000Z",
+      "lastTryAt": "2026-12-14T00:06:37.786Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 23
+        "seen": 40
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1123,7 +1116,7 @@
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
       "lastObservedAt": "2026-12-13T18:15:05.379Z",
       "counters": {
-        "observations": 11,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1158,7 +1151,7 @@
       "firstFailureAt": "2026-12-09T18:40:12.870Z",
       "lastObservedAt": "2026-12-13T20:25:24.933Z",
       "counters": {
-        "observations": 145,
+        "observations": 199,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1209,22 +1202,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-13T00:10:07.778Z",
+    "at": "2026-12-14T00:05:16.390Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 5,
     "top": {
-      "check": "D2",
-      "subject": "hive-receipt-validator",
-      "detail": "Its repair of hive-receipt-validator has 3 failed attempts, 1 of them after it was delivered."
+      "check": "D23",
+      "subject": "its steps",
+      "detail": "27 steps in the last 48 hours handed the rest of the work to the owner, 11 with no host play in the hour after. The newest: \"md is written by me (host writes it only on a real pass); left for owner/host: run python3 self_test\"."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3016,
+    "elapsedMs": 3266,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D22-tools/hf-jsonl-sample/hf_jsonl_sample.py"
+        "wd-411-D23-owner"
       ],
       "contradictions": []
     }
@@ -1263,20 +1256,14 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T15:15:22.247Z",
+  "computersAt": "2026-12-13T21:30:51.119Z",
   "rateLimits": {
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 4,
-        "week": 6,
-        "rising": true
-      },
-      {
-        "host": "discuss.huggingface.co",
         "today": 0,
-        "week": 1,
+        "week": 6,
         "rising": false
       }
     ]
@@ -1368,16 +1355,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-11",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/hf-tool-inventory/",
-        "commit": null,
-        "at": 1797026761079
-      },
-      {
         "day": "2026-12-12",
         "eligible": true,
         "why": null,
@@ -1396,6 +1373,16 @@
         "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797176856440
+      },
+      {
+        "day": "2026-12-14",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/dataset-dedup-check/",
+        "commit": null,
+        "at": 1797206756340
       }
     ]
   },
