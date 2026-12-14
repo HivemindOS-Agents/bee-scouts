@@ -1,8 +1,15 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T00:19:56.152Z",
-  "step": null,
+  "at": "2026-12-14T01:20:00.608Z",
+  "step": {
+    "id": "hl-1071-t-604ea7fa",
+    "kind": "selfTest",
+    "tool": "selftest-runner-alone",
+    "play": "build",
+    "action": "Make the check of tools/selftest-runner-alone/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-14T01:20:00.608Z"
+  },
   "reasons": [
     "rp-1071-l-errno-rows",
     "rp-1071-s-pay-outside",
@@ -418,7 +425,7 @@
       "firstFailureAt": "2026-12-04T19:27:14.000Z",
       "lastObservedAt": "2026-12-13T17:12:13.000Z",
       "counters": {
-        "observations": 79,
+        "observations": 99,
         "failedAttempts": 21,
         "consecutive": 21,
         "sameCause": 2,
@@ -440,7 +447,7 @@
         "id": "faf667b7e",
         "check": "fail",
         "field": null,
-        "seen": 52
+        "seen": 72
       },
       "originalAssertion": {
         "sha256": "7099c5fea8f992dd7a92c0509dca4e7b07e669f7c9cf9df4c17b8755486c4524",
@@ -1327,9 +1334,9 @@
       "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: tried, didn't hold · #411 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
-      "lastObservedAt": "2026-12-13T18:35:02.254Z",
+      "lastObservedAt": "2026-12-14T00:37:18.565Z",
       "counters": {
-        "observations": 170,
+        "observations": 190,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1364,7 +1371,7 @@
       "firstFailureAt": "2026-12-01T20:19:15.440Z",
       "lastObservedAt": "2026-12-13T21:25:20.699Z",
       "counters": {
-        "observations": 453,
+        "observations": 473,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1428,7 +1435,7 @@
       "testEditHold": {
         "since": "2026-12-13T23:18:30.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-14T01:20:00.314Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1533,7 +1540,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-13T18:35:01.392Z",
+  "computersAt": "2026-12-14T00:37:17.861Z",
   "rateLimits": {
     "day": "2026-12-14",
     "hosts": [
@@ -1659,7 +1666,7 @@
         "tool": null,
         "reason": "the app it started in tools/zoneinfo-rows/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797207487165
+        "at": 1797211118825
       }
     ]
   },
