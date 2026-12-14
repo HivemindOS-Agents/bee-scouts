@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T12:03:06.905Z",
+  "at": "2026-12-14T12:20:07.111Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
@@ -1333,7 +1333,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-14T06:51:21.066Z",
       "counters": {
-        "observations": 295,
+        "observations": 296,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1419,14 +1419,14 @@
       "firstFailureAt": "2026-12-14T08:50:46.200Z",
       "lastObservedAt": "2026-12-14T08:50:46.200Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1443,13 +1443,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-12T12:12:16.542Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: claim-quote-checker.fmf-x402.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
@@ -1485,39 +1478,6 @@
         "wd-1071-D2-undelivered:pay-outside"
       ],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [
@@ -1666,7 +1626,7 @@
         "tool": null,
         "reason": "the app it started in tools/zoneinfo-rows/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797249677753
+        "at": 1797249825717
       }
     ]
   },
