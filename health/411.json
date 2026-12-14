@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-14T01:32:08.109Z",
+  "at": "2026-12-14T02:39:11.444Z",
   "step": null,
   "reasons": [
     "rp-411-l-inventory-to-hf-rows",
@@ -9,12 +9,11 @@
     "rp-411-l-hf-rows-diff",
     "rp-411-t-dataset-dedup-check",
     "rp-411-l-dataset-schema-infer",
-    "rp-411-s-pay-outside",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -180,7 +179,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 214,
+        "observations": 219,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -208,7 +207,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 174
+        "seen": 179
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -570,7 +569,7 @@
       "firstFailureAt": "2026-12-10T19:40:08.501Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 348,
+        "observations": 353,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -605,7 +604,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 322,
+        "observations": 327,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -681,7 +680,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 296,
+        "observations": 301,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -716,7 +715,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 296,
+        "observations": 301,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -811,7 +810,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 211,
+        "observations": 216,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -846,7 +845,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 211,
+        "observations": 216,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +880,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 157,
+        "observations": 162,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1076,7 +1075,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 45,
+        "observations": 50,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1098,7 +1097,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 45
+        "seen": 50
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1117,7 +1116,7 @@
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
       "lastObservedAt": "2026-12-14T00:22:17.651Z",
       "counters": {
-        "observations": 34,
+        "observations": 39,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1144,38 +1143,34 @@
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "It attempted an unvetted service, which was refused and unpaid, and did not use a vetted service or report/save a negative result naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T18:40:12.870Z",
-      "lastObservedAt": "2026-12-13T20:25:24.933Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, api.aiskills402.com).",
+      "firstFailureAt": "2026-12-14T02:37:44.073Z",
+      "lastObservedAt": "2026-12-14T02:37:44.073Z",
       "counters": {
-        "observations": 214,
-        "failedAttempts": 4,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 4,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
         "acknowledgedFailed": 0,
-        "recurrences": 3,
-        "sameCauseRun": 1,
-        "policySkips": 3
+        "recurrences": 0,
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T20:25:24.933Z",
-      "receiver": null,
-      "suspended": null,
-      "recurredAt": "2026-12-13T20:25:24.933Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "lastTryAt": "2026-12-14T02:37:44.073Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T02:37:44.073Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -1199,6 +1194,13 @@
       "at": "2026-12-13T00:43:24.167Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
       "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-14T02:37:44.073Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
     }
   ],
   "notices": [],
@@ -1218,6 +1220,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [
+        "wd-411-D2-undelivered:pay-outside",
         "wd-411-D23-owner"
       ],
       "contradictions": []
@@ -1263,9 +1266,9 @@
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 0,
-        "week": 6,
-        "rising": false
+        "today": 4,
+        "week": 10,
+        "rising": true
       }
     ]
   },
@@ -1460,11 +1463,6 @@
       {
         "id": "rp-411-l-dataset-schema-infer",
         "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-s-pay-outside",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
