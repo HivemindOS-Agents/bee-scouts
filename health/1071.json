@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T17:08:14.846Z",
+  "at": "2026-12-14T17:25:26.953Z",
   "step": null,
   "reasons": [
     "rp-1071-l-errno-rows",
@@ -408,7 +408,7 @@
       "id": "rp-1071-t-skill-pin-checker",
       "artifact": "skill-pin-checker",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "Re-judged 2026-12-14 05:21 UTC: its runner passed at 006645d (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49218793515), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
@@ -430,9 +430,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (21 in all, 20 after it was delivered) on the self-test of tools/skill-pin-checker/. It stays parked until its files change. Latest cause: FAIL: cli reports none: got False want True\n- 2026-12-13T15:52:53.000Z failed: FAIL: report keys: got ['checks', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'status', 'summary', 'target'] want ['folder', 'has_package_json', 'npm_hooks', 'o [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49130420760]\n- 2026-12-13T16:12:25.000Z failed: FAIL: report keys: got ['checks', 'folder', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'status', 'summary'] want ['folder', 'has_package_json', 'npm_hooks', 'o [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49132494606]\n- 2026-12-13T16:33:41.000Z failed: FAIL: report keys: got ['folder', 'has_package_json', 'npm_hooks', 'ok', 'package_json_problems', 'status', 'summary'] want ['folder', 'has_package_json', 'npm_hooks', 'ok', 'reason'] [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49134788807]\n- 2026-12-13T16:53:06.000Z failed: FAIL: cli reports none: got False want True [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49136838903]\n- 2026-12-13T17:12:13.000Z failed: FAIL: cli reports none: got False want True [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49138853911]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (21 in all, 20 after it was delivered) on the self-test of tools/skill-pin-checker/. It stays parked until its files change. Latest cause: FAIL: cli reports none: got False want True\n- 2026-12-13T15:52:53.000Z failed: FAIL: report keys: got ['checks', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'status', 'summary', 'target'] want ['folder', 'has_package_json', 'npm_hooks', 'o [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49130420760]\n- 2026-12-13T16:12:25.000Z failed: FAIL: report keys: got ['checks', 'folder', 'has_package_json', 'npm_hooks', 'npm_hooks_status', 'ok', 'package_json_problems', 'status', 'summary'] want ['folder', 'has_package_json', 'npm_hooks', 'o [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49132494606]\n- 2026-12-13T16:33:41.000Z failed: FAIL: report keys: got ['folder', 'has_package_json', 'npm_hooks', 'ok', 'package_json_problems', 'status', 'summary'] want ['folder', 'has_package_json', 'npm_hooks', 'ok', 'reason'] [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49134788807]\n- 2026-12-13T16:53:06.000Z failed: FAIL: cli reports none: got False want True [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49136838903]\n- 2026-12-13T17:12:13.000Z failed: FAIL: cli reports none: got False want True [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49138853911]\nEscalated 2026-12-14T17:25:26.021Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-13T17:12:13.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-14T17:25:26.021Z",
+        "returned": "Escalated with its reason: Re-judged 2026-12-14 05:21 UTC: its runner passed at 006645d (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49218793515), on its edited test; it closes when the earlier failing check The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-14T17:25:26.021Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "faf667b7e",
@@ -1333,7 +1339,7 @@
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-14T12:58:08.495Z",
       "counters": {
-        "observations": 327,
+        "observations": 328,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1478,39 +1484,6 @@
         "wd-1071-D2-undelivered:pay-outside"
       ],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [
@@ -1659,7 +1632,7 @@
         "tool": null,
         "reason": "the app it started in tools/zoneinfo-rows/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797267992920
+        "at": 1797268135602
       }
     ]
   },
