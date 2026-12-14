@@ -1,13 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-13T19:36:09.497Z",
+  "at": "2026-12-14T01:45:14.395Z",
   "step": null,
   "reasons": [
     "rp-632-s-build-tool",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -469,11 +469,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-13T00:06:49.269Z",
+      "lastObservedAt": "2026-12-14T00:19:57.118Z",
       "counters": {
-        "observations": 448,
-        "failedAttempts": 10,
-        "consecutive": 10,
+        "observations": 449,
+        "failedAttempts": 11,
+        "consecutive": 11,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -486,7 +486,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T00:06:49.269Z",
+      "lastTryAt": "2026-12-14T00:19:57.118Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1205,6 +1205,11 @@
       "lastTryAt": "2026-12-13T19:20:12.902Z",
       "receiver": null,
       "suspended": null,
+      "originalAssertion": {
+        "sha256": "adc6a55392d2509e587daa7bb8c9c58f70456565d07ea04f6d02fcfb1e7b0660",
+        "ranAt": "2026-12-13T19:20:42.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-13T17:18:24.246Z",
         "receipts": [
@@ -1223,16 +1228,16 @@
       "artifact": "build-tool",
       "kind": "step:build-tool",
       "state": "REGRESSED",
-      "failureClass": "INVALID_FORMAT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: README.md (one step's files are at most 30,000 characters in all).",
+      "cause": "v}\\n' passes instead of reporting 'p…",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-13T19:20:19.745Z",
+      "lastObservedAt": "2026-12-13T21:37:02.516Z",
       "counters": {
-        "observations": 297,
-        "failedAttempts": 11,
-        "consecutive": 1,
+        "observations": 329,
+        "failedAttempts": 12,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 7,
@@ -1245,7 +1250,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-13T19:20:19.745Z",
+      "lastTryAt": "2026-12-13T21:37:02.516Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1304,18 +1309,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-13T00:01:06.741Z",
+    "at": "2026-12-14T00:01:11.883Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 4,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 9 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 4333,
+    "elapsedMs": 3670,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1356,9 +1361,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-13T18:30:10.479Z",
+  "computersAt": "2026-12-14T00:36:37.827Z",
   "rateLimits": {
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "hosts": [
       {
         "host": "github.com",
@@ -1457,16 +1462,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-11",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "duration-parse",
-        "reason": null,
-        "commit": null,
-        "at": 1797030314665
-      },
-      {
         "day": "2026-12-12",
         "eligible": true,
         "why": null,
@@ -1484,7 +1479,17 @@
         "tool": "opp-632-471",
         "reason": null,
         "commit": null,
-        "at": 1797189589907
+        "at": 1797206350881
+      },
+      {
+        "day": "2026-12-14",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/jsonl-window-stats/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797212600522
       }
     ]
   },
