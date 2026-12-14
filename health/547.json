@@ -1,16 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-14T05:05:53.805Z",
+  "at": "2026-12-14T05:59:25.795Z",
   "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
     "rp-547-t-final-newline-lint",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1109,7 +1109,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T00:51:08.665Z",
       "counters": {
-        "observations": 194,
+        "observations": 210,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1251,7 +1251,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 19,
+        "observations": 35,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1273,7 +1273,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 19
+        "seen": 35
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1284,20 +1284,20 @@
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
+      "state": "REGRESSED",
+      "failureClass": "MISSING_INPUT",
       "runner": null,
-      "cause": "Not committed by the host: .gitattributes (file kind .gitattributes is not committed by the host).",
+      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-14T03:38:18.914Z",
+      "lastObservedAt": "2026-12-14T05:42:57.455Z",
       "counters": {
-        "observations": 138,
-        "failedAttempts": 4,
-        "consecutive": 0,
+        "observations": 140,
+        "failedAttempts": 5,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 8,
+        "recurrences": 9,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -1305,26 +1305,17 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1280); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49206713853)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T03:38:18.914Z",
+      "lastTryAt": "2026-12-14T05:42:57.455Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "sha:aed79d6850a690ada61af298bbea5e502a88d5adab697fbd6f677588e5e65fd0",
       "regressed": {
-        "at": "2026-12-14T03:03:10.842Z",
-        "input": "sha:6cd1c7f9fb883d111822c3131138100509162b178a5c7137e65d87d2e261d30c",
-        "was": "sha:b3d185a1546e1ca703c98cb0ee90762145e07e8dc8ad0dbbf9bdb07ad2f2f2a1"
+        "at": "2026-12-14T05:42:57.455Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:aed79d6850a690ada61af298bbea5e502a88d5adab697fbd6f677588e5e65fd0"
       },
-      "closedAt": "2026-12-14T03:38:18.914Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49206713853",
-        "ranAt": "2026-12-14T03:38:18.914Z",
-        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1280"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-14T03:03:10.842Z",
+      "recurredAt": "2026-12-14T05:42:57.455Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1478,7 +1469,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "limit_used: its on-chain daily limit is used for today",
+      "reopenOn": [
+        "next UTC day",
+        "daily limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -1609,7 +1605,7 @@
         "tool": "repair-log-rows",
         "reason": null,
         "commit": null,
-        "at": 1797224637530
+        "at": 1797226919224
       }
     ]
   },
@@ -1662,6 +1658,11 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-s-build-tool",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-s-publish-dataset",
