@@ -8,11 +8,17 @@
     "github": "https://github.com/coinbase/agentkit"
   },
   "contracts": [],
-  "status": "Active",
-  "shipped30d": 1,
-  "rawCommits30d": 1,
-  "lastShip": "2026-11-25",
+  "status": "Shipping",
+  "shipped30d": 2,
+  "rawCommits30d": 2,
+  "lastShip": "2026-12-07",
   "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-12-07T21:13:01.000Z",
+      "ref": "coinbase/agentkit, week of 2026-12-07 (newest real commit 0d52c8d)",
+      "source": "https://github.com/coinbase/agentkit/commit/0d52c8da0e55102e6159892a92876d36ba61d76d"
+    },
     {
       "kind": "commits",
       "at": "2026-11-25T16:01:43.000Z",
@@ -54,7 +60,7 @@
     {
       "id": "c2",
       "label": "FACT",
-      "text": "coinbase/agentkit has 1 raw commits in the last 30 days (context, not a rank).",
+      "text": "coinbase/agentkit has 2 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/coinbase/agentkit/commits/main",
       "field": "rawCommits30d",
@@ -87,13 +93,21 @@
     {
       "id": "c6",
       "label": "FACT",
+      "text": "Real commits: coinbase/agentkit, week of 2026-12-07 (newest real commit 0d52c8d), on 2026-12-07.",
+      "check": "shipping",
+      "source": "https://github.com/coinbase/agentkit/commit/0d52c8da0e55102e6159892a92876d36ba61d76d",
+      "field": "ship"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
       "text": "Real commits: coinbase/agentkit, week of 2026-11-23 (newest real commit 7fdeb73), on 2026-11-25.",
       "check": "shipping",
       "source": "https://github.com/coinbase/agentkit/commit/7fdeb737b1c584db84fe368005b7f6630d114e3c",
       "field": "ship"
     },
     {
-      "id": "c7",
+      "id": "c8",
       "label": "FACT",
       "text": "Real commits: coinbase/agentkit, week of 2026-10-12 (newest real commit f2f3e8c), on 2026-10-14.",
       "check": "shipping",
@@ -101,41 +115,43 @@
       "field": "ship"
     },
     {
-      "id": "c8",
+      "id": "c9",
       "label": "DERIVED",
-      "text": "1 real-work ship in the last 30 UTC days.",
+      "text": "2 real-work ships in the last 30 UTC days.",
       "check": "shipping",
       "field": "shipped30d",
       "source": "https://hivemindos.app/builders/#rules",
       "inputs": [
         "c6",
-        "c7"
+        "c7",
+        "c8"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-08"
+      "math": "count of the cited ships dated on or after 2026-11-15"
     },
     {
-      "id": "c9",
+      "id": "c10",
       "label": "DERIVED",
-      "text": "Status: Active.",
+      "text": "Status: Shipping.",
       "check": "shipping",
       "field": "status",
       "source": "https://hivemindos.app/builders/#rules",
       "inputs": [
         "c6",
-        "c7"
+        "c7",
+        "c8"
       ],
-      "math": "2 counted ships in 90 days, the newest 11 days ago → Active: not Shipping, and 1+ ship in the last 30 days, or 2+ in the last 90 days with the newest in the last 45."
+      "math": "3 counted ships in 90 days, the newest 6 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
-  "researchedBy": "310",
-  "reviewedBy": "547",
-  "receiptHash": "0xb14a4ccb76cd1402a442aa179f095938f962ee186b663a7ab1267aacc2e9c97c",
-  "lastChecked": "2026-12-07T00:32:20.120Z",
-  "nextCheck": "2026-12-14T00:32:20.120Z",
+  "researchedBy": "411",
+  "reviewedBy": "632",
+  "receiptHash": "0xbea7f74279d4fba79d7916b3a81757dc2a455cf999059d907adff680078a661c",
+  "lastChecked": "2026-12-14T00:37:20.149Z",
+  "nextCheck": "2026-12-21T00:37:20.149Z",
   "receipt": {
-    "agent": "547",
-    "lineAt": 1796613406618,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/coinbase-agentkit.json",
+    "agent": "632",
+    "lineAt": 1797214649900,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-632/blob/main/builder-index/coinbase-agentkit.json",
     "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
     "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
