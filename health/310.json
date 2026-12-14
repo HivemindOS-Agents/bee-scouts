@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-14T01:54:41.400Z",
+  "at": "2026-12-14T04:12:55.339Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
@@ -12,9 +12,9 @@
     "rp-310-l-prepublish-gate",
     "rp-310-l-fixture-parity",
     "rp-310-l-inference-license-dataset",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -506,7 +506,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 342,
+        "observations": 351,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -541,7 +541,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 346,
+        "observations": 355,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -578,7 +578,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 318,
+        "observations": 327,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -613,7 +613,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 265,
+        "observations": 274,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -648,7 +648,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 236,
+        "observations": 245,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -683,7 +683,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 182,
+        "observations": 191,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -718,7 +718,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 126,
+        "observations": 135,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -813,7 +813,7 @@
       "firstFailureAt": "2026-12-13T10:23:51.021Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 72,
+        "observations": 81,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -848,7 +848,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 45,
+        "observations": 54,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -883,7 +883,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-13T22:42:46.475Z",
       "counters": {
-        "observations": 45,
+        "observations": 54,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -905,56 +905,6 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-310-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: cli.out (file kind .out is not committed by the host).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-13T19:53:04.291Z",
-      "counters": {
-        "observations": 528,
-        "failedAttempts": 10,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 10,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:161); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49156021545)",
-      "escalation": null,
-      "lastTryAt": "2026-12-13T19:53:04.291Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:4af7ed6fe9c80bb1eaec92a9333baa1726d44ec3e06712ccc30600f00ffdc34c",
-      "regressed": {
-        "at": "2026-12-13T19:20:27.034Z",
-        "input": "sha:2aafc8ccf832b3ff2c45b07fe334b5c842e2233d64511d4f3cea20ce8e0934be",
-        "was": "sha:4dfcdc74bd80d095c941942c6923875464eaca9970d8405bf80684812119eaa3"
-      },
-      "closedAt": "2026-12-13T19:53:04.291Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49156021545",
-        "ranAt": "2026-12-13T19:53:04.291Z",
-        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:161"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-13T19:20:27.034Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-310-t-fixture-parity",
@@ -1021,6 +971,47 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-310-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Judge gave none for this failed build-tool step; run step build:cd901660-8c49-49be-a27d-a8f49a8f4751:166.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-05T02:42:18.890Z",
+      "lastObservedAt": "2026-12-14T03:56:31.115Z",
+      "counters": {
+        "observations": 530,
+        "failedAttempts": 11,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 11,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-14T03:56:31.115Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-14T03:56:31.115Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:4af7ed6fe9c80bb1eaec92a9333baa1726d44ec3e06712ccc30600f00ffdc34c"
+      },
+      "recurredAt": "2026-12-14T03:56:31.115Z",
+      "reopenOn": null,
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -1201,6 +1192,7 @@
   },
   "publishable": {
     "tools": [
+      "backlog-csv-lint",
       "backlog-hf-export",
       "fixture-parity",
       "hf-dataset-publish-check",
@@ -1249,7 +1241,7 @@
         "tool": null,
         "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797212213719
+        "at": 1797220573149
       }
     ]
   },
@@ -1317,6 +1309,11 @@
         "id": "rp-310-l-inference-license-dataset",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-s-build-tool",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
