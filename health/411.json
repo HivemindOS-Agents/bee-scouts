@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-14T17:26:37.708Z",
+  "at": "2026-12-14T17:42:14.228Z",
   "step": null,
   "reasons": [
     "rp-411-l-hf-jsonl-normalize",
@@ -178,7 +178,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 280,
+        "observations": 281,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -206,7 +206,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 240
+        "seen": 241
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -609,7 +609,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-14T12:31:02.450Z",
       "counters": {
-        "observations": 388,
+        "observations": 389,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -685,7 +685,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T12:31:02.450Z",
       "counters": {
-        "observations": 362,
+        "observations": 363,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -720,7 +720,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T12:31:02.450Z",
       "counters": {
-        "observations": 362,
+        "observations": 363,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -815,7 +815,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T12:31:02.450Z",
       "counters": {
-        "observations": 277,
+        "observations": 278,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -850,7 +850,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T12:31:02.450Z",
       "counters": {
-        "observations": 277,
+        "observations": 278,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -885,7 +885,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-14T12:31:02.450Z",
       "counters": {
-        "observations": 223,
+        "observations": 224,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1080,7 +1080,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 111,
+        "observations": 112,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1102,7 +1102,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 111
+        "seen": 112
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1121,7 +1121,7 @@
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
       "lastObservedAt": "2026-12-14T12:31:02.450Z",
       "counters": {
-        "observations": 100,
+        "observations": 101,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1148,17 +1148,17 @@
       "id": "rp-411-t-superqode-workbench-check",
       "artifact": "superqode-workbench-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL detect apache from url",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T14:28:35.000Z",
-      "lastObservedAt": "2026-12-14T14:28:35.000Z",
+      "lastObservedAt": "2026-12-14T17:11:41.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1169,27 +1169,40 @@
         "at": "2026-12-14T15:00:50.521Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49344449284)",
       "escalation": null,
-      "lastTryAt": "2026-12-14T15:00:50.521Z",
+      "lastTryAt": "2026-12-14T17:11:41.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "8850ae4320b1bb3700ffc6ed6c248f9e2058db6b",
       "fingerprint": {
         "id": "f21b85996",
         "check": "fail detect apache from url",
         "field": null,
         "seen": 1
       },
-      "testEditHold": {
-        "since": "2026-12-14T15:01:42.000Z",
-        "receipts": [],
-        "requeuedAt": "2026-12-14T17:09:41.259Z",
-        "peerAskedAt": null
+      "closedAt": "2026-12-14T17:11:41.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49344449284",
+        "ranAt": "2026-12-14T17:11:41.000Z",
+        "sha": "8850ae4320b1bb3700ffc6ed6c248f9e2058db6b"
+      },
+      "originalAssertion": {
+        "sha256": "dfdc2fd69af772a43555f2aa5f4b41147c8774e102ec8c8b92168389ff5d754b",
+        "ranAt": "2026-12-14T17:11:41.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-14T17:11:41.000Z",
+        "input": "8850ae4320b1bb3700ffc6ed6c248f9e2058db6b",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49344449284",
+        "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -1384,7 +1397,8 @@
       "hf-dataset-export",
       "hf-jsonl-normalize",
       "hf-rows-diff",
-      "hf-tool-inventory"
+      "hf-tool-inventory",
+      "superqode-workbench-check"
     ],
     "rejectedPlans": 0
   },
@@ -1496,11 +1510,6 @@
         "id": "rp-411-l-dataset-schema-infer",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-t-superqode-workbench-check",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
