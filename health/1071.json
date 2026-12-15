@@ -1,10 +1,9 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-15T01:51:41.753Z",
+  "status": "degraded",
+  "at": "2026-12-15T01:53:57.754Z",
   "step": null,
   "reasons": [
-    "rp-1071-s-build-tool",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -12,49 +11,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-1071-s-research",
-      "artifact": "research",
-      "kind": "step:research",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "it linked a page it did not read",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-21T16:43:45.726Z",
-      "lastObservedAt": "2026-12-01T00:56:34.286Z",
-      "counters": {
-        "observations": 31,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a research step ended done (research-20788:249d8303-5ff6-48c6-b83f-19bf1802ab5d:604:1796086503647:8ead413e-3a18-4df7-a056-88a79d94c6c7); its judge passed (work/research-20788-249d8303-5ff6-48c6-b83f-19bf1802ab5d-604-1796086503647-8ead413e-3a18-4df7-a056-88a79d94c6c7.judgement.json)",
-      "escalation": null,
-      "lastTryAt": "2026-12-01T00:56:34.286Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "research-20788:249d8303-5ff6-48c6-b83f-19bf1802ab5d:604:1796086503647:8ead413e-3a18-4df7-a056-88a79d94c6c7@steps-2026-11-30",
-      "closedAt": "2026-12-01T00:56:34.286Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "249d8303",
-        "ranAt": "2026-12-01T00:56:34.286Z",
-        "judgeId": "research-20788:249d8303-5ff6-48c6-b83f-19bf1802ab5d:604:1796086503647:8ead413e-3a18-4df7-a056-88a79d94c6c7"
-      },
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
     {
       "id": "rp-1071-s-publish-dataset",
       "artifact": "publish-dataset",
@@ -1380,17 +1336,17 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-14T20:17:19.362Z",
+      "lastObservedAt": "2026-12-15T01:35:18.888Z",
       "counters": {
-        "observations": 380,
+        "observations": 381,
         "failedAttempts": 11,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 11,
@@ -1401,16 +1357,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1034); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49439549688)",
       "escalation": null,
-      "lastTryAt": "2026-12-14T20:17:19.362Z",
+      "lastTryAt": "2026-12-15T01:35:18.888Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:addd920ee968ca23cba74f2c646b619afd1660e69838f249324e1ee2d81318eb",
       "regressed": {
         "at": "2026-12-14T20:17:19.362Z",
         "input": "sha:594db59dc8c3f02bd1058fb6585c06ffb22783b89fd5e38b0561ad9ce3d025e9",
         "was": "sha:937418e910609c325b42b02c9795beb175d3ee4234e907aa0517a4e8ff2bed80"
       },
+      "closedAt": "2026-12-15T01:35:18.888Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49439549688",
+        "ranAt": "2026-12-15T01:35:18.888Z",
+        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1034"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-14T20:17:19.362Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1623,6 +1588,7 @@
       "mime-type-rows",
       "stdlib-module-rows",
       "tz-names-rows",
+      "tz-offset-rows",
       "tzdata-rows"
     ],
     "rejectedPlans": 0
@@ -1662,7 +1628,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797298518888
+        "at": 1797299543507
       }
     ]
   },
@@ -1705,11 +1671,6 @@
         "id": "rp-1071-t-selftest-runner-alone",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
