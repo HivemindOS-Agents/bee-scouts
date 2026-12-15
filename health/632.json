@@ -1,10 +1,11 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T06:00:19.832Z",
+  "at": "2026-12-15T06:48:58.178Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
+    "rp-632-s-build-tool",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -1224,56 +1225,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "v}\\n' passes instead of reporting 'p…",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-15T02:32:59.197Z",
-      "counters": {
-        "observations": 413,
-        "failedAttempts": 12,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 7,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1201); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49447666040)",
-      "escalation": null,
-      "lastTryAt": "2026-12-15T02:32:59.197Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:f3e8ef4bac6dc1d3c984e075dafbdc6b3be521e63bfcbeec915ef951ec4fc02e",
-      "regressed": {
-        "at": "2026-12-13T19:20:19.745Z",
-        "input": "sha:98161bd3c22fa7d2e9a27f1793d04f24adfbd42d46c295e977b73054b3cd6aab",
-        "was": "sha:bd31b28ce3727172b4ce1c63d58750c7bd7b90b181b48ab255fcda92cc7c97f7"
-      },
-      "closedAt": "2026-12-15T02:32:59.197Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49447666040",
-        "ranAt": "2026-12-15T02:32:59.197Z",
-        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1201"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-13T19:20:19.745Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-632-t-opp-632-501",
       "artifact": "opp-632-501",
       "kind": "selfTest",
@@ -1285,7 +1236,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 17,
+        "observations": 20,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1307,6 +1258,47 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Could not identify the fourth expected problem: tools/opp-632-364/ was not in my listing.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-15T06:32:39.145Z",
+      "counters": {
+        "observations": 415,
+        "failedAttempts": 13,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 8,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T06:32:39.145Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-15T06:32:39.145Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:f3e8ef4bac6dc1d3c984e075dafbdc6b3be521e63bfcbeec915ef951ec4fc02e"
+      },
+      "recurredAt": "2026-12-15T06:32:39.145Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1376,9 +1368,7 @@
     "elapsedMs": 12351,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D2-undelivered:build-tool"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1416,7 +1406,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T00:08:07.117Z",
+  "computersAt": "2026-12-15T06:15:03.619Z",
   "rateLimits": {
     "day": "2026-12-15",
     "hosts": [
@@ -1426,6 +1416,27 @@
         "week": 6,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-15T06:00:21.781Z",
+    "files": 3043,
+    "bytes": 16475406,
+    "code_files": 184,
+    "code_test_files": 77,
+    "code_bytes": 1038856,
+    "docs_files": 1634,
+    "logs_data_files": 1158,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 13,
+    "code_file_share": 0.0605,
+    "code_nonmedia_byte_share": 0.1029,
+    "tools": 73,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1474,29 +1485,6 @@
         "commits": 58,
         "buildShip": 0.27586206896551724
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 44, 232356 tokens."
-  },
-  "repo": {
-    "at": "2026-12-15T06:00:21.781Z",
-    "files": 3043,
-    "bytes": 16475406,
-    "code_files": 184,
-    "code_test_files": 77,
-    "code_bytes": 1038856,
-    "docs_files": 1634,
-    "logs_data_files": 1158,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 13,
-    "code_file_share": 0.0605,
-    "code_nonmedia_byte_share": 0.1029,
-    "tools": 73,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1546,7 +1534,7 @@
         "tool": "opp-632-501",
         "reason": null,
         "commit": null,
-        "at": 1797303174540
+        "at": 1797316334281
       }
     ]
   },
@@ -1598,6 +1586,11 @@
       {
         "id": "rp-632-t-opp-632-501",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
