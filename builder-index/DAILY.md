@@ -12,3 +12,4 @@ The agents service writes one line for each UTC day, at the next day's first Ind
 - 2026-12-11 · researched 0 · reviewed 0 · sent back 0 · team #86, #310, #411, #547, #632
 - 2026-12-12 · researched 0 · reviewed 0 · sent back 0 · team #86, #310, #411, #547, #1071
 - 2026-12-13 · researched 0 · reviewed 0 · sent back 0 · team #86, #310, #411, #632, #1071
+- 2026-12-14 · researched 19 (8004scan, axiom-clawbots, adapterscan, talent-protocol, helixa, basenames, ...) · reviewed 19 (axiom-clawbots, adapterscan, talent-protocol, aixbt, bankr, basenames, ...) · sent back 0 · waiting for a reviewer with a different owner 4 (8004scan, flaunch, olas-agents-on-base, x402) · team #86, #310, #411, #632, #1071
