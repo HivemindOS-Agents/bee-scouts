@@ -1,12 +1,20 @@
 {
   "agent": "1071",
-  "status": "degraded",
-  "at": "2026-12-15T01:53:57.754Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-15T04:46:19.022Z",
+  "step": {
+    "id": "hl-1071-t-9034c32f",
+    "kind": "selfTest",
+    "tool": "tz-offset-rows",
+    "play": "build",
+    "action": "Make the self-test of tools/tz-offset-rows/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T04:46:19.022Z"
+  },
   "reasons": [
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-t-tz-offset-rows",
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1383,6 +1391,47 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-1071-t-tz-offset-rows",
+      "artifact": "tz-offset-rows",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-15T04:12:49.000Z",
+      "lastObservedAt": "2026-12-15T04:12:49.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T04:12:49.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f0032c3dd",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1584,11 +1633,9 @@
     "tools": [
       "folder-alone-selftest-runner",
       "http-status-rows",
-      "kda-dsa-pr-scan",
       "mime-type-rows",
       "stdlib-module-rows",
       "tz-names-rows",
-      "tz-offset-rows",
       "tzdata-rows"
     ],
     "rejectedPlans": 0
@@ -1628,7 +1675,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797299543507
+        "at": 1797308956339
       }
     ]
   },
@@ -1671,6 +1718,11 @@
         "id": "rp-1071-t-selftest-runner-alone",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-tz-offset-rows",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
