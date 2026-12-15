@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-14T20:39:54.074Z",
+  "at": "2026-12-15T00:14:34.493Z",
   "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
@@ -1111,7 +1111,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 273,
+        "observations": 289,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1253,7 +1253,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 98,
+        "observations": 114,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1275,7 +1275,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 98
+        "seen": 114
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1344,7 +1344,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 60,
+        "observations": 76,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1379,7 +1379,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 60,
+        "observations": 76,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1494,21 +1494,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-14T00:12:17.388Z",
+    "at": "2026-12-15T00:14:23.490Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 4,
     "top": {
-      "check": "D22",
-      "subject": "tools/opp-547-2002-artifact-link-lint/artifact_link.py",
-      "detail": "A step said it built tools/opp-547-2002-artifact-link-lint/artifact_link.py; it is not in the commit."
+      "check": "D2",
+      "subject": "propose",
+      "detail": "Its repair of propose has 6 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 3785,
+    "requests": 23,
+    "elapsedMs": 3846,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-547-D22-tools/mt-other-word-count-band/word_count_band.py"
+      ],
       "contradictions": []
     }
   },
@@ -1536,12 +1538,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
