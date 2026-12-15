@@ -1,11 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T16:50:54.087Z",
+  "at": "2026-12-15T17:08:24.132Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-t-conflict-marker-page",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 7,
@@ -1236,7 +1235,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 61,
+        "observations": 62,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1313,17 +1312,17 @@
       "id": "rp-632-t-conflict-marker-page",
       "artifact": "conflict-marker-page",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL report_exact_text :: 'conflict-marker-page report\\na.py: total=3 <<<<<<<=1 |||||||=0 ========1 >>>>>>>=1\\nb.py: total=0 <<<<<<<=0 |||||||=0 ========0 >>>>>>>=0\\nc.py: total=4 <<<<<<<=1 |||||||=1",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T15:58:18.000Z",
-      "lastObservedAt": "2026-12-15T15:58:18.000Z",
+      "lastObservedAt": "2026-12-15T16:34:59.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1334,16 +1333,35 @@
         "at": "2026-12-15T16:34:16.212Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49590972939)",
       "escalation": null,
-      "lastTryAt": "2026-12-15T16:34:16.212Z",
+      "lastTryAt": "2026-12-15T16:34:59.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "989ce2785546c478e3e92f188439fa1157c406ce",
       "fingerprint": {
         "id": "f611448de",
         "check": "fail report_exact_text :",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-15T16:34:59.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49590972939",
+        "ranAt": "2026-12-15T16:34:59.000Z",
+        "sha": "989ce2785546c478e3e92f188439fa1157c406ce"
+      },
+      "originalAssertion": {
+        "sha256": "d3956855db2e702b211b4fb2b0d4c704d7d9b252a2bf59c4ec9a09b61cc01967",
+        "ranAt": "2026-12-15T16:34:59.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-15T16:34:59.000Z",
+        "input": "989ce2785546c478e3e92f188439fa1157c406ce",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49590972939",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1548,7 +1566,6 @@
   },
   "publishable": {
     "tools": [
-      "drop-conflict-scan",
       "jsonl-window-stats",
       "mt-code-line-stats",
       "mt-code-todo-lint",
@@ -1591,10 +1608,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "conflict-marker-page",
+        "tool": "drop-conflict-scan",
         "reason": null,
         "commit": null,
-        "at": 1797352462727
+        "at": 1797353527218
       }
     ]
   },
@@ -1645,11 +1662,6 @@
       },
       {
         "id": "rp-632-t-opp-632-501",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-t-conflict-marker-page",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
