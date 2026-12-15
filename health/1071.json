@@ -1,20 +1,13 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-15T07:38:02.883Z",
-  "step": {
-    "id": "hl-1071-t-f6c8a552",
-    "kind": "selfTest",
-    "tool": "tz-offset-rows",
-    "play": "build",
-    "action": "Make the check of tools/tz-offset-rows/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-15T07:20:40.231Z"
-  },
+  "at": "2026-12-15T07:55:59.233Z",
+  "step": null,
   "reasons": [
     "failing: oak-release-check x2",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -403,7 +396,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-15T05:04:33.000Z",
       "counters": {
-        "observations": 242,
+        "observations": 243,
         "failedAttempts": 20,
         "consecutive": 10,
         "sameCause": 2,
@@ -431,7 +424,7 @@
         "id": "fea9047ec",
         "check": "disclosure",
         "field": null,
-        "seen": 11
+        "seen": 12
       },
       "originalAssertion": {
         "sha256": "6a96a4a4e4505a539107601bda55d06afad47a7652327372f4ef6213a34e319c",
@@ -1370,13 +1363,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-15T07:20:57.085Z"
+        "state": "acknowledged",
+        "at": "2026-12-15T07:39:35.087Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T07:20:57.085Z",
+      "lastTryAt": "2026-12-15T07:39:35.087Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -1595,6 +1588,7 @@
       "folder-alone-selftest-runner",
       "http-status-rows",
       "stdlib-module-rows",
+      "tz-abbr-rows",
       "tz-names-rows",
       "tzdata-rows"
     ],
@@ -1635,7 +1629,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797319277301
+        "at": 1797320337909
       }
     ]
   },
