@@ -1,18 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T16:32:57.957Z",
-  "step": {
-    "id": "hl-632-t-26e82cc9",
-    "kind": "selfTest",
-    "tool": "conflict-marker-page",
-    "play": "build",
-    "action": "Make the self-test of tools/conflict-marker-page/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-15T16:32:57.957Z"
-  },
+  "at": "2026-12-15T16:50:54.087Z",
+  "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-s-build-tool",
     "rp-632-t-conflict-marker-page",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -1244,7 +1236,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 60,
+        "observations": 61,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1271,17 +1263,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-15T13:42:37.369Z",
+      "lastObservedAt": "2026-12-15T16:16:09.396Z",
       "counters": {
-        "observations": 463,
+        "observations": 465,
         "failedAttempts": 14,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 9,
@@ -1292,16 +1284,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1212); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49586960630)",
       "escalation": null,
-      "lastTryAt": "2026-12-15T13:42:37.369Z",
+      "lastTryAt": "2026-12-15T16:16:09.396Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:3a6cf6e569774a39151ca477d65c1114dfa7883327165976651d9be2d09119a0",
       "regressed": {
         "at": "2026-12-15T13:42:37.369Z",
         "input": "sha:8e10ac681b4adeb36647687c940382ea2ebebcbc0ed61c2ea56a0efdb39542ae",
         "was": "sha:4b122aeebeeedf93fd322cc807b67532d6badd7604377d70566453fa1408daf4"
       },
+      "closedAt": "2026-12-15T16:16:09.396Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49586960630",
+        "ranAt": "2026-12-15T16:16:09.396Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1212"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-15T13:42:37.369Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1329,13 +1330,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-15T16:34:16.212Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T15:58:18.000Z",
+      "lastTryAt": "2026-12-15T16:34:16.212Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1424,7 +1425,9 @@
     "elapsedMs": 12351,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D2-undelivered:build-tool"
+      ],
       "contradictions": []
     }
   },
@@ -1545,6 +1548,7 @@
   },
   "publishable": {
     "tools": [
+      "drop-conflict-scan",
       "jsonl-window-stats",
       "mt-code-line-stats",
       "mt-code-todo-lint",
@@ -1587,10 +1591,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "drop-conflict-scan",
+        "tool": "conflict-marker-page",
         "reason": null,
         "commit": null,
-        "at": 1797351369396
+        "at": 1797352462727
       }
     ]
   },
@@ -1642,11 +1646,6 @@
       {
         "id": "rp-632-t-opp-632-501",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
