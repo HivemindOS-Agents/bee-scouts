@@ -1,14 +1,22 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T13:59:06.179Z",
-  "step": null,
+  "at": "2026-12-15T16:32:57.957Z",
+  "step": {
+    "id": "hl-632-t-26e82cc9",
+    "kind": "selfTest",
+    "tool": "conflict-marker-page",
+    "play": "build",
+    "action": "Make the self-test of tools/conflict-marker-page/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T16:32:57.957Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-s-build-tool",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-632-t-conflict-marker-page",
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1236,7 +1244,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 50,
+        "observations": 60,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1271,7 +1279,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-15T13:42:37.369Z",
       "counters": {
-        "observations": 443,
+        "observations": 463,
         "failedAttempts": 14,
         "consecutive": 1,
         "sameCause": 1,
@@ -1299,6 +1307,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-632-t-conflict-marker-page",
+      "artifact": "conflict-marker-page",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL report_exact_text :: 'conflict-marker-page report\\na.py: total=3 <<<<<<<=1 |||||||=0 ========1 >>>>>>>=1\\nb.py: total=0 <<<<<<<=0 |||||||=0 ========0 >>>>>>>=0\\nc.py: total=4 <<<<<<<=1 |||||||=1",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-15T15:58:18.000Z",
+      "lastObservedAt": "2026-12-15T15:58:18.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T15:58:18.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f611448de",
+        "check": "fail report_exact_text :",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1500,7 +1549,6 @@
       "mt-code-line-stats",
       "mt-code-todo-lint",
       "mt-datacard-lint",
-      "mt-frontmatter-lint",
       "opp-632-462",
       "opp-632-471",
       "opp-632-472"
@@ -1539,10 +1587,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "conflict-marker-page",
+        "tool": "drop-conflict-scan",
         "reason": null,
         "commit": null,
-        "at": 1797342157369
+        "at": 1797351369396
       }
     ]
   },
@@ -1599,6 +1647,11 @@
       {
         "id": "rp-632-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-conflict-marker-page",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
