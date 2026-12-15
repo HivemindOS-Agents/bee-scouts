@@ -1,18 +1,19 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-15T00:14:34.493Z",
+  "at": "2026-12-15T00:32:19.922Z",
   "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
     "rp-547-t-final-newline-lint",
     "rp-547-l-duplicate-heading-lint",
     "rp-547-l-fence-close-lint",
+    "rp-547-s-build-tool",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1111,7 +1112,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 289,
+        "observations": 290,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1253,7 +1254,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 114,
+        "observations": 115,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1275,62 +1276,12 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 114
+        "seen": 115
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-547-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "MISSING_INPUT",
-      "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-14T08:54:53.681Z",
-      "counters": {
-        "observations": 182,
-        "failedAttempts": 5,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 9,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1285); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49248753634)",
-      "escalation": null,
-      "lastTryAt": "2026-12-14T08:54:53.681Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:b9fb73dd86bc0865b8de1607ebb45956742b516c8d0fe8c0310508100c562252",
-      "regressed": {
-        "at": "2026-12-14T05:42:57.455Z",
-        "input": "steps-2026-11-30",
-        "was": "sha:aed79d6850a690ada61af298bbea5e502a88d5adab697fbd6f677588e5e65fd0"
-      },
-      "closedAt": "2026-12-14T08:54:53.681Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49248753634",
-        "ranAt": "2026-12-14T08:54:53.681Z",
-        "judgeId": "build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1285"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-14T05:42:57.455Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-547-l-duplicate-heading-lint",
@@ -1344,7 +1295,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 76,
+        "observations": 77,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1379,7 +1330,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 76,
+        "observations": 77,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1401,6 +1352,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-547-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "MISSING_INPUT",
+      "runner": null,
+      "cause": "Hand-traced consecutive-blank-lines-lint dataset rows (5:1, 8:1, 9:1) against generate_dataset.py; ran nothing; no fence-close-lint app files because its source was missing.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T23:56:19.043Z",
+      "lastObservedAt": "2026-12-15T00:15:56.065Z",
+      "counters": {
+        "observations": 184,
+        "failedAttempts": 6,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 10,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T00:15:56.065Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-15T00:15:56.065Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:b9fb73dd86bc0865b8de1607ebb45956742b516c8d0fe8c0310508100c562252"
+      },
+      "recurredAt": "2026-12-15T00:15:56.065Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1642,16 +1634,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-12",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "bom-lint",
-        "reason": null,
-        "commit": null,
-        "at": 1797119642320
-      },
-      {
         "day": "2026-12-13",
         "eligible": true,
         "why": null,
@@ -1670,6 +1652,16 @@
         "reason": null,
         "commit": null,
         "at": 1797278744942
+      },
+      {
+        "day": "2026-12-15",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "fence-close-lint",
+        "reason": null,
+        "commit": null,
+        "at": 1797293727425
       }
     ]
   },
@@ -1731,6 +1723,11 @@
       {
         "id": "rp-547-l-fence-close-lint",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
