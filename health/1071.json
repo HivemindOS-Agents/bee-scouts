@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-15T05:38:36.216Z",
+  "at": "2026-12-15T06:00:19.832Z",
   "step": null,
   "reasons": [
     "failing: oak-release-check x2",
@@ -396,7 +396,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-15T05:04:33.000Z",
       "counters": {
-        "observations": 233,
+        "observations": 234,
         "failedAttempts": 20,
         "consecutive": 10,
         "sameCause": 2,
@@ -424,7 +424,7 @@
         "id": "fea9047ec",
         "check": "disclosure",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
       "originalAssertion": {
         "sha256": "6a96a4a4e4505a539107601bda55d06afad47a7652327372f4ef6213a34e319c",
@@ -1511,33 +1511,10 @@
     }
   ],
   "computersAt": "2026-12-15T01:15:54.887Z",
-  "repo": {
-    "at": "2026-12-14T06:00:21.897Z",
-    "files": 2900,
-    "bytes": 11960232,
-    "code_files": 250,
-    "code_test_files": 116,
-    "code_bytes": 1428943,
-    "docs_files": 1531,
-    "logs_data_files": 1084,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 10,
-    "code_file_share": 0.0862,
-    "code_nonmedia_byte_share": 0.1588,
-    "tools": 109,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-13: red · build + live ship 30%, under 50% · 375 commits",
+    "line": "Focus 2026-12-14: red · build + live ship 39%, under 50% · 198 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-07",
-        "verdict": "RED",
-        "commits": 224,
-        "buildShip": 0.32142857142857145
-      },
       {
         "day": "2026-12-08",
         "verdict": "RED",
@@ -1573,8 +1550,33 @@
         "verdict": "RED",
         "commits": 375,
         "buildShip": 0.296
+      },
+      {
+        "day": "2026-12-14",
+        "verdict": "RED",
+        "commits": 198,
+        "buildShip": 0.3888888888888889
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 44, 209293 tokens."
+  },
+  "repo": {
+    "at": "2026-12-15T06:00:21.652Z",
+    "files": 2956,
+    "bytes": 12117139,
+    "code_files": 255,
+    "code_test_files": 118,
+    "code_bytes": 1466375,
+    "docs_files": 1553,
+    "logs_data_files": 1112,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 11,
+    "code_file_share": 0.0863,
+    "code_nonmedia_byte_share": 0.1602,
+    "tools": 111,
+    "problems": []
   },
   "publishable": {
     "tools": [
