@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T17:08:24.132Z",
+  "at": "2026-12-15T17:26:01.316Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -1235,7 +1235,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 62,
+        "observations": 63,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1312,13 +1312,13 @@
       "id": "rp-632-t-conflict-marker-page",
       "artifact": "conflict-marker-page",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL report_exact_text :: 'conflict-marker-page report\\na.py: total=3 <<<<<<<=1 |||||||=0 ========1 >>>>>>>=1\\nb.py: total=0 <<<<<<<=0 |||||||=0 ========0 >>>>>>>=0\\nc.py: total=4 <<<<<<<=1 |||||||=1",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T15:58:18.000Z",
-      "lastObservedAt": "2026-12-15T16:34:59.000Z",
+      "lastObservedAt": "2026-12-15T17:08:28.025Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -1329,44 +1329,27 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-15T16:34:16.212Z"
+        "state": "unknown",
+        "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49590972939)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-15T16:34:59.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "989ce2785546c478e3e92f188439fa1157c406ce",
-      "fingerprint": {
-        "id": "f611448de",
-        "check": "fail report_exact_text :",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-15T16:34:59.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49590972939",
-        "ranAt": "2026-12-15T16:34:59.000Z",
-        "sha": "989ce2785546c478e3e92f188439fa1157c406ce"
-      },
-      "originalAssertion": {
-        "sha256": "d3956855db2e702b211b4fb2b0d4c704d7d9b252a2bf59c4ec9a09b61cc01967",
-        "ranAt": "2026-12-15T16:34:59.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-15T16:34:59.000Z",
-        "input": "989ce2785546c478e3e92f188439fa1157c406ce",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49590972939",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-15T17:08:28.025Z",
+        "receipts": [
+          "rp-632-t-conflict-marker-page--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1566,10 +1549,10 @@
   },
   "publishable": {
     "tools": [
+      "drop-conflict-scan",
       "jsonl-window-stats",
       "mt-code-line-stats",
       "mt-code-todo-lint",
-      "mt-datacard-lint",
       "opp-632-462",
       "opp-632-471",
       "opp-632-472"
@@ -1611,7 +1594,7 @@
         "tool": "drop-conflict-scan",
         "reason": null,
         "commit": null,
-        "at": 1797353527218
+        "at": 1797354554902
       }
     ]
   },
@@ -1664,6 +1647,11 @@
         "id": "rp-632-t-opp-632-501",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-conflict-marker-page",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
