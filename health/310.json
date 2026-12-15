@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-15T06:00:19.832Z",
+  "at": "2026-12-15T06:38:52.241Z",
   "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
@@ -546,7 +546,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 459,
+        "observations": 463,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -583,7 +583,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 431,
+        "observations": 435,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -618,7 +618,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 378,
+        "observations": 382,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -653,7 +653,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 349,
+        "observations": 353,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -688,7 +688,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 295,
+        "observations": 299,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -723,7 +723,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 239,
+        "observations": 243,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -818,7 +818,7 @@
       "firstFailureAt": "2026-12-13T10:23:51.021Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 185,
+        "observations": 189,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1001,7 +1001,7 @@
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
       "lastObservedAt": "2026-12-15T05:26:03.391Z",
       "counters": {
-        "observations": 102,
+        "observations": 106,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1201,18 +1201,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best).",
-      "firstFailureAt": "2026-12-14T18:32:42.232Z",
-      "lastObservedAt": "2026-12-14T18:32:42.232Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com). denk.halowerk.com gave no price that matches its listing. Nothing was paid.",
+      "firstFailureAt": "2026-12-15T06:37:37.824Z",
+      "lastObservedAt": "2026-12-15T06:37:37.824Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1221,8 +1221,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T18:32:42.232Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T18:32:42.232Z",
+      "lastTryAt": "2026-12-15T06:37:37.824Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T06:37:37.824Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1241,6 +1241,13 @@
       "play": "pay-outside",
       "at": "2026-12-14T18:32:42.232Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-15T06:37:37.824Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com). denk.halowerk.com gave no price that matches its listing. Nothing was paid.",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1308,6 +1315,23 @@
   },
   "computers": [],
   "computersAt": "2026-12-15T05:26:02.720Z",
+  "repo": {
+    "at": "2026-12-15T06:00:21.100Z",
+    "files": 751,
+    "bytes": 2520530,
+    "code_files": 71,
+    "code_test_files": 26,
+    "code_bytes": 533243,
+    "docs_files": 313,
+    "logs_data_files": 361,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0945,
+    "code_nonmedia_byte_share": 0.2116,
+    "tools": 24,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-14: red · build + live ship 39%, under 50% · 155 commits",
     "flagged": true,
@@ -1354,26 +1378,7 @@
         "commits": 155,
         "buildShip": 0.3935483870967742
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 10, 61873 tokens."
-  },
-  "repo": {
-    "at": "2026-12-15T06:00:21.100Z",
-    "files": 751,
-    "bytes": 2520530,
-    "code_files": 71,
-    "code_test_files": 26,
-    "code_bytes": 533243,
-    "docs_files": 313,
-    "logs_data_files": 361,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0945,
-    "code_nonmedia_byte_share": 0.2116,
-    "tools": 24,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
