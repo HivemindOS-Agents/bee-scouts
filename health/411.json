@@ -1,16 +1,24 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-15T13:03:48.307Z",
-  "step": null,
+  "at": "2026-12-15T16:07:16.040Z",
+  "step": {
+    "id": "hl-411-t-efadc464",
+    "kind": "selfTest",
+    "tool": "hive-research-receipt-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/hive-research-receipt-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T16:07:16.040Z"
+  },
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-l-beast-harness-config-check",
+    "rp-411-t-hive-research-receipt-lint",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -176,7 +184,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 365,
+        "observations": 378,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -204,7 +212,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 325
+        "seen": 338
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -231,10 +239,10 @@
       "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "Re-judged 2026-12-08 18:50 UTC: its runner passed at 21f4750 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134958749), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
+      "cause": "Re-judged 2026-12-15 13:21 UTC: its runner passed at 114d3c3 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49549807215), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T12:46:27.000Z",
-      "lastObservedAt": "2026-12-08T18:50:39.000Z",
+      "lastObservedAt": "2026-12-15T13:21:49.000Z",
       "counters": {
         "observations": 57,
         "failedAttempts": 3,
@@ -279,14 +287,14 @@
       "testEditHold": {
         "since": "2026-12-08T01:06:43.000Z",
         "receipts": [],
-        "requeuedAt": "2026-12-08T18:50:39.000Z",
+        "requeuedAt": "2026-12-15T13:21:49.000Z",
         "peerAskedAt": null
       },
       "recurredAt": "2026-12-08T00:33:56.000Z",
       "rejudged": {
-        "at": "2026-12-08T18:50:39.000Z",
-        "input": "21f47500a3ae58ae73cf74483721501fd199dbac",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48134958749",
+        "at": "2026-12-15T13:21:49.000Z",
+        "input": "114d3c38bcd3f8389cc6956a40575e52ac1671fd",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49549807215",
         "verdict": "held"
       },
       "reopenOn": "2026-12-09T06:35:34.000Z",
@@ -872,7 +880,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-15T12:48:00.000Z",
       "counters": {
-        "observations": 362,
+        "observations": 375,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1108,7 +1116,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 196,
+        "observations": 209,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1136,7 +1144,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 196
+        "seen": 209
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1256,7 +1264,7 @@
       "firstFailureAt": "2026-12-14T18:34:11.950Z",
       "lastObservedAt": "2026-12-15T12:48:00.000Z",
       "counters": {
-        "observations": 79,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1291,7 +1299,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-15T12:48:00.000Z",
       "counters": {
-        "observations": 27,
+        "observations": 40,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1313,6 +1321,47 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-411-t-hive-research-receipt-lint",
+      "artifact": "hive-research-receipt-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "ok   cli bad-label exit2 FAIL",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-15T15:35:34.000Z",
+      "lastObservedAt": "2026-12-15T15:35:34.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T15:35:34.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f2262fb4f",
+        "check": "ok cli bad-label exit# fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -1511,9 +1560,7 @@
       "hf-benchmark-catalog",
       "hf-dataset-export",
       "hf-jsonl-normalize",
-      "hf-rows-diff",
       "hf-tool-inventory",
-      "hive-research-receipt-lint",
       "superqode-workbench-check"
     ],
     "rejectedPlans": 0
@@ -1553,7 +1600,7 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797332881118
+        "at": 1797348848597
       }
     ]
   },
@@ -1606,6 +1653,11 @@
         "id": "rp-411-l-dataset-dedup-check",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-411-t-hive-research-receipt-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
