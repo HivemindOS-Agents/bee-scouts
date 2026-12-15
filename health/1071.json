@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-15T21:27:15.142Z",
+  "at": "2026-12-15T23:22:57.485Z",
   "step": null,
   "reasons": [
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1485,6 +1485,11 @@
         "field": null,
         "seen": 1
       },
+      "originalAssertion": {
+        "sha256": "c26db53faa2ff0ca42bd412abd40e1834db424210517e965e54881b542588e28",
+        "ranAt": "2026-12-15T21:11:19.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-15T16:04:43.000Z",
         "receipts": [],
@@ -1503,18 +1508,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: rent.slyd.ai, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
-      "firstFailureAt": "2026-12-15T06:46:44.039Z",
-      "lastObservedAt": "2026-12-15T06:46:44.039Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, api.oldcolonyweb.com).",
+      "firstFailureAt": "2026-12-15T23:21:37.340Z",
+      "lastObservedAt": "2026-12-15T23:21:37.340Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1523,8 +1528,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T06:46:44.039Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T06:46:44.039Z",
+      "lastTryAt": "2026-12-15T23:21:37.340Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T23:21:37.340Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1550,6 +1555,13 @@
       "play": "pay-outside",
       "at": "2026-12-15T06:46:44.039Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: rent.slyd.ai, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-15T23:21:37.340Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, api.oldcolonyweb.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1744,7 +1756,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797369025605
+        "at": 1797374364608
       }
     ]
   },
