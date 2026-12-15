@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-15T11:26:21.836Z",
+  "at": "2026-12-15T13:47:29.423Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -202,7 +202,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-15T08:10:58.166Z",
       "counters": {
-        "observations": 2556,
+        "observations": 2565,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -237,7 +237,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-14T22:16:04.759Z",
       "counters": {
-        "observations": 3170,
+        "observations": 3179,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -325,21 +325,21 @@
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "artifact": "herdr-5799-repro-checklist",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
-      "lastObservedAt": "2026-12-15T10:53:49.000Z",
+      "lastObservedAt": "2026-12-15T13:14:14.000Z",
       "counters": {
-        "observations": 514,
-        "failedAttempts": 4,
-        "consecutive": 3,
-        "sameCause": 1,
-        "acknowledgedFailed": 3,
+        "observations": 522,
+        "failedAttempts": 5,
+        "consecutive": 4,
+        "sameCause": 2,
+        "acknowledgedFailed": 4,
         "recurrences": 3,
-        "sameCauseRun": 3
+        "sameCauseRun": 4
       },
       "delivery": {
         "state": "acknowledged",
@@ -347,8 +347,8 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/herdr-5799-repro-checklist/. It stays parked until its files change. Latest cause: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22)\n- 2026-12-07T12:53:12.000Z failed (not yet delivered): FAIL export bad status open 1 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47824602949]\n- 2026-12-07T13:24:46.000Z passed (not yet delivered):  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47830191122]\n- 2026-12-08T07:43:56.000Z failed: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48013103977:gates]\n- 2026-12-15T07:53:29.000Z failed: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49492016023:gates]",
-      "lastTryAt": "2026-12-15T10:53:49.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (5 in all, 4 after it was delivered) on the self-test of tools/herdr-5799-repro-checklist/. It stays parked until its files change. Latest cause: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22)\n- 2026-12-07T13:24:46.000Z passed (not yet delivered):  [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47830191122]\n- 2026-12-08T07:43:56.000Z failed: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48013103977:gates]\n- 2026-12-15T07:53:29.000Z failed: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49492016023:gates]\n- 2026-12-15T10:53:49.000Z failed: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49523361636:gates]\n- 2026-12-15T13:14:14.000Z failed: claimed but never committed: tools/herdr-5799-repro-checklist/app_check.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49548360497:gates]",
+      "lastTryAt": "2026-12-15T13:14:14.000Z",
       "receiver": null,
       "suspended": null,
       "originalAssertion": {
@@ -364,7 +364,7 @@
         "requeuedAt": "2026-12-07T16:04:20.443Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-16T13:14:14.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -501,7 +501,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-15T09:40:56.110Z",
       "counters": {
-        "observations": 562,
+        "observations": 571,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -714,7 +714,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-15T09:40:56.110Z",
       "counters": {
-        "observations": 412,
+        "observations": 421,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -861,7 +861,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-15T09:40:56.110Z",
       "counters": {
-        "observations": 272,
+        "observations": 281,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -956,7 +956,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-15T09:40:56.110Z",
       "counters": {
-        "observations": 245,
+        "observations": 254,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1041,7 +1041,7 @@
       "firstFailureAt": "2026-12-14T15:08:13.438Z",
       "lastObservedAt": "2026-12-15T09:40:56.110Z",
       "counters": {
-        "observations": 114,
+        "observations": 123,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1276,7 +1276,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T06:57:16.657Z",
+  "computersAt": "2026-12-15T13:12:31.953Z",
   "repo": {
     "at": "2026-12-15T06:00:21.095Z",
     "files": 826,
@@ -1390,7 +1390,7 @@
         "tool": null,
         "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797331954087
+        "at": 1797340384032
       }
     ]
   },
