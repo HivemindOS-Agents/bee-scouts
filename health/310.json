@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-15T21:26:43.826Z",
+  "at": "2026-12-15T21:47:59.596Z",
   "step": {
     "id": "hl-310-t-5e66857a",
     "kind": "selfTest",
@@ -19,9 +19,9 @@
     "rp-310-s-pay-outside",
     "rp-310-t-two-source-check",
     "failing: backlog-inventory-export x2",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -80,49 +80,6 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-310-s-research",
-      "artifact": "research",
-      "kind": "step:research",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T03:26:59.616Z",
-      "lastObservedAt": "2026-12-05T03:32:20.454Z",
-      "counters": {
-        "observations": 111,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a research step ended done (research-20792:cd901660-8c49-49be-a27d-a8f49a8f4751:48:1796441380003:ae6b5c89-ff51-46e2-a419-adca41d85d42); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/work/research-20792-cd901660-8c49-49be-a27d-a8f49a8f4751-48-1796441380003-ae6b5c",
-      "escalation": null,
-      "lastTryAt": "2026-12-05T03:32:20.454Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "research-20792:cd901660-8c49-49be-a27d-a8f49a8f4751:48:1796441380003:ae6b5c89-ff51-46e2-a419-adca41d85d42@steps-2026-11-30",
-      "closedAt": "2026-12-05T03:32:20.454Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/work/research-20792-cd901660-8c49-49be-a27d-a8f49a8f4751-48-1796441380003-ae6b5c",
-        "ranAt": "2026-12-05T03:32:20.454Z",
-        "judgeId": "research-20792:cd901660-8c49-49be-a27d-a8f49a8f4751:48:1796441380003:ae6b5c89-ff51-46e2-a419-adca41d85d42"
-      },
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-310-t-receipt-lint",
@@ -638,7 +595,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 440,
+        "observations": 443,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -673,7 +630,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 411,
+        "observations": 414,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -708,7 +665,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 357,
+        "observations": 360,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -743,7 +700,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 301,
+        "observations": 304,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1027,7 +984,7 @@
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 164,
+        "observations": 167,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1172,7 +1129,7 @@
       "firstFailureAt": "2026-12-15T17:06:24.000Z",
       "lastObservedAt": "2026-12-15T17:41:06.000Z",
       "counters": {
-        "observations": 16,
+        "observations": 19,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1194,7 +1151,7 @@
         "id": "f9d4a42be",
         "check": "fail",
         "field": null,
-        "seen": 16
+        "seen": 19
       },
       "reopenOn": "2026-12-16T17:41:06.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1213,7 +1170,7 @@
       "firstFailureAt": "2026-12-10T06:42:39.555Z",
       "lastObservedAt": "2026-12-15T18:34:36.660Z",
       "counters": {
-        "observations": 57,
+        "observations": 60,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1250,7 +1207,7 @@
       "firstFailureAt": "2026-12-15T04:01:02.000Z",
       "lastObservedAt": "2026-12-15T20:53:56.000Z",
       "counters": {
-        "observations": 3,
+        "observations": 6,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1277,13 +1234,54 @@
         "id": "f14c84ca0",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 4
       },
       "recurredAt": "2026-12-15T20:53:56.000Z",
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-310-s-research",
+      "artifact": "research",
+      "kind": "step:research",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T03:26:59.616Z",
+      "lastObservedAt": "2026-12-15T21:46:30.588Z",
+      "counters": {
+        "observations": 113,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T21:46:30.588Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-15T21:46:30.588Z",
+        "input": "steps-2026-11-30",
+        "was": "research-20792:cd901660-8c49-49be-a27d-a8f49a8f4751:48:1796441380003:ae6b5c89-ff51-46e2-a419-adca41d85d42@steps-2026-11-30"
+      },
+      "recurredAt": "2026-12-15T21:46:30.588Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1545,6 +1543,11 @@
         "id": "rp-310-t-two-source-check",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-s-research",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
