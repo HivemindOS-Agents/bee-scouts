@@ -1,19 +1,20 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-15T19:45:34.840Z",
+  "at": "2026-12-15T22:38:29.762Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-l-beast-harness-config-check",
     "rp-411-t-hive-research-receipt-lint",
     "rp-411-s-build-tool",
+    "rp-411-s-research",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
     "failing: hive-research-receipt-lint x2",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -179,7 +180,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 396,
+        "observations": 414,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -207,7 +208,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 356
+        "seen": 374
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -875,7 +876,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 393,
+        "observations": 411,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1000,56 +1001,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-411-s-research",
-      "artifact": "research",
-      "kind": "step:research",
-      "state": "RELEASED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
-      "runner": null,
-      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "provider",
-      "firstFailureAt": "2026-12-04T02:08:57.502Z",
-      "lastObservedAt": "2026-12-12T23:24:18.907Z",
-      "counters": {
-        "observations": 26,
-        "failedAttempts": 3,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a research step ended done (research-20799:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:192:1797117805984:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-411/blob/main/work/research-20799-0bc7ff94-1e6b-431b-8682-01b2e6a31fc6-192-1797117805984-bcbe",
-      "escalation": null,
-      "lastTryAt": "2026-12-12T23:24:18.907Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "research-20799:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:192:1797117805984:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c@steps-2026-11-30",
-      "regressed": {
-        "at": "2026-12-12T23:22:25.899Z",
-        "input": "steps-2026-11-30",
-        "was": "research-20791:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:37:1796365388755:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-12T23:24:18.907Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-411/blob/main/work/research-20799-0bc7ff94-1e6b-431b-8682-01b2e6a31fc6-192-1797117805984-bcbe",
-        "ranAt": "2026-12-12T23:24:18.907Z",
-        "judgeId": "research-20799:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:192:1797117805984:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-12T23:22:25.899Z",
-      "reopenOn": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
-    },
-    {
       "id": "rp-411-t-dataset-dedup-check",
       "artifact": "dataset-dedup-check",
       "kind": "selfTest",
@@ -1061,7 +1012,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 227,
+        "observations": 245,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1089,7 +1040,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 227
+        "seen": 245
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1209,7 +1160,7 @@
       "firstFailureAt": "2026-12-14T18:34:11.950Z",
       "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 110,
+        "observations": 128,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1244,7 +1195,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 58,
+        "observations": 76,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1279,7 +1230,7 @@
       "firstFailureAt": "2026-12-15T15:35:34.000Z",
       "lastObservedAt": "2026-12-15T16:09:32.000Z",
       "counters": {
-        "observations": 18,
+        "observations": 36,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1301,7 +1252,7 @@
         "id": "f2262fb4f",
         "check": "ok cli bad-label exit# fail",
         "field": null,
-        "seen": 18
+        "seen": 36
       },
       "reopenOn": "2026-12-16T16:09:32.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1320,7 +1271,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-15T19:21:12.329Z",
       "counters": {
-        "observations": 557,
+        "observations": 593,
         "failedAttempts": 9,
         "consecutive": 1,
         "sameCause": 1,
@@ -1361,9 +1312,9 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-15T19:44:03.203Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 21,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1376,9 +1327,50 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T19:44:03.203Z",
+      "lastTryAt": "2026-12-15T16:41:49.290Z",
       "receiver": null,
       "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-411-s-research",
+      "artifact": "research",
+      "kind": "step:research",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Nothing came of it: it could read only 1 of the pages it found, too few to write from.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T02:08:57.502Z",
+      "lastObservedAt": "2026-12-15T22:37:04.890Z",
+      "counters": {
+        "observations": 28,
+        "failedAttempts": 4,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T22:37:04.890Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-15T22:37:04.890Z",
+        "input": "steps-2026-11-30",
+        "was": "research-20799:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:192:1797117805984:bcbe8721-aaf3-47fc-bbe6-a70ade366f0c@steps-2026-11-30"
+      },
+      "recurredAt": "2026-12-15T22:37:04.890Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1497,10 +1489,16 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T16:24:28.038Z",
+  "computersAt": "2026-12-15T22:25:20.412Z",
   "rateLimits": {
     "day": "2026-12-15",
     "hosts": [
+      {
+        "host": "github.com",
+        "today": 7,
+        "week": 7,
+        "rising": true
+      },
       {
         "host": "huggingface.co",
         "today": 0,
@@ -1689,6 +1687,11 @@
         "id": "rp-411-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-s-research",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
