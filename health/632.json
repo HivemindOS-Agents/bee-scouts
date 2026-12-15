@@ -1,21 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T21:04:12.896Z",
-  "step": {
-    "id": "hl-632-t-fd28bf11",
-    "kind": "selfTest",
-    "tool": "opp-632-364",
-    "play": "build",
-    "action": "Make the self-test of tools/opp-632-364/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-15T21:04:12.896Z"
-  },
+  "at": "2026-12-15T21:21:57.147Z",
+  "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
+    "rp-632-s-build-tool",
     "failing: opp-632-364 x3",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1243,7 +1237,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 79,
+        "observations": 80,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1265,56 +1259,6 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-15T16:16:09.396Z",
-      "counters": {
-        "observations": 465,
-        "failedAttempts": 14,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 9,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1212); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49586960630)",
-      "escalation": null,
-      "lastTryAt": "2026-12-15T16:16:09.396Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:3a6cf6e569774a39151ca477d65c1114dfa7883327165976651d9be2d09119a0",
-      "regressed": {
-        "at": "2026-12-15T13:42:37.369Z",
-        "input": "sha:8e10ac681b4adeb36647687c940382ea2ebebcbc0ed61c2ea56a0efdb39542ae",
-        "was": "sha:4b122aeebeeedf93fd322cc807b67532d6badd7604377d70566453fa1408daf4"
-      },
-      "closedAt": "2026-12-15T16:16:09.396Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49586960630",
-        "ranAt": "2026-12-15T16:16:09.396Z",
-        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1212"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-15T13:42:37.369Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-t-conflict-marker-page",
@@ -1369,6 +1313,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: GOAL.md (its write did not land in the repository).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-15T21:05:24.054Z",
+      "counters": {
+        "observations": 467,
+        "failedAttempts": 15,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 10,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T21:05:24.054Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-15T21:05:24.054Z",
+        "input": "sha:46ee0a1325ec855966b5c937ea88c0c9bedd490ebd80c3bac258381002bcc923",
+        "was": "sha:3a6cf6e569774a39151ca477d65c1114dfa7883327165976651d9be2d09119a0"
+      },
+      "recurredAt": "2026-12-15T21:05:24.054Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1452,9 +1437,7 @@
     "elapsedMs": 12351,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D2-undelivered:build-tool"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1619,7 +1602,7 @@
         "tool": "conflict-marker-page",
         "reason": null,
         "commit": null,
-        "at": 1797368555180
+        "at": 1797368680792
       }
     ]
   },
@@ -1677,6 +1660,11 @@
         "id": "rp-632-t-conflict-marker-page",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
