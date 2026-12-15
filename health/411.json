@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-14T18:36:10.471Z",
+  "at": "2026-12-15T00:08:18.983Z",
   "step": null,
   "reasons": [
     "rp-411-l-hf-jsonl-normalize",
@@ -179,7 +179,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 287,
+        "observations": 310,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -207,7 +207,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 247
+        "seen": 270
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -610,7 +610,7 @@
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 395,
+        "observations": 418,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -686,7 +686,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 369,
+        "observations": 392,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -721,7 +721,7 @@
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 369,
+        "observations": 392,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -816,7 +816,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 284,
+        "observations": 307,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -851,7 +851,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 284,
+        "observations": 307,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -886,7 +886,7 @@
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 230,
+        "observations": 253,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1073,7 +1073,7 @@
       "id": "rp-411-t-dataset-dedup-check",
       "artifact": "dataset-dedup-check",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL jsonl whole dup",
@@ -1081,7 +1081,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 118,
+        "observations": 141,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1095,15 +1095,21 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/dataset-dedup-check/. It stays parked until its files change. Latest cause: FAIL jsonl whole dup\n- 2026-12-13T15:48:19.000Z failed (not yet delivered): FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49129944614]\n- 2026-12-14T00:07:03.000Z failed: FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49182813275]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/dataset-dedup-check/. It stays parked until its files change. Latest cause: FAIL jsonl whole dup\n- 2026-12-13T15:48:19.000Z failed (not yet delivered): FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49129944614]\n- 2026-12-14T00:07:03.000Z failed: FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49182813275]\nEscalated 2026-12-15T00:08:18.176Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-14T00:07:03.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-15T00:08:18.176Z",
+        "returned": "Escalated with its reason: FAIL jsonl whole dup The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-15T00:08:18.176Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 118
+        "seen": 141
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1122,7 +1128,7 @@
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 107,
+        "observations": 130,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1217,7 +1223,7 @@
       "firstFailureAt": "2026-12-14T18:34:11.950Z",
       "lastObservedAt": "2026-12-14T18:34:11.950Z",
       "counters": {
-        "observations": 1,
+        "observations": 24,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1299,22 +1305,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-14T00:05:16.390Z",
+    "at": "2026-12-15T00:08:10.940Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 5,
+    "findingsOpen": 8,
     "top": {
       "check": "D23",
       "subject": "its steps",
-      "detail": "27 steps in the last 48 hours handed the rest of the work to the owner, 11 with no host play in the hour after. The newest: \"md is written by me (host writes it only on a real pass); left for owner/host: run python3 self_test\"."
+      "detail": "29 steps in the last 48 hours handed the rest of the work to the owner, 11 with no host play in the hour after. The newest: \"Left for owner: review host self-test result for dataset-row-checker\"."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3266,
+    "requests": 25,
+    "elapsedMs": 2843,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D2-undelivered:pay-outside",
         "wd-411-D23-owner"
       ],
       "contradictions": []
@@ -1354,15 +1359,15 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-14T16:03:55.524Z",
+  "computersAt": "2026-12-14T22:10:36.907Z",
   "rateLimits": {
-    "day": "2026-12-14",
+    "day": "2026-12-15",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 4,
+        "today": 0,
         "week": 10,
-        "rising": true
+        "rising": false
       }
     ]
   },
@@ -1480,7 +1485,7 @@
         "tool": "dataset-schema-infer",
         "reason": null,
         "commit": null,
-        "at": 1797268257956
+        "at": 1797285268651
       }
     ]
   },
