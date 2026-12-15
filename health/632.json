@@ -1,11 +1,18 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T21:01:51.201Z",
-  "step": null,
+  "at": "2026-12-15T21:04:12.896Z",
+  "step": {
+    "id": "hl-632-t-fd28bf11",
+    "kind": "selfTest",
+    "tool": "opp-632-364",
+    "play": "build",
+    "action": "Make the self-test of tools/opp-632-364/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T21:04:12.896Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
-    "failing: opp-632-364 x2",
+    "failing: opp-632-364 x3",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -543,16 +550,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL t_readme_goal_and_no_network: AssertionError(('README.md', 'opp_check.py'))",
+      "cause": "FAIL t_good_snapshot_clean: AttributeError(\"module 'opp_check' has no attribute 'check_text'\")",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
-      "lastObservedAt": "2026-12-15T20:10:35.000Z",
+      "lastObservedAt": "2026-12-15T20:46:00.000Z",
       "counters": {
-        "observations": 38,
-        "failedAttempts": 5,
-        "consecutive": 3,
+        "observations": 39,
+        "failedAttempts": 6,
+        "consecutive": 4,
         "sameCause": 1,
-        "acknowledgedFailed": 3,
+        "acknowledgedFailed": 4,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -563,14 +570,14 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T20:10:35.000Z",
+      "lastTryAt": "2026-12-15T20:46:00.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f90398d3e",
-        "check": "fail t_readme_goal_and_no_network",
+        "id": "fbf019a19",
+        "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 2
+        "seen": 1
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -1236,7 +1243,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 78,
+        "observations": 79,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1612,7 +1619,7 @@
         "tool": "conflict-marker-page",
         "reason": null,
         "commit": null,
-        "at": 1797367511572
+        "at": 1797368555180
       }
     ]
   },
