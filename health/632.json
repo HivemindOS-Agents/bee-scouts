@@ -1,10 +1,11 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T01:56:06.321Z",
+  "at": "2026-12-15T02:31:18.600Z",
   "step": null,
   "reasons": [
     "rp-632-s-build-tool",
+    "rp-632-t-opp-632-501",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -1268,21 +1269,21 @@
       "id": "rp-632-t-opp-632-501",
       "artifact": "opp-632-501",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "claimed but never committed: tools/opp-632-501/scanner.py (D22)",
-      "causeOf": "provider",
+      "causeOf": "agent",
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
-      "lastObservedAt": "2026-12-15T01:37:37.000Z",
+      "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1290,14 +1291,14 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-15T01:37:37.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-632-501/. It stays parked until its files change. Latest cause: claimed but never committed: tools/opp-632-501/scanner.py (D22)\n- 2026-12-15T01:37:37.000Z failed (not yet delivered): claimed but never committed: tools/opp-632-501/scanner.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49439819250:gates]\n- 2026-12-15T01:57:32.000Z failed (not yet delivered): claimed but never committed: tools/opp-632-501/scanner.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49442640627:gates]",
+      "lastTryAt": "2026-12-15T01:57:32.000Z",
       "receiver": null,
       "suspended": null,
-      "reopenOn": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
+      "reopenOn": "2026-12-16T01:57:32.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1484,7 +1485,6 @@
       "jsonl-window-stats",
       "mt-datacard-lint",
       "mt-frontmatter-lint",
-      "opp-632-450",
       "opp-632-462",
       "opp-632-471",
       "opp-632-472"
@@ -1526,7 +1526,7 @@
         "tool": "opp-632-501",
         "reason": null,
         "commit": null,
-        "at": 1797299650623
+        "at": 1797300856871
       }
     ]
   },
@@ -1582,8 +1582,8 @@
       },
       {
         "id": "rp-632-t-opp-632-501",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
