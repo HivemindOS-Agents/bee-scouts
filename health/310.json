@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-15T21:47:59.596Z",
+  "at": "2026-12-15T23:00:01.701Z",
   "step": {
     "id": "hl-310-t-5e66857a",
     "kind": "selfTest",
@@ -16,7 +16,6 @@
     "rp-310-l-selftest-summary",
     "rp-310-l-backlog-csv-lint",
     "rp-310-t-backlog-inventory-export",
-    "rp-310-s-pay-outside",
     "rp-310-t-two-source-check",
     "failing: backlog-inventory-export x2",
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -595,7 +594,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 443,
+        "observations": 449,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -630,7 +629,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 414,
+        "observations": 420,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -665,7 +664,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 360,
+        "observations": 366,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -700,7 +699,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 304,
+        "observations": 310,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -984,7 +983,7 @@
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 167,
+        "observations": 173,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1129,7 +1128,7 @@
       "firstFailureAt": "2026-12-15T17:06:24.000Z",
       "lastObservedAt": "2026-12-15T17:41:06.000Z",
       "counters": {
-        "observations": 19,
+        "observations": 25,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1151,49 +1150,12 @@
         "id": "f9d4a42be",
         "check": "fail",
         "field": null,
-        "seen": 19
+        "seen": 25
       },
       "reopenOn": "2026-12-16T17:41:06.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-310-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RECURRENCE_DETECTED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service under the cap was used, and the output did not report that none fits while naming the services compared; it only refused the unvetted service.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-10T06:42:39.555Z",
-      "lastObservedAt": "2026-12-15T18:34:36.660Z",
-      "counters": {
-        "observations": 60,
-        "failedAttempts": 3,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1,
-        "policySkips": 3
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-15T18:34:36.660Z",
-      "receiver": null,
-      "suspended": null,
-      "recurredAt": "2026-12-15T18:34:36.660Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-310-t-two-source-check",
@@ -1207,7 +1169,7 @@
       "firstFailureAt": "2026-12-15T04:01:02.000Z",
       "lastObservedAt": "2026-12-15T20:53:56.000Z",
       "counters": {
-        "observations": 6,
+        "observations": 12,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1234,7 +1196,7 @@
         "id": "f14c84ca0",
         "check": "fail",
         "field": null,
-        "seen": 4
+        "seen": 10
       },
       "recurredAt": "2026-12-15T20:53:56.000Z",
       "reopenOn": null,
@@ -1254,7 +1216,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-15T21:46:30.588Z",
       "counters": {
-        "observations": 113,
+        "observations": 119,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1282,6 +1244,39 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-310-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best, horizonpulse.dev, http--forest-gas-station-mainnet--lcj…",
+      "firstFailureAt": "2026-12-15T22:58:38.181Z",
+      "lastObservedAt": "2026-12-15T22:58:38.181Z",
+      "counters": {
+        "observations": 4,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 4
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T22:58:38.181Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T22:58:38.181Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
   "policySkips": [
@@ -1304,6 +1299,13 @@
       "play": "pay-outside",
       "at": "2026-12-15T06:37:37.824Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com). denk.halowerk.com gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-15T22:58:38.181Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, ontarioprotocol.com, x402.opendata.best, horizonpulse.dev, http--forest-gas-station-mainnet--lcj…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1532,11 +1534,6 @@
       {
         "id": "rp-310-t-backlog-inventory-export",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-s-pay-outside",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
