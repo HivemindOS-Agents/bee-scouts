@@ -1,12 +1,13 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-15T05:20:29.401Z",
+  "at": "2026-12-15T05:38:36.216Z",
   "step": null,
   "reasons": [
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: oak-release-check x2",
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -387,21 +388,21 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "disclosure: fail (the top of the README lacks the exact disclosure for Oak)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
-      "lastObservedAt": "2026-12-15T04:30:07.000Z",
+      "lastObservedAt": "2026-12-15T05:04:33.000Z",
       "counters": {
-        "observations": 232,
-        "failedAttempts": 19,
-        "consecutive": 9,
-        "sameCause": 1,
-        "acknowledgedFailed": 9,
+        "observations": 233,
+        "failedAttempts": 20,
+        "consecutive": 10,
+        "sameCause": 2,
+        "acknowledgedFailed": 10,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -409,8 +410,8 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (16 in all, 6 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: FAIL: shipped agent-app.json is exactly thirdParty Oak\n- 2026-12-05T03:19:52.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47472593280]\n- 2026-12-05T09:06:06.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47502438372]\n- 2026-12-05T09:39:00.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47505292865]\n- 2026-12-05T12:22:47.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47519293683]\n- 2026-12-05T14:43:20.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532075010]\nEscalated 2026-12-06T14:55:01.831Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-15T04:30:07.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (20 in all, 10 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: disclosure: fail (the top of the README lacks the exact disclosure for Oak)\n- 2026-12-05T14:43:20.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532075010]\n- 2026-12-07T19:55:01.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47905042579]\n- 2026-12-07T23:39:04.000Z failed: FAIL: summary on ok file is total_entries 3, zero codes [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47946373920]\n- 2026-12-15T04:30:07.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49463479389]\n- 2026-12-15T05:04:33.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49467993343]",
+      "lastTryAt": "2026-12-15T05:04:33.000Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -423,7 +424,7 @@
         "id": "fea9047ec",
         "check": "disclosure",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "originalAssertion": {
         "sha256": "6a96a4a4e4505a539107601bda55d06afad47a7652327372f4ef6213a34e319c",
@@ -438,7 +439,7 @@
         "requeuedAt": "2026-12-05T02:46:29.748Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-16T05:04:33.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1345,13 +1346,13 @@
       "id": "rp-1071-t-tz-offset-rows",
       "artifact": "tz-offset-rows",
       "kind": "selfTest",
-      "state": "RELEASED",
+      "state": "OPEN",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "AssertionError",
+      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T04:12:49.000Z",
-      "lastObservedAt": "2026-12-15T04:47:47.000Z",
+      "lastObservedAt": "2026-12-15T05:20:33.253Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
@@ -1362,44 +1363,27 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-15T04:47:18.318Z"
+        "state": "unknown",
+        "at": null
       },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49465804361)",
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
       "escalation": null,
       "lastTryAt": "2026-12-15T04:47:47.000Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "6e6adc163b7e5afe0c82cfa75518a23687d0fa2a",
-      "fingerprint": {
-        "id": "f0032c3dd",
-        "check": "assertionerror",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-15T04:47:47.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49465804361",
-        "ranAt": "2026-12-15T04:47:47.000Z",
-        "sha": "6e6adc163b7e5afe0c82cfa75518a23687d0fa2a"
-      },
-      "originalAssertion": {
-        "sha256": "b69ccc56712cb0e5060d5aec1f83a139e81b10fbd1f2d3ba687596da493a0d13",
-        "ranAt": "2026-12-15T04:47:47.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-15T04:47:47.000Z",
-        "input": "6e6adc163b7e5afe0c82cfa75518a23687d0fa2a",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49465804361",
-        "verdict": "closed"
+      "testEditHold": {
+        "since": "2026-12-15T05:20:33.253Z",
+        "receipts": [
+          "rp-1071-t-tz-offset-rows--e1"
+        ],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1638,7 +1622,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797311033642
+        "at": 1797312078497
       }
     ]
   },
@@ -1679,6 +1663,11 @@
       },
       {
         "id": "rp-1071-t-selftest-runner-alone",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-tz-offset-rows",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
