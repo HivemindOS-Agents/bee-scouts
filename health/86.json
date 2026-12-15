@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-15T04:07:34.884Z",
+  "at": "2026-12-15T06:00:19.832Z",
   "step": null,
   "reasons": [
     "rp-86-l-status-json",
@@ -276,7 +276,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 270,
+        "observations": 271,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -759,7 +759,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 232,
+        "observations": 233,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -846,7 +846,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 220,
+        "observations": 221,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +881,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 208,
+        "observations": 209,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1066,7 +1066,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 173,
+        "observations": 174,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1221,7 +1221,7 @@
       "firstFailureAt": "2026-12-13T06:21:57.442Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 121,
+        "observations": 122,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1256,7 +1256,7 @@
       "firstFailureAt": "2026-12-13T12:44:04.640Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 105,
+        "observations": 106,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1291,7 +1291,7 @@
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 85,
+        "observations": 86,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1326,7 +1326,7 @@
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 85,
+        "observations": 86,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1412,35 +1412,57 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-22T00:16:58.208Z",
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
+    "refusals": 5,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
+    "unit": "micro-USDC"
+  },
   "computers": [],
   "computersAt": "2026-12-15T02:03:14.558Z",
-  "repo": {
-    "at": "2026-12-14T06:00:22.745Z",
-    "files": 1123,
-    "bytes": 4845040,
-    "code_files": 87,
-    "code_test_files": 36,
-    "code_bytes": 499673,
-    "docs_files": 545,
-    "logs_data_files": 471,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0775,
-    "code_nonmedia_byte_share": 0.1454,
-    "tools": 35,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-13: red · build + live ship 23%, under 50% · 151 commits",
+    "line": "Focus 2026-12-14: red · build + live ship 45%, under 50% · 58 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-07",
-        "verdict": "RED",
-        "commits": 123,
-        "buildShip": 0.45528455284552843
-      },
       {
         "day": "2026-12-08",
         "verdict": "RED",
@@ -1476,8 +1498,33 @@
         "verdict": "RED",
         "commits": 151,
         "buildShip": 0.2251655629139073
+      },
+      {
+        "day": "2026-12-14",
+        "verdict": "RED",
+        "commits": 58,
+        "buildShip": 0.4482758620689655
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 40, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-15T06:00:21.293Z",
+    "files": 1131,
+    "bytes": 4825436,
+    "code_files": 87,
+    "code_test_files": 36,
+    "code_bytes": 499673,
+    "docs_files": 546,
+    "logs_data_files": 478,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0769,
+    "code_nonmedia_byte_share": 0.1463,
+    "tools": 35,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1526,7 +1573,7 @@
         "tool": "readme-verification-check",
         "reason": null,
         "commit": null,
-        "at": 1797303980291
+        "at": 1797311302571
       }
     ]
   },
