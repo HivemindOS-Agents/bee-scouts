@@ -1,15 +1,8 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-15T04:34:35.043Z",
-  "step": {
-    "id": "hl-310-t-5e66857a",
-    "kind": "selfTest",
-    "tool": "two-source-check",
-    "play": "build",
-    "action": "Make the self-test of tools/two-source-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-15T04:34:35.043Z"
-  },
+  "at": "2026-12-15T04:51:54.737Z",
+  "step": null,
   "reasons": [
     "rp-310-l-qwen-backlog-check",
     "rp-310-l-text-json-reconcile-check",
@@ -515,7 +508,7 @@
       "firstFailureAt": "2026-12-10T20:51:37.176Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 450,
+        "observations": 451,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -550,7 +543,7 @@
       "firstFailureAt": "2026-12-05T18:13:34.071Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 454,
+        "observations": 455,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -587,7 +580,7 @@
       "firstFailureAt": "2026-12-11T03:01:53.423Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 426,
+        "observations": 427,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -622,7 +615,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 373,
+        "observations": 374,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -657,7 +650,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 344,
+        "observations": 345,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -692,7 +685,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 290,
+        "observations": 291,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -727,7 +720,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 234,
+        "observations": 235,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -822,7 +815,7 @@
       "firstFailureAt": "2026-12-13T10:23:51.021Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 180,
+        "observations": 181,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -857,7 +850,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 153,
+        "observations": 154,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -892,7 +885,7 @@
       "firstFailureAt": "2026-12-13T16:37:11.107Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 153,
+        "observations": 154,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -993,7 +986,7 @@
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
       "lastObservedAt": "2026-12-14T23:13:49.529Z",
       "counters": {
-        "observations": 97,
+        "observations": 98,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1147,13 +1140,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-15T04:35:25.011Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T04:01:02.000Z",
+      "lastTryAt": "2026-12-15T04:35:25.011Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1385,9 +1378,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/two-source-check/",
         "commit": null,
-        "at": 1797307137744
+        "at": 1797309306455
       }
     ]
   },
