@@ -1,11 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T10:30:59.398Z",
+  "at": "2026-12-15T13:03:12.577Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-s-build-tool",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -1236,7 +1235,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 36,
+        "observations": 46,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1263,17 +1262,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Could not identify the fourth expected problem: tools/opp-632-364/ was not in my listing.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-15T06:32:39.145Z",
+      "lastObservedAt": "2026-12-15T12:28:53.625Z",
       "counters": {
-        "observations": 431,
+        "observations": 441,
         "failedAttempts": 13,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 8,
@@ -1284,16 +1283,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1206); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49540096916)",
       "escalation": null,
-      "lastTryAt": "2026-12-15T06:32:39.145Z",
+      "lastTryAt": "2026-12-15T12:28:53.625Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:4b122aeebeeedf93fd322cc807b67532d6badd7604377d70566453fa1408daf4",
       "regressed": {
         "at": "2026-12-15T06:32:39.145Z",
         "input": "steps-2026-11-30",
         "was": "sha:f3e8ef4bac6dc1d3c984e075dafbdc6b3be521e63bfcbeec915ef951ec4fc02e"
       },
+      "closedAt": "2026-12-15T12:28:53.625Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49540096916",
+        "ranAt": "2026-12-15T12:28:53.625Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1206"
+      },
+      "closedNote": "The closing step ran no test on opp-632-364. Artifact repair rp-632-t-opp-632-364 remained open.",
       "recurredAt": "2026-12-15T06:32:39.145Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1375,7 +1383,9 @@
     "elapsedMs": 12351,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D2-undelivered:build-tool"
+      ],
       "contradictions": []
     }
   },
@@ -1413,7 +1423,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T06:15:03.619Z",
+  "computersAt": "2026-12-15T12:27:33.058Z",
   "rateLimits": {
     "day": "2026-12-15",
     "hosts": [
@@ -1538,10 +1548,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "opp-632-501",
+        "tool": "mt-code-todo-lint",
         "reason": null,
         "commit": null,
-        "at": 1797329625058
+        "at": 1797338768430
       }
     ]
   },
@@ -1593,11 +1603,6 @@
       {
         "id": "rp-632-t-opp-632-501",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
