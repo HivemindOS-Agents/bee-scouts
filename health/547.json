@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-15T00:32:19.922Z",
+  "at": "2026-12-15T00:34:21.137Z",
   "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
@@ -1112,7 +1112,7 @@
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 290,
+        "observations": 291,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1254,7 +1254,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 115,
+        "observations": 116,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1276,7 +1276,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 115
+        "seen": 116
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1295,7 +1295,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 77,
+        "observations": 78,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1330,7 +1330,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-14T19:14:22.904Z",
       "counters": {
-        "observations": 77,
+        "observations": 78,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1365,7 +1365,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-15T00:15:56.065Z",
       "counters": {
-        "observations": 184,
+        "observations": 187,
         "failedAttempts": 6,
         "consecutive": 1,
         "sameCause": 1,
@@ -1401,18 +1401,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
-      "firstFailureAt": "2026-12-14T00:31:56.282Z",
-      "lastObservedAt": "2026-12-14T00:31:56.282Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, agent402.tools, denk.halowerk.com, code.halowerk.com). code.halowerk.com gave no price that matches it…",
+      "firstFailureAt": "2026-12-15T00:32:59.240Z",
+      "lastObservedAt": "2026-12-15T00:32:59.240Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1421,8 +1421,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T00:31:56.282Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T00:31:56.282Z",
+      "lastTryAt": "2026-12-15T00:32:59.240Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T00:32:59.240Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1467,6 +1467,13 @@
       "play": "pay-outside",
       "at": "2026-12-14T00:31:56.282Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-15T00:32:59.240Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, agent402.tools, denk.halowerk.com, code.halowerk.com). code.halowerk.com gave no price that matches it…",
       "filter": "hb141:no-fit"
     },
     {
