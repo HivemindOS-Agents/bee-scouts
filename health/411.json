@@ -1,15 +1,8 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-15T16:07:16.040Z",
-  "step": {
-    "id": "hl-411-t-efadc464",
-    "kind": "selfTest",
-    "tool": "hive-research-receipt-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/hive-research-receipt-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-15T16:07:16.040Z"
-  },
+  "at": "2026-12-15T16:24:30.943Z",
+  "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-l-beast-harness-config-check",
@@ -184,7 +177,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 378,
+        "observations": 379,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -212,7 +205,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 338
+        "seen": 339
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -880,7 +873,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-15T12:48:00.000Z",
       "counters": {
-        "observations": 375,
+        "observations": 376,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1116,7 +1109,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 209,
+        "observations": 210,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1144,7 +1137,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 209
+        "seen": 210
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1264,7 +1257,7 @@
       "firstFailureAt": "2026-12-14T18:34:11.950Z",
       "lastObservedAt": "2026-12-15T12:48:00.000Z",
       "counters": {
-        "observations": 92,
+        "observations": 93,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1299,7 +1292,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-15T12:48:00.000Z",
       "counters": {
-        "observations": 40,
+        "observations": 41,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1343,13 +1336,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-15T16:08:56.836Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T15:35:34.000Z",
+      "lastTryAt": "2026-12-15T16:08:56.836Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1476,7 +1469,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T10:19:09.684Z",
+  "computersAt": "2026-12-15T16:24:28.038Z",
   "rateLimits": {
     "day": "2026-12-15",
     "hosts": [
@@ -1598,9 +1591,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/hive-research-receipt-lint/",
         "commit": null,
-        "at": 1797348848597
+        "at": 1797350874998
       }
     ]
   },
