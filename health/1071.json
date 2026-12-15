@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-15T06:00:19.832Z",
+  "at": "2026-12-15T06:48:05.313Z",
   "step": null,
   "reasons": [
     "failing: oak-release-check x2",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -396,7 +396,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-15T05:04:33.000Z",
       "counters": {
-        "observations": 234,
+        "observations": 239,
         "failedAttempts": 20,
         "consecutive": 10,
         "sameCause": 2,
@@ -424,7 +424,7 @@
         "id": "fea9047ec",
         "check": "disclosure",
         "field": null,
-        "seen": 3
+        "seen": 8
       },
       "originalAssertion": {
         "sha256": "6a96a4a4e4505a539107601bda55d06afad47a7652327372f4ef6213a34e319c",
@@ -1392,18 +1392,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: x402-gateway.blackwoodstate8.workers.dev, flat-rate-llm.kikoribera03.workers.dev, horizonpulse.dev, welt.halowerk.com).",
-      "firstFailureAt": "2026-12-14T19:04:54.541Z",
-      "lastObservedAt": "2026-12-14T19:04:54.541Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: rent.slyd.ai, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
+      "firstFailureAt": "2026-12-15T06:46:44.039Z",
+      "lastObservedAt": "2026-12-15T06:46:44.039Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1412,8 +1412,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T19:04:54.541Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T19:04:54.541Z",
+      "lastTryAt": "2026-12-15T06:46:44.039Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T06:46:44.039Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1432,6 +1432,13 @@
       "play": "pay-outside",
       "at": "2026-12-14T19:04:54.541Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402-gateway.blackwoodstate8.workers.dev, flat-rate-llm.kikoribera03.workers.dev, horizonpulse.dev, welt.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-15T06:46:44.039Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: rent.slyd.ai, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1511,6 +1518,23 @@
     }
   ],
   "computersAt": "2026-12-15T01:15:54.887Z",
+  "repo": {
+    "at": "2026-12-15T06:00:21.652Z",
+    "files": 2956,
+    "bytes": 12117139,
+    "code_files": 255,
+    "code_test_files": 118,
+    "code_bytes": 1466375,
+    "docs_files": 1553,
+    "logs_data_files": 1112,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 11,
+    "code_file_share": 0.0863,
+    "code_nonmedia_byte_share": 0.1602,
+    "tools": 111,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-14: red · build + live ship 39%, under 50% · 198 commits",
     "flagged": true,
@@ -1557,26 +1581,7 @@
         "commits": 198,
         "buildShip": 0.3888888888888889
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 44, 209293 tokens."
-  },
-  "repo": {
-    "at": "2026-12-15T06:00:21.652Z",
-    "files": 2956,
-    "bytes": 12117139,
-    "code_files": 255,
-    "code_test_files": 118,
-    "code_bytes": 1466375,
-    "docs_files": 1553,
-    "logs_data_files": 1112,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 11,
-    "code_file_share": 0.0863,
-    "code_nonmedia_byte_share": 0.1602,
-    "tools": 111,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
