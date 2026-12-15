@@ -1,18 +1,19 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-15T19:19:48.397Z",
+  "at": "2026-12-15T19:32:13.789Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-l-beast-harness-config-check",
     "rp-411-t-hive-research-receipt-lint",
+    "rp-411-s-build-tool",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
     "failing: hive-research-receipt-lint x2",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -178,7 +179,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 393,
+        "observations": 394,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -206,7 +207,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 353
+        "seen": 354
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -874,7 +875,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 390,
+        "observations": 391,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1049,56 +1050,6 @@
       "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
-      "id": "rp-411-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run step build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:208.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-13T11:30:04.190Z",
-      "counters": {
-        "observations": 551,
-        "failedAttempts": 8,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 9,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:210); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49104090810)",
-      "escalation": null,
-      "lastTryAt": "2026-12-13T11:30:04.190Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:5fac08744e7138e86805e543b3d8e60ae27a7903ff21fca681b1cf2fcbf7ed51",
-      "regressed": {
-        "at": "2026-12-13T07:14:33.768Z",
-        "input": "steps-2026-11-30",
-        "was": "sha:80eb07e597bf6b9fb8eb63f93fb8099f1e26b45d435cb19105f34b15bf4edc81"
-      },
-      "closedAt": "2026-12-13T11:30:04.190Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49104090810",
-        "ranAt": "2026-12-13T11:30:04.190Z",
-        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:210"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-13T07:14:33.768Z",
-      "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
-    },
-    {
       "id": "rp-411-t-dataset-dedup-check",
       "artifact": "dataset-dedup-check",
       "kind": "selfTest",
@@ -1110,7 +1061,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 224,
+        "observations": 225,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1138,7 +1089,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 224
+        "seen": 225
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1258,7 +1209,7 @@
       "firstFailureAt": "2026-12-14T18:34:11.950Z",
       "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 107,
+        "observations": 108,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1293,7 +1244,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 55,
+        "observations": 56,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1328,7 +1279,7 @@
       "firstFailureAt": "2026-12-15T15:35:34.000Z",
       "lastObservedAt": "2026-12-15T16:09:32.000Z",
       "counters": {
-        "observations": 15,
+        "observations": 16,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1350,12 +1301,53 @@
         "id": "f2262fb4f",
         "check": "ok cli bad-label exit# fail",
         "field": null,
-        "seen": 15
+        "seen": 16
       },
       "reopenOn": "2026-12-16T16:09:32.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-411-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "INVALID_FORMAT",
+      "runner": null,
+      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T05:27:49.916Z",
+      "lastObservedAt": "2026-12-15T19:21:12.329Z",
+      "counters": {
+        "observations": 553,
+        "failedAttempts": 9,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 10,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T19:21:12.329Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-15T19:21:12.329Z",
+        "input": "sha:19be6d754568467d076f46949aa1f05fc68df5a448ba8e8a71292d2682168e02",
+        "was": "sha:5fac08744e7138e86805e543b3d8e60ae27a7903ff21fca681b1cf2fcbf7ed51"
+      },
+      "recurredAt": "2026-12-15T19:21:12.329Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-411-s-pay-outside",
@@ -1593,7 +1585,7 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797361729274
+        "at": 1797362430661
       }
     ]
   },
@@ -1650,6 +1642,11 @@
       {
         "id": "rp-411-t-hive-research-receipt-lint",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
