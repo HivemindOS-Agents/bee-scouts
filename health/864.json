@@ -1,10 +1,9 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-14T21:40:05.822Z",
+  "at": "2026-12-15T01:31:33.362Z",
   "step": null,
   "reasons": [
-    "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
     "rp-864-l-herdr5799-data-check",
@@ -202,7 +201,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-14T07:53:16.037Z",
       "counters": {
-        "observations": 2489,
+        "observations": 2505,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -232,14 +231,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The post did not go up on Musebook or 1F916, so it does not link the note.",
+      "cause": "Judge gave none for this failed tell-agents step; run https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-share-20261214T221600Z.judgement.json.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
-      "lastObservedAt": "2026-12-13T22:15:34.039Z",
+      "lastObservedAt": "2026-12-14T22:16:04.759Z",
       "counters": {
-        "observations": 2981,
-        "failedAttempts": 13,
-        "consecutive": 13,
+        "observations": 3029,
+        "failedAttempts": 14,
+        "consecutive": 14,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -252,7 +251,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]\nEscalated 2026-12-06T21:09:42.869Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-13T22:15:34.039Z",
+      "lastTryAt": "2026-12-14T22:16:04.759Z",
       "receiver": {
         "who": "HivemindOS host: its step record",
         "by": "rule",
@@ -262,9 +261,9 @@
       },
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-864-t-dsh-tracing-plugin-skeleton",
@@ -501,7 +500,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-14T21:22:41.623Z",
       "counters": {
-        "observations": 475,
+        "observations": 491,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -673,7 +672,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T21:22:41.623Z",
       "counters": {
-        "observations": 325,
+        "observations": 341,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -708,7 +707,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-14T21:22:41.623Z",
       "counters": {
-        "observations": 325,
+        "observations": 341,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -855,7 +854,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-14T21:22:41.623Z",
       "counters": {
-        "observations": 185,
+        "observations": 201,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -950,7 +949,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-14T21:22:41.623Z",
       "counters": {
-        "observations": 158,
+        "observations": 174,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1035,7 +1034,7 @@
       "firstFailureAt": "2026-12-14T15:08:13.438Z",
       "lastObservedAt": "2026-12-14T21:22:41.623Z",
       "counters": {
-        "observations": 27,
+        "observations": 43,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1218,18 +1217,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-14T00:00:00.104Z",
+    "at": "2026-12-15T00:04:20.325Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 7,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 17 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 19 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 2978,
+    "elapsedMs": 2982,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1270,7 +1269,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-14T18:40:15.105Z",
+  "computersAt": "2026-12-15T00:56:17.278Z",
   "repo": {
     "at": "2026-12-14T06:00:21.870Z",
     "files": 768,
@@ -1358,16 +1357,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-12",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797115518475
-      },
-      {
         "day": "2026-12-13",
         "eligible": true,
         "why": null,
@@ -1383,9 +1372,19 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/herdr-5799-dataset-check/",
+        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797274688540
+        "at": 1797284447296
+      },
+      {
+        "day": "2026-12-15",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797297219092
       }
     ]
   },
@@ -1401,8 +1400,8 @@
       },
       {
         "id": "rp-864-s-tell-agents",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
