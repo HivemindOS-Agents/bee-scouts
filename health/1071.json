@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-15T11:06:08.115Z",
+  "at": "2026-12-15T13:11:58.242Z",
   "step": null,
   "reasons": [
     "failing: oak-release-check x2",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -396,7 +396,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-15T05:04:33.000Z",
       "counters": {
-        "observations": 257,
+        "observations": 265,
         "failedAttempts": 20,
         "consecutive": 10,
         "sameCause": 2,
@@ -424,7 +424,7 @@
         "id": "fea9047ec",
         "check": "disclosure",
         "field": null,
-        "seen": 26
+        "seen": 34
       },
       "originalAssertion": {
         "sha256": "6a96a4a4e4505a539107601bda55d06afad47a7652327372f4ef6213a34e319c",
@@ -1590,11 +1590,14 @@
   },
   "publishable": {
     "tools": [
+      "artifacts-inventory",
+      "byte-size-rows",
+      "duration-parse-rows",
+      "epoch-secs-rows",
       "folder-alone-selftest-runner",
-      "http-status-rows",
-      "tz-abbr-rows",
-      "tz-names-rows",
-      "tzdata-rows"
+      "hex-color-rows",
+      "slugify-rows",
+      "tz-abbr-rows"
     ],
     "rejectedPlans": 0
   },
@@ -1633,7 +1636,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797331751080
+        "at": 1797339303527
       }
     ]
   },
