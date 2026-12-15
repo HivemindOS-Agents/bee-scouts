@@ -1,14 +1,14 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T19:51:25.878Z",
+  "at": "2026-12-15T20:09:15.070Z",
   "step": {
-    "id": "hl-632-t-26e82cc9",
+    "id": "hl-632-t-fd28bf11",
     "kind": "selfTest",
-    "tool": "conflict-marker-page",
+    "tool": "opp-632-364",
     "play": "build",
-    "action": "Make the self-test of tools/conflict-marker-page/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-15T19:51:25.878Z"
+    "action": "Make the self-test of tools/opp-632-364/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T20:09:15.070Z"
   },
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -549,16 +549,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL t_bad_snapshot_four_problems: AssertionError([\"aeon.yml schedule 0: bad cron 'not a cron'\", 'aeon.yml schedule 1: duplicate name dup', 'skills/demo-skill/SKILL.md: unclosed front matter'])",
+      "cause": "FAIL t_readme_goal_and_no_network: AssertionError(('README.md', 'UNTESTED'))",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
-      "lastObservedAt": "2026-12-05T07:17:03.000Z",
+      "lastObservedAt": "2026-12-15T19:35:02.000Z",
       "counters": {
-        "observations": 36,
-        "failedAttempts": 3,
-        "consecutive": 1,
+        "observations": 37,
+        "failedAttempts": 4,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -569,14 +569,14 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-05T07:17:03.000Z",
+      "lastTryAt": "2026-12-15T19:35:02.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f93cb55b5",
-        "check": "fail t_bad_snapshot_four_problems",
+        "id": "f90398d3e",
+        "check": "fail t_readme_goal_and_no_network",
         "field": null,
-        "seen": 13
+        "seen": 1
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -1242,7 +1242,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 74,
+        "observations": 75,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1613,7 +1613,7 @@
         "tool": "conflict-marker-page",
         "reason": null,
         "commit": null,
-        "at": 1797363231179
+        "at": 1797364360381
       }
     ]
   },
