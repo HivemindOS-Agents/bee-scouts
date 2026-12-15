@@ -1,8 +1,15 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-15T18:36:03.826Z",
-  "step": null,
+  "at": "2026-12-15T21:26:43.826Z",
+  "step": {
+    "id": "hl-310-t-5e66857a",
+    "kind": "selfTest",
+    "tool": "two-source-check",
+    "play": "build",
+    "action": "Make the self-test of tools/two-source-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T21:26:43.826Z"
+  },
   "reasons": [
     "rp-310-l-backlog-hf-export",
     "rp-310-l-selftest-run-record",
@@ -10,6 +17,7 @@
     "rp-310-l-backlog-csv-lint",
     "rp-310-t-backlog-inventory-export",
     "rp-310-s-pay-outside",
+    "rp-310-t-two-source-check",
     "failing: backlog-inventory-export x2",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -630,7 +638,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 429,
+        "observations": 440,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -665,7 +673,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 400,
+        "observations": 411,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -700,7 +708,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 346,
+        "observations": 357,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -735,7 +743,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 290,
+        "observations": 301,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1019,7 +1027,7 @@
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
       "lastObservedAt": "2026-12-15T17:39:34.204Z",
       "counters": {
-        "observations": 153,
+        "observations": 164,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1153,66 +1161,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-310-t-two-source-check",
-      "artifact": "two-source-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: sample failures 2",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-15T04:01:02.000Z",
-      "lastObservedAt": "2026-12-15T04:36:01.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-15T04:35:25.011Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49464260319)",
-      "escalation": null,
-      "lastTryAt": "2026-12-15T04:36:01.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "a6366e5f03952d14f407b46e61aafba93f731c2e",
-      "fingerprint": {
-        "id": "f14c84ca0",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-15T04:36:01.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49464260319",
-        "ranAt": "2026-12-15T04:36:01.000Z",
-        "sha": "a6366e5f03952d14f407b46e61aafba93f731c2e"
-      },
-      "originalAssertion": {
-        "sha256": null,
-        "ranAt": "2026-12-15T04:36:01.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-15T04:36:01.000Z",
-        "input": "a6366e5f03952d14f407b46e61aafba93f731c2e",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49464260319",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-310-t-backlog-inventory-export",
       "artifact": "backlog-inventory-export",
       "kind": "selfTest",
@@ -1224,7 +1172,7 @@
       "firstFailureAt": "2026-12-15T17:06:24.000Z",
       "lastObservedAt": "2026-12-15T17:41:06.000Z",
       "counters": {
-        "observations": 5,
+        "observations": 16,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1246,7 +1194,7 @@
         "id": "f9d4a42be",
         "check": "fail",
         "field": null,
-        "seen": 5
+        "seen": 16
       },
       "reopenOn": "2026-12-16T17:41:06.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1265,7 +1213,7 @@
       "firstFailureAt": "2026-12-10T06:42:39.555Z",
       "lastObservedAt": "2026-12-15T18:34:36.660Z",
       "counters": {
-        "observations": 46,
+        "observations": 57,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1289,6 +1237,53 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-310-t-two-source-check",
+      "artifact": "two-source-check",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: sample one failure (undocumented)",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-15T04:01:02.000Z",
+      "lastObservedAt": "2026-12-15T20:53:56.000Z",
+      "counters": {
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T20:53:56.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-15T20:53:56.000Z",
+        "input": "1cf38c0fad26a4b8f0977e7441e018c2e80034af",
+        "was": "a6366e5f03952d14f407b46e61aafba93f731c2e"
+      },
+      "fingerprint": {
+        "id": "f14c84ca0",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "recurredAt": "2026-12-15T20:53:56.000Z",
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "policySkips": [
@@ -1490,9 +1485,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/backlog-inventory-export/",
+        "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797356415748
+        "at": 1797367966201
       }
     ]
   },
@@ -1544,6 +1539,11 @@
       {
         "id": "rp-310-s-pay-outside",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-t-two-source-check",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
