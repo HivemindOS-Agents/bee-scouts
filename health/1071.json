@@ -1,10 +1,9 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-15T14:45:07.185Z",
+  "status": "degraded",
+  "at": "2026-12-15T14:47:44.939Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-duration-rows",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
@@ -1394,17 +1393,17 @@
       "id": "rp-1071-t-duration-rows",
       "artifact": "duration-rows",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "AssertionError: (2, '', 'usage: duration_rows.py [-h] [--text TEXT] [--json] [path]\\nduration_rows.py: error: argument --text: expected one argument\\n')",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T13:53:43.000Z",
-      "lastObservedAt": "2026-12-15T13:53:43.000Z",
+      "lastObservedAt": "2026-12-15T14:29:06.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1415,16 +1414,35 @@
         "at": "2026-12-15T14:28:38.935Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49563329204)",
       "escalation": null,
-      "lastTryAt": "2026-12-15T14:28:38.935Z",
+      "lastTryAt": "2026-12-15T14:29:06.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "24b61211242aec603f51c0bbb86cc65b5c82a094",
       "fingerprint": {
         "id": "fd083759d",
         "check": "assertionerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-15T14:29:06.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49563329204",
+        "ranAt": "2026-12-15T14:29:06.000Z",
+        "sha": "24b61211242aec603f51c0bbb86cc65b5c82a094"
+      },
+      "originalAssertion": {
+        "sha256": "933eba90ca36bf85f7854c004a47acfc314ce432074d6c5107b41dd391845f79",
+        "ranAt": "2026-12-15T14:29:06.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-15T14:29:06.000Z",
+        "input": "24b61211242aec603f51c0bbb86cc65b5c82a094",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49563329204",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1634,6 +1652,7 @@
       "artifacts-inventory",
       "byte-size-rows",
       "duration-parse-rows",
+      "duration-rows",
       "epoch-secs-rows",
       "folder-alone-selftest-runner",
       "folder-selftest-runner",
@@ -1679,7 +1698,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797344883296
+        "at": 1797345957813
       }
     ]
   },
@@ -1727,11 +1746,6 @@
         "id": "rp-1071-t-tz-offset-rows",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-t-duration-rows",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
