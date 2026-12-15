@@ -1,10 +1,9 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-14T20:33:50.925Z",
+  "at": "2026-12-15T01:32:16.555Z",
   "step": null,
   "reasons": [
-    "rp-1071-l-errno-rows",
     "rp-1071-s-build-tool",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -536,10 +535,10 @@
       "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "disclosure: fail (the top of the README lacks the exact disclosure for Texel)",
+      "cause": "Re-judged 2026-12-14 22:28 UTC: its runner passed at a946aca (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49408911778), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-05T03:36:45.000Z",
-      "lastObservedAt": "2026-12-09T04:25:14.000Z",
+      "lastObservedAt": "2026-12-14T22:28:37.000Z",
       "counters": {
         "observations": 65,
         "failedAttempts": 14,
@@ -573,14 +572,20 @@
       },
       "originalAssertion": {
         "sha256": "7b93d6d90d2eced4eae5ad47898f6e144830e94552bdd5491c5fb2f94d8d083c",
-        "ranAt": "2026-12-06T14:23:18.000Z",
+        "ranAt": "2026-12-14T22:28:37.000Z",
         "passed": false
       },
       "testEditHold": {
         "since": "2026-12-05T11:15:51.000Z",
         "receipts": [],
-        "requeuedAt": "2026-12-05T13:38:15.510Z",
+        "requeuedAt": "2026-12-14T22:28:37.000Z",
         "peerAskedAt": null
+      },
+      "rejudged": {
+        "at": "2026-12-14T22:28:37.000Z",
+        "input": "a946aca1ddffda7ad2274f8a94183370f38e9788",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49408911778",
+        "verdict": "held"
       },
       "reopenOn": "2026-12-10T04:25:14.000Z",
       "cause_code": "test-edit-green",
@@ -1282,17 +1287,17 @@
       "id": "rp-1071-l-errno-rows",
       "artifact": "errno-rows",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: tried, didn't hold · #411 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
-      "lastObservedAt": "2026-12-14T19:02:15.393Z",
+      "lastObservedAt": "2026-12-15T01:15:55.365Z",
       "counters": {
-        "observations": 352,
+        "observations": 370,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1303,11 +1308,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-13T06:16:21.261Z",
+      "lastTryAt": "2026-12-15T01:15:55.365Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T01:15:55.365Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-15T01:15:55.365Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1377,7 +1388,7 @@
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
       "lastObservedAt": "2026-12-14T20:17:19.362Z",
       "counters": {
-        "observations": 359,
+        "observations": 378,
         "failedAttempts": 11,
         "consecutive": 1,
         "sameCause": 1,
@@ -1465,22 +1476,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-14T00:16:51.878Z",
+    "at": "2026-12-15T00:06:02.205Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
       "detail": "Its repair of oak-release-check has 18 failed attempts, 8 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 3380,
+    "requests": 23,
+    "elapsedMs": 4152,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-1071-D2-undelivered:pay-outside"
+        "wd-1071-D22-tools/mt-data-ndjson-stats/ndjson_stats.py"
       ],
       "contradictions": []
     }
@@ -1538,18 +1549,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-14T19:02:13.996Z",
-  "rateLimits": {
-    "day": "2026-12-14",
-    "hosts": [
-      {
-        "host": "api.cdp.coinbase.com",
-        "today": 0,
-        "week": 1,
-        "rising": false
-      }
-    ]
-  },
+  "computersAt": "2026-12-15T01:15:54.887Z",
   "repo": {
     "at": "2026-12-14T06:00:21.897Z",
     "files": 2900,
@@ -1623,8 +1623,8 @@
       "mime-type-rows",
       "stdlib-module-rows",
       "tz-names-rows",
-      "tzdata-rows",
-      "zoneinfo-rows"
+      "tz-offset-rows",
+      "tzdata-rows"
     ],
     "rejectedPlans": 0
   },
@@ -1701,11 +1701,6 @@
         "id": "rp-1071-t-signal-rows",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-l-errno-rows",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       },
       {
         "id": "rp-1071-t-selftest-runner-alone",
