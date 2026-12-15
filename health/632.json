@@ -1,8 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T19:33:00.726Z",
-  "step": null,
+  "at": "2026-12-15T19:51:25.878Z",
+  "step": {
+    "id": "hl-632-t-26e82cc9",
+    "kind": "selfTest",
+    "tool": "conflict-marker-page",
+    "play": "build",
+    "action": "Make the self-test of tools/conflict-marker-page/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T19:51:25.878Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1235,7 +1242,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 73,
+        "observations": 74,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1312,19 +1319,19 @@
       "id": "rp-632-t-conflict-marker-page",
       "artifact": "conflict-marker-page",
       "kind": "selfTest",
-      "state": "OPEN",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e1). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
+      "cause": "FAIL app_scan_file_logic",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T15:58:18.000Z",
-      "lastObservedAt": "2026-12-15T17:08:28.025Z",
+      "lastObservedAt": "2026-12-15T19:16:57.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 1,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1335,9 +1342,15 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T19:16:21.761Z",
+      "lastTryAt": "2026-12-15T19:16:57.000Z",
       "receiver": null,
       "suspended": null,
+      "fingerprint": {
+        "id": "fc0ff7bd5",
+        "check": "fail app_scan_file_logic",
+        "field": null,
+        "seen": 1
+      },
       "testEditHold": {
         "since": "2026-12-15T17:08:28.025Z",
         "receipts": [
@@ -1560,7 +1573,6 @@
       "jsonl-window-stats",
       "mt-code-line-stats",
       "mt-code-todo-lint",
-      "opp-632-462",
       "opp-632-471",
       "opp-632-472"
     ],
@@ -1601,7 +1613,7 @@
         "tool": "conflict-marker-page",
         "reason": null,
         "commit": null,
-        "at": 1797362190358
+        "at": 1797363231179
       }
     ]
   },
