@@ -1,12 +1,20 @@
 {
   "agent": "1071",
-  "status": "degraded",
-  "at": "2026-12-15T13:51:45.810Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-15T14:27:22.637Z",
+  "step": {
+    "id": "hl-1071-t-ce509005",
+    "kind": "selfTest",
+    "tool": "duration-rows",
+    "play": "build",
+    "action": "Make the self-test of tools/duration-rows/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T14:27:22.637Z"
+  },
   "reasons": [
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-t-duration-rows",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1390,6 +1398,47 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-1071-t-duration-rows",
+      "artifact": "duration-rows",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: (2, '', 'usage: duration_rows.py [-h] [--text TEXT] [--json] [path]\\nduration_rows.py: error: argument --text: expected one argument\\n')",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-15T13:53:43.000Z",
+      "lastObservedAt": "2026-12-15T13:53:43.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T13:53:43.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fd083759d",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1594,10 +1643,10 @@
       "duration-parse-rows",
       "epoch-secs-rows",
       "folder-alone-selftest-runner",
+      "folder-selftest-runner",
       "hex-color-rows",
       "semver-rows",
       "slugify-rows",
-      "tz-abbr-rows",
       "url-query-rows"
     ],
     "rejectedPlans": 0
@@ -1637,7 +1686,7 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797341703864
+        "at": 1797342743997
       }
     ]
   },
@@ -1685,6 +1734,11 @@
         "id": "rp-1071-t-tz-offset-rows",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-duration-rows",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
