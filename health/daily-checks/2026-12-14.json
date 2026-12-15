@@ -1,0 +1,35 @@
+{
+  "day": "2026-12-14",
+  "at": "2026-12-15T00:30:19.759Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#310: pass, skipped: its health loop holds this step to tools/pre-edit-test-replay/",
+        "#411: pass, app wrap of tools/dataset-schema-infer/",
+        "#547: pass, app wrap of tools/repair-log-rows/",
+        "#864: pass, skipped: its health loop holds this step to tools/herdr-5799-dataset-check/",
+        "#1071: pass, skipped: the app it started in tools/zoneinfo-rows/ in the last 7 days has its files (one new app a week)"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-13 33 alarms, 2026-12-14 48"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
