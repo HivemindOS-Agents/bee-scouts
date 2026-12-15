@@ -1,13 +1,21 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-15T11:52:31.292Z",
-  "step": null,
+  "at": "2026-12-15T17:39:35.882Z",
+  "step": {
+    "id": "hl-310-t-52d9411e",
+    "kind": "selfTest",
+    "tool": "backlog-inventory-export",
+    "play": "build",
+    "action": "Make the self-test of tools/backlog-inventory-export/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T17:39:33.083Z"
+  },
   "reasons": [
     "rp-310-l-backlog-hf-export",
     "rp-310-l-selftest-run-record",
     "rp-310-l-selftest-summary",
     "rp-310-l-backlog-csv-lint",
+    "rp-310-t-backlog-inventory-export",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -627,7 +635,7 @@
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
       "lastObservedAt": "2026-12-15T11:35:12.545Z",
       "counters": {
-        "observations": 402,
+        "observations": 424,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -662,7 +670,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-15T11:35:12.545Z",
       "counters": {
-        "observations": 373,
+        "observations": 395,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -697,7 +705,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-15T11:35:12.545Z",
       "counters": {
-        "observations": 319,
+        "observations": 341,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -732,7 +740,7 @@
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
       "lastObservedAt": "2026-12-15T11:35:12.545Z",
       "counters": {
-        "observations": 263,
+        "observations": 285,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1016,7 +1024,7 @@
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
       "lastObservedAt": "2026-12-15T11:35:12.545Z",
       "counters": {
-        "observations": 126,
+        "observations": 148,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1210,6 +1218,47 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-310-t-backlog-inventory-export",
+      "artifact": "backlog-inventory-export",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: ARTIFACTS.md exists",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-15T17:06:24.000Z",
+      "lastObservedAt": "2026-12-15T17:06:24.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T17:06:24.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f9d4a42be",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1329,7 +1378,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T11:35:07.526Z",
+  "computersAt": "2026-12-15T17:39:33.083Z",
   "repo": {
     "at": "2026-12-15T06:00:21.100Z",
     "files": 751,
@@ -1399,7 +1448,6 @@
     "tools": [
       "backlog-csv-lint",
       "backlog-hf-export",
-      "backlog-inventory-export",
       "fixture-parity",
       "hf-dataset-publish-check",
       "inference-license-dataset",
@@ -1445,7 +1493,7 @@
         "tool": null,
         "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797329241843
+        "at": 1797354322246
       }
     ]
   },
@@ -1487,6 +1535,11 @@
       {
         "id": "rp-310-l-backlog-csv-lint",
         "cause_code": "lab-mismatch",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-t-backlog-inventory-export",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
