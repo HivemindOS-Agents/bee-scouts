@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T01:53:33.075Z",
+  "at": "2026-12-15T01:56:06.321Z",
   "step": null,
   "reasons": [
     "rp-632-s-build-tool",
@@ -1265,6 +1265,41 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-632-t-opp-632-501",
+      "artifact": "opp-632-501",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "claimed but never committed: tools/opp-632-501/scanner.py (D22)",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-15T01:37:37.000Z",
+      "lastObservedAt": "2026-12-15T01:37:37.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T01:37:37.000Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1491,7 +1526,7 @@
         "tool": "opp-632-501",
         "reason": null,
         "commit": null,
-        "at": 1797298632733
+        "at": 1797299650623
       }
     ]
   },
@@ -1544,6 +1579,11 @@
         "id": "rp-632-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-opp-632-501",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
