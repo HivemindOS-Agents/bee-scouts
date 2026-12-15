@@ -1,8 +1,15 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-15T06:48:05.313Z",
-  "step": null,
+  "at": "2026-12-15T07:20:43.565Z",
+  "step": {
+    "id": "hl-1071-t-f6c8a552",
+    "kind": "selfTest",
+    "tool": "tz-offset-rows",
+    "play": "build",
+    "action": "Make the check of tools/tz-offset-rows/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-15T07:20:40.231Z"
+  },
   "reasons": [
     "failing: oak-release-check x2",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -396,7 +403,7 @@
       "firstFailureAt": "2026-12-02T21:47:04.000Z",
       "lastObservedAt": "2026-12-15T05:04:33.000Z",
       "counters": {
-        "observations": 239,
+        "observations": 241,
         "failedAttempts": 20,
         "consecutive": 10,
         "sameCause": 2,
@@ -424,7 +431,7 @@
         "id": "fea9047ec",
         "check": "disclosure",
         "field": null,
-        "seen": 8
+        "seen": 10
       },
       "originalAssertion": {
         "sha256": "6a96a4a4e4505a539107601bda55d06afad47a7652327372f4ef6213a34e319c",
@@ -1377,7 +1384,7 @@
         "receipts": [
           "rp-1071-t-tz-offset-rows--e1"
         ],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-15T07:20:38.980Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1517,7 +1524,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-15T01:15:54.887Z",
+  "computersAt": "2026-12-15T07:20:40.231Z",
   "repo": {
     "at": "2026-12-15T06:00:21.652Z",
     "files": 2956,
