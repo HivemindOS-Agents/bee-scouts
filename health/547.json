@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-15T00:34:21.137Z",
+  "at": "2026-12-15T03:27:34.091Z",
   "step": null,
   "reasons": [
     "rp-547-l-checkbox-space-lint",
@@ -11,9 +11,9 @@
     "rp-547-s-build-tool",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1110,9 +1110,9 @@
       "cause": "HiveOS Evidence Lab: the tool checkbox-space-lint is claimed (README: self-test passes) but its proof bundle at 9183c72: tried, didn't hold · #310 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T18:23:40.932Z",
-      "lastObservedAt": "2026-12-14T19:14:22.904Z",
+      "lastObservedAt": "2026-12-15T01:27:47.307Z",
       "counters": {
-        "observations": 291,
+        "observations": 302,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1246,7 +1246,7 @@
       "id": "rp-547-t-final-newline-lint",
       "artifact": "final-newline-lint",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: fixture-finding-count",
@@ -1254,7 +1254,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 116,
+        "observations": 127,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1268,15 +1268,21 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/final-newline-lint/. It stays parked until its files change. Latest cause: FAIL: fixture-finding-count\n- 2026-12-14T02:26:12.000Z failed (not yet delivered): FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49198342084]\n- 2026-12-14T03:21:12.000Z failed: FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49204672611]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/final-newline-lint/. It stays parked until its files change. Latest cause: FAIL: fixture-finding-count\n- 2026-12-14T02:26:12.000Z failed (not yet delivered): FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49198342084]\n- 2026-12-14T03:21:12.000Z failed: FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49204672611]\nEscalated 2026-12-15T03:27:34.091Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-14T03:21:12.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-15T03:27:34.091Z",
+        "returned": "Escalated with its reason: FAIL: fixture-finding-count The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-15T03:27:34.091Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 116
+        "seen": 127
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1293,9 +1299,9 @@
       "cause": "HiveOS Evidence Lab: the tool duplicate-heading-lint is claimed (README: self-test passes) but its proof bundle at 410e4db: tried, didn't hold · #411 could not re-run it on 2026-12-14.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
-      "lastObservedAt": "2026-12-14T19:14:22.904Z",
+      "lastObservedAt": "2026-12-15T01:27:47.307Z",
       "counters": {
-        "observations": 78,
+        "observations": 89,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1328,9 +1334,9 @@
       "cause": "HiveOS Evidence Lab: the tool fence-close-lint is claimed (README: self-test passes) but its proof bundle at cfcbd82: tried, didn't hold · #310 could not re-run it on 2026-12-14.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
-      "lastObservedAt": "2026-12-14T19:14:22.904Z",
+      "lastObservedAt": "2026-12-15T01:27:47.307Z",
       "counters": {
-        "observations": 78,
+        "observations": 89,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1365,7 +1371,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-15T00:15:56.065Z",
       "counters": {
-        "observations": 187,
+        "observations": 220,
         "failedAttempts": 6,
         "consecutive": 1,
         "sameCause": 1,
@@ -1547,7 +1553,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-14T19:14:21.606Z",
+  "computersAt": "2026-12-15T01:27:46.701Z",
   "repo": {
     "at": "2026-12-14T06:00:22.480Z",
     "files": 3427,
@@ -1668,7 +1674,7 @@
         "tool": "fence-close-lint",
         "reason": null,
         "commit": null,
-        "at": 1797293727425
+        "at": 1797301172129
       }
     ]
   },
