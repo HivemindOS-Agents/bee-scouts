@@ -1,10 +1,9 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T02:31:18.600Z",
+  "at": "2026-12-15T02:52:10.250Z",
   "step": null,
   "reasons": [
-    "rp-632-s-build-tool",
     "rp-632-t-opp-632-501",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -1228,17 +1227,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "v}\\n' passes instead of reporting 'p…",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-13T21:37:02.516Z",
+      "lastObservedAt": "2026-12-15T02:32:59.197Z",
       "counters": {
         "observations": 413,
         "failedAttempts": 12,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 7,
@@ -1249,16 +1248,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1201); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49447666040)",
       "escalation": null,
-      "lastTryAt": "2026-12-13T21:37:02.516Z",
+      "lastTryAt": "2026-12-15T02:32:59.197Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:f3e8ef4bac6dc1d3c984e075dafbdc6b3be521e63bfcbeec915ef951ec4fc02e",
       "regressed": {
         "at": "2026-12-13T19:20:19.745Z",
         "input": "sha:98161bd3c22fa7d2e9a27f1793d04f24adfbd42d46c295e977b73054b3cd6aab",
         "was": "sha:bd31b28ce3727172b4ce1c63d58750c7bd7b90b181b48ab255fcda92cc7c97f7"
       },
+      "closedAt": "2026-12-15T02:32:59.197Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49447666040",
+        "ranAt": "2026-12-15T02:32:59.197Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1201"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-13T19:20:19.745Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1277,7 +1285,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 4,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1361,7 +1369,9 @@
     "elapsedMs": 12351,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D2-undelivered:build-tool"
+      ],
       "contradictions": []
     }
   },
@@ -1483,6 +1493,7 @@
   "publishable": {
     "tools": [
       "jsonl-window-stats",
+      "mt-code-todo-lint",
       "mt-datacard-lint",
       "mt-frontmatter-lint",
       "opp-632-462",
@@ -1526,7 +1537,7 @@
         "tool": "opp-632-501",
         "reason": null,
         "commit": null,
-        "at": 1797300856871
+        "at": 1797303010432
       }
     ]
   },
@@ -1574,11 +1585,6 @@
         "id": "rp-632-t-mt-jsonl-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-632-t-opp-632-501",
