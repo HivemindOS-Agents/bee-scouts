@@ -1,12 +1,12 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T21:42:19.338Z",
+  "at": "2026-12-15T22:00:18.662Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-s-build-tool",
-    "failing: opp-632-364 x4",
+    "failing: opp-632-364 x5",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -541,21 +541,21 @@
       "id": "rp-632-t-opp-632-364",
       "artifact": "opp-632-364",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL t_good_snapshot_clean: AssertionError()",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
-      "lastObservedAt": "2026-12-15T21:05:59.000Z",
+      "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 40,
-        "failedAttempts": 7,
-        "consecutive": 5,
-        "sameCause": 1,
-        "acknowledgedFailed": 5,
+        "observations": 41,
+        "failedAttempts": 8,
+        "consecutive": 6,
+        "sameCause": 2,
+        "acknowledgedFailed": 6,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -563,15 +563,15 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-15T21:05:59.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (8 in all, 6 after it was delivered) on the self-test of tools/opp-632-364/. It stays parked until its files change. Latest cause: FAIL t_good_snapshot_clean: AssertionError()\n- 2026-12-15T19:35:02.000Z failed: FAIL t_readme_goal_and_no_network: AssertionError(('README.md', 'UNTESTED')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49628856666]\n- 2026-12-15T20:10:35.000Z failed: FAIL t_readme_goal_and_no_network: AssertionError(('README.md', 'opp_check.py')) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49636131270]\n- 2026-12-15T20:46:00.000Z failed: FAIL t_good_snapshot_clean: AttributeError(\"module 'opp_check' has no attribute 'check_text'\") [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49643285243]\n- 2026-12-15T21:05:59.000Z failed: FAIL t_good_snapshot_clean: AssertionError() [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49647212017]\n- 2026-12-15T21:26:19.000Z failed: FAIL t_good_snapshot_clean: AssertionError() [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49651273947]",
+      "lastTryAt": "2026-12-15T21:26:19.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -579,7 +579,7 @@
         "requeuedAt": "2026-12-05T07:15:43.224Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-16T21:26:19.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1237,7 +1237,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 82,
+        "observations": 83,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1326,7 +1326,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-15T21:05:24.054Z",
       "counters": {
-        "observations": 473,
+        "observations": 476,
         "failedAttempts": 15,
         "consecutive": 1,
         "sameCause": 1,
@@ -1559,7 +1559,6 @@
   "publishable": {
     "tools": [
       "drop-conflict-scan",
-      "jsonl-window-stats",
       "mt-code-line-stats",
       "mt-code-todo-lint",
       "opp-632-471",
@@ -1602,7 +1601,7 @@
         "tool": "conflict-marker-page",
         "reason": null,
         "commit": null,
-        "at": 1797369872301
+        "at": 1797370984749
       }
     ]
   },
