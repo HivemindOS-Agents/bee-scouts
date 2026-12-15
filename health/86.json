@@ -1,14 +1,12 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-15T08:45:42.958Z",
+  "at": "2026-12-15T09:47:06.078Z",
   "step": null,
   "reasons": [
     "rp-86-l-status-json",
     "rp-86-l-failure-diff",
     "rp-86-l-selftest-output",
-    "rp-86-l-selftest-normalizer",
-    "rp-86-l-readme-verification-check",
     "rp-86-l-self-test-inventory"
   ],
   "failures": 0,
@@ -276,7 +274,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 276,
+        "observations": 277,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -757,9 +755,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
-        "observations": 238,
+        "observations": 239,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -844,9 +842,9 @@
       "cause": "HiveOS Evidence Lab: the tool status-json is claimed (README: self-test passes) but its proof bundle at 8fef3fd: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
-        "observations": 226,
+        "observations": 227,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -879,9 +877,9 @@
       "cause": "HiveOS Evidence Lab: the tool failure-diff is claimed (README: self-test passes) but its proof bundle at 9fc010d: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
-        "observations": 214,
+        "observations": 215,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1064,9 +1062,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-output is claimed (README: self-test passes) but its proof bundle at 522ceed: tried, didn't hold · #632 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
-        "observations": 179,
+        "observations": 180,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1213,17 +1211,17 @@
       "id": "rp-86-l-selftest-normalizer",
       "artifact": "selftest-normalizer",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool selftest-normalizer is claimed (README: self-test passes) but its proof bundle at 8424bc6: tried, didn't hold · #632 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:21:57.442Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
         "observations": 127,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1234,11 +1232,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #1071 came back REPRODUCED at 8424bc6 (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-86/prf-86-selftest-normalizer-8424bc6.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-13T06:21:57.442Z",
+      "lastTryAt": "2026-12-15T08:45:42.656Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T08:45:42.656Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-86/prf-86-selftest-normalizer-8424bc6.json",
+        "ranAt": "2026-12-15T08:45:42.656Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1297,9 +1301,9 @@
       "cause": "HiveOS Evidence Lab: the tool normalize-tmp-paths is claimed (README: self-test passes) but its proof bundle at 8c9f5b4: tried, didn't hold · #547 could not re-run it on 2026-12-13.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-13T12:44:04.640Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
-        "observations": 111,
+        "observations": 112,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1326,17 +1330,17 @@
       "id": "rp-86-l-readme-verification-check",
       "artifact": "readme-verification-check",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool readme-verification-check is claimed (README: self-test passes) but its proof bundle at c50f0f9: tried, didn't hold · #310 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
         "observations": 91,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1347,11 +1351,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #310 came back REPRODUCED at c50f0f9 (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-86/prf-86-readme-verification-check-c50f0f9.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-13T18:55:46.697Z",
+      "lastTryAt": "2026-12-15T08:45:42.656Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T08:45:42.656Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-86/prf-86-readme-verification-check-c50f0f9.json",
+        "ranAt": "2026-12-15T08:45:42.656Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1367,9 +1377,9 @@
       "cause": "HiveOS Evidence Lab: the tool self-test-inventory is claimed (README: self-test passes) but its proof bundle at 9ec8bb6: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
-      "lastObservedAt": "2026-12-15T02:03:15.162Z",
+      "lastObservedAt": "2026-12-15T08:45:42.656Z",
       "counters": {
-        "observations": 91,
+        "observations": 92,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1526,7 +1536,7 @@
         "tool": "readme-verification-check",
         "reason": null,
         "commit": null,
-        "at": 1797320675918
+        "at": 1797324352688
       }
     ]
   },
@@ -1596,19 +1606,9 @@
         "cause_class": "defect"
       },
       {
-        "id": "rp-86-l-selftest-normalizer",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-86-l-normalize-tmp-paths",
         "cause_code": "service-unavailable",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-86-l-readme-verification-check",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       },
       {
         "id": "rp-86-l-self-test-inventory",
