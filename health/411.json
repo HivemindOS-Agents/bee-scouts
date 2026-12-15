@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-15T16:40:34.568Z",
+  "at": "2026-12-15T19:19:48.397Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -178,7 +178,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 380,
+        "observations": 393,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -206,7 +206,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 340
+        "seen": 353
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -872,9 +872,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-trending-audit is claimed (README: self-test passes) but its proof bundle at e1ed53b: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
-      "lastObservedAt": "2026-12-15T12:48:00.000Z",
+      "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 377,
+        "observations": 390,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1110,7 +1110,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 211,
+        "observations": 224,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1138,7 +1138,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 211
+        "seen": 224
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1256,9 +1256,9 @@
       "cause": "HiveOS Evidence Lab: the tool beast-harness-config-check is claimed (README: self-test passes) but its proof bundle at 7644246: tried, didn't hold · #632 could not re-run it on 2026-12-14.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T18:34:11.950Z",
-      "lastObservedAt": "2026-12-15T12:48:00.000Z",
+      "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 94,
+        "observations": 107,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1291,9 +1291,9 @@
       "cause": "HiveOS Evidence Lab: the tool dataset-dedup-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#547), today · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
-      "lastObservedAt": "2026-12-15T12:48:00.000Z",
+      "lastObservedAt": "2026-12-15T18:55:30.476Z",
       "counters": {
-        "observations": 42,
+        "observations": 55,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1328,7 +1328,7 @@
       "firstFailureAt": "2026-12-15T15:35:34.000Z",
       "lastObservedAt": "2026-12-15T16:09:32.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 15,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1350,7 +1350,7 @@
         "id": "f2262fb4f",
         "check": "ok cli bad-label exit# fail",
         "field": null,
-        "seen": 2
+        "seen": 15
       },
       "reopenOn": "2026-12-16T16:09:32.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1553,7 +1553,6 @@
       "dataset-schema-infer",
       "hf-benchmark-catalog",
       "hf-dataset-export",
-      "hf-jsonl-normalize",
       "hf-tool-inventory",
       "superqode-workbench-check"
     ],
@@ -1592,9 +1591,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/hive-research-receipt-lint/",
+        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797350874998
+        "at": 1797361729274
       }
     ]
   },
