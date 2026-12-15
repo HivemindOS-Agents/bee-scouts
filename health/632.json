@@ -1,17 +1,18 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T20:09:15.070Z",
+  "at": "2026-12-15T20:26:32.176Z",
   "step": {
-    "id": "hl-632-t-fd28bf11",
+    "id": "hl-632-t-26e82cc9",
     "kind": "selfTest",
-    "tool": "opp-632-364",
+    "tool": "conflict-marker-page",
     "play": "build",
-    "action": "Make the self-test of tools/opp-632-364/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-15T20:09:15.070Z"
+    "action": "Make the self-test of tools/conflict-marker-page/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-15T20:26:32.176Z"
   },
   "reasons": [
     "rp-632-t-opp-632-501",
+    "failing: conflict-marker-page x2",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -1242,7 +1243,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 75,
+        "observations": 76,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1322,16 +1323,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL app_scan_file_logic",
+      "cause": "HivemindOS: this self-test exited 0 without importing or starting any of the tool's own code, so it does not count. Import or run the tool on its sample data and compare what comes out.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T15:58:18.000Z",
-      "lastObservedAt": "2026-12-15T19:16:57.000Z",
+      "lastObservedAt": "2026-12-15T19:53:12.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 1,
+        "observations": 3,
+        "failedAttempts": 3,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1342,12 +1343,12 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T19:16:57.000Z",
+      "lastTryAt": "2026-12-15T19:53:12.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "fc0ff7bd5",
-        "check": "fail app_scan_file_logic",
+        "id": "f2ca64f34",
+        "check": "hivemindos",
         "field": null,
         "seen": 1
       },
@@ -1613,7 +1614,7 @@
         "tool": "conflict-marker-page",
         "reason": null,
         "commit": null,
-        "at": 1797364360381
+        "at": 1797365389318
       }
     ]
   },
