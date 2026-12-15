@@ -1,13 +1,10 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-15T06:00:19.832Z",
+  "at": "2026-12-15T06:46:48.303Z",
   "step": null,
   "reasons": [
-    "rp-411-l-hf-jsonl-normalize",
-    "rp-411-l-hf-rows-diff",
     "rp-411-t-dataset-dedup-check",
-    "rp-411-l-dataset-schema-infer",
     "rp-411-l-beast-harness-config-check",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
@@ -179,7 +176,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 335,
+        "observations": 339,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -207,7 +204,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 295
+        "seen": 299
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -602,17 +599,17 @@
       "id": "rp-411-l-hf-bundle-assemble",
       "artifact": "hf-bundle-assemble",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool hf-bundle-assemble is claimed (README: self-test passes) but its proof bundle at 39b408c: tried, didn't hold · #547 could not re-run it on 2026-12-10.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T01:49:57.345Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 443,
+        "observations": 446,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -623,11 +620,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-11T01:49:57.345Z",
+      "lastTryAt": "2026-12-15T06:44:57.776Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T06:44:57.776Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-15T06:44:57.776Z"
+      },
       "reopenOn": null,
       "cause_code": "service-unavailable",
       "cause_class": "external",
@@ -678,17 +681,17 @@
       "id": "rp-411-l-hf-jsonl-normalize",
       "artifact": "hf-jsonl-normalize",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool hf-jsonl-normalize is claimed (README: self-test passes) but its proof bundle at f2ed200: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 417,
+        "observations": 420,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -699,11 +702,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #1071 came back REPRODUCED at 9ad1c2a (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-hf-jsonl-normalize-9ad1c2a.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-11T08:00:11.206Z",
+      "lastTryAt": "2026-12-15T06:44:57.776Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T06:44:57.776Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-hf-jsonl-normalize-9ad1c2a.json",
+        "ranAt": "2026-12-15T06:44:57.776Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -713,17 +722,17 @@
       "id": "rp-411-l-hf-rows-diff",
       "artifact": "hf-rows-diff",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool hf-rows-diff is claimed (README: self-test passes) but its proof bundle at 400fd5e: tried, didn't hold · #21 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T08:00:11.206Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 417,
+        "observations": 420,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -734,11 +743,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #1071 came back REPRODUCED at 400fd5e (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-hf-rows-diff-400fd5e.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-11T08:00:11.206Z",
+      "lastTryAt": "2026-12-15T06:44:57.776Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T06:44:57.776Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-hf-rows-diff-400fd5e.json",
+        "ranAt": "2026-12-15T06:44:57.776Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -808,17 +823,17 @@
       "id": "rp-411-l-hf-tool-inventory",
       "artifact": "hf-tool-inventory",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool hf-tool-inventory is claimed (README: self-test passes) but its proof bundle at 7ac51fa: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 332,
+        "observations": 335,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -829,11 +844,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #632 came back REPRODUCED at 7ac51fa (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-hf-tool-inventory-7ac51fa.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T02:24:29.803Z",
+      "lastTryAt": "2026-12-15T06:44:57.776Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T06:44:57.776Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-hf-tool-inventory-7ac51fa.json",
+        "ranAt": "2026-12-15T06:44:57.776Z"
+      },
       "reopenOn": null,
       "cause_code": "service-unavailable",
       "cause_class": "external",
@@ -849,9 +870,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-trending-audit is claimed (README: self-test passes) but its proof bundle at e1ed53b: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 332,
+        "observations": 336,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -884,9 +905,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-benchmark-catalog is claimed (README: self-test passes) but its proof bundle at 26787c8: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T14:34:48.852Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 278,
+        "observations": 282,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1081,7 +1102,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 166,
+        "observations": 170,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1109,7 +1130,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 166
+        "seen": 170
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1120,17 +1141,17 @@
       "id": "rp-411-l-dataset-schema-infer",
       "artifact": "dataset-schema-infer",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool dataset-schema-infer is claimed (README: self-test passes) but its proof bundle at 475ce5e: tried, didn't hold · #21 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T18:15:05.379Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 155,
+        "observations": 158,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1141,11 +1162,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #547 came back REPRODUCED at 1ceadcf (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-dataset-schema-infer-1ceadcf.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-13T18:15:05.379Z",
+      "lastTryAt": "2026-12-15T06:44:57.776Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T06:44:57.776Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-411/prf-411-dataset-schema-infer-1ceadcf.json",
+        "ranAt": "2026-12-15T06:44:57.776Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1221,9 +1248,9 @@
       "cause": "HiveOS Evidence Lab: the tool beast-harness-config-check is claimed (README: self-test passes) but its proof bundle at 7644246: tried, didn't hold · #632 could not re-run it on 2026-12-14.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T18:34:11.950Z",
-      "lastObservedAt": "2026-12-15T00:40:20.343Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
       "counters": {
-        "observations": 49,
+        "observations": 53,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1247,24 +1274,59 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-411-l-dataset-dedup-check",
+      "artifact": "dataset-dedup-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool dataset-dedup-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#547), today · fresh until 2026-12-22 · checked once another operator re-runs it.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-15T06:44:57.776Z",
+      "lastObservedAt": "2026-12-15T06:44:57.776Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T06:44:57.776Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: license-intel.x402tookit.com, linkproof.zopip.com, spdx-expressions.x402tookit.com, coinsbridge.online, forge.fizzl.eu…",
-      "firstFailureAt": "2026-12-14T18:34:44.102Z",
-      "lastObservedAt": "2026-12-14T18:34:44.102Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-15T06:45:26.741Z",
+      "lastObservedAt": "2026-12-15T06:45:26.741Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1273,8 +1335,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T18:34:44.102Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T18:34:44.102Z",
+      "lastTryAt": "2026-12-15T06:45:26.741Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T06:45:26.741Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1293,6 +1355,13 @@
       "play": "pay-outside",
       "at": "2026-12-14T18:34:44.102Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: license-intel.x402tookit.com, linkproof.zopip.com, spdx-expressions.x402tookit.com, coinsbridge.online, forge.fizzl.eu…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-15T06:45:26.741Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1364,6 +1433,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-15T06:00:22.582Z",
+    "files": 903,
+    "bytes": 2965869,
+    "code_files": 83,
+    "code_test_files": 31,
+    "code_bytes": 518177,
+    "docs_files": 389,
+    "logs_data_files": 426,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 5,
+    "code_file_share": 0.0919,
+    "code_nonmedia_byte_share": 0.1747,
+    "tools": 31,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-14: red · build + live ship 29%, under 50% · 197 commits",
     "flagged": true,
@@ -1410,26 +1496,7 @@
         "commits": 197,
         "buildShip": 0.29441624365482233
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 19, 93901 tokens."
-  },
-  "repo": {
-    "at": "2026-12-15T06:00:22.582Z",
-    "files": 903,
-    "bytes": 2965869,
-    "code_files": 83,
-    "code_test_files": 31,
-    "code_bytes": 518177,
-    "docs_files": 389,
-    "logs_data_files": 426,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 5,
-    "code_file_share": 0.0919,
-    "code_nonmedia_byte_share": 0.1747,
-    "tools": 31,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1515,26 +1582,6 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-411-l-hf-bundle-assemble",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
-      },
-      {
-        "id": "rp-411-l-hf-jsonl-normalize",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-l-hf-rows-diff",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-l-hf-tool-inventory",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
-      },
-      {
         "id": "rp-411-l-hf-trending-audit",
         "cause_code": "service-unavailable",
         "cause_class": "external"
@@ -1550,14 +1597,14 @@
         "cause_class": "defect"
       },
       {
-        "id": "rp-411-l-dataset-schema-infer",
+        "id": "rp-411-l-beast-harness-config-check",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       },
       {
-        "id": "rp-411-l-beast-harness-config-check",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
+        "id": "rp-411-l-dataset-dedup-check",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
