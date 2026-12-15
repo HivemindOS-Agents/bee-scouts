@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-15T06:43:29.323Z",
+  "at": "2026-12-15T08:45:42.958Z",
   "step": null,
   "reasons": [
     "rp-86-l-status-json",
@@ -276,7 +276,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 274,
+        "observations": 276,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -759,7 +759,7 @@
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 236,
+        "observations": 238,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -846,7 +846,7 @@
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 224,
+        "observations": 226,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -881,7 +881,7 @@
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 212,
+        "observations": 214,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1066,7 +1066,7 @@
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 177,
+        "observations": 179,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1221,7 +1221,7 @@
       "firstFailureAt": "2026-12-13T06:21:57.442Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 125,
+        "observations": 127,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1245,6 +1245,49 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-86-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service under $1 was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T07:46:24.414Z",
+      "lastObservedAt": "2026-12-13T08:33:14.536Z",
+      "counters": {
+        "observations": 30,
+        "failedAttempts": 3,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: code; compared: www.x402financialdata.com).",
+      "escalation": null,
+      "lastTryAt": "2026-12-13T06:24:38.292Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261213T083307Z",
+      "closedAt": "2026-12-13T08:33:14.536Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261213T083307Z",
+        "ranAt": "2026-12-13T08:33:14.536Z"
+      },
+      "recurredAt": "2026-12-13T06:24:38.292Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-86-l-normalize-tmp-paths",
       "artifact": "normalize-tmp-paths",
       "kind": "lab",
@@ -1256,7 +1299,7 @@
       "firstFailureAt": "2026-12-13T12:44:04.640Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 109,
+        "observations": 111,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1291,7 +1334,7 @@
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 89,
+        "observations": 91,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1326,7 +1369,7 @@
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
       "counters": {
-        "observations": 89,
+        "observations": 91,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1348,51 +1391,8 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-86-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: www.x402financialdata.com).",
-      "firstFailureAt": "2026-12-13T08:33:14.536Z",
-      "lastObservedAt": "2026-12-13T08:33:14.536Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-13T08:33:14.536Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-15T08:33:14.536Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-86-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-13T08:33:14.536Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: www.x402financialdata.com).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-15T00:00:46.228Z",
     "version": "watchdog-v1",
@@ -1413,7 +1413,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T02:03:14.558Z",
+  "computersAt": "2026-12-15T08:45:41.970Z",
   "repo": {
     "at": "2026-12-15T06:00:21.293Z",
     "files": 1131,
@@ -1526,7 +1526,7 @@
         "tool": "readme-verification-check",
         "reason": null,
         "commit": null,
-        "at": 1797315075756
+        "at": 1797320675918
       }
     ]
   },
