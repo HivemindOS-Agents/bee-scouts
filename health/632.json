@@ -1,13 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-15T02:52:10.250Z",
+  "at": "2026-12-15T04:18:28.834Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1285,7 +1285,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 4,
+        "observations": 10,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1315,18 +1315,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com, paket.halowerk.com).",
-      "firstFailureAt": "2026-12-14T06:14:36.633Z",
-      "lastObservedAt": "2026-12-14T06:14:36.633Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
+      "firstFailureAt": "2026-12-15T04:17:00.787Z",
+      "lastObservedAt": "2026-12-15T04:17:00.787Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1335,8 +1335,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T06:14:36.633Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-16T06:14:36.633Z",
+      "lastTryAt": "2026-12-15T04:17:00.787Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T04:17:00.787Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1348,6 +1348,13 @@
       "play": "pay-outside",
       "at": "2026-12-14T06:14:36.633Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com, paket.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-15T04:17:00.787Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1537,7 +1544,7 @@
         "tool": "opp-632-501",
         "reason": null,
         "commit": null,
-        "at": 1797303010432
+        "at": 1797303174540
       }
     ]
   },
