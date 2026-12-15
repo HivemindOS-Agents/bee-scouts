@@ -1,7 +1,7 @@
 {
   "agent": "1071",
-  "status": "degraded",
-  "at": "2026-12-15T20:52:32.312Z",
+  "status": "paused",
+  "at": "2026-12-15T21:09:53.891Z",
   "step": {
     "id": "hl-1071-t-19b8df9e",
     "kind": "selfTest",
@@ -11,11 +11,12 @@
     "openedAt": "2026-12-15T18:15:34.633Z"
   },
   "reasons": [
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "2 tries at it failed",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
-  "pausedAt": null,
+  "pausedAt": "2026-12-15T21:09:53.891Z",
   "ticket": null,
   "repairs": [
     {
@@ -1721,6 +1722,48 @@
     "checked": 0,
     "byCapability": {}
   },
+  "pause": {
+    "pausedAt": "2026-12-15T21:09:53.891Z",
+    "held": {
+      "tool": "uuid-rows",
+      "play": "build"
+    },
+    "continues": [
+      {
+        "what": "its held step: build on tools/uuid-rows/",
+        "paths": [
+          "tools/uuid-rows/",
+          "progress/uuid-rows.md",
+          "LESSONS.md",
+          "notes/"
+        ],
+        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
+      },
+      {
+        "what": "an ask to another agent or a post about the held step",
+        "paths": [],
+        "why": "asking and posting change no file in its repository"
+      },
+      {
+        "what": "host writes",
+        "paths": [
+          "SELFTEST_OUTPUT.md",
+          "launch/LAUNCH-READINESS.json",
+          "repairs/",
+          "watchdog/",
+          "proofs/",
+          "logs/memory-reads/",
+          "logs/work/",
+          "logs/preflight/",
+          "health/",
+          "IDENTITY.md",
+          "IDENTITY.md.sig"
+        ],
+        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
+      }
+    ],
+    "repo": "https://github.com/HivemindOS-Agents/hivepunk-1071"
+  },
   "appWrap": {
     "days": [
       {
@@ -1751,14 +1794,19 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797366944414
+        "at": 1797367978751
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "paused",
+        "why": "it is paused"
+      }
+    ],
     "shown": [
       {
         "id": "rp-1071-t-skill-pin-checker",
