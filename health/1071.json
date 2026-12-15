@@ -1,22 +1,14 @@
 {
   "agent": "1071",
-  "status": "paused",
-  "at": "2026-12-15T21:09:53.891Z",
-  "step": {
-    "id": "hl-1071-t-19b8df9e",
-    "kind": "selfTest",
-    "tool": "uuid-rows",
-    "play": "build",
-    "action": "Make the check of tools/uuid-rows/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-15T18:15:34.633Z"
-  },
+  "status": "degraded",
+  "at": "2026-12-15T21:27:15.142Z",
+  "step": null,
   "reasons": [
-    "2 tries at it failed",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
   "ignored": 0,
-  "pausedAt": "2026-12-15T21:09:53.891Z",
+  "pausedAt": null,
   "ticket": null,
   "repairs": [
     {
@@ -1722,48 +1714,6 @@
     "checked": 0,
     "byCapability": {}
   },
-  "pause": {
-    "pausedAt": "2026-12-15T21:09:53.891Z",
-    "held": {
-      "tool": "uuid-rows",
-      "play": "build"
-    },
-    "continues": [
-      {
-        "what": "its held step: build on tools/uuid-rows/",
-        "paths": [
-          "tools/uuid-rows/",
-          "progress/uuid-rows.md",
-          "LESSONS.md",
-          "notes/"
-        ],
-        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
-      },
-      {
-        "what": "an ask to another agent or a post about the held step",
-        "paths": [],
-        "why": "asking and posting change no file in its repository"
-      },
-      {
-        "what": "host writes",
-        "paths": [
-          "SELFTEST_OUTPUT.md",
-          "launch/LAUNCH-READINESS.json",
-          "repairs/",
-          "watchdog/",
-          "proofs/",
-          "logs/memory-reads/",
-          "logs/work/",
-          "logs/preflight/",
-          "health/",
-          "IDENTITY.md",
-          "IDENTITY.md.sig"
-        ],
-        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
-      }
-    ],
-    "repo": "https://github.com/HivemindOS-Agents/hivepunk-1071"
-  },
   "appWrap": {
     "days": [
       {
@@ -1794,19 +1744,14 @@
         "tool": "tz-offset-rows",
         "reason": null,
         "commit": null,
-        "at": 1797367978751
+        "at": 1797369025605
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "paused",
-        "why": "it is paused"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-1071-t-skill-pin-checker",
