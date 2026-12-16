@@ -1,24 +1,17 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T09:09:13.133Z",
-  "step": {
-    "id": "hl-632-t-abb3087d",
-    "kind": "selfTest",
-    "tool": "env-file-check",
-    "play": "build",
-    "action": "Make the self-test of tools/env-file-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-16T09:09:13.133Z"
-  },
+  "at": "2026-12-16T09:26:47.951Z",
+  "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
     "rp-632-s-build-tool",
     "rp-632-t-env-file-check",
     "failing: opp-632-364 x5",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -558,7 +551,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 116,
+        "observations": 117,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -580,7 +573,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 78
+        "seen": 79
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -646,7 +639,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 182,
+        "observations": 183,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -674,7 +667,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 181
+        "seen": 182
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1341,7 +1334,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 32,
+        "observations": 33,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1377,14 +1370,14 @@
       "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: sample.env (file kind .env is not committed by the host).",
+      "cause": "Not committed by the host: sample.env.example (file kind .example is not committed by the host).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-16T08:35:51.500Z",
+      "lastObservedAt": "2026-12-16T09:10:12.134Z",
       "counters": {
-        "observations": 617,
-        "failedAttempts": 18,
-        "consecutive": 1,
+        "observations": 621,
+        "failedAttempts": 19,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 12,
@@ -1397,7 +1390,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T08:35:51.500Z",
+      "lastTryAt": "2026-12-16T09:10:12.134Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1432,13 +1425,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-16T09:10:05.693Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T08:36:20.000Z",
+      "lastTryAt": "2026-12-16T09:10:05.693Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1699,7 +1692,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797410123818
+        "at": 1797412196627
       }
     ]
   },
