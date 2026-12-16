@@ -1,12 +1,11 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T01:37:21.864Z",
+  "at": "2026-12-16T01:39:31.662Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-t-hive-research-receipt-lint",
-    "rp-411-s-build-tool",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
     "failing: hive-research-receipt-lint x2",
@@ -178,7 +177,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 431,
+        "observations": 432,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -206,7 +205,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 391
+        "seen": 392
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -874,7 +873,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 428,
+        "observations": 429,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1010,7 +1009,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 262,
+        "observations": 263,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1038,7 +1037,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 262
+        "seen": 263
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1199,7 +1198,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 93,
+        "observations": 94,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1234,7 +1233,7 @@
       "firstFailureAt": "2026-12-15T15:35:34.000Z",
       "lastObservedAt": "2026-12-15T16:09:32.000Z",
       "counters": {
-        "observations": 53,
+        "observations": 54,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1256,7 +1255,7 @@
         "id": "f2262fb4f",
         "check": "ok cli bad-label exit# fail",
         "field": null,
-        "seen": 53
+        "seen": 54
       },
       "reopenOn": "2026-12-16T16:09:32.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1267,17 +1266,17 @@
       "id": "rp-411-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
-      "lastObservedAt": "2026-12-15T19:21:12.329Z",
+      "lastObservedAt": "2026-12-16T01:26:25.430Z",
       "counters": {
-        "observations": 627,
+        "observations": 629,
         "failedAttempts": 9,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 10,
@@ -1288,16 +1287,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:254); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49692751059)",
       "escalation": null,
-      "lastTryAt": "2026-12-15T19:21:12.329Z",
+      "lastTryAt": "2026-12-16T01:26:25.430Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:04e3ecc6e8c95c727d1548a6a09ca9ffc69debe6bacc8fd38f3ad6a0aa6c2e38",
       "regressed": {
         "at": "2026-12-15T19:21:12.329Z",
         "input": "sha:19be6d754568467d076f46949aa1f05fc68df5a448ba8e8a71292d2682168e02",
         "was": "sha:5fac08744e7138e86805e543b3d8e60ae27a7903ff21fca681b1cf2fcbf7ed51"
       },
+      "closedAt": "2026-12-16T01:26:25.430Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49692751059",
+        "ranAt": "2026-12-16T01:26:25.430Z",
+        "judgeId": "build:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:254"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-15T19:21:12.329Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1316,7 +1324,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-15T19:44:03.203Z",
       "counters": {
-        "observations": 38,
+        "observations": 39,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1473,39 +1481,6 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
   "computersAt": "2026-12-15T22:25:20.412Z",
   "rateLimits": {
@@ -1592,6 +1567,7 @@
   },
   "publishable": {
     "tools": [
+      "aither-fusion-check",
       "beast-harness-config-check",
       "dataset-schema-infer",
       "harness-request-checker",
@@ -1688,11 +1664,6 @@
       {
         "id": "rp-411-t-hive-research-receipt-lint",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       },
       {
