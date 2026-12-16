@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T00:07:41.646Z",
+  "at": "2026-12-16T00:09:41.267Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -549,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 50,
+        "observations": 51,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -571,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 12
+        "seen": 13
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -637,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 116,
+        "observations": 117,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -665,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 115
+        "seen": 116
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1237,7 +1237,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 92,
+        "observations": 93,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1326,7 +1326,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-15T21:05:24.054Z",
       "counters": {
-        "observations": 503,
+        "observations": 506,
         "failedAttempts": 15,
         "consecutive": 1,
         "sameCause": 1,
@@ -1439,6 +1439,39 @@
       "contradictions": []
     }
   },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
   "computers": [],
   "computersAt": "2026-12-15T18:36:52.235Z",
   "rateLimits": {
@@ -1539,16 +1572,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-13",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "opp-632-471",
-        "reason": null,
-        "commit": null,
-        "at": 1797206350881
-      },
-      {
         "day": "2026-12-14",
         "eligible": true,
         "why": null,
@@ -1567,6 +1590,16 @@
         "reason": null,
         "commit": null,
         "at": 1797373135814
+      },
+      {
+        "day": "2026-12-16",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/opp-632-472/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797379667257
       }
     ]
   },
