@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T03:12:03.602Z",
+  "at": "2026-12-16T03:29:39.442Z",
   "step": {
     "id": "hl-632-t-12efea61",
     "kind": "selfTest",
@@ -557,7 +557,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 84,
+        "observations": 85,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -579,7 +579,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 46
+        "seen": 47
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -645,7 +645,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 150,
+        "observations": 151,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -673,7 +673,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 149
+        "seen": 150
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1245,7 +1245,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 126,
+        "observations": 127,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1335,14 +1335,14 @@
       "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
+      "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-16T02:38:09.479Z",
+      "lastObservedAt": "2026-12-16T03:13:06.870Z",
       "counters": {
-        "observations": 573,
-        "failedAttempts": 16,
-        "consecutive": 1,
+        "observations": 576,
+        "failedAttempts": 17,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 11,
@@ -1355,7 +1355,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T02:38:09.479Z",
+      "lastTryAt": "2026-12-16T03:13:06.870Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1381,7 +1381,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T02:38:31.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1390,20 +1390,20 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-16T03:13:03.519Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T02:38:31.000Z",
+      "lastTryAt": "2026-12-16T03:13:03.519Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f9bfa1717",
         "check": "modulenotfounderror",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1654,7 +1654,7 @@
         "tool": "opp-632-512",
         "reason": null,
         "commit": null,
-        "at": 1797388667603
+        "at": 1797390767635
       }
     ]
   },
