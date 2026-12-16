@@ -1,15 +1,12 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T10:01:26.279Z",
+  "at": "2026-12-16T10:19:10.035Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
-    "rp-632-s-build-tool",
-    "rp-632-t-env-file-check",
     "failing: opp-632-364 x5",
-    "failing: env-file-check x2",
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 7,
@@ -552,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 119,
+        "observations": 120,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -574,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 81
+        "seen": 82
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -640,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 185,
+        "observations": 186,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -668,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 184
+        "seen": 185
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1335,7 +1332,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 35,
+        "observations": 36,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1368,17 +1365,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: sample.env.example (file kind .example is not committed by the host).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-16T09:10:12.134Z",
+      "lastObservedAt": "2026-12-16T09:44:51.707Z",
       "counters": {
-        "observations": 629,
+        "observations": 633,
         "failedAttempts": 19,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 12,
@@ -1389,16 +1386,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1250); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49767213826)",
       "escalation": null,
-      "lastTryAt": "2026-12-16T09:10:12.134Z",
+      "lastTryAt": "2026-12-16T09:44:51.707Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:547f1af5f1c200f8296a35cb725855f3c387b8223856166f830a8577d61979f8",
       "regressed": {
         "at": "2026-12-16T08:35:51.500Z",
         "input": "sha:ab747667d606ef91b21f63b8fd6ff6dcbf6aaf2e71f966379b6aab825ec3915f",
         "was": "sha:5a7cc04fec896ee1fc763be3d4fe369a6d284ba5fb27b78c58af28f617cbab4a"
       },
+      "closedAt": "2026-12-16T09:44:51.707Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49767213826",
+        "ranAt": "2026-12-16T09:44:51.707Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1250"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-16T08:35:51.500Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1441,10 +1447,16 @@
         "field": null,
         "seen": 2
       },
+      "testEditHold": {
+        "since": "2026-12-16T09:45:28.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-missing-input",
-      "cause_class": "defect",
-      "cause_line": "A self-test could not find a file or input it needs."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1526,7 +1538,9 @@
     "elapsedMs": 4296,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D2-undelivered:build-tool"
+      ],
       "contradictions": []
     }
   },
@@ -1693,7 +1707,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797414272545
+        "at": 1797415332526
       }
     ]
   },
@@ -1758,14 +1772,9 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-632-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-632-t-env-file-check",
-        "cause_code": "selftest-missing-input",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
