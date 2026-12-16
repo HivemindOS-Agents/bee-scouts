@@ -1,19 +1,12 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T14:31:46.059Z",
-  "step": {
-    "id": "hl-632-t-abb3087d",
-    "kind": "selfTest",
-    "tool": "env-file-check",
-    "play": "build",
-    "action": "Make the self-test of tools/env-file-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-16T14:31:46.059Z"
-  },
+  "at": "2026-12-16T14:49:49.916Z",
+  "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
-    "failing: regex-grep-632 x3",
+    "failing: regex-grep-632 x4",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -649,7 +642,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 194,
+        "observations": 195,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -677,7 +670,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 193
+        "seen": 194
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -903,21 +896,21 @@
       "id": "rp-632-t-regex-grep-632",
       "artifact": "regex-grep-632",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL t_found: AssertionError(['def check_'])",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
-      "lastObservedAt": "2026-12-16T10:56:50.000Z",
+      "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 7,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "observations": 8,
+        "failedAttempts": 3,
+        "consecutive": 3,
+        "sameCause": 2,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -925,15 +918,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-16T10:56:50.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/regex-grep-632/. It stays parked until its files change. Latest cause: FAIL t_found: AssertionError(['def check_'])\n- 2026-12-09T05:55:44.000Z failed (not yet delivered): FAIL t_found: AssertionError({'pattern': 'def\\\\\\\\s+check_', 'ignore_case': False, 'extensions': ['.py', '.md', '.txt', '.js', '.ts', '.html', '.css', '.json'], 'match_count': 0, 'file_count': 0, 'coun [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48239706208]\n- 2026-12-16T10:56:50.000Z failed: FAIL t_found: AssertionError(['def check_']) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49780245907]\n- 2026-12-16T14:15:37.000Z failed: FAIL t_found: AssertionError(['def check_']) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49817192541]",
+      "lastTryAt": "2026-12-16T14:15:37.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 7
+        "seen": 8
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -946,7 +939,7 @@
         "requeuedAt": "2026-12-09T08:47:45.506Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-17T14:15:37.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1344,7 +1337,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 44,
+        "observations": 45,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1725,7 +1718,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797430482199
+        "at": 1797431560719
       }
     ]
   },
