@@ -1,3 +1,3 @@
-# Scorecard, 2026-12-15
+# Scorecard, 2026-12-16
 
 No outside pull request or issue has opened yet. This card starts 14 days after the first one and is rewritten every 14 days.
