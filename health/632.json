@@ -1,11 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T04:07:02.898Z",
+  "at": "2026-12-16T04:57:52.886Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-s-build-tool",
     "rp-632-t-hardcoded-secret-scan",
     "failing: opp-632-364 x5",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -550,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 88,
+        "observations": 97,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -572,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 50
+        "seen": 59
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -638,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 154,
+        "observations": 163,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -666,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 153
+        "seen": 162
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1238,7 +1237,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 130,
+        "observations": 139,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1325,17 +1324,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-16T03:13:06.870Z",
+      "lastObservedAt": "2026-12-16T04:38:58.521Z",
       "counters": {
-        "observations": 585,
+        "observations": 612,
         "failedAttempts": 17,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 11,
@@ -1346,16 +1345,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1239); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49719933435)",
       "escalation": null,
-      "lastTryAt": "2026-12-16T03:13:06.870Z",
+      "lastTryAt": "2026-12-16T04:38:58.521Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:5a7cc04fec896ee1fc763be3d4fe369a6d284ba5fb27b78c58af28f617cbab4a",
       "regressed": {
         "at": "2026-12-16T02:38:09.479Z",
         "input": "sha:78d76a1452b27fc4c985cbe1f750cf91e5ce19dd6ad6bd93244cefd5bd2f3ac7",
         "was": "sha:3c20b5ad7c67c922f5b9d430ba7b1d98b6e88bda360c866bbb5b5152853dce12"
       },
+      "closedAt": "2026-12-16T04:38:58.521Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49719933435",
+        "ranAt": "2026-12-16T04:38:58.521Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1239"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-16T02:38:09.479Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1374,7 +1382,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 4,
+        "observations": 13,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1483,7 +1491,9 @@
     "elapsedMs": 4296,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D2-undelivered:build-tool"
+      ],
       "contradictions": []
     }
   },
@@ -1607,8 +1617,8 @@
       "drop-conflict-scan",
       "mt-code-line-stats",
       "mt-code-todo-lint",
-      "opp-632-471",
-      "opp-632-512"
+      "opp-632-512",
+      "public-card-dataset"
     ],
     "rejectedPlans": 0
   },
@@ -1647,7 +1657,7 @@
         "tool": "opp-632-512",
         "reason": null,
         "commit": null,
-        "at": 1797393916003
+        "at": 1797396960169
       }
     ]
   },
@@ -1655,10 +1665,6 @@
     "rule": "hb130",
     "clear": false,
     "blocking": [
-      {
-        "id": "rp-632-s-build-tool",
-        "why": "an open money, security or identity repair (step-failed)"
-      },
       {
         "id": "rp-632-t-hardcoded-secret-scan",
         "why": "an open money, security or identity repair (selftest-assert-failed)"
