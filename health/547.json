@@ -1,13 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-16T00:53:53.636Z",
+  "at": "2026-12-16T06:00:19.771Z",
   "step": null,
   "reasons": [
     "rp-547-s-propose",
     "rp-547-t-final-newline-lint",
     "rp-547-l-duplicate-heading-lint",
     "rp-547-l-fence-close-lint",
+    "rp-547-s-build-tool",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -632,7 +633,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-15T09:16:17.911Z",
       "counters": {
-        "observations": 95,
+        "observations": 137,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1259,7 +1260,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 188,
+        "observations": 230,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1287,7 +1288,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 188
+        "seen": 230
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1306,7 +1307,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-16T00:11:43.659Z",
       "counters": {
-        "observations": 150,
+        "observations": 192,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1341,7 +1342,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-16T00:11:43.659Z",
       "counters": {
-        "observations": 150,
+        "observations": 192,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1371,14 +1372,14 @@
       "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293.",
+      "cause": "Reported that blank-run-lint's self-test could not be run or inspected from here; no output or exit code exists.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-16T00:13:49.081Z",
+      "lastObservedAt": "2026-12-16T05:22:03.751Z",
       "counters": {
-        "observations": 367,
-        "failedAttempts": 7,
-        "consecutive": 2,
+        "observations": 445,
+        "failedAttempts": 8,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 10,
@@ -1391,7 +1392,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T00:13:49.081Z",
+      "lastTryAt": "2026-12-16T05:22:03.751Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1401,9 +1402,9 @@
       },
       "recurredAt": "2026-12-15T00:15:56.065Z",
       "reopenOn": null,
-      "cause_code": "host-record-gap",
-      "cause_class": "host-cause",
-      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1564,40 +1565,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-16T00:11:41.626Z",
-  "repo": {
-    "at": "2026-12-15T06:00:21.679Z",
-    "files": 3462,
-    "bytes": 15115954,
-    "code_files": 290,
-    "code_test_files": 123,
-    "code_bytes": 1392522,
-    "docs_files": 1856,
-    "logs_data_files": 1273,
-    "media_files": 34,
-    "media_bytes": 3580573,
-    "other_files": 9,
-    "code_file_share": 0.0838,
-    "code_nonmedia_byte_share": 0.1207,
-    "tools": 128,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-14: red · build + live ship 27%, under 50% · 218 commits",
+    "line": "Focus 2026-12-15: green · build + live ship 63% · 116 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-08",
-        "verdict": "RED",
-        "commits": 393,
-        "buildShip": 0.40458015267175573
-      },
       {
         "day": "2026-12-09",
         "verdict": "RED",
@@ -1633,7 +1604,39 @@
         "verdict": "RED",
         "commits": 218,
         "buildShip": 0.26605504587155965
+      },
+      {
+        "day": "2026-12-15",
+        "verdict": "GREEN",
+        "commits": 116,
+        "buildShip": 0.6293103448275862
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 54, 285693 tokens."
+  },
+  "repo": {
+    "at": "2026-12-16T06:00:21.965Z",
+    "files": 3482,
+    "bytes": 16306520,
+    "code_files": 290,
+    "code_test_files": 123,
+    "code_bytes": 1392522,
+    "docs_files": 1861,
+    "logs_data_files": 1286,
+    "media_files": 36,
+    "media_bytes": 4675130,
+    "other_files": 9,
+    "code_file_share": 0.0833,
+    "code_nonmedia_byte_share": 0.1197,
+    "tools": 128,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1684,7 +1687,7 @@
         "tool": "fence-close-lint",
         "reason": null,
         "commit": null,
-        "at": 1797380012411
+        "at": 1797398504776
       }
     ]
   },
@@ -1745,8 +1748,8 @@
       },
       {
         "id": "rp-547-s-build-tool",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
