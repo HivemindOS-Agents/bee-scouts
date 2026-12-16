@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T01:14:15.705Z",
+  "at": "2026-12-16T01:37:21.864Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -178,7 +178,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 429,
+        "observations": 431,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -206,7 +206,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 389
+        "seen": 391
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -874,7 +874,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 426,
+        "observations": 428,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1010,7 +1010,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 260,
+        "observations": 262,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1038,7 +1038,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 260
+        "seen": 262
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1199,7 +1199,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 91,
+        "observations": 93,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1234,7 +1234,7 @@
       "firstFailureAt": "2026-12-15T15:35:34.000Z",
       "lastObservedAt": "2026-12-15T16:09:32.000Z",
       "counters": {
-        "observations": 51,
+        "observations": 53,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1256,7 +1256,7 @@
         "id": "f2262fb4f",
         "check": "ok cli bad-label exit# fail",
         "field": null,
-        "seen": 51
+        "seen": 53
       },
       "reopenOn": "2026-12-16T16:09:32.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1275,7 +1275,7 @@
       "firstFailureAt": "2026-12-07T05:27:49.916Z",
       "lastObservedAt": "2026-12-15T19:21:12.329Z",
       "counters": {
-        "observations": 623,
+        "observations": 627,
         "failedAttempts": 9,
         "consecutive": 1,
         "sameCause": 1,
@@ -1316,7 +1316,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-15T19:44:03.203Z",
       "counters": {
-        "observations": 36,
+        "observations": 38,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1597,7 +1597,6 @@
       "harness-request-checker",
       "hf-benchmark-catalog",
       "hf-dataset-export",
-      "hf-tool-inventory",
       "superqode-workbench-check"
     ],
     "rejectedPlans": 0
@@ -1609,16 +1608,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-13",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/sha256-manifest-check/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797176856440
-      },
       {
         "day": "2026-12-14",
         "eligible": true,
@@ -1638,6 +1627,16 @@
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797362430661
+      },
+      {
+        "day": "2026-12-16",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797384356138
       }
     ]
   },
