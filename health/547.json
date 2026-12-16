@@ -1,16 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-16T15:44:12.891Z",
+  "at": "2026-12-16T19:33:32.516Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-l-final-newline-lint",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -546,16 +546,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "provider",
+      "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-16T09:17:39.381Z",
+      "lastObservedAt": "2026-12-16T18:25:02.897Z",
       "counters": {
-        "observations": 179,
-        "failedAttempts": 8,
-        "consecutive": 8,
+        "observations": 198,
+        "failedAttempts": 10,
+        "consecutive": 10,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -568,13 +568,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T09:17:39.381Z",
+      "lastTryAt": "2026-12-16T18:25:02.897Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-547-l-crlf-lint",
@@ -1195,7 +1195,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 271,
+        "observations": 288,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1223,7 +1223,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 271
+        "seen": 288
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1324,7 +1324,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-16T15:27:40.120Z",
       "counters": {
-        "observations": 552,
+        "observations": 620,
         "failedAttempts": 10,
         "consecutive": 5,
         "sameCause": 2,
@@ -1363,9 +1363,9 @@
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), today · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-16T12:57:09.103Z",
+      "lastObservedAt": "2026-12-16T18:57:59.179Z",
       "counters": {
-        "observations": 146,
+        "observations": 163,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1389,6 +1389,41 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-547-s-research",
+      "artifact": "research",
+      "kind": "step:research",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-16T19:32:04.005Z",
+      "lastObservedAt": "2026-12-16T19:32:04.005Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-16T19:32:04.005Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1556,7 +1591,18 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T12:57:08.105Z",
+  "computersAt": "2026-12-16T18:57:58.571Z",
+  "rateLimits": {
+    "day": "2026-12-16",
+    "hosts": [
+      {
+        "host": "github.com",
+        "today": 7,
+        "week": 7,
+        "rising": true
+      }
+    ]
+  },
   "repo": {
     "at": "2026-12-16T06:00:21.965Z",
     "files": 3482,
@@ -1735,6 +1781,11 @@
         "id": "rp-547-l-final-newline-lint",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-s-research",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-s-publish-dataset",
