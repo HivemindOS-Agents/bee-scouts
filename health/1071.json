@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-16T06:00:19.771Z",
+  "at": "2026-12-16T06:35:51.645Z",
   "step": null,
   "reasons": [
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1641,6 +1641,23 @@
     }
   ],
   "computersAt": "2026-12-16T01:52:24.924Z",
+  "repo": {
+    "at": "2026-12-16T06:00:21.647Z",
+    "files": 3100,
+    "bytes": 12485654,
+    "code_files": 281,
+    "code_test_files": 130,
+    "code_bytes": 1609313,
+    "docs_files": 1632,
+    "logs_data_files": 1151,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 11,
+    "code_file_share": 0.0906,
+    "code_nonmedia_byte_share": 0.169,
+    "tools": 123,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-15: red · build + live ship 48%, under 50% · 431 commits",
     "flagged": true,
@@ -1687,33 +1704,13 @@
         "commits": 431,
         "buildShip": 0.4756380510440835
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 58, 307801 tokens."
-  },
-  "repo": {
-    "at": "2026-12-16T06:00:21.647Z",
-    "files": 3100,
-    "bytes": 12485654,
-    "code_files": 281,
-    "code_test_files": 130,
-    "code_bytes": 1609313,
-    "docs_files": 1632,
-    "logs_data_files": 1151,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 11,
-    "code_file_share": 0.0906,
-    "code_nonmedia_byte_share": 0.169,
-    "tools": 123,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
       "artifacts-inventory",
       "byte-size-rows",
       "duration-parse-rows",
-      "duration-rows",
       "epoch-secs-rows",
       "folder-selftest-runner",
       "hex-color-rows",
@@ -1730,16 +1727,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-13",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "zoneinfo-rows",
-        "reason": null,
-        "commit": null,
-        "at": 1797206391717
-      },
       {
         "day": "2026-12-14",
         "eligible": true,
@@ -1759,6 +1746,16 @@
         "reason": null,
         "commit": null,
         "at": 1797374364608
+      },
+      {
+        "day": "2026-12-16",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "duration-rows",
+        "reason": null,
+        "commit": null,
+        "at": 1797401980491
       }
     ]
   },
