@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T01:39:56.027Z",
+  "at": "2026-12-16T01:57:39.953Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -549,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 70,
+        "observations": 71,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -571,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 32
+        "seen": 33
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -637,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 136,
+        "observations": 137,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -665,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 135
+        "seen": 136
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1229,7 +1229,7 @@
       "id": "rp-632-t-opp-632-501",
       "artifact": "opp-632-501",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "claimed but never committed: tools/opp-632-501/scanner.py (D22)",
@@ -1237,7 +1237,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 112,
+        "observations": 113,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1251,9 +1251,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-632-501/. It stays parked until its files change. Latest cause: claimed but never committed: tools/opp-632-501/scanner.py (D22)\n- 2026-12-15T01:37:37.000Z failed (not yet delivered): claimed but never committed: tools/opp-632-501/scanner.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49439819250:gates]\n- 2026-12-15T01:57:32.000Z failed (not yet delivered): claimed but never committed: tools/opp-632-501/scanner.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49442640627:gates]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/opp-632-501/. It stays parked until its files change. Latest cause: claimed but never committed: tools/opp-632-501/scanner.py (D22)\n- 2026-12-15T01:37:37.000Z failed (not yet delivered): claimed but never committed: tools/opp-632-501/scanner.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49439819250:gates]\n- 2026-12-15T01:57:32.000Z failed (not yet delivered): claimed but never committed: tools/opp-632-501/scanner.py (D22) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49442640627:gates]\nEscalated 2026-12-16T01:57:37.190Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-15T01:57:32.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-16T01:57:37.190Z",
+        "returned": "Escalated with its reason: claimed but never committed: tools/opp-632-501/scanner.py (D22) The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-16T01:57:37.190Z"
+      },
       "suspended": null,
       "reopenOn": "2026-12-16T01:57:32.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1326,7 +1332,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-15T21:05:24.054Z",
       "counters": {
-        "observations": 563,
+        "observations": 566,
         "failedAttempts": 15,
         "consecutive": 1,
         "sameCause": 1,
@@ -1595,11 +1601,11 @@
         "day": "2026-12-16",
         "eligible": true,
         "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/opp-632-472/ in the last 7 days has its files (one new app a week)",
+        "state": "wrapped",
+        "tool": "opp-632-512",
+        "reason": null,
         "commit": null,
-        "at": 1797384190625
+        "at": 1797385277893
       }
     ]
   },
