@@ -1,18 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-16T06:30:49.015Z",
+  "at": "2026-12-16T15:44:12.891Z",
   "step": null,
   "reasons": [
-    "rp-547-s-propose",
     "rp-547-t-final-newline-lint",
-    "rp-547-s-build-tool",
     "rp-547-l-final-newline-lint",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -303,6 +301,11 @@
         "field": null,
         "seen": 2
       },
+      "originalAssertion": {
+        "sha256": "53a4782f6464fe63057c87625ff5dba2678c7bf9db5c0fb73734dec62546a25d",
+        "ranAt": "2026-12-16T12:06:56.458Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-08T23:30:21.000Z",
         "receipts": [],
@@ -543,16 +546,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "No issue or pull request was opened; the step reported a failed thinking call and no proposal.",
-      "causeOf": "agent",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "causeOf": "provider",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-15T09:16:17.911Z",
+      "lastObservedAt": "2026-12-16T09:17:39.381Z",
       "counters": {
-        "observations": 139,
-        "failedAttempts": 7,
-        "consecutive": 7,
+        "observations": 179,
+        "failedAttempts": 8,
+        "consecutive": 8,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -565,13 +568,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T09:16:17.911Z",
+      "lastTryAt": "2026-12-16T09:17:39.381Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-l-crlf-lint",
@@ -655,6 +658,11 @@
         "check": "fail",
         "field": null,
         "seen": 253
+      },
+      "originalAssertion": {
+        "sha256": "b903f15cf9bb87ac07620494ccb3eb33184764323d4154c310432766b70aed31",
+        "ranAt": "2026-12-16T12:06:56.458Z",
+        "passed": false
       },
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
@@ -1006,6 +1014,11 @@
         "field": null,
         "seen": 2
       },
+      "originalAssertion": {
+        "sha256": "1ba5178d5423a0240e04bcdfd17f778009f4f17a4eb5bf26f67455673cf3afcc",
+        "ranAt": "2026-12-16T12:06:56.458Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-12T14:22:25.000Z",
         "receipts": [],
@@ -1154,6 +1167,11 @@
         "field": null,
         "seen": 4
       },
+      "originalAssertion": {
+        "sha256": "241c0c5f36aa91d713bc382b2881e2fab1a21a54b0846a0d85d023412c7830a7",
+        "ranAt": "2026-12-16T12:06:56.458Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-14T01:13:02.000Z",
         "receipts": [],
@@ -1177,7 +1195,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 232,
+        "observations": 271,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1205,7 +1223,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 232
+        "seen": 271
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1298,21 +1316,21 @@
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
-      "cause": "Reported that blank-run-lint's self-test could not be run or inspected from here; no output or exit code exists.",
+      "cause": "Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-16T05:22:03.751Z",
+      "lastObservedAt": "2026-12-16T15:27:40.120Z",
       "counters": {
-        "observations": 449,
-        "failedAttempts": 8,
-        "consecutive": 3,
-        "sameCause": 1,
+        "observations": 552,
+        "failedAttempts": 10,
+        "consecutive": 5,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 10,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1320,8 +1338,8 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-16T05:22:03.751Z",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (10 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297.\n- 2026-12-15T00:15:56.065Z failed (not yet delivered): Hand-traced consecutive-blank-lines-lint dataset rows (5:1, 8:1, 9:1) against generate_dataset.py; ran nothing; no fence-close-lint app files because its source was missing. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1290]\n- 2026-12-16T00:13:49.081Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293]\n- 2026-12-16T05:22:03.751Z failed (not yet delivered): Reported that blank-run-lint's self-test could not be run or inspected from here; no output or exit code exists. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1296]\n- 2026-12-16T08:04:16.913Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297]\n- 2026-12-16T15:27:40.120Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300]",
+      "lastTryAt": "2026-12-16T15:27:40.120Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1330,10 +1348,10 @@
         "was": "sha:b9fb73dd86bc0865b8de1607ebb45956742b516c8d0fe8c0310508100c562252"
       },
       "recurredAt": "2026-12-15T00:15:56.065Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "reopenOn": "2026-12-17T15:27:40.120Z",
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-547-l-final-newline-lint",
@@ -1345,9 +1363,9 @@
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), today · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-16T06:13:51.464Z",
+      "lastObservedAt": "2026-12-16T12:57:09.103Z",
       "counters": {
-        "observations": 107,
+        "observations": 146,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1510,7 +1528,15 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300.",
+      "since": "2026-12-16T15:27:40.120Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-17T15:27:40.120Z)"
+      ]
     },
     "media": {
       "state": "paused",
@@ -1530,7 +1556,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T06:13:50.985Z",
+  "computersAt": "2026-12-16T12:57:08.105Z",
   "repo": {
     "at": "2026-12-16T06:00:21.965Z",
     "files": 3482,
@@ -1651,7 +1677,7 @@
         "tool": "fence-close-lint",
         "reason": null,
         "commit": null,
-        "at": 1797398504776
+        "at": 1797434840589
       }
     ]
   },
@@ -1677,8 +1703,8 @@
       },
       {
         "id": "rp-547-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-t-blank-run-lint",
@@ -1702,8 +1728,8 @@
       },
       {
         "id": "rp-547-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-l-final-newline-lint",
