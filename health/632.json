@@ -1,12 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T02:00:13.955Z",
+  "at": "2026-12-16T02:54:39.064Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
+    "rp-632-s-build-tool",
     "failing: opp-632-364 x5",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
   "ignored": 0,
@@ -548,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 72,
+        "observations": 83,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -570,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 34
+        "seen": 45
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -636,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 138,
+        "observations": 149,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -664,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 137
+        "seen": 148
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1236,7 +1237,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 114,
+        "observations": 125,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1323,20 +1324,20 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: GOAL.md (its write did not land in the repository).",
+      "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-16T01:41:17.893Z",
+      "lastObservedAt": "2026-12-16T02:38:09.479Z",
       "counters": {
-        "observations": 569,
-        "failedAttempts": 15,
-        "consecutive": 0,
+        "observations": 571,
+        "failedAttempts": 16,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 10,
+        "recurrences": 11,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -1344,26 +1345,17 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1232); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49694934549)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T01:41:17.893Z",
+      "lastTryAt": "2026-12-16T02:38:09.479Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "sha:3c20b5ad7c67c922f5b9d430ba7b1d98b6e88bda360c866bbb5b5152853dce12",
       "regressed": {
-        "at": "2026-12-15T21:05:24.054Z",
-        "input": "sha:46ee0a1325ec855966b5c937ea88c0c9bedd490ebd80c3bac258381002bcc923",
-        "was": "sha:3a6cf6e569774a39151ca477d65c1114dfa7883327165976651d9be2d09119a0"
+        "at": "2026-12-16T02:38:09.479Z",
+        "input": "sha:78d76a1452b27fc4c985cbe1f750cf91e5ce19dd6ad6bd93244cefd5bd2f3ac7",
+        "was": "sha:3c20b5ad7c67c922f5b9d430ba7b1d98b6e88bda360c866bbb5b5152853dce12"
       },
-      "closedAt": "2026-12-16T01:41:17.893Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49694934549",
-        "ranAt": "2026-12-16T01:41:17.893Z",
-        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1232"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-15T21:05:24.054Z",
+      "recurredAt": "2026-12-16T02:38:09.479Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1449,9 +1441,7 @@
     "elapsedMs": 4296,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D2-undelivered:build-tool"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1576,7 +1566,6 @@
       "mt-code-line-stats",
       "mt-code-todo-lint",
       "opp-632-471",
-      "opp-632-472",
       "opp-632-512"
     ],
     "rejectedPlans": 0
@@ -1616,14 +1605,19 @@
         "tool": "opp-632-512",
         "reason": null,
         "commit": null,
-        "at": 1797386306784
+        "at": 1797388667603
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "rp-632-s-build-tool",
+        "why": "an open money, security or identity repair (step-failed)"
+      }
+    ],
     "shown": [
       {
         "id": "rp-632-s-propose",
