@@ -1,12 +1,22 @@
 {
   "agent": "1071",
-  "status": "degraded",
-  "at": "2026-12-16T21:14:05.789Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-16T21:30:59.415Z",
+  "step": {
+    "id": "hl-1071-t-b2901b85",
+    "kind": "selfTest",
+    "tool": "mt-data-csv-profile",
+    "play": "build",
+    "action": "Make the self-test of tools/mt-data-csv-profile/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-16T21:30:59.415Z"
+  },
   "reasons": [
-    "15 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-s-build-tool",
+    "rp-1071-t-mt-data-csv-profile",
+    "failing: mt-data-csv-profile x2",
+    "16 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 15,
+  "failures": 16,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -934,66 +944,6 @@
       "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
-      "id": "rp-1071-t-mt-data-csv-profile",
-      "artifact": "mt-data-csv-profile",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "AssertionError",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T05:31:08.000Z",
-      "lastObservedAt": "2026-12-09T06:20:43.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-09T06:03:31.365Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48242945786)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T06:20:43.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "89b25a0889da14ca23ec26f59069825ee5716fd6",
-      "fingerprint": {
-        "id": "fe233bf60",
-        "check": "assertionerror",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-09T06:20:43.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48242945786",
-        "ranAt": "2026-12-09T06:20:43.000Z",
-        "sha": "89b25a0889da14ca23ec26f59069825ee5716fd6"
-      },
-      "originalAssertion": {
-        "sha256": "7528c28de8a0b1b25839ee3a375162e7345d99acce7bb708bc9dd5ceac0386e6",
-        "ranAt": "2026-12-09T06:20:43.000Z",
-        "passed": true
-      },
-      "rejudged": {
-        "at": "2026-12-09T06:20:43.000Z",
-        "input": "89b25a0889da14ca23ec26f59069825ee5716fd6",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48242945786",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-1071-t-mt-env-file-check",
       "artifact": "mt-env-file-check",
       "kind": "selfTest",
@@ -1456,16 +1406,16 @@
       "artifact": "build-tool",
       "kind": "step:build-tool",
       "state": "REGRESSED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "compact stdlib-only file under 80 lines creating temp fixture folders for passing, failing, missing-test and timeout cases, r…",
-      "causeOf": "provider",
+      "cause": "Not committed by the host: GOAL.md (its write did not land in the repository).",
+      "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-16T18:27:26.754Z",
+      "lastObservedAt": "2026-12-16T21:15:02.759Z",
       "counters": {
-        "observations": 414,
-        "failedAttempts": 13,
-        "consecutive": 2,
+        "observations": 416,
+        "failedAttempts": 14,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 12,
@@ -1478,7 +1428,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T18:27:26.754Z",
+      "lastTryAt": "2026-12-16T21:15:02.759Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1488,9 +1438,56 @@
       },
       "recurredAt": "2026-12-16T13:55:08.234Z",
       "reopenOn": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-t-mt-data-csv-profile",
+      "artifact": "mt-data-csv-profile",
+      "kind": "selfTest",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-09T05:31:08.000Z",
+      "lastObservedAt": "2026-12-16T20:58:27.000Z",
+      "counters": {
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 1,
+        "sameCauseRun": 2
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-16T20:58:27.000Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-16T20:58:27.000Z",
+        "input": "00e2b89be35c6978496b6a9c585f9d590ea7f910",
+        "was": "89b25a0889da14ca23ec26f59069825ee5716fd6"
+      },
+      "fingerprint": {
+        "id": "fe233bf60",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "recurredAt": "2026-12-16T20:58:27.000Z",
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1692,7 +1689,6 @@
   },
   "publishable": {
     "tools": [
-      "byte-size-rows",
       "duration-rows",
       "epoch-secs-rows",
       "folder-selftest-runner",
@@ -1739,7 +1735,7 @@
         "tool": "duration-rows",
         "reason": null,
         "commit": null,
-        "at": 1797454663778
+        "at": 1797455684267
       }
     ]
   },
@@ -1795,8 +1791,13 @@
       },
       {
         "id": "rp-1071-s-build-tool",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-mt-data-csv-profile",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
