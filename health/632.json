@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T06:00:19.771Z",
+  "at": "2026-12-16T06:25:04.770Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -549,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 100,
+        "observations": 102,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -571,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 62
+        "seen": 64
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -637,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 166,
+        "observations": 168,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -665,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 165
+        "seen": 167
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1382,7 +1382,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 16,
+        "observations": 18,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1422,14 +1422,14 @@
       "firstFailureAt": "2026-12-15T18:40:42.048Z",
       "lastObservedAt": "2026-12-15T18:40:42.048Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1446,13 +1446,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-14T06:14:36.633Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com, paket.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -1543,6 +1536,28 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-16T06:00:23.421Z",
+    "files": 3194,
+    "bytes": 16892927,
+    "code_files": 208,
+    "code_test_files": 85,
+    "code_bytes": 1187401,
+    "docs_files": 1700,
+    "logs_data_files": 1218,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 14,
+    "code_file_share": 0.0651,
+    "code_nonmedia_byte_share": 0.113,
+    "tools": 81,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver",
+      "README's tools index omits tools/toml-config-check/"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-15: red · build + live ship 45%, under 50% · 407 commits",
     "flagged": true,
@@ -1589,30 +1604,6 @@
         "commits": 407,
         "buildShip": 0.4520884520884521
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 43, 261324 tokens."
-  },
-  "repo": {
-    "at": "2026-12-16T06:00:23.421Z",
-    "files": 3194,
-    "bytes": 16892927,
-    "code_files": 208,
-    "code_test_files": 85,
-    "code_bytes": 1187401,
-    "docs_files": 1700,
-    "logs_data_files": 1218,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 14,
-    "code_file_share": 0.0651,
-    "code_nonmedia_byte_share": 0.113,
-    "tools": 81,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver",
-      "README's tools index omits tools/toml-config-check/"
     ]
   },
   "publishable": {
@@ -1620,9 +1611,9 @@
       "bundle-preflight-check",
       "drop-conflict-scan",
       "env-template-audit",
-      "mt-code-line-stats",
-      "mt-code-todo-lint",
-      "opp-632-512"
+      "opp-632-512",
+      "public-card-dataset",
+      "toml-config-check"
     ],
     "rejectedPlans": 0
   },
@@ -1661,7 +1652,7 @@
         "tool": "opp-632-512",
         "reason": null,
         "commit": null,
-        "at": 1797400257887
+        "at": 1797401292928
       }
     ]
   },
