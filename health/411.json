@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T01:39:31.662Z",
+  "at": "2026-12-16T01:51:10.456Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -9,9 +9,9 @@
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
     "failing: hive-research-receipt-lint x2",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -177,7 +177,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 432,
+        "observations": 433,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -205,7 +205,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 392
+        "seen": 393
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -873,7 +873,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 429,
+        "observations": 430,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1009,7 +1009,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 263,
+        "observations": 264,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1037,7 +1037,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 263
+        "seen": 264
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1198,7 +1198,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 94,
+        "observations": 95,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1233,7 +1233,7 @@
       "firstFailureAt": "2026-12-15T15:35:34.000Z",
       "lastObservedAt": "2026-12-15T16:09:32.000Z",
       "counters": {
-        "observations": 54,
+        "observations": 55,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1255,7 +1255,7 @@
         "id": "f2262fb4f",
         "check": "ok cli bad-label exit# fail",
         "field": null,
-        "seen": 54
+        "seen": 55
       },
       "reopenOn": "2026-12-16T16:09:32.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1324,7 +1324,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-15T19:44:03.203Z",
       "counters": {
-        "observations": 39,
+        "observations": 40,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1479,6 +1479,39 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
