@@ -1,14 +1,14 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-16T18:42:57.979Z",
+  "at": "2026-12-16T23:25:12.012Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-run-record",
     "rp-310-l-selftest-summary",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -512,9 +512,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-run-record is claimed (README: self-test passes) but its proof bundle at cf21fa5: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
-      "lastObservedAt": "2026-12-16T13:42:48.317Z",
+      "lastObservedAt": "2026-12-16T19:53:46.105Z",
       "counters": {
-        "observations": 487,
+        "observations": 518,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -547,9 +547,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-16T13:42:48.317Z",
+      "lastObservedAt": "2026-12-16T19:53:46.105Z",
       "counters": {
-        "observations": 433,
+        "observations": 464,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1136,16 +1136,16 @@
       "artifact": "research",
       "kind": "step:research",
       "state": "REGRESSED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "agent",
+      "cause": "It cited/linked pages it did not successfully read, including Hugging Face pages that returned 429.",
+      "causeOf": "provider",
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
-      "lastObservedAt": "2026-12-15T21:46:30.588Z",
+      "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 186,
-        "failedAttempts": 3,
-        "consecutive": 1,
+        "observations": 223,
+        "failedAttempts": 4,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -1158,7 +1158,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T21:46:30.588Z",
+      "lastTryAt": "2026-12-16T21:59:12.201Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1168,9 +1168,9 @@
       },
       "recurredAt": "2026-12-15T21:46:30.588Z",
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-310-l-backlog-inventory-export",
@@ -1297,41 +1297,19 @@
       ]
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
-  "computersAt": "2026-12-16T13:42:47.556Z",
+  "computersAt": "2026-12-16T19:53:45.638Z",
+  "rateLimits": {
+    "day": "2026-12-16",
+    "hosts": [
+      {
+        "host": "huggingface.co",
+        "today": 3,
+        "week": 3,
+        "rising": true
+      }
+    ]
+  },
   "repo": {
     "at": "2026-12-16T06:00:23.182Z",
     "files": 803,
@@ -1401,6 +1379,7 @@
     "tools": [
       "backlog-csv-lint",
       "backlog-hf-export",
+      "backlog-publish-gate",
       "fixture-parity",
       "hf-dataset-publish-check",
       "inference-license-dataset",
@@ -1446,7 +1425,7 @@
         "tool": null,
         "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797415520272
+        "at": 1797452080158
       }
     ]
   },
@@ -1482,8 +1461,8 @@
       },
       {
         "id": "rp-310-s-research",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
