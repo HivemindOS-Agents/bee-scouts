@@ -1,16 +1,16 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T14:06:44.330Z",
+  "at": "2026-12-16T18:37:58.151Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-t-terminal-bench-adapter",
     "rp-411-l-hf-agent-task-inventory",
     "failing: dataset-dedup-check x2",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -136,10 +136,10 @@
       "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "Re-judged 2026-12-15 13:21 UTC: its runner passed at 114d3c3 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49549807215), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
+      "cause": "Re-judged 2026-12-16 15:27 UTC: its runner passed at 9acbc03 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49832805884), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T12:46:27.000Z",
-      "lastObservedAt": "2026-12-15T13:21:49.000Z",
+      "lastObservedAt": "2026-12-16T15:27:49.000Z",
       "counters": {
         "observations": 57,
         "failedAttempts": 3,
@@ -184,14 +184,14 @@
       "testEditHold": {
         "since": "2026-12-08T01:06:43.000Z",
         "receipts": [],
-        "requeuedAt": "2026-12-15T13:21:49.000Z",
+        "requeuedAt": "2026-12-16T15:27:49.000Z",
         "peerAskedAt": null
       },
       "recurredAt": "2026-12-08T00:33:56.000Z",
       "rejudged": {
-        "at": "2026-12-15T13:21:49.000Z",
-        "input": "114d3c38bcd3f8389cc6956a40575e52ac1671fd",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49549807215",
+        "at": "2026-12-16T15:27:49.000Z",
+        "input": "9acbc03d7cbe2931ce5bf0f5ecea40daf4eebd19",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49832805884",
         "verdict": "held"
       },
       "reopenOn": "2026-12-09T06:35:34.000Z",
@@ -924,7 +924,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 322,
+        "observations": 348,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -952,7 +952,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 322
+        "seen": 348
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1113,7 +1113,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T13:25:04.062Z",
       "counters": {
-        "observations": 153,
+        "observations": 179,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1258,7 +1258,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-16T01:52:12.191Z",
       "counters": {
-        "observations": 99,
+        "observations": 125,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1343,7 +1343,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 29,
+        "observations": 55,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1378,7 +1378,7 @@
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
       "lastObservedAt": "2026-12-16T13:25:04.062Z",
       "counters": {
-        "observations": 54,
+        "observations": 80,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1414,14 +1414,14 @@
       "firstFailureAt": "2026-12-16T10:23:42.255Z",
       "lastObservedAt": "2026-12-16T10:23:42.255Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1438,13 +1438,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-14T18:34:44.102Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: license-intel.x402tookit.com, linkproof.zopip.com, spdx-expressions.x402tookit.com, coinsbridge.online, forge.fizzl.eu…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -1521,7 +1514,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T10:36:15.894Z",
+  "computersAt": "2026-12-16T16:45:51.500Z",
   "rateLimits": {
     "day": "2026-12-16",
     "hosts": [
@@ -1651,7 +1644,7 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797429312540
+        "at": 1797442931102
       }
     ]
   },
