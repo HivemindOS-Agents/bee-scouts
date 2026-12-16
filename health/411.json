@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T07:21:52.563Z",
+  "at": "2026-12-16T09:38:47.632Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -82,7 +82,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 465,
+        "observations": 479,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -110,7 +110,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 425
+        "seen": 439
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -920,7 +920,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 296,
+        "observations": 310,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -948,7 +948,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 296
+        "seen": 310
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1109,7 +1109,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T07:10:58.323Z",
       "counters": {
-        "observations": 127,
+        "observations": 141,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1254,7 +1254,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-16T01:52:12.191Z",
       "counters": {
-        "observations": 73,
+        "observations": 87,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1331,21 +1331,21 @@
       "id": "rp-411-t-terminal-bench-adapter",
       "artifact": "terminal-bench-adapter",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
-      "lastObservedAt": "2026-12-16T06:34:28.000Z",
+      "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 17,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1353,11 +1353,11 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-16T06:34:28.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/terminal-bench-adapter/. It stays parked until its files change. Latest cause: undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5)\n- 2026-12-16T06:34:28.000Z failed (not yet delivered): undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49735981043:gates]\n- 2026-12-16T09:17:05.000Z failed (not yet delivered): undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49762045712:gates]",
+      "lastTryAt": "2026-12-16T09:17:05.000Z",
       "receiver": null,
       "suspended": null,
-      "reopenOn": null,
+      "reopenOn": "2026-12-17T09:17:05.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1374,7 +1374,7 @@
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
       "lastObservedAt": "2026-12-16T07:10:58.323Z",
       "counters": {
-        "observations": 28,
+        "observations": 42,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1640,7 +1640,7 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797402820677
+        "at": 1797412544256
       }
     ]
   },
