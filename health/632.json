@@ -1,13 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T06:25:04.770Z",
+  "at": "2026-12-16T07:10:50.944Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
     "failing: opp-632-364 x5",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
   "ignored": 0,
@@ -549,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 102,
+        "observations": 109,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -571,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 64
+        "seen": 71
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -637,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 168,
+        "observations": 175,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -665,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 167
+        "seen": 174
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1382,7 +1382,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 18,
+        "observations": 25,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1419,17 +1419,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
-      "firstFailureAt": "2026-12-15T18:40:42.048Z",
-      "lastObservedAt": "2026-12-15T18:40:42.048Z",
+      "firstFailureAt": "2026-12-16T07:09:25.658Z",
+      "lastObservedAt": "2026-12-16T07:09:25.658Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1438,8 +1438,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T18:40:42.048Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T18:40:42.048Z",
+      "lastTryAt": "2026-12-16T07:09:25.658Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-18T07:09:25.658Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1464,6 +1464,13 @@
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
       "at": "2026-12-15T18:40:42.048Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-16T07:09:25.658Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
       "filter": "hb141:no-fit"
     }
@@ -1524,7 +1531,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T00:44:29.789Z",
+  "computersAt": "2026-12-16T06:49:45.877Z",
   "rateLimits": {
     "day": "2026-12-16",
     "hosts": [
@@ -1609,6 +1616,7 @@
   "publishable": {
     "tools": [
       "bundle-preflight-check",
+      "diff-patch-check",
       "drop-conflict-scan",
       "env-template-audit",
       "opp-632-512",
@@ -1649,10 +1657,10 @@
         "eligible": true,
         "why": null,
         "state": "wrapped",
-        "tool": "opp-632-512",
+        "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797401292928
+        "at": 1797403830227
       }
     ]
   },
