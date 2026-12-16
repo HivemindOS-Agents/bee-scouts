@@ -1,15 +1,22 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T16:01:05.822Z",
-  "step": null,
+  "at": "2026-12-16T20:34:25.617Z",
+  "step": {
+    "id": "hl-632-t-c8448d16",
+    "kind": "selfTest",
+    "tool": "hardcoded-secret-scan",
+    "play": "build",
+    "action": "Build tools/hardcoded-secret-scan/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
+    "openedAt": "2026-12-16T20:34:25.617Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
     "failing: regex-grep-632 x4",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -904,7 +911,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 12,
+        "observations": 31,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -926,7 +933,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 12
+        "seen": 31
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1337,7 +1344,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 49,
+        "observations": 67,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1648,7 +1655,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T13:18:40.302Z",
+  "computersAt": "2026-12-16T19:27:33.478Z",
   "rateLimits": {
     "day": "2026-12-16",
     "hosts": [
@@ -1738,8 +1745,8 @@
       "diff-patch-check",
       "env-template-audit",
       "line-ending-check",
-      "opp-632-512",
       "public-card-dataset",
+      "todo-scan-632",
       "toml-config-check"
     ],
     "rejectedPlans": 0
@@ -1779,7 +1786,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797435858208
+        "at": 1797452293688
       }
     ]
   },
