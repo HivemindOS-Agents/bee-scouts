@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T04:57:52.886Z",
+  "at": "2026-12-16T06:00:19.771Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -549,7 +549,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 97,
+        "observations": 100,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -571,7 +571,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 59
+        "seen": 62
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -637,7 +637,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 163,
+        "observations": 166,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -665,7 +665,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 162
+        "seen": 165
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1237,7 +1237,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 139,
+        "observations": 140,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1382,7 +1382,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 13,
+        "observations": 16,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1543,37 +1543,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-15T06:00:21.781Z",
-    "files": 3043,
-    "bytes": 16475406,
-    "code_files": 184,
-    "code_test_files": 77,
-    "code_bytes": 1038856,
-    "docs_files": 1634,
-    "logs_data_files": 1158,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 13,
-    "code_file_share": 0.0605,
-    "code_nonmedia_byte_share": 0.1029,
-    "tools": 73,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-14: red · build + live ship 28%, under 50% · 58 commits",
+    "line": "Focus 2026-12-15: red · build + live ship 45%, under 50% · 407 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-08",
-        "verdict": "RED",
-        "commits": 434,
-        "buildShip": 0.35253456221198154
-      },
       {
         "day": "2026-12-09",
         "verdict": "RED",
@@ -1609,16 +1582,47 @@
         "verdict": "RED",
         "commits": 58,
         "buildShip": 0.27586206896551724
+      },
+      {
+        "day": "2026-12-15",
+        "verdict": "RED",
+        "commits": 407,
+        "buildShip": 0.4520884520884521
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 43, 261324 tokens."
+  },
+  "repo": {
+    "at": "2026-12-16T06:00:23.421Z",
+    "files": 3194,
+    "bytes": 16892927,
+    "code_files": 208,
+    "code_test_files": 85,
+    "code_bytes": 1187401,
+    "docs_files": 1700,
+    "logs_data_files": 1218,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 14,
+    "code_file_share": 0.0651,
+    "code_nonmedia_byte_share": 0.113,
+    "tools": 81,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver",
+      "README's tools index omits tools/toml-config-check/"
     ]
   },
   "publishable": {
     "tools": [
+      "bundle-preflight-check",
       "drop-conflict-scan",
+      "env-template-audit",
       "mt-code-line-stats",
       "mt-code-todo-lint",
-      "opp-632-512",
-      "public-card-dataset"
+      "opp-632-512"
     ],
     "rejectedPlans": 0
   },
@@ -1657,7 +1661,7 @@
         "tool": "opp-632-512",
         "reason": null,
         "commit": null,
-        "at": 1797396960169
+        "at": 1797400257887
       }
     ]
   },
