@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "degraded",
-  "at": "2026-12-16T02:09:03.057Z",
+  "at": "2026-12-16T05:11:26.484Z",
   "step": null,
   "reasons": [
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -387,7 +387,7 @@
       "id": "rp-1071-t-oak-release-check",
       "artifact": "oak-release-check",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "disclosure: fail (the top of the README lacks the exact disclosure for Oak)",
@@ -409,7 +409,7 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (20 in all, 10 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: disclosure: fail (the top of the README lacks the exact disclosure for Oak)\n- 2026-12-05T14:43:20.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532075010]\n- 2026-12-07T19:55:01.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47905042579]\n- 2026-12-07T23:39:04.000Z failed: FAIL: summary on ok file is total_entries 3, zero codes [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47946373920]\n- 2026-12-15T04:30:07.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49463479389]\n- 2026-12-15T05:04:33.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49467993343]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (20 in all, 10 after it was delivered) on the self-test of tools/oak-release-check/. It stays parked until its files change. Latest cause: disclosure: fail (the top of the README lacks the exact disclosure for Oak)\n- 2026-12-05T14:43:20.000Z failed: FAIL: shipped agent-app.json is exactly thirdParty Oak [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47532075010]\n- 2026-12-07T19:55:01.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47905042579]\n- 2026-12-07T23:39:04.000Z failed: FAIL: summary on ok file is total_entries 3, zero codes [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47946373920]\n- 2026-12-15T04:30:07.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49463479389]\n- 2026-12-15T05:04:33.000Z failed: disclosure: fail (the top of the README lacks the exact disclosure for Oak) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49467993343]\nEscalated 2026-12-16T05:11:26.029Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-15T05:04:33.000Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
