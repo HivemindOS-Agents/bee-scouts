@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-16T02:48:21.661Z",
+  "at": "2026-12-16T06:00:19.771Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-run-record",
@@ -626,7 +626,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 433,
+        "observations": 445,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -661,7 +661,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 379,
+        "observations": 391,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1137,7 +1137,7 @@
       "firstFailureAt": "2026-12-15T17:06:24.000Z",
       "lastObservedAt": "2026-12-15T17:41:06.000Z",
       "counters": {
-        "observations": 38,
+        "observations": 50,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1159,7 +1159,7 @@
         "id": "f9d4a42be",
         "check": "fail",
         "field": null,
-        "seen": 38
+        "seen": 50
       },
       "reopenOn": "2026-12-16T17:41:06.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1207,6 +1207,11 @@
         "field": null,
         "seen": 14
       },
+      "originalAssertion": {
+        "sha256": "b621e8c08fc037d7253cf1dcaffc7771802b6c875548dbeb956153495e475507",
+        "ranAt": "2026-12-16T02:32:23.000Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-16T00:11:29.000Z",
         "receipts": [],
@@ -1231,7 +1236,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-15T21:46:30.588Z",
       "counters": {
-        "observations": 132,
+        "observations": 144,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1272,7 +1277,7 @@
       "firstFailureAt": "2026-12-15T23:52:13.688Z",
       "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 10,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1409,33 +1414,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-15T23:52:12.938Z",
-  "repo": {
-    "at": "2026-12-15T06:00:21.100Z",
-    "files": 751,
-    "bytes": 2520530,
-    "code_files": 71,
-    "code_test_files": 26,
-    "code_bytes": 533243,
-    "docs_files": 313,
-    "logs_data_files": 361,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0945,
-    "code_nonmedia_byte_share": 0.2116,
-    "tools": 24,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-14: red · build + live ship 39%, under 50% · 155 commits",
+    "line": "Focus 2026-12-15: green · build + live ship 57% · 236 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-08",
-        "verdict": "RED",
-        "commits": 135,
-        "buildShip": 0.35555555555555557
-      },
       {
         "day": "2026-12-09",
         "verdict": "RED",
@@ -1471,8 +1453,33 @@
         "verdict": "RED",
         "commits": 155,
         "buildShip": 0.3935483870967742
+      },
+      {
+        "day": "2026-12-15",
+        "verdict": "GREEN",
+        "commits": 236,
+        "buildShip": 0.5720338983050848
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 12, 66927 tokens."
+  },
+  "repo": {
+    "at": "2026-12-16T06:00:23.182Z",
+    "files": 803,
+    "bytes": 2696402,
+    "code_files": 74,
+    "code_test_files": 27,
+    "code_bytes": 552665,
+    "docs_files": 331,
+    "logs_data_files": 392,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0922,
+    "code_nonmedia_byte_share": 0.205,
+    "tools": 25,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1521,9 +1528,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/two-source-check/",
+        "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797388236498
+        "at": 1797394619370
       }
     ]
   },
