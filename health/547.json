@@ -1,18 +1,18 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-15T09:15:07.202Z",
+  "at": "2026-12-16T00:30:12.267Z",
   "step": null,
   "reasons": [
+    "rp-547-s-propose",
     "rp-547-t-final-newline-lint",
     "rp-547-l-duplicate-heading-lint",
     "rp-547-l-fence-close-lint",
-    "rp-547-s-build-tool",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -627,14 +627,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue or pull request was opened; the step reported a failed thinking call and no proposal.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-14T09:14:33.187Z",
+      "lastObservedAt": "2026-12-15T09:16:17.911Z",
       "counters": {
-        "observations": 89,
-        "failedAttempts": 6,
-        "consecutive": 6,
+        "observations": 91,
+        "failedAttempts": 7,
+        "consecutive": 7,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -647,7 +647,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T09:14:33.187Z",
+      "lastTryAt": "2026-12-15T09:16:17.911Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1259,7 +1259,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 182,
+        "observations": 184,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1287,7 +1287,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 182
+        "seen": 184
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1304,9 +1304,9 @@
       "cause": "HiveOS Evidence Lab: the tool duplicate-heading-lint is claimed (README: self-test passes) but its proof bundle at 410e4db: tried, didn't hold · #411 could not re-run it on 2026-12-14.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
-      "lastObservedAt": "2026-12-15T07:40:15.664Z",
+      "lastObservedAt": "2026-12-16T00:11:43.659Z",
       "counters": {
-        "observations": 144,
+        "observations": 146,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1339,9 +1339,9 @@
       "cause": "HiveOS Evidence Lab: the tool fence-close-lint is claimed (README: self-test passes) but its proof bundle at cfcbd82: tried, didn't hold · #310 could not re-run it on 2026-12-14.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
-      "lastObservedAt": "2026-12-15T07:40:15.664Z",
+      "lastObservedAt": "2026-12-16T00:11:43.659Z",
       "counters": {
-        "observations": 144,
+        "observations": 146,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1369,16 +1369,16 @@
       "artifact": "build-tool",
       "kind": "step:build-tool",
       "state": "REGRESSED",
-      "failureClass": "MISSING_INPUT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Hand-traced consecutive-blank-lines-lint dataset rows (5:1, 8:1, 9:1) against generate_dataset.py; ran nothing; no fence-close-lint app files because its source was missing.",
+      "cause": "Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
-      "lastObservedAt": "2026-12-15T00:15:56.065Z",
+      "lastObservedAt": "2026-12-16T00:13:49.081Z",
       "counters": {
-        "observations": 350,
-        "failedAttempts": 6,
-        "consecutive": 1,
+        "observations": 355,
+        "failedAttempts": 7,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 10,
@@ -1391,7 +1391,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T00:15:56.065Z",
+      "lastTryAt": "2026-12-16T00:13:49.081Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1401,9 +1401,9 @@
       },
       "recurredAt": "2026-12-15T00:15:56.065Z",
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1511,23 +1511,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-15T00:14:23.490Z",
+    "at": "2026-12-16T00:11:33.258Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 4,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 6 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3846,
+    "requests": 24,
+    "elapsedMs": 3533,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-547-D22-tools/mt-other-word-count-band/word_count_band.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1565,7 +1563,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T07:40:14.771Z",
+  "computersAt": "2026-12-16T00:11:41.626Z",
   "repo": {
     "at": "2026-12-15T06:00:21.679Z",
     "files": 3462,
@@ -1659,16 +1657,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-13",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "trailing-space-lint",
-        "reason": null,
-        "commit": null,
-        "at": 1797174224055
-      },
-      {
         "day": "2026-12-14",
         "eligible": true,
         "why": null,
@@ -1687,6 +1675,16 @@
         "reason": null,
         "commit": null,
         "at": 1797325985884
+      },
+      {
+        "day": "2026-12-16",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "fence-close-lint",
+        "reason": null,
+        "commit": null,
+        "at": 1797380012411
       }
     ]
   },
@@ -1712,8 +1710,8 @@
       },
       {
         "id": "rp-547-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-t-blank-run-lint",
@@ -1747,8 +1745,8 @@
       },
       {
         "id": "rp-547-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-s-publish-dataset",
