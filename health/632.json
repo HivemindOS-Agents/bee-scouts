@@ -1,15 +1,16 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T07:10:50.944Z",
+  "at": "2026-12-16T08:52:34.992Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
+    "rp-632-s-build-tool",
     "failing: opp-632-364 x5",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -549,7 +550,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 109,
+        "observations": 115,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -571,7 +572,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 71
+        "seen": 77
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -637,7 +638,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 175,
+        "observations": 181,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -665,7 +666,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 174
+        "seen": 180
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1321,56 +1322,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-16T04:38:58.521Z",
-      "counters": {
-        "observations": 612,
-        "failedAttempts": 17,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 11,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1239); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49719933435)",
-      "escalation": null,
-      "lastTryAt": "2026-12-16T04:38:58.521Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:5a7cc04fec896ee1fc763be3d4fe369a6d284ba5fb27b78c58af28f617cbab4a",
-      "regressed": {
-        "at": "2026-12-16T02:38:09.479Z",
-        "input": "sha:78d76a1452b27fc4c985cbe1f750cf91e5ce19dd6ad6bd93244cefd5bd2f3ac7",
-        "was": "sha:3c20b5ad7c67c922f5b9d430ba7b1d98b6e88bda360c866bbb5b5152853dce12"
-      },
-      "closedAt": "2026-12-16T04:38:58.521Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49719933435",
-        "ranAt": "2026-12-16T04:38:58.521Z",
-        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1239"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-16T02:38:09.479Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-632-t-hardcoded-secret-scan",
       "artifact": "hardcoded-secret-scan",
       "kind": "selfTest",
@@ -1382,7 +1333,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 25,
+        "observations": 31,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1410,6 +1361,47 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: sample.env (file kind .env is not committed by the host).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-16T08:35:51.500Z",
+      "counters": {
+        "observations": 614,
+        "failedAttempts": 18,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 12,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-16T08:35:51.500Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-16T08:35:51.500Z",
+        "input": "sha:ab747667d606ef91b21f63b8fd6ff6dcbf6aaf2e71f966379b6aab825ec3915f",
+        "was": "sha:5a7cc04fec896ee1fc763be3d4fe369a6d284ba5fb27b78c58af28f617cbab4a"
+      },
+      "recurredAt": "2026-12-16T08:35:51.500Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1491,9 +1483,7 @@
     "elapsedMs": 4296,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D2-undelivered:build-tool"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1616,8 +1606,8 @@
   "publishable": {
     "tools": [
       "bundle-preflight-check",
+      "csv-schema-check",
       "diff-patch-check",
-      "drop-conflict-scan",
       "env-template-audit",
       "opp-632-512",
       "public-card-dataset",
@@ -1660,7 +1650,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797403830227
+        "at": 1797410123818
       }
     ]
   },
@@ -1723,6 +1713,11 @@
         "id": "rp-632-t-conflict-marker-page",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
