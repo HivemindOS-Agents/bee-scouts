@@ -1,0 +1,34 @@
+{
+  "day": "2026-12-15",
+  "at": "2026-12-16T00:30:20.126Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#310: pass, skipped: the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
+        "#411: pass, skipped: the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
+        "#632: pass, app wrap of tools/conflict-marker-page/",
+        "#1071: pass, app wrap of tools/tz-offset-rows/"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-14 48 alarms, 2026-12-15 49"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
