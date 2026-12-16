@@ -1,17 +1,16 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T10:25:07.351Z",
+  "at": "2026-12-16T14:06:44.330Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-t-terminal-bench-adapter",
     "rp-411-l-hf-agent-task-inventory",
-    "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -82,7 +81,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 484,
+        "observations": 490,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -110,7 +109,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 444
+        "seen": 450
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -276,6 +275,11 @@
         "check": "fail good file exits #",
         "field": null,
         "seen": 1
+      },
+      "originalAssertion": {
+        "sha256": "584e72fc7952fb87bb68861dd0fc917489086d439ba80e7d478648563e3ba956",
+        "ranAt": "2026-12-16T13:25:03.536Z",
+        "passed": false
       },
       "testEditHold": {
         "since": "2026-12-09T02:32:32.000Z",
@@ -920,7 +924,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 315,
+        "observations": 322,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -948,7 +952,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 315
+        "seen": 322
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1107,9 +1111,9 @@
       "cause": "HiveOS Evidence Lab: the tool dataset-dedup-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#547), 1 day ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
-      "lastObservedAt": "2026-12-16T07:10:58.323Z",
+      "lastObservedAt": "2026-12-16T13:25:04.062Z",
       "counters": {
-        "observations": 146,
+        "observations": 153,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1254,7 +1258,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-16T01:52:12.191Z",
       "counters": {
-        "observations": 92,
+        "observations": 99,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1339,7 +1343,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 22,
+        "observations": 29,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1372,9 +1376,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-agent-task-inventory is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#667), 1 day ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
-      "lastObservedAt": "2026-12-16T07:10:58.323Z",
+      "lastObservedAt": "2026-12-16T13:25:04.062Z",
       "counters": {
-        "observations": 47,
+        "observations": 54,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1517,7 +1521,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T04:28:44.382Z",
+  "computersAt": "2026-12-16T10:36:15.894Z",
   "rateLimits": {
     "day": "2026-12-16",
     "hosts": [
@@ -1647,7 +1651,7 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797412544256
+        "at": 1797429312540
       }
     ]
   },
