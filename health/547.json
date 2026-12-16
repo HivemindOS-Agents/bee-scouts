@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-16T00:32:16.891Z",
+  "at": "2026-12-16T00:53:53.636Z",
   "step": null,
   "reasons": [
     "rp-547-s-propose",
@@ -10,9 +10,9 @@
     "rp-547-l-fence-close-lint",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -632,7 +632,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-15T09:16:17.911Z",
       "counters": {
-        "observations": 92,
+        "observations": 95,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1259,7 +1259,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 185,
+        "observations": 188,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1287,7 +1287,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 185
+        "seen": 188
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1306,7 +1306,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-16T00:11:43.659Z",
       "counters": {
-        "observations": 147,
+        "observations": 150,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1341,7 +1341,7 @@
       "firstFailureAt": "2026-12-14T06:51:08.987Z",
       "lastObservedAt": "2026-12-16T00:11:43.659Z",
       "counters": {
-        "observations": 147,
+        "observations": 150,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1376,7 +1376,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-16T00:13:49.081Z",
       "counters": {
-        "observations": 358,
+        "observations": 367,
         "failedAttempts": 7,
         "consecutive": 2,
         "sameCause": 1,
@@ -1412,18 +1412,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, code.halowerk.com, coinsbridge.online).",
-      "firstFailureAt": "2026-12-15T06:47:24.821Z",
-      "lastObservedAt": "2026-12-15T06:47:24.821Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, router.sasona.ai, code.halowerk.com, coinsbridge.online).",
+      "firstFailureAt": "2026-12-16T00:52:27.265Z",
+      "lastObservedAt": "2026-12-16T00:52:27.265Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1432,8 +1432,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T06:47:24.821Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T06:47:24.821Z",
+      "lastTryAt": "2026-12-16T00:52:27.265Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-18T00:52:27.265Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1485,6 +1485,13 @@
       "play": "pay-outside",
       "at": "2026-12-15T06:47:24.821Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, code.halowerk.com, coinsbridge.online).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-16T00:52:27.265Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, router.sasona.ai, code.halowerk.com, coinsbridge.online).",
       "filter": "hb141:no-fit"
     },
     {
