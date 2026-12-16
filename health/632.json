@@ -1,12 +1,11 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T15:43:29.242Z",
+  "at": "2026-12-16T16:01:05.822Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
-    "rp-632-t-bracket-balance-632",
     "failing: regex-grep-632 x4",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -905,7 +904,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -927,7 +926,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 11
+        "seen": 12
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1338,7 +1337,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 48,
+        "observations": 49,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1473,17 +1472,17 @@
       "id": "rp-632-t-bracket-balance-632",
       "artifact": "bracket-balance-632",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL escaped_quote",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-16T14:51:47.000Z",
-      "lastObservedAt": "2026-12-16T14:51:47.000Z",
+      "lastObservedAt": "2026-12-16T15:27:13.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1494,16 +1493,35 @@
         "at": "2026-12-16T15:26:47.849Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49832749892)",
       "escalation": null,
-      "lastTryAt": "2026-12-16T15:26:47.849Z",
+      "lastTryAt": "2026-12-16T15:27:13.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "663f4fe1e4702b3210ad1c4ffd2ac2c0b05af854",
       "fingerprint": {
         "id": "f9485046e",
         "check": "fail escaped_quote",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-16T15:27:13.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49832749892",
+        "ranAt": "2026-12-16T15:27:13.000Z",
+        "sha": "663f4fe1e4702b3210ad1c4ffd2ac2c0b05af854"
+      },
+      "originalAssertion": {
+        "sha256": "06d3cf8ca8309acd39fcf364588558eea266cf473730e38d7d6cdd6aa2b83884",
+        "ranAt": "2026-12-16T15:27:13.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-16T15:27:13.000Z",
+        "input": "663f4fe1e4702b3210ad1c4ffd2ac2c0b05af854",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49832749892",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1714,6 +1732,7 @@
   },
   "publishable": {
     "tools": [
+      "bracket-balance-632",
       "bundle-preflight-check",
       "csv-schema-check",
       "diff-patch-check",
@@ -1760,7 +1779,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797434791589
+        "at": 1797435858208
       }
     ]
   },
@@ -1828,11 +1847,6 @@
         "id": "rp-632-t-env-file-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-632-t-bracket-balance-632",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
