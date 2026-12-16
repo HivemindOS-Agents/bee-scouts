@@ -1,15 +1,15 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T04:39:43.723Z",
+  "at": "2026-12-16T06:00:19.771Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -121,7 +121,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 449,
+        "observations": 457,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -149,7 +149,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 409
+        "seen": 417
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -817,7 +817,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 446,
+        "observations": 454,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -953,7 +953,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 280,
+        "observations": 288,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -981,7 +981,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 280
+        "seen": 288
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1142,7 +1142,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 111,
+        "observations": 119,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1287,7 +1287,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-16T01:52:12.191Z",
       "counters": {
-        "observations": 57,
+        "observations": 65,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1489,33 +1489,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-15T06:00:22.582Z",
-    "files": 903,
-    "bytes": 2965869,
-    "code_files": 83,
-    "code_test_files": 31,
-    "code_bytes": 518177,
-    "docs_files": 389,
-    "logs_data_files": 426,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 5,
-    "code_file_share": 0.0919,
-    "code_nonmedia_byte_share": 0.1747,
-    "tools": 31,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-14: red · build + live ship 29%, under 50% · 197 commits",
+    "line": "Focus 2026-12-15: green · build + live ship 53% · 235 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-08",
-        "verdict": "RED",
-        "commits": 149,
-        "buildShip": 0.35570469798657717
-      },
       {
         "day": "2026-12-09",
         "verdict": "RED",
@@ -1551,8 +1528,33 @@
         "verdict": "RED",
         "commits": 197,
         "buildShip": 0.29441624365482233
+      },
+      {
+        "day": "2026-12-15",
+        "verdict": "GREEN",
+        "commits": 235,
+        "buildShip": 0.5319148936170213
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 9, 26240 tokens."
+  },
+  "repo": {
+    "at": "2026-12-16T06:00:21.419Z",
+    "files": 976,
+    "bytes": 3229566,
+    "code_files": 88,
+    "code_test_files": 33,
+    "code_bytes": 556972,
+    "docs_files": 417,
+    "logs_data_files": 466,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 5,
+    "code_file_share": 0.0902,
+    "code_nonmedia_byte_share": 0.1725,
+    "tools": 33,
+    "problems": []
   },
   "publishable": {
     "tools": [
