@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-16T10:30:56.752Z",
+  "at": "2026-12-16T12:49:12.766Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -9,88 +9,6 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-86-t-issue-triage-selftest-check",
-      "artifact": "issue-triage-selftest-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL 5d. malformed stdout holds only rows with valid URL and folder -- stdout: '[]\\n'",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-13T13:47:29.000Z",
-      "lastObservedAt": "2026-11-13T17:57:48.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-13T15:53:03.079Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43477893047)",
-      "escalation": null,
-      "lastTryAt": "2026-11-13T17:57:48.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-13T17:57:48.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43477893047",
-        "ranAt": "2026-11-13T17:57:48.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-86-t-run-and-record",
-      "artifact": "run-and-record",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL verify: stored record differs from a fresh run",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-17T06:09:43.000Z",
-      "lastObservedAt": "2026-11-18T00:35:00.000Z",
-      "counters": {
-        "observations": 22,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-11-18T00:34:38.434Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44208969610)",
-      "escalation": null,
-      "lastTryAt": "2026-11-18T00:35:00.000Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-11-18T00:35:00.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/44208969610",
-        "ranAt": "2026-11-18T00:35:00.000Z"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
     {
       "id": "rp-86-s-research",
       "artifact": "research",
@@ -146,7 +64,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 339,
+        "observations": 341,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -524,6 +442,11 @@
         "field": null,
         "seen": 1
       },
+      "originalAssertion": {
+        "sha256": "fb78f153f9f20923a31cdfebe62fcf1bf0d3ed21499b3e65af5e1ef16a4d9da3",
+        "ranAt": "2026-12-16T12:49:10.903Z",
+        "passed": false
+      },
       "testEditHold": {
         "since": "2026-12-11T05:05:30.000Z",
         "receipts": [],
@@ -662,17 +585,17 @@
       "id": "rp-86-t-status-json",
       "artifact": "status-json",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL 57. quiet json scan mixed exit1 parse",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T11:52:53.000Z",
-      "lastObservedAt": "2026-12-11T11:52:53.000Z",
+      "lastObservedAt": "2026-12-11T15:33:04.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -683,32 +606,40 @@
         "at": "2026-12-11T12:54:50.980Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48814712522)",
       "escalation": null,
-      "lastTryAt": "2026-12-11T12:54:50.980Z",
+      "lastTryAt": "2026-12-11T15:33:04.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "ec82f5103570dc8440a8b3569aef0b4669b1d73c",
       "fingerprint": {
         "id": "f68afa957",
         "check": "fail #. quiet json scan mixed exit# parse",
         "field": null,
         "seen": 1
       },
-      "originalAssertion": {
-        "sha256": "471cce540ed3d1b52810500477743e7a0f2e66cef87ed009175b312f65b4594e",
+      "closedAt": "2026-12-11T15:33:04.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48814712522",
         "ranAt": "2026-12-11T15:33:04.000Z",
-        "passed": false
+        "sha": "ec82f5103570dc8440a8b3569aef0b4669b1d73c"
       },
-      "testEditHold": {
-        "since": "2026-12-11T12:55:37.000Z",
-        "receipts": [],
-        "requeuedAt": "2026-12-11T15:00:38.876Z",
-        "peerAskedAt": null
+      "originalAssertion": {
+        "sha256": "4b00f2ff9d8102b8d7d46c6c1334c28e6739f98169b9f0d0cc3a7a1f7f7f3ad3",
+        "ranAt": "2026-12-11T15:33:04.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-11T15:33:04.000Z",
+        "input": "ec82f5103570dc8440a8b3569aef0b4669b1d73c",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48814712522",
+        "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-l-status-json",
@@ -846,17 +777,17 @@
       "id": "rp-86-t-failure-diff",
       "artifact": "failure-diff",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
       "cause": "FAIL 56. failing_lines char cap missing/timeout synth",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T00:22:29.000Z",
-      "lastObservedAt": "2026-12-12T00:22:29.000Z",
+      "lastObservedAt": "2026-12-12T03:33:28.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -867,32 +798,40 @@
         "at": "2026-12-12T03:01:29.305Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48925735709)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T03:01:29.305Z",
+      "lastTryAt": "2026-12-12T03:33:28.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "8b440d62689ff9e6bb82d77794c8577c50c2ca8f",
       "fingerprint": {
         "id": "fee74623c",
         "check": "fail #. failing_lines char cap missing/timeout synth",
         "field": null,
         "seen": 1
       },
-      "originalAssertion": {
-        "sha256": "52cdfcea3332b48ff50a70ae0812edff424deac288aa8bebc2c4847e291770bb",
+      "closedAt": "2026-12-12T03:33:28.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48925735709",
         "ranAt": "2026-12-12T03:33:28.000Z",
-        "passed": false
+        "sha": "8b440d62689ff9e6bb82d77794c8577c50c2ca8f"
       },
-      "testEditHold": {
-        "since": "2026-12-12T01:25:38.000Z",
-        "receipts": [],
-        "requeuedAt": "2026-12-12T03:31:48.840Z",
-        "peerAskedAt": null
+      "originalAssertion": {
+        "sha256": "247312b8750067eff26f7091034031e3aa20ba7b4d6ececffa03d90e79c33741",
+        "ranAt": "2026-12-12T03:33:28.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-12T03:33:28.000Z",
+        "input": "8b440d62689ff9e6bb82d77794c8577c50c2ca8f",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48925735709",
+        "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
     },
     {
       "id": "rp-86-t-selftest-output",
@@ -1399,11 +1338,13 @@
   },
   "publishable": {
     "tools": [
+      "failure-diff",
       "normalize-tmp-paths",
       "presence-audit",
       "readme-verification-check",
       "self-test-inventory",
       "selftest-normalizer",
+      "status-json",
       "temp-path-scan",
       "workflow-sync-check"
     ],
@@ -1475,16 +1416,6 @@
       },
       {
         "id": "rp-86-t-status-note",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-t-status-json",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-t-failure-diff",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       },
