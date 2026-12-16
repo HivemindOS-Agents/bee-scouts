@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-16T18:50:02.014Z",
+  "at": "2026-12-16T19:25:48.010Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -9,9 +9,9 @@
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
     "rp-864-l-herdr5799-data-check",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -202,7 +202,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-16T08:13:49.233Z",
       "counters": {
-        "observations": 2770,
+        "observations": 2776,
         "failedAttempts": 21,
         "consecutive": 21,
         "sameCause": 1,
@@ -237,7 +237,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-15T23:21:33.003Z",
       "counters": {
-        "observations": 3478,
+        "observations": 3484,
         "failedAttempts": 16,
         "consecutive": 16,
         "sameCause": 1,
@@ -333,7 +333,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 673,
+        "observations": 676,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -501,7 +501,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-16T16:26:54.054Z",
       "counters": {
-        "observations": 723,
+        "observations": 726,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -714,7 +714,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-16T16:26:54.054Z",
       "counters": {
-        "observations": 573,
+        "observations": 576,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -861,7 +861,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-16T16:26:54.054Z",
       "counters": {
-        "observations": 433,
+        "observations": 436,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -956,7 +956,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-16T16:26:54.054Z",
       "counters": {
-        "observations": 406,
+        "observations": 409,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1182,14 +1182,14 @@
       "firstFailureAt": "2026-12-16T10:16:17.603Z",
       "lastObservedAt": "2026-12-16T10:16:17.603Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1206,13 +1206,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-14T19:17:26.648Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -1253,6 +1246,39 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
