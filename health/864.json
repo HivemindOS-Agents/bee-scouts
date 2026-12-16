@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-16T05:07:40.967Z",
+  "at": "2026-12-16T06:00:19.771Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -202,7 +202,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-15T08:10:58.166Z",
       "counters": {
-        "observations": 2646,
+        "observations": 2650,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -237,7 +237,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-15T23:21:33.003Z",
       "counters": {
-        "observations": 3336,
+        "observations": 3344,
         "failedAttempts": 16,
         "consecutive": 16,
         "sameCause": 1,
@@ -333,7 +333,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 602,
+        "observations": 606,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -501,7 +501,7 @@
       "firstFailureAt": "2026-12-10T18:36:22.233Z",
       "lastObservedAt": "2026-12-16T04:07:54.216Z",
       "counters": {
-        "observations": 652,
+        "observations": 656,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -714,7 +714,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-16T04:07:54.216Z",
       "counters": {
-        "observations": 502,
+        "observations": 506,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -861,7 +861,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-16T04:07:54.216Z",
       "counters": {
-        "observations": 362,
+        "observations": 366,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -956,7 +956,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-16T04:07:54.216Z",
       "counters": {
-        "observations": 335,
+        "observations": 339,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1290,33 +1290,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-16T01:29:12.042Z",
-  "repo": {
-    "at": "2026-12-15T06:00:21.095Z",
-    "files": 826,
-    "bytes": 2764157,
-    "code_files": 65,
-    "code_test_files": 23,
-    "code_bytes": 440954,
-    "docs_files": 345,
-    "logs_data_files": 412,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 4,
-    "code_file_share": 0.0787,
-    "code_nonmedia_byte_share": 0.1595,
-    "tools": 23,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-14: red · build + live ship 30%, under 50% · 200 commits",
+    "line": "Focus 2026-12-15: green · build + live ship 67% · 233 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-08",
-        "verdict": "RED",
-        "commits": 153,
-        "buildShip": 0.40522875816993464
-      },
       {
         "day": "2026-12-09",
         "verdict": "RED",
@@ -1352,8 +1329,33 @@
         "verdict": "RED",
         "commits": 200,
         "buildShip": 0.3
+      },
+      {
+        "day": "2026-12-15",
+        "verdict": "GREEN",
+        "commits": 233,
+        "buildShip": 0.6652360515021459
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 42, 224390 tokens."
+  },
+  "repo": {
+    "at": "2026-12-16T06:00:21.443Z",
+    "files": 883,
+    "bytes": 2987497,
+    "code_files": 71,
+    "code_test_files": 25,
+    "code_bytes": 489874,
+    "docs_files": 366,
+    "logs_data_files": 441,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 5,
+    "code_file_share": 0.0804,
+    "code_nonmedia_byte_share": 0.164,
+    "tools": 25,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1361,6 +1363,7 @@
       "herdr-5799-dataset-check",
       "herdr-publish-status",
       "herdr5799-data-check",
+      "herdr5799-publish-bundle",
       "herdr5799-record-capture",
       "json-sidecar-check",
       "opp-864-133"
