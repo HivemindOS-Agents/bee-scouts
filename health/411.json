@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T09:38:47.632Z",
+  "at": "2026-12-16T10:25:07.351Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -82,7 +82,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 479,
+        "observations": 484,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -110,7 +110,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 439
+        "seen": 444
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -920,7 +920,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 310,
+        "observations": 315,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -948,7 +948,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 310
+        "seen": 315
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1109,7 +1109,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T07:10:58.323Z",
       "counters": {
-        "observations": 141,
+        "observations": 146,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1254,7 +1254,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-16T01:52:12.191Z",
       "counters": {
-        "observations": 87,
+        "observations": 92,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1339,7 +1339,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 17,
+        "observations": 22,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1374,7 +1374,7 @@
       "firstFailureAt": "2026-12-07T12:12:45.858Z",
       "lastObservedAt": "2026-12-16T07:10:58.323Z",
       "counters": {
-        "observations": 42,
+        "observations": 47,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1406,18 +1406,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: other; compared: agent402.tools, api.aiskills402.com, coinsbridge.online).",
-      "firstFailureAt": "2026-12-15T23:45:17.117Z",
-      "lastObservedAt": "2026-12-15T23:45:17.117Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agentsvc.io, x402.agentindex.world, api.agentsearchhq.com).",
+      "firstFailureAt": "2026-12-16T10:23:42.255Z",
+      "lastObservedAt": "2026-12-16T10:23:42.255Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1426,8 +1426,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T23:45:17.117Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-17T23:45:17.117Z",
+      "lastTryAt": "2026-12-16T10:23:42.255Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-18T10:23:42.255Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1453,6 +1453,13 @@
       "play": "pay-outside",
       "at": "2026-12-15T23:45:17.117Z",
       "reason": "No vetted outside service under $1 fits this step (capability: other; compared: agent402.tools, api.aiskills402.com, coinsbridge.online).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-16T10:23:42.255Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agentsvc.io, x402.agentindex.world, api.agentsearchhq.com).",
       "filter": "hb141:no-fit"
     }
   ],
