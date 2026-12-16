@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T20:34:25.617Z",
+  "at": "2026-12-16T20:36:41.325Z",
   "step": {
     "id": "hl-632-t-c8448d16",
     "kind": "selfTest",
@@ -13,6 +13,7 @@
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
+    "rp-632-t-trailing-ws-632",
     "failing: regex-grep-632 x4",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -911,7 +912,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 31,
+        "observations": 32,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -933,7 +934,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 31
+        "seen": 32
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1536,6 +1537,47 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-632-t-trailing-ws-632",
+      "artifact": "trailing-ws-632",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL tab_one {'ok': True, 'found': True, 'count': 2, 'findings': [{'file': '', 'path': '', 'line': 1, 'lineno': 1, 'kind': 'tab', 'trailing': '\\t', 'text': 'a\\t'}, {'file': '', 'path': '', 'line': 2,",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-16T20:18:59.000Z",
+      "lastObservedAt": "2026-12-16T20:18:59.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-16T20:18:59.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fbfce6c13",
+        "check": "fail tab_one {<v>",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1854,6 +1896,11 @@
         "id": "rp-632-t-env-file-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-trailing-ws-632",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
