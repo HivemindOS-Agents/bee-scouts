@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T01:51:10.456Z",
+  "at": "2026-12-16T02:47:21.967Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -9,9 +9,9 @@
     "failing: hf-agent-task-inventory x3",
     "failing: dataset-dedup-check x2",
     "failing: hive-research-receipt-lint x2",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -177,7 +177,7 @@
       "firstFailureAt": "2026-12-07T05:28:15.000Z",
       "lastObservedAt": "2026-12-12T10:50:12.000Z",
       "counters": {
-        "observations": 433,
+        "observations": 438,
         "failedAttempts": 8,
         "consecutive": 3,
         "sameCause": 2,
@@ -205,7 +205,7 @@
         "id": "f698494c8",
         "check": "fail readme commands match real cli flags",
         "field": null,
-        "seen": 393
+        "seen": 398
       },
       "originalAssertion": {
         "sha256": "7aeb8240ce1c9533d1e61e847a551dc3d4e9fe92d15c3b0128024201512ddef7",
@@ -873,7 +873,7 @@
       "firstFailureAt": "2026-12-12T02:24:29.803Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 430,
+        "observations": 435,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1009,7 +1009,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 264,
+        "observations": 269,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1037,7 +1037,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 264
+        "seen": 269
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1198,7 +1198,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T01:03:24.097Z",
       "counters": {
-        "observations": 95,
+        "observations": 100,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1233,7 +1233,7 @@
       "firstFailureAt": "2026-12-15T15:35:34.000Z",
       "lastObservedAt": "2026-12-15T16:09:32.000Z",
       "counters": {
-        "observations": 55,
+        "observations": 60,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1255,7 +1255,7 @@
         "id": "f2262fb4f",
         "check": "ok cli bad-label exit# fail",
         "field": null,
-        "seen": 55
+        "seen": 60
       },
       "reopenOn": "2026-12-16T16:09:32.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1317,16 +1317,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-15T19:44:03.203Z",
+      "lastObservedAt": "2026-12-16T01:52:12.191Z",
       "counters": {
-        "observations": 40,
-        "failedAttempts": 3,
-        "consecutive": 3,
+        "observations": 46,
+        "failedAttempts": 4,
+        "consecutive": 4,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1339,7 +1339,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T16:41:49.290Z",
+      "lastTryAt": "2026-12-16T01:52:12.191Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1408,14 +1408,14 @@
       "firstFailureAt": "2026-12-15T23:45:17.117Z",
       "lastObservedAt": "2026-12-15T23:45:17.117Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1432,13 +1432,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-14T02:37:44.073Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, api.aiskills402.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
