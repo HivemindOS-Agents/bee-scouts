@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T11:54:50.076Z",
+  "at": "2026-12-16T12:34:37.045Z",
   "step": {
     "id": "hl-632-t-b059a874",
     "kind": "selfTest",
@@ -13,7 +13,7 @@
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
-    "failing: regex-grep-632 x2",
+    "failing: regex-grep-632 x3",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -649,7 +649,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 189,
+        "observations": 190,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -677,7 +677,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 188
+        "seen": 189
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -906,16 +906,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL t_found: AssertionError({'pattern': 'def\\\\\\\\s+check_', 'ignore_case': False, 'extensions': ['.py', '.md', '.txt', '.js', '.ts', '.html', '.css', '.json'], 'match_count': 0, 'file_count': 0, 'coun",
+      "cause": "FAIL t_found: AssertionError(['def check_'])",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
-      "lastObservedAt": "2026-12-09T05:55:44.000Z",
+      "lastObservedAt": "2026-12-16T10:56:50.000Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 4,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -926,14 +926,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T06:31:31.741Z",
+      "lastTryAt": "2026-12-16T10:56:50.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 3
+        "seen": 4
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1344,7 +1344,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 39,
+        "observations": 40,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
