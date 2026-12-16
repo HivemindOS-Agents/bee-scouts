@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-15T23:34:42.198Z",
+  "at": "2026-12-16T00:09:45.202Z",
   "step": {
     "id": "hl-310-t-5e66857a",
     "kind": "selfTest",
@@ -11,12 +11,11 @@
     "openedAt": "2026-12-15T21:26:43.826Z"
   },
   "reasons": [
-    "rp-310-l-backlog-hf-export",
     "rp-310-l-selftest-run-record",
     "rp-310-l-selftest-summary",
-    "rp-310-l-backlog-csv-lint",
     "rp-310-t-backlog-inventory-export",
     "rp-310-t-two-source-check",
+    "rp-310-l-backlog-inventory-export",
     "failing: backlog-inventory-export x2",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -586,17 +585,17 @@
       "id": "rp-310-l-backlog-hf-export",
       "artifact": "backlog-hf-export",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool backlog-hf-export is claimed (README: self-test passes) but its proof bundle at 930228e: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T15:15:54.779Z",
-      "lastObservedAt": "2026-12-15T17:39:34.204Z",
+      "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 451,
+        "observations": 452,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -607,11 +606,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #86 came back REPRODUCED at 2b6df31 (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-backlog-hf-export-2b6df31.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-11T15:15:54.779Z",
+      "lastTryAt": "2026-12-15T23:52:13.688Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T23:52:13.688Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-backlog-hf-export-2b6df31.json",
+        "ranAt": "2026-12-15T23:52:13.688Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -627,9 +632,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-run-record is claimed (README: self-test passes) but its proof bundle at cf21fa5: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
-      "lastObservedAt": "2026-12-15T17:39:34.204Z",
+      "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 422,
+        "observations": 424,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -662,9 +667,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-15T17:39:34.204Z",
+      "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 368,
+        "observations": 370,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -691,17 +696,17 @@
       "id": "rp-310-l-hf-dataset-publish-check",
       "artifact": "hf-dataset-publish-check",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool hf-dataset-publish-check is claimed (README: self-test passes) but its proof bundle at 05db7ee: tried, didn't hold · #547 could not re-run it on 2026-12-12.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-12T22:06:57.828Z",
-      "lastObservedAt": "2026-12-15T17:39:34.204Z",
+      "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 312,
+        "observations": 313,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -712,11 +717,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #1071 came back REPRODUCED at 05db7ee (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-hf-dataset-publish-check-05db7ee.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-12T22:06:57.828Z",
+      "lastTryAt": "2026-12-15T23:52:13.688Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T23:52:13.688Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-hf-dataset-publish-check-05db7ee.json",
+        "ranAt": "2026-12-15T23:52:13.688Z"
+      },
       "reopenOn": null,
       "cause_code": "service-unavailable",
       "cause_class": "external",
@@ -975,17 +986,17 @@
       "id": "rp-310-l-backlog-csv-lint",
       "artifact": "backlog-csv-lint",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool backlog-csv-lint is claimed (README: self-test passes) but its proof bundle at 693c413: tried, didn't hold · #1071 could not re-run it on 2026-12-14.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T04:46:50.919Z",
-      "lastObservedAt": "2026-12-15T17:39:34.204Z",
+      "lastObservedAt": "2026-12-15T23:52:13.688Z",
       "counters": {
-        "observations": 175,
+        "observations": 176,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -996,11 +1007,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #1071 came back REPRODUCED at 118efa7 (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-backlog-csv-lint-118efa7.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-14T04:46:50.919Z",
+      "lastTryAt": "2026-12-15T23:52:13.688Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-15T23:52:13.688Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-backlog-csv-lint-118efa7.json",
+        "ranAt": "2026-12-15T23:52:13.688Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1128,7 +1145,7 @@
       "firstFailureAt": "2026-12-15T17:06:24.000Z",
       "lastObservedAt": "2026-12-15T17:41:06.000Z",
       "counters": {
-        "observations": 27,
+        "observations": 29,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1150,7 +1167,7 @@
         "id": "f9d4a42be",
         "check": "fail",
         "field": null,
-        "seen": 27
+        "seen": 29
       },
       "reopenOn": "2026-12-16T17:41:06.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1169,7 +1186,7 @@
       "firstFailureAt": "2026-12-15T04:01:02.000Z",
       "lastObservedAt": "2026-12-15T20:53:56.000Z",
       "counters": {
-        "observations": 14,
+        "observations": 16,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1196,7 +1213,7 @@
         "id": "f14c84ca0",
         "check": "fail",
         "field": null,
-        "seen": 12
+        "seen": 14
       },
       "recurredAt": "2026-12-15T20:53:56.000Z",
       "reopenOn": null,
@@ -1216,7 +1233,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-15T21:46:30.588Z",
       "counters": {
-        "observations": 121,
+        "observations": 123,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1244,6 +1261,41 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-310-l-backlog-inventory-export",
+      "artifact": "backlog-inventory-export",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool backlog-inventory-export is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#632), today · fresh until 2026-12-22 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-15T23:52:13.688Z",
+      "lastObservedAt": "2026-12-15T23:52:13.688Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-15T23:52:13.688Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -1304,31 +1356,24 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-15T00:07:42.118Z",
+    "at": "2026-12-16T00:09:35.615Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 8,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
       "detail": "Its repair of hf-spaces-mcp-inventory has 2 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3113,
+    "requests": 25,
+    "elapsedMs": 4619,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-310-D22-tools/fixture-parity/input.txt",
-          "released": "rp-310-l-fixture-parity"
-        },
-        {
-          "finding": "wd-310-D22-tools/fixture-parity/cli.txt",
-          "released": "rp-310-l-fixture-parity"
-        }
-      ]
+      "noRepair": [
+        "wd-310-D22-tools/demo/impl.py"
+      ],
+      "contradictions": []
     }
   },
   "plays": {
@@ -1365,7 +1410,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-15T17:39:33.083Z",
+  "computersAt": "2026-12-15T23:52:12.938Z",
   "repo": {
     "at": "2026-12-15T06:00:21.100Z",
     "files": 751,
@@ -1500,27 +1545,12 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-310-l-backlog-hf-export",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-310-l-selftest-run-record",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       },
       {
         "id": "rp-310-l-selftest-summary",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-l-hf-dataset-publish-check",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
-      },
-      {
-        "id": "rp-310-l-backlog-csv-lint",
         "cause_code": "lab-mismatch",
         "cause_class": "defect"
       },
@@ -1538,6 +1568,11 @@
         "id": "rp-310-s-research",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-l-backlog-inventory-export",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
