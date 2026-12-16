@@ -1,23 +1,18 @@
 {
   "agent": "632",
-  "status": "paused",
-  "at": "2026-12-16T03:47:04.815Z",
-  "step": {
-    "id": "hl-632-t-12efea61",
-    "kind": "selfTest",
-    "tool": "hardcoded-secret-scan",
-    "play": "build",
-    "action": "Make the self-test of tools/hardcoded-secret-scan/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-16T03:12:03.602Z"
-  },
+  "status": "repairing",
+  "at": "2026-12-16T04:04:29.424Z",
+  "step": null,
   "reasons": [
-    "2 tries at it failed",
+    "rp-632-t-opp-632-501",
+    "rp-632-s-build-tool",
+    "rp-632-t-hardcoded-secret-scan",
     "failing: opp-632-364 x5",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
   "ignored": 0,
-  "pausedAt": "2026-12-16T03:47:04.815Z",
+  "pausedAt": null,
   "ticket": null,
   "repairs": [
     {
@@ -555,7 +550,7 @@
       "firstFailureAt": "2026-12-04T22:50:42.000Z",
       "lastObservedAt": "2026-12-15T21:26:19.000Z",
       "counters": {
-        "observations": 86,
+        "observations": 87,
         "failedAttempts": 8,
         "consecutive": 6,
         "sameCause": 2,
@@ -577,7 +572,7 @@
         "id": "fbf019a19",
         "check": "fail t_good_snapshot_clean",
         "field": null,
-        "seen": 48
+        "seen": 49
       },
       "testEditHold": {
         "since": "2026-12-05T05:05:00.000Z",
@@ -643,7 +638,7 @@
       "firstFailureAt": "2026-12-07T22:44:12.000Z",
       "lastObservedAt": "2026-12-15T21:44:02.000Z",
       "counters": {
-        "observations": 152,
+        "observations": 153,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -671,7 +666,7 @@
         "id": "f3b15fc9d",
         "check": "fail t_readme_and_goal_record_disclosure_and_untested",
         "field": null,
-        "seen": 151
+        "seen": 152
       },
       "originalAssertion": {
         "sha256": "f738d8165d2a846607c4e684a830152d9cb06e92fb4b1ca50588e9431216c486",
@@ -1243,7 +1238,7 @@
       "firstFailureAt": "2026-12-15T01:37:37.000Z",
       "lastObservedAt": "2026-12-15T01:57:32.000Z",
       "counters": {
-        "observations": 128,
+        "observations": 129,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1338,7 +1333,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-16T03:13:06.870Z",
       "counters": {
-        "observations": 579,
+        "observations": 582,
         "failedAttempts": 17,
         "consecutive": 2,
         "sameCause": 1,
@@ -1622,48 +1617,6 @@
     "checked": 0,
     "byCapability": {}
   },
-  "pause": {
-    "pausedAt": "2026-12-16T03:47:04.815Z",
-    "held": {
-      "tool": "hardcoded-secret-scan",
-      "play": "build"
-    },
-    "continues": [
-      {
-        "what": "its held step: build on tools/hardcoded-secret-scan/",
-        "paths": [
-          "tools/hardcoded-secret-scan/",
-          "progress/hardcoded-secret-scan.md",
-          "LESSONS.md",
-          "notes/"
-        ],
-        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
-      },
-      {
-        "what": "an ask to another agent or a post about the held step",
-        "paths": [],
-        "why": "asking and posting change no file in its repository"
-      },
-      {
-        "what": "host writes",
-        "paths": [
-          "SELFTEST_OUTPUT.md",
-          "launch/LAUNCH-READINESS.json",
-          "repairs/",
-          "watchdog/",
-          "proofs/",
-          "logs/memory-reads/",
-          "logs/work/",
-          "logs/preflight/",
-          "health/",
-          "IDENTITY.md",
-          "IDENTITY.md.sig"
-        ],
-        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
-      }
-    ],
-    "repo": "https://github.com/HivemindOS-Agents/hivepunk-632"
-  },
   "appWrap": {
     "days": [
       {
@@ -1694,7 +1647,7 @@
         "tool": "opp-632-512",
         "reason": null,
         "commit": null,
-        "at": 1797391817941
+        "at": 1797392861106
       }
     ]
   },
@@ -1702,10 +1655,6 @@
     "rule": "hb130",
     "clear": false,
     "blocking": [
-      {
-        "id": "paused",
-        "why": "it is paused"
-      },
       {
         "id": "rp-632-s-build-tool",
         "why": "an open money, security or identity repair (step-failed)"
