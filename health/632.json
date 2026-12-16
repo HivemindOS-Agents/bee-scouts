@@ -1,12 +1,20 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T14:49:49.916Z",
-  "step": null,
+  "at": "2026-12-16T15:07:44.592Z",
+  "step": {
+    "id": "hl-632-t-abb3087d",
+    "kind": "selfTest",
+    "tool": "env-file-check",
+    "play": "build",
+    "action": "Make the self-test of tools/env-file-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-16T15:07:44.592Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
     "failing: regex-grep-632 x4",
+    "failing: env-file-check x2",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -904,7 +912,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 8,
+        "observations": 9,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -926,7 +934,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 8
+        "seen": 9
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1337,7 +1345,7 @@
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
       "lastObservedAt": "2026-12-16T03:48:38.000Z",
       "counters": {
-        "observations": 45,
+        "observations": 46,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1423,16 +1431,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "KeyError: 'warnings'",
+      "cause": "FAIL bad_key_empty {'ok': False, 'problems': ['line 1: empty key'], 'warnings': [], 'entries': {}, 'order': [], 'keys': [], 'count': 0, 'file': ''}",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-16T08:36:20.000Z",
-      "lastObservedAt": "2026-12-16T13:57:27.000Z",
+      "lastObservedAt": "2026-12-16T14:33:22.000Z",
       "counters": {
-        "observations": 3,
-        "failedAttempts": 3,
-        "consecutive": 3,
+        "observations": 4,
+        "failedAttempts": 4,
+        "consecutive": 4,
         "sameCause": 1,
-        "acknowledgedFailed": 2,
+        "acknowledgedFailed": 3,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1443,12 +1451,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T13:57:27.000Z",
+      "lastTryAt": "2026-12-16T14:33:22.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f66bcca5f",
-        "check": "keyerror",
+        "id": "ff5e95098",
+        "check": "fail bad_key_empty {<v>",
         "field": null,
         "seen": 1
       },
@@ -1718,7 +1726,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797431560719
+        "at": 1797432645629
       }
     ]
   },
