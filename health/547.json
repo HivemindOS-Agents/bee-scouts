@@ -1,8 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-17T17:52:06.670Z",
-  "step": null,
+  "at": "2026-12-17T18:09:45.733Z",
+  "step": {
+    "id": "hl-547-t-fddb5028",
+    "kind": "selfTest",
+    "tool": "fixed-string-search",
+    "play": "build",
+    "action": "Make the self-test of tools/fixed-string-search/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-17T18:09:45.733Z"
+  },
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-l-final-newline-lint",
@@ -272,16 +279,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: multiword-phrase",
+      "cause": "FAIL: exception AttributeError(\"module 'fixed_string_search' has no attribute 'build_index'\")",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-08T22:56:19.000Z",
-      "lastObservedAt": "2026-12-09T11:19:11.000Z",
+      "lastObservedAt": "2026-12-17T17:35:37.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 3,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -292,14 +299,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-09T11:19:11.000Z",
+      "lastTryAt": "2026-12-17T17:35:37.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f27db36c0",
         "check": "fail",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
       "originalAssertion": {
         "sha256": "53a4782f6464fe63057c87625ff5dba2678c7bf9db5c0fb73734dec62546a25d",
@@ -553,7 +560,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 386,
+        "observations": 388,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1195,7 +1202,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 386,
+        "observations": 387,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1223,7 +1230,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 386
+        "seen": 387
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1324,7 +1331,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-16T15:27:40.120Z",
       "counters": {
-        "observations": 1012,
+        "observations": 1016,
         "failedAttempts": 10,
         "consecutive": 5,
         "sameCause": 2,
@@ -1371,7 +1378,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-17T13:12:15.209Z",
       "counters": {
-        "observations": 261,
+        "observations": 262,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 1,
@@ -1408,7 +1415,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 99,
+        "observations": 100,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
