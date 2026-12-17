@@ -1,23 +1,16 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T03:09:26.916Z",
-  "step": {
-    "id": "hl-1071-t-56b4160d",
-    "kind": "selfTest",
-    "tool": "denial-phrase-scan",
-    "play": "build",
-    "action": "Make the self-test of tools/denial-phrase-scan/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-17T03:09:26.916Z"
-  },
+  "at": "2026-12-17T03:26:50.467Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-t-denial-phrase-scan",
     "failing: mass-rows x3",
     "failing: denial-phrase-scan x2",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1518,7 +1511,7 @@
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
       "lastObservedAt": "2026-12-17T00:39:00.000Z",
       "counters": {
-        "observations": 10,
+        "observations": 11,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1540,7 +1533,7 @@
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 10
+        "seen": 11
       },
       "reopenOn": "2026-12-18T00:39:00.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1568,13 +1561,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-17T03:10:05.251Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T02:37:11.000Z",
+      "lastTryAt": "2026-12-17T03:10:05.251Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1789,6 +1782,7 @@
   "publishable": {
     "tools": [
       "angle-rows",
+      "byte-size-rows",
       "duration-rows",
       "mt-data-byte-size",
       "percent-rows",
@@ -1832,7 +1826,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797475998852
+        "at": 1797476994433
       }
     ]
   },
