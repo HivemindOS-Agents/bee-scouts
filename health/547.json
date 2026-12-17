@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-17T06:53:27.539Z",
+  "at": "2026-12-17T15:32:18.369Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -553,7 +553,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 292,
+        "observations": 370,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1195,7 +1195,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 339,
+        "observations": 378,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1223,7 +1223,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 339
+        "seen": 378
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1316,7 +1316,7 @@
       "id": "rp-547-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300.",
@@ -1324,7 +1324,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-16T15:27:40.120Z",
       "counters": {
-        "observations": 824,
+        "observations": 980,
         "failedAttempts": 10,
         "consecutive": 5,
         "sameCause": 2,
@@ -1338,9 +1338,15 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (10 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297.\n- 2026-12-15T00:15:56.065Z failed (not yet delivered): Hand-traced consecutive-blank-lines-lint dataset rows (5:1, 8:1, 9:1) against generate_dataset.py; ran nothing; no fence-close-lint app files because its source was missing. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1290]\n- 2026-12-16T00:13:49.081Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293]\n- 2026-12-16T05:22:03.751Z failed (not yet delivered): Reported that blank-run-lint's self-test could not be run or inspected from here; no output or exit code exists. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1296]\n- 2026-12-16T08:04:16.913Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297]\n- 2026-12-16T15:27:40.120Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300]",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (10 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297.\n- 2026-12-15T00:15:56.065Z failed (not yet delivered): Hand-traced consecutive-blank-lines-lint dataset rows (5:1, 8:1, 9:1) against generate_dataset.py; ran nothing; no fence-close-lint app files because its source was missing. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1290]\n- 2026-12-16T00:13:49.081Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1293]\n- 2026-12-16T05:22:03.751Z failed (not yet delivered): Reported that blank-run-lint's self-test could not be run or inspected from here; no output or exit code exists. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1296]\n- 2026-12-16T08:04:16.913Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1297]\n- 2026-12-16T15:27:40.120Z failed (not yet delivered): Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300. [step:build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300]\nEscalated 2026-12-17T15:32:18.369Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-16T15:27:40.120Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: its step record",
+        "by": "rule",
+        "at": "2026-12-17T15:32:18.369Z",
+        "returned": "Judge gave none for these failures: the record is the gap, not the agent's work. It closes on this play's next done step.",
+        "returnedAt": "2026-12-17T15:32:18.369Z"
+      },
       "suspended": null,
       "regressed": {
         "at": "2026-12-15T00:15:56.065Z",
@@ -1363,9 +1369,9 @@
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), 1 day ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-17T01:04:06.033Z",
+      "lastObservedAt": "2026-12-17T13:12:15.209Z",
       "counters": {
-        "observations": 214,
+        "observations": 253,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 1,
@@ -1402,7 +1408,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 52,
+        "observations": 91,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1563,15 +1569,7 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: Judge gave none for this failed build-tool step; run step build:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1300.",
-      "since": "2026-12-16T15:27:40.120Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-12-17T15:27:40.120Z)"
-      ]
+      "state": "offered"
     },
     "media": {
       "state": "paused",
@@ -1591,7 +1589,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-17T01:04:05.122Z",
+  "computersAt": "2026-12-17T13:12:14.137Z",
   "rateLimits": {
     "day": "2026-12-17",
     "hosts": [
