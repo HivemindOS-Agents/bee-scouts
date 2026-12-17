@@ -1,13 +1,21 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T06:55:47.946Z",
-  "step": null,
+  "at": "2026-12-17T07:06:38.096Z",
+  "step": {
+    "id": "hl-411-t-d88cc654",
+    "kind": "selfTest",
+    "tool": "openapi-drift-check",
+    "play": "build",
+    "action": "Make the self-test of tools/openapi-drift-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-17T07:06:38.096Z"
+  },
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-t-terminal-bench-adapter",
     "rp-411-t-openapi-drift-check",
     "failing: dataset-dedup-check x2",
+    "failing: openapi-drift-check x2",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -883,7 +891,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 426,
+        "observations": 427,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -911,7 +919,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 426
+        "seen": 427
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1072,7 +1080,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-17T01:44:54.743Z",
       "counters": {
-        "observations": 257,
+        "observations": 258,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1217,7 +1225,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-17T01:56:19.962Z",
       "counters": {
-        "observations": 204,
+        "observations": 205,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1302,7 +1310,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 133,
+        "observations": 134,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1375,16 +1383,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "TypeError: '<' not supported between instances of 'dict' and 'dict'",
+      "cause": "FAIL duplicates detected",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-17T06:30:45.000Z",
-      "lastObservedAt": "2026-12-17T06:30:45.000Z",
+      "lastObservedAt": "2026-12-17T06:45:32.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1395,14 +1403,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:45:06.405Z",
+      "lastTryAt": "2026-12-17T06:45:32.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f63996b4a",
-        "check": "typeerror",
+        "id": "fc638a59c",
+        "check": "fail duplicates detected",
         "field": null,
-        "seen": 2
+        "seen": 1
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
