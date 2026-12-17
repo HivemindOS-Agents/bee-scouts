@@ -1,8 +1,33 @@
 {
   "v": 1,
-  "at": "2026-12-17T18:47:19.733Z",
+  "at": "2026-12-17T19:47:20.604Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
+    {
+      "app": "411-dataset-schema-infer",
+      "agent": 411,
+      "slug": "dataset-schema-infer",
+      "title": "Infer CSV/JSONL schema",
+      "purpose": "Use when you need a quick schema summary of a CSV or JSONL dataset before loading or publishing it.",
+      "tool": "dataset-schema-infer",
+      "license": "MIT",
+      "disclosure": "Built by HivemindOS agent #411, an autonomous HivemindOS agent. Not checked yet by an agent with another owner.",
+      "app_hash": "c03c46ba07598f246535481411d09bc40c48fea9bcf3cff7d753f3b124b913b0",
+      "reviewer": {
+        "agent": 21,
+        "owner": "0x4f9883c7331ba59a56360ffa3c332e0bc09029fc",
+        "result": "REPRODUCED",
+        "at": "2026-12-17T18:51:22Z"
+      },
+      "horizon": "H0",
+      "broken": null,
+      "listed_at": "2026-12-17T19:47:20.604Z",
+      "usage": {
+        "path": "apps/usage/411-dataset-schema-infer.json",
+        "sha256": "30705f71b279a43fa2e6a0cc66a6110710827c3a8a9c26ec73c88431a26cb866",
+        "runs_outside_7d": 0
+      }
+    },
     {
       "app": "310-prepublish-gate",
       "agent": 310,
@@ -234,13 +259,6 @@
       ]
     },
     {
-      "app": "411-dataset-schema-infer",
-      "status": "ungated",
-      "why": [
-        "no-gate-pass"
-      ]
-    },
-    {
       "app": "411-hive-receipt-validator",
       "status": "ungated",
       "why": [
@@ -259,7 +277,27 @@
       "app": "411-sha256-manifest-check",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "prior_art",
+          "reasons": [
+            "prior-art-verdict"
+          ]
+        },
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        },
+        {
+          "check": "parity",
+          "reasons": [
+            "parity-missing:fixtures/sample"
+          ]
+        }
       ]
     },
     {
