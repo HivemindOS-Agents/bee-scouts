@@ -1,14 +1,23 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T02:52:37.176Z",
-  "step": null,
+  "at": "2026-12-17T03:09:26.916Z",
+  "step": {
+    "id": "hl-1071-t-56b4160d",
+    "kind": "selfTest",
+    "tool": "denial-phrase-scan",
+    "play": "build",
+    "action": "Make the self-test of tools/denial-phrase-scan/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-17T03:09:26.916Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
+    "rp-1071-t-denial-phrase-scan",
     "failing: mass-rows x3",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: denial-phrase-scan x2",
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1509,7 +1518,7 @@
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
       "lastObservedAt": "2026-12-17T00:39:00.000Z",
       "counters": {
-        "observations": 9,
+        "observations": 10,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1531,9 +1540,50 @@
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 9
+        "seen": 10
       },
       "reopenOn": "2026-12-18T00:39:00.000Z",
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-1071-t-denial-phrase-scan",
+      "artifact": "denial-phrase-scan",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "guards 403 405 committed_code lint: 1 findings, 0 unread",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-17T02:20:35.000Z",
+      "lastObservedAt": "2026-12-17T02:37:11.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-17T02:37:11.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f581e98cb",
+        "check": "guards # # committed_code lint",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1739,7 +1789,6 @@
   "publishable": {
     "tools": [
       "angle-rows",
-      "byte-size-rows",
       "duration-rows",
       "mt-data-byte-size",
       "percent-rows",
@@ -1783,7 +1832,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797474993487
+        "at": 1797475998852
       }
     ]
   },
@@ -1844,6 +1893,11 @@
       },
       {
         "id": "rp-1071-t-mass-rows",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-t-denial-phrase-scan",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
