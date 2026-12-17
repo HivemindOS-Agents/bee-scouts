@@ -1,14 +1,12 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T07:17:54.049Z",
+  "at": "2026-12-17T07:28:39.307Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-t-terminal-bench-adapter",
-    "rp-411-t-openapi-drift-check",
     "failing: dataset-dedup-check x2",
-    "failing: openapi-drift-check x2",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -251,66 +249,6 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
-      "id": "rp-411-t-sha256-manifest-check",
-      "artifact": "sha256-manifest-check",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL clean verify exits 0 with empty output",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-10T01:18:44.000Z",
-      "lastObservedAt": "2026-12-10T01:51:50.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-10T01:51:11.349Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946)",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T01:51:50.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "36cc2af0ec9f62dc846a6ad57fcd401a2c940077",
-      "fingerprint": {
-        "id": "f08868515",
-        "check": "fail clean verify exits # with empty output",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-10T01:51:50.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946",
-        "ranAt": "2026-12-10T01:51:50.000Z",
-        "sha": "36cc2af0ec9f62dc846a6ad57fcd401a2c940077"
-      },
-      "originalAssertion": {
-        "sha256": "628e085734ff4bf1d393a628ab940a439790c58a1d27b0aa4aaba2b0b326c56e",
-        "ranAt": "2026-12-10T01:51:50.000Z",
-        "passed": true
-      },
-      "rejudged": {
-        "at": "2026-12-10T01:51:50.000Z",
-        "input": "36cc2af0ec9f62dc846a6ad57fcd401a2c940077",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48451788946",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-411-t-markdown-link-check",
@@ -884,7 +822,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 428,
+        "observations": 429,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -912,7 +850,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 428
+        "seen": 429
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1073,7 +1011,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-17T01:44:54.743Z",
       "counters": {
-        "observations": 259,
+        "observations": 260,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1218,7 +1156,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-17T01:56:19.962Z",
       "counters": {
-        "observations": 206,
+        "observations": 207,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1303,7 +1241,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 135,
+        "observations": 136,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1373,17 +1311,17 @@
       "id": "rp-411-t-openapi-drift-check",
       "artifact": "openapi-drift-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL duplicates detected",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-17T06:30:45.000Z",
-      "lastObservedAt": "2026-12-17T06:45:32.000Z",
+      "lastObservedAt": "2026-12-17T07:07:36.000Z",
       "counters": {
         "observations": 3,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 1,
         "recurrences": 0,
@@ -1394,16 +1332,35 @@
         "at": "2026-12-17T06:45:06.405Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49997841854)",
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:45:32.000Z",
+      "lastTryAt": "2026-12-17T07:07:36.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "2fb920a8ef89acc4745c64574b0268d06030548c",
       "fingerprint": {
         "id": "fc638a59c",
         "check": "fail duplicates detected",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-17T07:07:36.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49997841854",
+        "ranAt": "2026-12-17T07:07:36.000Z",
+        "sha": "2fb920a8ef89acc4745c64574b0268d06030548c"
+      },
+      "originalAssertion": {
+        "sha256": "90c7375041074077a67caca90f4c9db3009b1b7f96506fb04c55205ce3f011c2",
+        "ranAt": "2026-12-17T07:07:36.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-17T07:07:36.000Z",
+        "input": "2fb920a8ef89acc4745c64574b0268d06030548c",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49997841854",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1610,6 +1567,7 @@
       "beast-harness-config-check",
       "dataset-schema-infer",
       "harness-request-checker",
+      "openapi-drift-check",
       "superqode-workbench-check"
     ],
     "rejectedPlans": 0
@@ -1700,11 +1658,6 @@
       },
       {
         "id": "rp-411-t-terminal-bench-adapter",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-411-t-openapi-drift-check",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
