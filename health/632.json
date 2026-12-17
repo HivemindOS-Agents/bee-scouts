@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "degraded",
-  "at": "2026-12-17T06:00:19.764Z",
+  "at": "2026-12-17T07:00:46.924Z",
   "step": {
     "id": "hl-632-t-c8448d16",
     "kind": "selfTest",
@@ -918,7 +918,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 70,
+        "observations": 75,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -940,7 +940,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 70
+        "seen": 75
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1556,7 +1556,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-17T00:23:10.234Z",
       "counters": {
-        "observations": 773,
+        "observations": 803,
         "failedAttempts": 21,
         "consecutive": 2,
         "sameCause": 2,
@@ -1592,18 +1592,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ai.libertatem.pro, api.aiskills402.com, www.brainiac.software).",
-      "firstFailureAt": "2026-12-17T04:23:45.044Z",
-      "lastObservedAt": "2026-12-17T04:23:45.044Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
+      "firstFailureAt": "2026-12-17T06:59:28.597Z",
+      "lastObservedAt": "2026-12-17T06:59:28.597Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -1612,8 +1612,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T04:23:45.044Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T04:23:45.044Z",
+      "lastTryAt": "2026-12-17T06:59:28.597Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T06:59:28.597Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1646,6 +1646,13 @@
       "play": "pay-outside",
       "at": "2026-12-17T04:23:45.044Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ai.libertatem.pro, api.aiskills402.com, www.brainiac.software).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-17T06:59:28.597Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1723,6 +1730,27 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-17T06:00:23.276Z",
+    "files": 3304,
+    "bytes": 17169817,
+    "code_files": 224,
+    "code_test_files": 92,
+    "code_bytes": 1274088,
+    "docs_files": 1750,
+    "logs_data_files": 1261,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 15,
+    "code_file_share": 0.0678,
+    "code_nonmedia_byte_share": 0.1181,
+    "tools": 88,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-16: red · build + live ship 33%, under 50% · 342 commits",
     "flagged": true,
@@ -1769,29 +1797,6 @@
         "commits": 342,
         "buildShip": 0.3304093567251462
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 22, 123503 tokens."
-  },
-  "repo": {
-    "at": "2026-12-17T06:00:23.276Z",
-    "files": 3304,
-    "bytes": 17169817,
-    "code_files": 224,
-    "code_test_files": 92,
-    "code_bytes": 1274088,
-    "docs_files": 1750,
-    "logs_data_files": 1261,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 15,
-    "code_file_share": 0.0678,
-    "code_nonmedia_byte_share": 0.1181,
-    "tools": 88,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
