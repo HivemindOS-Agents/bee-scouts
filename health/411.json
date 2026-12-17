@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T01:23:25.117Z",
+  "at": "2026-12-17T06:00:19.764Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -882,7 +882,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 390,
+        "observations": 419,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -910,7 +910,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 390
+        "seen": 419
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1069,9 +1069,9 @@
       "cause": "HiveOS Evidence Lab: the tool dataset-dedup-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#547), 1 day ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
-      "lastObservedAt": "2026-12-16T19:34:49.703Z",
+      "lastObservedAt": "2026-12-17T01:44:54.743Z",
       "counters": {
-        "observations": 221,
+        "observations": 250,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1209,16 +1209,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "INVALID_FORMAT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-16T01:52:12.191Z",
+      "lastObservedAt": "2026-12-17T01:56:19.962Z",
       "counters": {
-        "observations": 167,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 197,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1231,7 +1231,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T01:52:12.191Z",
+      "lastTryAt": "2026-12-17T01:56:19.962Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1301,7 +1301,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 97,
+        "observations": 126,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1478,7 +1478,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T22:49:56.440Z",
+  "computersAt": "2026-12-17T04:50:51.322Z",
   "rateLimits": {
     "day": "2026-12-17",
     "hosts": [
@@ -1496,33 +1496,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-16T06:00:21.419Z",
-    "files": 976,
-    "bytes": 3229566,
-    "code_files": 88,
-    "code_test_files": 33,
-    "code_bytes": 556972,
-    "docs_files": 417,
-    "logs_data_files": 466,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 5,
-    "code_file_share": 0.0902,
-    "code_nonmedia_byte_share": 0.1725,
-    "tools": 33,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-15: green · build + live ship 53% · 235 commits",
+    "line": "Focus 2026-12-16: red · build + live ship 41%, under 50% · 202 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-09",
-        "verdict": "RED",
-        "commits": 167,
-        "buildShip": 0.3532934131736527
-      },
       {
         "day": "2026-12-10",
         "verdict": "RED",
@@ -1558,11 +1535,37 @@
         "verdict": "GREEN",
         "commits": 235,
         "buildShip": 0.5319148936170213
+      },
+      {
+        "day": "2026-12-16",
+        "verdict": "RED",
+        "commits": 202,
+        "buildShip": 0.41089108910891087
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 8, 20389 tokens."
+  },
+  "repo": {
+    "at": "2026-12-17T06:00:22.732Z",
+    "files": 1026,
+    "bytes": 3354185,
+    "code_files": 92,
+    "code_test_files": 34,
+    "code_bytes": 560090,
+    "docs_files": 438,
+    "logs_data_files": 491,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 5,
+    "code_file_share": 0.0897,
+    "code_nonmedia_byte_share": 0.167,
+    "tools": 34,
+    "problems": []
   },
   "publishable": {
     "tools": [
+      "aither-fusion-check",
       "beast-harness-config-check",
       "dataset-schema-infer",
       "harness-request-checker",
@@ -1606,7 +1609,7 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797469935807
+        "at": 1797481103438
       }
     ]
   },
