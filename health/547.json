@@ -1,16 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-17T06:00:19.764Z",
+  "at": "2026-12-17T06:51:23.285Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-l-final-newline-lint",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -553,7 +553,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 282,
+        "observations": 290,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1195,7 +1195,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 334,
+        "observations": 338,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1223,7 +1223,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 334
+        "seen": 338
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1324,7 +1324,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-16T15:27:40.120Z",
       "counters": {
-        "observations": 804,
+        "observations": 820,
         "failedAttempts": 10,
         "consecutive": 5,
         "sameCause": 2,
@@ -1365,7 +1365,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-17T01:04:06.033Z",
       "counters": {
-        "observations": 209,
+        "observations": 213,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 1,
@@ -1402,7 +1402,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 47,
+        "observations": 51,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1436,14 +1436,14 @@
       "firstFailureAt": "2026-12-17T00:45:21.716Z",
       "lastObservedAt": "2026-12-17T00:45:21.716Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1493,13 +1493,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-15T06:47:24.821Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, code.halowerk.com, coinsbridge.online).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1603,6 +1596,31 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-17T06:00:24.995Z",
+    "files": 3514,
+    "bytes": 17485578,
+    "code_files": 290,
+    "code_test_files": 123,
+    "code_bytes": 1392522,
+    "docs_files": 1872,
+    "logs_data_files": 1305,
+    "media_files": 38,
+    "media_bytes": 5769687,
+    "other_files": 9,
+    "code_file_share": 0.0825,
+    "code_nonmedia_byte_share": 0.1189,
+    "tools": 128,
+    "problems": [
+      "social/ is a top-level folder outside the allow list and is not marked",
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-16: green · build + live ship 62% · 159 commits",
     "flagged": true,
@@ -1649,33 +1667,6 @@
         "commits": 159,
         "buildShip": 0.6226415094339622
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 43, 213404 tokens."
-  },
-  "repo": {
-    "at": "2026-12-17T06:00:24.995Z",
-    "files": 3514,
-    "bytes": 17485578,
-    "code_files": 290,
-    "code_test_files": 123,
-    "code_bytes": 1392522,
-    "docs_files": 1872,
-    "logs_data_files": 1305,
-    "media_files": 38,
-    "media_bytes": 5769687,
-    "other_files": 9,
-    "code_file_share": 0.0825,
-    "code_nonmedia_byte_share": 0.1189,
-    "tools": 128,
-    "problems": [
-      "social/ is a top-level folder outside the allow list and is not marked",
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
