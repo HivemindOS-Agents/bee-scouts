@@ -1,13 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T06:00:19.764Z",
+  "at": "2026-12-17T06:33:47.725Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-t-denial-phrase-scan",
-    "failing: denial-phrase-scan x4",
-    "failing: mass-rows x3"
+    "failing: denial-phrase-scan x4"
   ],
   "failures": 4,
   "ignored": 0,
@@ -1510,7 +1509,7 @@
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
       "lastObservedAt": "2026-12-17T00:39:00.000Z",
       "counters": {
-        "observations": 22,
+        "observations": 23,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1532,7 +1531,7 @@
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 22
+        "seen": 23
       },
       "reopenOn": "2026-12-18T00:39:00.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1551,7 +1550,7 @@
       "firstFailureAt": "2026-12-17T02:20:35.000Z",
       "lastObservedAt": "2026-12-17T03:44:40.000Z",
       "counters": {
-        "observations": 11,
+        "observations": 13,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -1573,7 +1572,7 @@
         "id": "f5938d510",
         "check": "assertionerror",
         "field": null,
-        "seen": 10
+        "seen": 12
       },
       "reopenOn": "2026-12-18T03:44:40.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1713,6 +1712,23 @@
     }
   ],
   "computersAt": "2026-12-17T02:35:57.576Z",
+  "repo": {
+    "at": "2026-12-17T06:00:24.642Z",
+    "files": 3277,
+    "bytes": 12815540,
+    "code_files": 313,
+    "code_test_files": 144,
+    "code_bytes": 1681290,
+    "docs_files": 1716,
+    "logs_data_files": 1210,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 13,
+    "code_file_share": 0.0955,
+    "code_nonmedia_byte_share": 0.1707,
+    "tools": 137,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-16: red · build + live ship 37%, under 50% · 197 commits",
     "flagged": true,
@@ -1759,26 +1775,7 @@
         "commits": 197,
         "buildShip": 0.36548223350253806
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 19, 80081 tokens."
-  },
-  "repo": {
-    "at": "2026-12-17T06:00:24.642Z",
-    "files": 3277,
-    "bytes": 12815540,
-    "code_files": 313,
-    "code_test_files": 144,
-    "code_bytes": 1681290,
-    "docs_files": 1716,
-    "logs_data_files": 1210,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 13,
-    "code_file_share": 0.0955,
-    "code_nonmedia_byte_share": 0.1707,
-    "tools": 137,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1786,9 +1783,10 @@
       "csv-record-count",
       "int-sum-rows",
       "json-array-count",
+      "line-length-rows",
       "line-word-stats",
-      "speed-rows",
-      "temperature-rows",
+      "unique-lines",
+      "word-freq-rows",
       "word-frequency-rows"
     ],
     "rejectedPlans": 0
@@ -1828,7 +1826,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797487260722
+        "at": 1797488260427
       }
     ]
   },
