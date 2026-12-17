@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-17T00:04:10.411Z",
+  "at": "2026-12-17T00:21:56.133Z",
   "step": {
     "id": "hl-632-t-c8448d16",
     "kind": "selfTest",
@@ -13,10 +13,11 @@
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
+    "rp-632-s-build-tool",
     "failing: regex-grep-632 x4",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -917,7 +918,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 46,
+        "observations": 47,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -939,7 +940,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 46
+        "seen": 47
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1380,56 +1381,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-632-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: sample.env.example (file kind .example is not committed by the host).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-16T09:44:51.707Z",
-      "counters": {
-        "observations": 633,
-        "failedAttempts": 19,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 12,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1250); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49767213826)",
-      "escalation": null,
-      "lastTryAt": "2026-12-16T09:44:51.707Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:547f1af5f1c200f8296a35cb725855f3c387b8223856166f830a8577d61979f8",
-      "regressed": {
-        "at": "2026-12-16T08:35:51.500Z",
-        "input": "sha:ab747667d606ef91b21f63b8fd6ff6dcbf6aaf2e71f966379b6aab825ec3915f",
-        "was": "sha:5a7cc04fec896ee1fc763be3d4fe369a6d284ba5fb27b78c58af28f617cbab4a"
-      },
-      "closedAt": "2026-12-16T09:44:51.707Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49767213826",
-        "ranAt": "2026-12-16T09:44:51.707Z",
-        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1250"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-16T08:35:51.500Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-632-t-env-file-check",
       "artifact": "env-file-check",
       "kind": "selfTest",
@@ -1592,6 +1543,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-632-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T11:12:33.777Z",
+      "lastObservedAt": "2026-12-17T00:04:52.471Z",
+      "counters": {
+        "observations": 635,
+        "failedAttempts": 20,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 13,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-17T00:04:52.471Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-17T00:04:52.471Z",
+        "input": "steps-2026-11-30",
+        "was": "sha:547f1af5f1c200f8296a35cb725855f3c387b8223856166f830a8577d61979f8"
+      },
+      "recurredAt": "2026-12-17T00:04:52.471Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1815,16 +1807,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-14",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/jsonl-window-stats/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797253191338
-      },
-      {
         "day": "2026-12-15",
         "eligible": true,
         "why": null,
@@ -1843,6 +1825,16 @@
         "reason": null,
         "commit": null,
         "at": 1797463794827
+      },
+      {
+        "day": "2026-12-17",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/hardcoded-secret-scan/",
+        "commit": null,
+        "at": 1797465880398
       }
     ]
   },
@@ -1853,6 +1845,10 @@
       {
         "id": "rp-632-t-hardcoded-secret-scan",
         "why": "an open money, security or identity repair (selftest-assert-failed)"
+      },
+      {
+        "id": "rp-632-s-build-tool",
+        "why": "an open money, security or identity repair (step-failed)"
       }
     ],
     "shown": [
