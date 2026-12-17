@@ -1,59 +1,17 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-17T15:50:55.795Z",
+  "at": "2026-12-17T20:27:30.963Z",
   "step": null,
   "reasons": [
-    "rp-310-l-selftest-run-record",
     "rp-310-l-selftest-summary",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
   "repairs": [
-    {
-      "id": "rp-310-l-receipt-lint",
-      "artifact": "receipt-lint",
-      "kind": "lab",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool receipt-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), today · fresh until 2026-12-13 · checked once another operator re-runs it.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-06T12:41:56.284Z",
-      "lastObservedAt": "2026-12-06T18:42:11.701Z",
-      "counters": {
-        "observations": 27,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: re-run by #632 came back REPRODUCED at 2d7ccd9",
-      "escalation": null,
-      "lastTryAt": "2026-12-06T18:42:11.701Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-06T18:42:11.701Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": "2d7ccd9",
-        "ranAt": "2026-12-06T18:42:11.701Z"
-      },
-      "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
     {
       "id": "rp-310-t-qwen-backlog-check",
       "artifact": "qwen-backlog-check",
@@ -506,17 +464,17 @@
       "id": "rp-310-l-selftest-run-record",
       "artifact": "selftest-run-record",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool selftest-run-record is claimed (README: self-test passes) but its proof bundle at cf21fa5: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
-      "lastObservedAt": "2026-12-17T14:05:02.377Z",
+      "lastObservedAt": "2026-12-17T20:10:23.563Z",
       "counters": {
-        "observations": 585,
+        "observations": 603,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -527,11 +485,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-11T21:18:07.996Z",
+      "lastTryAt": "2026-12-17T20:10:23.563Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-17T20:10:23.563Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-17T20:10:23.563Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -547,9 +511,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-17T14:05:02.377Z",
+      "lastObservedAt": "2026-12-17T20:10:23.563Z",
       "counters": {
-        "observations": 531,
+        "observations": 550,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1143,7 +1107,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 357,
+        "observations": 395,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1329,7 +1293,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-17T14:05:01.663Z",
+  "computersAt": "2026-12-17T20:10:20.589Z",
   "rateLimits": {
     "day": "2026-12-17",
     "hosts": [
@@ -1413,9 +1377,9 @@
       "fixture-parity",
       "hf-dataset-publish-check",
       "inference-license-dataset",
+      "mcp-two-source-check",
       "pre-edit-test-replay",
       "prepublish-gate",
-      "selftest-run-record",
       "selftest-summary"
     ],
     "rejectedPlans": 0
@@ -1455,7 +1419,7 @@
         "tool": null,
         "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797521624607
+        "at": 1797530922330
       }
     ]
   },
@@ -1473,11 +1437,6 @@
         "id": "rp-310-t-hf-spaces-mcp-inventory",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-l-selftest-run-record",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       },
       {
         "id": "rp-310-l-selftest-summary",
