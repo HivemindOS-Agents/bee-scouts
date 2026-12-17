@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-16T19:33:32.516Z",
+  "at": "2026-12-17T00:43:13.763Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -548,14 +548,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No GitHub issue was opened; the step reported its thinking call failed and made no proposal.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-16T18:25:02.897Z",
+      "lastObservedAt": "2026-12-16T21:36:25.661Z",
       "counters": {
-        "observations": 198,
-        "failedAttempts": 10,
-        "consecutive": 10,
+        "observations": 231,
+        "failedAttempts": 11,
+        "consecutive": 11,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -568,13 +568,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T18:25:02.897Z",
+      "lastTryAt": "2026-12-16T21:36:25.661Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-547-l-crlf-lint",
@@ -1195,7 +1195,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 288,
+        "observations": 309,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1223,7 +1223,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 288
+        "seen": 309
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1324,7 +1324,7 @@
       "firstFailureAt": "2026-12-06T23:56:19.043Z",
       "lastObservedAt": "2026-12-16T15:27:40.120Z",
       "counters": {
-        "observations": 620,
+        "observations": 704,
         "failedAttempts": 10,
         "consecutive": 5,
         "sameCause": 2,
@@ -1365,7 +1365,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-16T18:57:59.179Z",
       "counters": {
-        "observations": 163,
+        "observations": 184,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1402,7 +1402,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 1,
+        "observations": 22,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1436,14 +1436,14 @@
       "firstFailureAt": "2026-12-16T00:52:27.265Z",
       "lastObservedAt": "2026-12-16T00:52:27.265Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1496,13 +1496,6 @@
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-15T00:32:59.240Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev, agent402.tools, denk.halowerk.com, code.halowerk.com). code.halowerk.com gave no price that matches it…",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-15T06:47:24.821Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, code.halowerk.com, coinsbridge.online).",
       "filter": "hb141:no-fit"
@@ -1531,18 +1524,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-16T00:11:33.258Z",
+    "at": "2026-12-17T00:07:33.628Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 8,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 6 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3533,
+    "elapsedMs": 3457,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1593,13 +1586,13 @@
   "computers": [],
   "computersAt": "2026-12-16T18:57:58.571Z",
   "rateLimits": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "hosts": [
       {
         "host": "github.com",
-        "today": 7,
+        "today": 0,
         "week": 7,
-        "rising": true
+        "rising": false
       }
     ]
   },
@@ -1749,7 +1742,7 @@
       },
       {
         "id": "rp-547-s-propose",
-        "cause_code": "host-record-gap",
+        "cause_code": "model-output",
         "cause_class": "host-cause"
       },
       {
