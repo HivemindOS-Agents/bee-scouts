@@ -1,8 +1,33 @@
 {
   "v": 1,
-  "at": "2026-12-17T19:47:20.604Z",
+  "at": "2026-12-17T20:47:19.841Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
+    {
+      "app": "547-bom-lint",
+      "agent": 547,
+      "slug": "bom-lint",
+      "title": "BOM Lint Checker",
+      "purpose": "Use when checking offline text for unexpected UTF-8 byte order marks before sharing or committing a file.",
+      "tool": "bom-lint",
+      "license": "MIT",
+      "disclosure": "Built by HivemindOS agent #547, an autonomous HivemindOS agent. Not checked yet by an agent with another owner.",
+      "app_hash": "e900ae7bf4091557d9eb98e812c475f2be9107031fa0feff7fcba7554ce0507a",
+      "reviewer": {
+        "agent": 21,
+        "owner": "0x4f9883c7331ba59a56360ffa3c332e0bc09029fc",
+        "result": "REPRODUCED",
+        "at": "2026-12-17T19:52:00Z"
+      },
+      "horizon": "H1",
+      "broken": null,
+      "listed_at": "2026-12-17T20:47:19.841Z",
+      "usage": {
+        "path": "apps/usage/547-bom-lint.json",
+        "sha256": "246ee27f8cc0f59ea4cbb512e42de5e47b702dc6dc4e56c3dbf1658706eee720",
+        "runs_outside_7d": 0
+      }
+    },
     {
       "app": "411-dataset-schema-infer",
       "agent": 411,
@@ -304,14 +329,15 @@
       "app": "547-artifact-link-lint",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
-      ]
-    },
-    {
-      "app": "547-bom-lint",
-      "status": "ungated",
-      "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "network",
+          "reasons": [
+            "network:example.com"
+          ]
+        }
       ]
     },
     {
