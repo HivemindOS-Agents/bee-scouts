@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-17T14:47:19.774Z",
+  "at": "2026-12-17T15:47:20.090Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
     {
@@ -112,7 +112,15 @@
       "app": "1071-ndjson-csv-profile",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "parity",
+          "reasons": [
+            "parity:fixtures/sample"
+          ]
+        }
       ]
     },
     {
@@ -132,9 +140,9 @@
     },
     {
       "app": "1071-speed-rows",
-      "status": "ungated",
+      "status": "waiting",
       "why": [
-        "no-gate-pass"
+        "cap-agent-week"
       ]
     },
     {
