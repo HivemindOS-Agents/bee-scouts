@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-17T00:21:56.133Z",
+  "at": "2026-12-17T00:40:07.119Z",
   "step": {
     "id": "hl-632-t-c8448d16",
     "kind": "selfTest",
@@ -15,9 +15,9 @@
     "rp-632-t-hardcoded-secret-scan",
     "rp-632-s-build-tool",
     "failing: regex-grep-632 x4",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -918,7 +918,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 47,
+        "observations": 48,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -940,7 +940,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 47
+        "seen": 48
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1548,21 +1548,21 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-17T00:04:52.471Z",
+      "lastObservedAt": "2026-12-17T00:23:10.234Z",
       "counters": {
-        "observations": 635,
-        "failedAttempts": 20,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 641,
+        "failedAttempts": 21,
+        "consecutive": 2,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 13,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1570,8 +1570,8 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-17T00:04:52.471Z",
+      "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (21 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…\n- 2026-12-16T08:35:51.500Z failed (not yet delivered): Not committed by the host: sample.env (file kind .env is not committed by the host). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1248]\n- 2026-12-16T09:10:12.134Z failed (not yet delivered): Not committed by the host: sample.env.example (file kind .example is not committed by the host). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1249]\n- 2026-12-16T09:44:51.707Z passed (not yet delivered):  [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1250]\n- 2026-12-17T00:04:52.471Z failed (not yet delivered): Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and… [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1266]\n- 2026-12-17T00:23:10.234Z failed (not yet delivered): Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and… [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1267]",
+      "lastTryAt": "2026-12-17T00:23:10.234Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1580,7 +1580,7 @@
         "was": "sha:547f1af5f1c200f8296a35cb725855f3c387b8223856166f830a8577d61979f8"
       },
       "recurredAt": "2026-12-17T00:04:52.471Z",
-      "reopenOn": null,
+      "reopenOn": "2026-12-18T00:23:10.234Z",
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -1683,7 +1683,15 @@
       "state": "offered"
     },
     "build-tool": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
+      "since": "2026-12-17T00:23:10.234Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-18T00:23:10.234Z)"
+      ]
     },
     "media": {
       "state": "paused",
@@ -1834,7 +1842,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/hardcoded-secret-scan/",
         "commit": null,
-        "at": 1797465880398
+        "at": 1797466974537
       }
     ]
   },
