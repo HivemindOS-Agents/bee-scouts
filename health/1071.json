@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T06:33:47.725Z",
+  "at": "2026-12-17T06:50:29.121Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1550,7 +1550,7 @@
       "firstFailureAt": "2026-12-17T02:20:35.000Z",
       "lastObservedAt": "2026-12-17T03:44:40.000Z",
       "counters": {
-        "observations": 13,
+        "observations": 14,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -1572,7 +1572,7 @@
         "id": "f5938d510",
         "check": "assertionerror",
         "field": null,
-        "seen": 12
+        "seen": 13
       },
       "reopenOn": "2026-12-18T03:44:40.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1590,14 +1590,14 @@
       "firstFailureAt": "2026-12-16T06:57:29.981Z",
       "lastObservedAt": "2026-12-16T06:57:29.981Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1614,13 +1614,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-15T06:46:44.039Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: rent.slyd.ai, router.sasona.ai). router.sasona.ai gave no price that matches its listing. Nothing was paid.",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
@@ -1783,6 +1776,7 @@
       "csv-record-count",
       "int-sum-rows",
       "json-array-count",
+      "letter-count-rows",
       "line-length-rows",
       "line-word-stats",
       "unique-lines",
@@ -1826,7 +1820,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797488260427
+        "at": 1797489263030
       }
     ]
   },
