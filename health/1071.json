@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T03:59:56.561Z",
+  "at": "2026-12-17T04:01:46.710Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-t-denial-phrase-scan",
-    "failing: denial-phrase-scan x3",
+    "failing: denial-phrase-scan x4",
     "failing: mass-rows x3",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -1511,7 +1511,7 @@
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
       "lastObservedAt": "2026-12-17T00:39:00.000Z",
       "counters": {
-        "observations": 13,
+        "observations": 14,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1533,7 +1533,7 @@
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 13
+        "seen": 14
       },
       "reopenOn": "2026-12-18T00:39:00.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1544,21 +1544,21 @@
       "id": "rp-1071-t-denial-phrase-scan",
       "artifact": "denial-phrase-scan",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "AssertionError",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-17T02:20:35.000Z",
-      "lastObservedAt": "2026-12-17T03:10:42.000Z",
+      "lastObservedAt": "2026-12-17T03:44:40.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "observations": 3,
+        "failedAttempts": 3,
+        "consecutive": 3,
+        "sameCause": 2,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1566,17 +1566,17 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-17T03:10:42.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/denial-phrase-scan/. It stays parked until its files change. Latest cause: AssertionError\n- 2026-12-17T02:37:11.000Z failed (not yet delivered): guards 403 405 committed_code lint: 1 findings, 0 unread [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49960755895]\n- 2026-12-17T03:10:42.000Z failed: AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49965340463]\n- 2026-12-17T03:44:40.000Z failed: AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49970058255]",
+      "lastTryAt": "2026-12-17T03:44:40.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f5938d510",
         "check": "assertionerror",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-18T03:44:40.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1826,7 +1826,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797479032205
+        "at": 1797480029489
       }
     ]
   },
