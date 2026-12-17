@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-17T03:09:06.057Z",
+  "at": "2026-12-17T06:00:19.764Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-run-record",
@@ -514,7 +514,7 @@
       "firstFailureAt": "2026-12-11T21:18:07.996Z",
       "lastObservedAt": "2026-12-17T02:00:19.934Z",
       "counters": {
-        "observations": 532,
+        "observations": 543,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -549,7 +549,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-17T02:00:19.934Z",
       "counters": {
-        "observations": 478,
+        "observations": 489,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1143,7 +1143,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 251,
+        "observations": 273,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1341,33 +1341,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-16T06:00:23.182Z",
-    "files": 803,
-    "bytes": 2696402,
-    "code_files": 74,
-    "code_test_files": 27,
-    "code_bytes": 552665,
-    "docs_files": 331,
-    "logs_data_files": 392,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0922,
-    "code_nonmedia_byte_share": 0.205,
-    "tools": 25,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-15: green · build + live ship 57% · 236 commits",
+    "line": "Focus 2026-12-16: red · build + live ship 35%, under 50% · 127 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-09",
-        "verdict": "RED",
-        "commits": 135,
-        "buildShip": 0.3851851851851852
-      },
       {
         "day": "2026-12-10",
         "verdict": "RED",
@@ -1403,13 +1380,39 @@
         "verdict": "GREEN",
         "commits": 236,
         "buildShip": 0.5720338983050848
+      },
+      {
+        "day": "2026-12-16",
+        "verdict": "RED",
+        "commits": 127,
+        "buildShip": 0.3543307086614173
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 18, 51874 tokens."
+  },
+  "repo": {
+    "at": "2026-12-17T06:00:22.620Z",
+    "files": 840,
+    "bytes": 2791879,
+    "code_files": 76,
+    "code_test_files": 28,
+    "code_bytes": 564771,
+    "docs_files": 346,
+    "logs_data_files": 412,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0905,
+    "code_nonmedia_byte_share": 0.2023,
+    "tools": 26,
+    "problems": []
   },
   "publishable": {
     "tools": [
       "backlog-csv-lint",
       "backlog-hf-export",
+      "backlog-publish-gate",
       "fixture-parity",
       "hf-dataset-publish-check",
       "inference-license-dataset",
@@ -1455,7 +1458,7 @@
         "tool": null,
         "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797475867835
+        "at": 1797484169571
       }
     ]
   },
