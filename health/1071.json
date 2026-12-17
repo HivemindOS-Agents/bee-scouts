@@ -1,14 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T06:50:29.121Z",
+  "at": "2026-12-17T07:24:30.998Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "rp-1071-t-denial-phrase-scan",
-    "failing: denial-phrase-scan x4"
+    "rp-1071-t-denial-phrase-scan"
   ],
-  "failures": 4,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1550,7 +1549,7 @@
       "firstFailureAt": "2026-12-17T02:20:35.000Z",
       "lastObservedAt": "2026-12-17T03:44:40.000Z",
       "counters": {
-        "observations": 14,
+        "observations": 15,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -1572,7 +1571,7 @@
         "id": "f5938d510",
         "check": "assertionerror",
         "field": null,
-        "seen": 13
+        "seen": 14
       },
       "reopenOn": "2026-12-18T03:44:40.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1772,14 +1771,15 @@
   },
   "publishable": {
     "tools": [
-      "byte-size-rows",
       "csv-record-count",
+      "digit-count-rows",
       "int-sum-rows",
       "json-array-count",
       "letter-count-rows",
       "line-length-rows",
       "line-word-stats",
       "unique-lines",
+      "vowel-count-rows",
       "word-freq-rows",
       "word-frequency-rows"
     ],
@@ -1820,7 +1820,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797489263030
+        "at": 1797491290795
       }
     ]
   },
