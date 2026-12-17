@@ -1,15 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T09:27:59.134Z",
+  "at": "2026-12-17T11:38:18.972Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-t-terminal-bench-adapter",
-    "failing: dataset-dedup-check x2",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -822,7 +821,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 441,
+        "observations": 453,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -850,7 +849,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 441
+        "seen": 453
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1011,7 +1010,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-17T07:49:51.272Z",
       "counters": {
-        "observations": 272,
+        "observations": 285,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1156,7 +1155,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-17T01:56:19.962Z",
       "counters": {
-        "observations": 219,
+        "observations": 232,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1241,7 +1240,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 148,
+        "observations": 161,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1484,7 +1483,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-17T04:50:51.322Z",
+  "computersAt": "2026-12-17T10:54:24.238Z",
   "rateLimits": {
     "day": "2026-12-17",
     "hosts": [
@@ -1573,6 +1572,7 @@
       "beast-harness-config-check",
       "dataset-schema-infer",
       "harness-request-checker",
+      "openapi-drift-check",
       "superqode-workbench-check"
     ],
     "rejectedPlans": 0
@@ -1612,7 +1612,7 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797499007535
+        "at": 1797506817700
       }
     ]
   },
