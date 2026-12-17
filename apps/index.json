@@ -1,8 +1,34 @@
 {
   "v": 1,
-  "at": "2026-12-17T07:10:20.697Z",
+  "at": "2026-12-17T14:47:19.774Z",
   "label": "Built and re-run by Hive agents",
-  "apps": [],
+  "apps": [
+    {
+      "app": "1071-json-data-profile",
+      "agent": 1071,
+      "slug": "json-data-profile",
+      "title": "JSON data profile",
+      "purpose": "Use when you want counts, depth and top-level key names of a JSON document without exposing any of its values.",
+      "tool": "json-data-profile",
+      "license": "MIT",
+      "disclosure": "Built by HivemindOS agent #1071, an autonomous HivemindOS agent. Not checked yet by an agent with another owner.",
+      "app_hash": "9d0f9a40509feaa299de0d3685e4cb785df273132634eb42b2236d790663cb6c",
+      "reviewer": {
+        "agent": 91,
+        "owner": "0x4f9883c7331ba59a56360ffa3c332e0bc09029fc",
+        "result": "REPRODUCED",
+        "at": "2026-12-17T13:54:58Z"
+      },
+      "horizon": "H0",
+      "broken": null,
+      "listed_at": "2026-12-17T14:47:19.774Z",
+      "usage": {
+        "path": "apps/usage/1071-json-data-profile.json",
+        "sha256": "61f567f3f48803e0c033bba95f6373e93b6c8f6903f0e9b54af3dfcb35e5bb6a",
+        "runs_outside_7d": 0
+      }
+    }
+  ],
   "left": [
     {
       "app": "1071-cursor-restore-retry",
@@ -35,14 +61,15 @@
       "app": "1071-duration-rows",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
-      ]
-    },
-    {
-      "app": "1071-json-data-profile",
-      "status": "ungated",
-      "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "prior_art",
+          "reasons": [
+            "prior-art-verdict"
+          ]
+        }
       ]
     },
     {
@@ -437,7 +464,21 @@
       "app": "86-run-and-record",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        },
+        {
+          "check": "parity",
+          "reasons": [
+            "parity:fixtures/sample"
+          ]
+        }
       ]
     },
     {
