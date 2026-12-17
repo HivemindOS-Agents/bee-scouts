@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-16T19:45:33.928Z",
+  "at": "2026-12-17T01:23:25.117Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -52,7 +52,7 @@
       },
       "originalAssertion": {
         "sha256": "7bf0f0567ac02099bbb0b572430d17f94756b6833191fbcbc34cd4cd431d2946",
-        "ranAt": "2026-12-12T01:21:08.000Z",
+        "ranAt": "2026-12-16T19:57:22.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -882,7 +882,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 356,
+        "observations": 390,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -910,7 +910,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 356
+        "seen": 390
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1071,7 +1071,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-16T19:34:49.703Z",
       "counters": {
-        "observations": 187,
+        "observations": 221,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1216,7 +1216,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-16T01:52:12.191Z",
       "counters": {
-        "observations": 133,
+        "observations": 167,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1301,7 +1301,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 63,
+        "observations": 97,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1426,18 +1426,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-16T00:08:48.697Z",
+    "at": "2026-12-17T00:05:49.322Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 9,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
       "detail": "Its repair of hive-receipt-validator has 3 failed attempts, 1 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 26,
-    "elapsedMs": 2897,
+    "requests": 25,
+    "elapsedMs": 3549,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1478,9 +1478,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-16T16:45:51.500Z",
+  "computersAt": "2026-12-16T22:49:56.440Z",
   "rateLimits": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1563,11 +1563,9 @@
   },
   "publishable": {
     "tools": [
-      "aither-fusion-check",
       "beast-harness-config-check",
       "dataset-schema-infer",
       "harness-request-checker",
-      "hf-benchmark-catalog",
       "hf-dataset-export",
       "superqode-workbench-check"
     ],
@@ -1580,16 +1578,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-14",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "dataset-schema-infer",
-        "reason": null,
-        "commit": null,
-        "at": 1797285268651
-      },
       {
         "day": "2026-12-15",
         "eligible": true,
@@ -1608,7 +1596,17 @@
         "tool": null,
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797442931102
+        "at": 1797458807798
+      },
+      {
+        "day": "2026-12-17",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797469935807
       }
     ]
   },
