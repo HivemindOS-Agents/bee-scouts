@@ -1,14 +1,22 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T01:11:00.205Z",
-  "step": null,
+  "at": "2026-12-17T01:28:41.080Z",
+  "step": {
+    "id": "hl-1071-t-b2901b85",
+    "kind": "selfTest",
+    "tool": "mt-data-csv-profile",
+    "play": "build",
+    "action": "Make the self-test of tools/mt-data-csv-profile/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-17T01:28:41.080Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
     "failing: mass-rows x3",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: mt-data-csv-profile x2",
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1450,16 +1458,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "AssertionError: expected bad for ',\\n1,2\\n'",
+      "cause": "AssertionError",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-09T05:31:08.000Z",
-      "lastObservedAt": "2026-12-17T00:21:47.000Z",
+      "lastObservedAt": "2026-12-17T00:55:25.000Z",
       "counters": {
-        "observations": 4,
-        "failedAttempts": 3,
-        "consecutive": 1,
+        "observations": 5,
+        "failedAttempts": 4,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 1,
         "sameCauseRun": 1
       },
@@ -1470,14 +1478,14 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T00:21:47.000Z",
+      "lastTryAt": "2026-12-17T00:55:25.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fe233bf60",
         "check": "assertionerror",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "originalAssertion": {
         "sha256": "7528c28de8a0b1b25839ee3a375162e7345d99acce7bb708bc9dd5ceac0386e6",
@@ -1509,7 +1517,7 @@
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
       "lastObservedAt": "2026-12-17T00:39:00.000Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1531,7 +1539,7 @@
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 3
+        "seen": 4
       },
       "reopenOn": "2026-12-18T00:39:00.000Z",
       "cause_code": "selftest-assert-failed",
