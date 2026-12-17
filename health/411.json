@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T06:42:38.880Z",
+  "at": "2026-12-17T06:44:06.926Z",
   "step": {
     "id": "hl-411-t-d88cc654",
     "kind": "selfTest",
@@ -890,7 +890,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 424,
+        "observations": 425,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -918,7 +918,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 424
+        "seen": 425
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1079,7 +1079,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-17T01:44:54.743Z",
       "counters": {
-        "observations": 255,
+        "observations": 256,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1224,7 +1224,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-17T01:56:19.962Z",
       "counters": {
-        "observations": 202,
+        "observations": 203,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1309,7 +1309,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 131,
+        "observations": 132,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1387,7 +1387,7 @@
       "firstFailureAt": "2026-12-17T06:30:45.000Z",
       "lastObservedAt": "2026-12-17T06:30:45.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1396,20 +1396,20 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-17T06:42:42.765Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:30:45.000Z",
+      "lastTryAt": "2026-12-17T06:42:42.765Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f63996b4a",
         "check": "typeerror",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1423,18 +1423,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agentsvc.io, x402.agentindex.world, api.agentsearchhq.com).",
-      "firstFailureAt": "2026-12-16T10:23:42.255Z",
-      "lastObservedAt": "2026-12-16T10:23:42.255Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-17T06:42:50.213Z",
+      "lastObservedAt": "2026-12-17T06:42:50.213Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1443,8 +1443,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T10:23:42.255Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-18T10:23:42.255Z",
+      "lastTryAt": "2026-12-17T06:42:50.213Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T06:42:50.213Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1470,6 +1470,13 @@
       "play": "pay-outside",
       "at": "2026-12-16T10:23:42.255Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agentsvc.io, x402.agentindex.world, api.agentsearchhq.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-17T06:42:50.213Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
