@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T12:58:28.846Z",
+  "at": "2026-12-17T16:51:49.745Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-mass-rows",
-    "rp-1071-t-denial-phrase-scan"
+    "rp-1071-t-mass-rows"
   ],
   "failures": 0,
   "ignored": 0,
@@ -1541,17 +1540,17 @@
       "id": "rp-1071-t-denial-phrase-scan",
       "artifact": "denial-phrase-scan",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "AssertionError",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-17T02:20:35.000Z",
-      "lastObservedAt": "2026-12-17T03:44:40.000Z",
+      "lastObservedAt": "2026-12-17T16:19:22.000Z",
       "counters": {
         "observations": 15,
         "failedAttempts": 3,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 2,
         "acknowledgedFailed": 2,
         "recurrences": 0,
@@ -1562,18 +1561,37 @@
         "at": "2026-12-17T03:10:05.251Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50099224220)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/denial-phrase-scan/. It stays parked until its files change. Latest cause: AssertionError\n- 2026-12-17T02:37:11.000Z failed (not yet delivered): guards 403 405 committed_code lint: 1 findings, 0 unread [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49960755895]\n- 2026-12-17T03:10:42.000Z failed: AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49965340463]\n- 2026-12-17T03:44:40.000Z failed: AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49970058255]",
-      "lastTryAt": "2026-12-17T03:44:40.000Z",
+      "lastTryAt": "2026-12-17T16:19:22.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "49589d134eb074d0a1cc09e9c8bb75a4fad50215",
       "fingerprint": {
         "id": "f5938d510",
         "check": "assertionerror",
         "field": null,
         "seen": 14
       },
-      "reopenOn": "2026-12-18T03:44:40.000Z",
+      "closedAt": "2026-12-17T16:19:22.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50099224220",
+        "ranAt": "2026-12-17T16:19:22.000Z",
+        "sha": "49589d134eb074d0a1cc09e9c8bb75a4fad50215"
+      },
+      "originalAssertion": {
+        "sha256": "52b23e782ba49275865af33b948475e3ab85da08c4de582a20938f0244eb1bad",
+        "ranAt": "2026-12-17T16:19:22.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-17T16:19:22.000Z",
+        "input": "49589d134eb074d0a1cc09e9c8bb75a4fad50215",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50099224220",
+        "verdict": "closed"
+      },
+      "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1703,7 +1721,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-17T08:47:28.662Z",
+  "computersAt": "2026-12-17T14:54:06.980Z",
   "repo": {
     "at": "2026-12-17T06:00:24.642Z",
     "files": 3277,
@@ -1774,7 +1792,6 @@
       "consonant-count-rows",
       "digit-count-rows",
       "int-sum-rows",
-      "json-array-count",
       "letter-count-rows",
       "line-length-rows",
       "punctuation-count-rows",
@@ -1882,11 +1899,6 @@
       },
       {
         "id": "rp-1071-t-mass-rows",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-t-denial-phrase-scan",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
