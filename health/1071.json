@@ -1,16 +1,23 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T03:26:50.467Z",
-  "step": null,
+  "at": "2026-12-17T03:43:26.417Z",
+  "step": {
+    "id": "hl-1071-t-56b4160d",
+    "kind": "selfTest",
+    "tool": "denial-phrase-scan",
+    "play": "build",
+    "action": "Make the self-test of tools/denial-phrase-scan/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-17T03:43:26.417Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-t-denial-phrase-scan",
+    "failing: denial-phrase-scan x3",
     "failing: mass-rows x3",
-    "failing: denial-phrase-scan x2",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1511,7 +1518,7 @@
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
       "lastObservedAt": "2026-12-17T00:39:00.000Z",
       "counters": {
-        "observations": 11,
+        "observations": 12,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1533,7 +1540,7 @@
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 11
+        "seen": 12
       },
       "reopenOn": "2026-12-18T00:39:00.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1547,16 +1554,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "guards 403 405 committed_code lint: 1 findings, 0 unread",
+      "cause": "AssertionError",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-17T02:20:35.000Z",
-      "lastObservedAt": "2026-12-17T02:37:11.000Z",
+      "lastObservedAt": "2026-12-17T03:10:42.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1567,12 +1574,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T03:10:05.251Z",
+      "lastTryAt": "2026-12-17T03:10:42.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f581e98cb",
-        "check": "guards # # committed_code lint",
+        "id": "f5938d510",
+        "check": "assertionerror",
         "field": null,
         "seen": 1
       },
@@ -1826,7 +1833,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797476994433
+        "at": 1797478041302
       }
     ]
   },
