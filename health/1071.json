@@ -1,21 +1,21 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T00:20:33.255Z",
+  "at": "2026-12-17T00:37:20.027Z",
   "step": {
-    "id": "hl-1071-t-a3efd9ce",
+    "id": "hl-1071-t-7b9866ed",
     "kind": "selfTest",
-    "tool": "mt-data-csv-profile",
+    "tool": "mass-rows",
     "play": "build",
-    "action": "Make the check of tools/mt-data-csv-profile/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-17T00:20:31.622Z"
+    "action": "Make the self-test of tools/mass-rows/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-17T00:37:20.027Z"
   },
   "reasons": [
     "rp-1071-t-mass-rows",
     "failing: mass-rows x2",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1471,13 +1471,13 @@
         "sameCauseRun": 2
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-17T00:21:18.284Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T21:32:31.000Z",
+      "lastTryAt": "2026-12-17T00:21:18.284Z",
       "receiver": null,
       "suspended": null,
       "originalAssertion": {
@@ -1510,7 +1510,7 @@
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
       "lastObservedAt": "2026-12-16T23:48:19.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1532,7 +1532,7 @@
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1745,6 +1745,7 @@
       "folder-selftest-runner",
       "mt-data-byte-size",
       "percent-rows",
+      "speed-rows",
       "temperature-rows"
     ],
     "rejectedPlans": 0
@@ -1784,7 +1785,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797465877222
+        "at": 1797466867924
       }
     ]
   },
