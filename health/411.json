@@ -1,23 +1,16 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T06:44:06.926Z",
-  "step": {
-    "id": "hl-411-t-d88cc654",
-    "kind": "selfTest",
-    "tool": "openapi-drift-check",
-    "play": "build",
-    "action": "Make the self-test of tools/openapi-drift-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-17T06:42:38.880Z"
-  },
+  "at": "2026-12-17T06:55:47.946Z",
+  "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
     "rp-411-t-terminal-bench-adapter",
     "rp-411-t-openapi-drift-check",
     "failing: dataset-dedup-check x2",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -890,7 +883,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 425,
+        "observations": 426,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -918,7 +911,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 425
+        "seen": 426
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1079,7 +1072,7 @@
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
       "lastObservedAt": "2026-12-17T01:44:54.743Z",
       "counters": {
-        "observations": 256,
+        "observations": 257,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1224,7 +1217,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-17T01:56:19.962Z",
       "counters": {
-        "observations": 203,
+        "observations": 204,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1309,7 +1302,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 132,
+        "observations": 133,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1396,13 +1389,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2026-12-17T06:42:42.765Z"
+        "state": "acknowledged",
+        "at": "2026-12-17T06:45:06.405Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:42:42.765Z",
+      "lastTryAt": "2026-12-17T06:45:06.405Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1427,14 +1420,14 @@
       "firstFailureAt": "2026-12-17T06:42:50.213Z",
       "lastObservedAt": "2026-12-17T06:42:50.213Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1451,13 +1444,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-15T06:45:26.741Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -1660,9 +1646,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
+        "reason": "its health loop holds this step to tools/openapi-drift-check/",
         "commit": null,
-        "at": 1797489004820
+        "at": 1797489897242
       }
     ]
   },
