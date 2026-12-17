@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T07:28:39.307Z",
+  "at": "2026-12-17T09:27:59.134Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -822,7 +822,7 @@
       "firstFailureAt": "2026-12-13T15:48:19.000Z",
       "lastObservedAt": "2026-12-14T00:07:03.000Z",
       "counters": {
-        "observations": 429,
+        "observations": 441,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -850,7 +850,7 @@
         "id": "f6b9738a5",
         "check": "fail jsonl whole dup",
         "field": null,
-        "seen": 429
+        "seen": 441
       },
       "reopenOn": "2026-12-15T00:07:03.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1006,14 +1006,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool dataset-dedup-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#547), 1 day ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
+      "cause": "HiveOS Evidence Lab: the tool dataset-dedup-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#547), 2 days ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-15T06:44:57.776Z",
-      "lastObservedAt": "2026-12-17T01:44:54.743Z",
+      "lastObservedAt": "2026-12-17T07:49:51.272Z",
       "counters": {
-        "observations": 260,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 272,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1026,7 +1026,7 @@
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T07:10:58.323Z",
+      "lastTryAt": "2026-12-17T07:49:51.272Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1156,7 +1156,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-17T01:56:19.962Z",
       "counters": {
-        "observations": 207,
+        "observations": 219,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1233,7 +1233,7 @@
       "id": "rp-411-t-terminal-bench-adapter",
       "artifact": "terminal-bench-adapter",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5)",
@@ -1241,7 +1241,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 136,
+        "observations": 148,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1255,9 +1255,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/terminal-bench-adapter/. It stays parked until its files change. Latest cause: undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5)\n- 2026-12-16T06:34:28.000Z failed (not yet delivered): undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49735981043:gates]\n- 2026-12-16T09:17:05.000Z failed (not yet delivered): undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49762045712:gates]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 0 after it was delivered) on the self-test of tools/terminal-bench-adapter/. It stays parked until its files change. Latest cause: undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5)\n- 2026-12-16T06:34:28.000Z failed (not yet delivered): undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49735981043:gates]\n- 2026-12-16T09:17:05.000Z failed (not yet delivered): undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5) [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49762045712:gates]\nEscalated 2026-12-17T09:27:58.967Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-16T09:17:05.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-17T09:27:58.967Z",
+        "returned": "Escalated with its reason: undefined name _help in tools/terminal-bench-adapter/self_test.py:57 (D5) The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-17T09:27:58.967Z"
+      },
       "suspended": null,
       "reopenOn": "2026-12-17T09:17:05.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1567,7 +1573,6 @@
       "beast-harness-config-check",
       "dataset-schema-infer",
       "harness-request-checker",
-      "openapi-drift-check",
       "superqode-workbench-check"
     ],
     "rejectedPlans": 0
@@ -1605,9 +1610,9 @@
         "why": null,
         "state": "skipped",
         "tool": null,
-        "reason": "its health loop holds this step to tools/openapi-drift-check/",
+        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797491224458
+        "at": 1797499007535
       }
     ]
   },
