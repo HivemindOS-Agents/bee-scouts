@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "paused",
-  "at": "2026-12-17T20:48:05.353Z",
+  "at": "2026-12-17T21:04:40.897Z",
   "step": {
     "id": "hl-632-t-c8448d16",
     "kind": "selfTest",
@@ -11,7 +11,7 @@
     "openedAt": "2026-12-16T20:34:25.617Z"
   },
   "reasons": [
-    "its step on hardcoded-secret-scan has been open 24 h",
+    "its step on hardcoded-secret-scan has been open 25 h",
     "failing: regex-grep-632 x4",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -916,7 +916,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 138,
+        "observations": 139,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -944,7 +944,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 138
+        "seen": 139
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1560,7 +1560,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-17T00:23:10.234Z",
       "counters": {
-        "observations": 1181,
+        "observations": 1187,
         "failedAttempts": 21,
         "consecutive": 2,
         "sameCause": 2,
@@ -1664,47 +1664,6 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
-      "since": "2026-12-17T00:23:10.234Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-12-18T00:23:10.234Z)"
-      ]
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
@@ -1880,7 +1839,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/hardcoded-secret-scan/",
         "commit": null,
-        "at": 1797466974537
+        "at": 1797540515494
       }
     ]
   },
