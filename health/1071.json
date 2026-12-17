@@ -1,18 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T00:54:17.794Z",
-  "step": {
-    "id": "hl-1071-t-b2901b85",
-    "kind": "selfTest",
-    "tool": "mt-data-csv-profile",
-    "play": "build",
-    "action": "Make the self-test of tools/mt-data-csv-profile/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-17T00:54:17.794Z"
-  },
+  "at": "2026-12-17T01:11:00.205Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "failing: mass-rows x2",
+    "failing: mass-rows x3",
     "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 10,
@@ -1508,21 +1501,21 @@
       "id": "rp-1071-t-mass-rows",
       "artifact": "mass-rows",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "AssertionError",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-16T23:31:42.000Z",
-      "lastObservedAt": "2026-12-16T23:48:19.000Z",
+      "lastObservedAt": "2026-12-17T00:39:00.000Z",
       "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1530,17 +1523,17 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-17T00:38:22.930Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/mass-rows/. It stays parked until its files change. Latest cause: AssertionError\n- 2026-12-16T23:48:19.000Z failed (not yet delivered): AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49935052881]\n- 2026-12-17T00:39:00.000Z failed: AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49943209992]",
+      "lastTryAt": "2026-12-17T00:39:00.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f53698d31",
         "check": "assertionerror",
         "field": null,
-        "seen": 2
+        "seen": 3
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-18T00:39:00.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -1791,7 +1784,7 @@
         "tool": "speed-rows",
         "reason": null,
         "commit": null,
-        "at": 1797467882896
+        "at": 1797468885452
       }
     ]
   },
