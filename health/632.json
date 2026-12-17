@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-16T21:27:40.995Z",
+  "at": "2026-12-17T00:04:10.411Z",
   "step": {
     "id": "hl-632-t-c8448d16",
     "kind": "selfTest",
@@ -13,11 +13,10 @@
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
-    "rp-632-t-trailing-ws-632",
     "failing: regex-grep-632 x4",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -918,7 +917,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 35,
+        "observations": 46,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -940,7 +939,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 35
+        "seen": 46
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1554,7 +1553,7 @@
       "firstFailureAt": "2026-12-16T20:18:59.000Z",
       "lastObservedAt": "2026-12-16T20:18:59.000Z",
       "counters": {
-        "observations": 4,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1576,12 +1575,23 @@
         "id": "fbfce6c13",
         "check": "fail tab_one {<v>",
         "field": null,
-        "seen": 4
+        "seen": 13
+      },
+      "originalAssertion": {
+        "sha256": "574e9d7e6de42697b096126c72cdefcf1a7b490b4e8d4fd827310fbeae5fcd60",
+        "ranAt": "2026-12-17T00:04:04.846Z",
+        "passed": false
+      },
+      "testEditHold": {
+        "since": "2026-12-16T23:30:58.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-s-pay-outside",
@@ -1649,23 +1659,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-16T00:07:28.798Z",
+    "at": "2026-12-17T00:03:56.598Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 10,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 12 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 13 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 4296,
+    "requests": 26,
+    "elapsedMs": 3633,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D2-undelivered:build-tool"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1705,7 +1713,7 @@
   "computers": [],
   "computersAt": "2026-12-16T19:27:33.478Z",
   "rateLimits": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "hosts": [
       {
         "host": "github.com",
@@ -1834,7 +1842,7 @@
         "tool": "diff-patch-check",
         "reason": null,
         "commit": null,
-        "at": 1797452293688
+        "at": 1797463794827
       }
     ]
   },
@@ -1905,8 +1913,8 @@
       },
       {
         "id": "rp-632-t-trailing-ws-632",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
