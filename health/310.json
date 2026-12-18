@@ -1,13 +1,13 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-18T06:00:20.138Z",
+  "at": "2026-12-18T06:50:54.855Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-summary",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -513,7 +513,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-18T02:13:43.726Z",
       "counters": {
-        "observations": 586,
+        "observations": 590,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1107,7 +1107,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 467,
+        "observations": 475,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1188,14 +1188,14 @@
       "firstFailureAt": "2026-12-17T06:36:49.646Z",
       "lastObservedAt": "2026-12-17T06:36:49.646Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1212,13 +1212,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-310-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-16T06:37:30.017Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, horizonpulse.dev). agensi.opendata.best gave no price that matches its listi…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-310-s-pay-outside",
       "play": "pay-outside",
@@ -1295,6 +1288,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-18T06:00:23.424Z",
+    "files": 874,
+    "bytes": 2886006,
+    "code_files": 79,
+    "code_test_files": 29,
+    "code_bytes": 593338,
+    "docs_files": 361,
+    "logs_data_files": 428,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0904,
+    "code_nonmedia_byte_share": 0.2056,
+    "tools": 27,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-17: red · build + live ship 40%, under 50% · 114 commits · SF-9: 9 commits outside the step folder",
     "flagged": true,
@@ -1342,26 +1352,7 @@
         "buildShip": 0.40350877192982454,
         "offFolder": 9
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 18, 46738 tokens."
-  },
-  "repo": {
-    "at": "2026-12-18T06:00:23.424Z",
-    "files": 874,
-    "bytes": 2886006,
-    "code_files": 79,
-    "code_test_files": 29,
-    "code_bytes": 593338,
-    "docs_files": 361,
-    "logs_data_files": 428,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0904,
-    "code_nonmedia_byte_share": 0.2056,
-    "tools": 27,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
