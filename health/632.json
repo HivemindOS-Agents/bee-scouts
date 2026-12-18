@@ -1,8 +1,15 @@
 {
   "agent": "632",
-  "status": "degraded",
-  "at": "2026-12-18T21:38:10.548Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-18T21:55:35.123Z",
+  "step": {
+    "id": "hl-632-t-12efea61",
+    "kind": "selfTest",
+    "tool": "hardcoded-secret-scan",
+    "play": "build",
+    "action": "Make the self-test of tools/hardcoded-secret-scan/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-18T21:55:35.123Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-t-hardcoded-secret-scan",
@@ -471,11 +478,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-17T04:43:35.594Z",
+      "lastObservedAt": "2026-12-18T21:39:48.094Z",
       "counters": {
-        "observations": 453,
-        "failedAttempts": 15,
-        "consecutive": 15,
+        "observations": 454,
+        "failedAttempts": 16,
+        "consecutive": 16,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -488,7 +495,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T04:43:35.594Z",
+      "lastTryAt": "2026-12-18T21:39:48.094Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -910,7 +917,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 227,
+        "observations": 228,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +945,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 227
+        "seen": 228
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1344,16 +1351,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "claimed but never committed: tools/hardcoded-secret-scan/secret_scan.py (D22)",
+      "cause": "ModuleNotFoundError: No module named 'secret_scan'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-16T02:38:31.000Z",
-      "lastObservedAt": "2026-12-16T03:48:38.000Z",
+      "lastObservedAt": "2026-12-18T21:22:52.000Z",
       "counters": {
-        "observations": 67,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 68,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1364,14 +1371,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T03:48:38.000Z",
+      "lastTryAt": "2026-12-18T21:22:52.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f9bfa1717",
         "check": "modulenotfounderror",
         "field": null,
-        "seen": 3
+        "seen": 4
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1554,7 +1561,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-18T21:22:08.482Z",
       "counters": {
-        "observations": 1716,
+        "observations": 1723,
         "failedAttempts": 22,
         "consecutive": 3,
         "sameCause": 1,
