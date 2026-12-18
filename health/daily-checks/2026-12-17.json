@@ -1,0 +1,34 @@
+{
+  "day": "2026-12-17",
+  "at": "2026-12-18T00:30:20.257Z",
+  "exit": 0,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#310: pass, skipped: the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
+        "#411: pass, skipped: the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
+        "#632: pass, skipped: its health loop holds this step to tools/hardcoded-secret-scan/",
+        "#1071: pass, app wrap of tools/speed-rows/"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "pass: 2026-12-16 43 alarms, 2026-12-17 42"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#632: pass, paused since 2026-12-17T20:48:05.353Z; 1 commits since, all on the written list"
+      ]
+    }
+  ]
+}
