@@ -1,13 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-18T00:42:08.517Z",
+  "at": "2026-12-18T06:00:20.138Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "rp-1071-s-build-tool"
+    "rp-1071-s-build-tool",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1565,7 +1566,7 @@
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
       "lastObservedAt": "2026-12-18T00:26:12.017Z",
       "counters": {
-        "observations": 422,
+        "observations": 454,
         "failedAttempts": 15,
         "consecutive": 1,
         "sameCause": 1,
@@ -1717,34 +1718,11 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-17T21:05:51.114Z",
-  "repo": {
-    "at": "2026-12-17T06:00:24.642Z",
-    "files": 3277,
-    "bytes": 12815540,
-    "code_files": 313,
-    "code_test_files": 144,
-    "code_bytes": 1681290,
-    "docs_files": 1716,
-    "logs_data_files": 1210,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 13,
-    "code_file_share": 0.0955,
-    "code_nonmedia_byte_share": 0.1707,
-    "tools": 137,
-    "problems": []
-  },
+  "computersAt": "2026-12-18T03:12:33.702Z",
   "focus": {
-    "line": "Focus 2026-12-16: red · build + live ship 37%, under 50% · 197 commits",
+    "line": "Focus 2026-12-17: red · build + live ship 46%, under 50% · 375 commits · SF-9: 97 commits outside the step folder",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-10",
-        "verdict": "RED",
-        "commits": 380,
-        "buildShip": 0.48947368421052634
-      },
       {
         "day": "2026-12-11",
         "verdict": "RED",
@@ -1780,8 +1758,34 @@
         "verdict": "RED",
         "commits": 197,
         "buildShip": 0.36548223350253806
+      },
+      {
+        "day": "2026-12-17",
+        "verdict": "RED",
+        "commits": 375,
+        "buildShip": 0.45866666666666667,
+        "offFolder": 97
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 3, 6803 tokens."
+  },
+  "repo": {
+    "at": "2026-12-18T06:00:23.717Z",
+    "files": 3387,
+    "bytes": 13042537,
+    "code_files": 329,
+    "code_test_files": 152,
+    "code_bytes": 1721418,
+    "docs_files": 1771,
+    "logs_data_files": 1248,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0971,
+    "code_nonmedia_byte_share": 0.1708,
+    "tools": 145,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1793,6 +1797,7 @@
       "punctuation-count-rows",
       "unique-lines",
       "vowel-count-rows",
+      "whitespace-count-rows",
       "word-count-rows",
       "word-freq-rows"
     ],
@@ -1833,7 +1838,7 @@
         "tool": "whitespace-count-rows",
         "reason": null,
         "commit": null,
-        "at": 1797553572017
+        "at": 1797571765532
       }
     ]
   },
