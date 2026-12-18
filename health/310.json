@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-17T23:02:08.965Z",
+  "at": "2026-12-18T02:13:44.378Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-summary",
@@ -513,7 +513,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-17T20:10:23.563Z",
       "counters": {
-        "observations": 559,
+        "observations": 572,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1107,7 +1107,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 413,
+        "observations": 439,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1229,10 +1229,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-17T00:16:21.201Z",
+    "at": "2026-12-18T00:12:12.623Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 15,
+    "findingsOpen": 12,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
@@ -1240,16 +1240,13 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2738,
+    "elapsedMs": 3317,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
-      "contradictions": [
-        {
-          "finding": "wd-310-D22-tools/backlog-inventory-export/manifest.json",
-          "released": "rp-310-t-backlog-inventory-export"
-        }
-      ]
+      "noRepair": [
+        "wd-310-D22-tools/hf-mcp-fixture-builder/self_test.py"
+      ],
+      "contradictions": []
     }
   },
   "plays": {
@@ -1286,9 +1283,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-17T20:10:20.589Z",
+  "computersAt": "2026-12-18T02:13:43.250Z",
   "rateLimits": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1385,16 +1382,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-15",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797367966201
-      },
-      {
         "day": "2026-12-16",
         "eligible": true,
         "why": null,
@@ -1413,6 +1400,16 @@
         "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797545459385
+      },
+      {
+        "day": "2026-12-18",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1797558998410
       }
     ]
   },
