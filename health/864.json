@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-17T12:11:21.827Z",
+  "at": "2026-12-18T01:09:31.936Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -9,9 +9,9 @@
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
     "rp-864-l-herdr5799-data-check",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -202,7 +202,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-16T08:13:49.233Z",
       "counters": {
-        "observations": 2946,
+        "observations": 3044,
         "failedAttempts": 21,
         "consecutive": 21,
         "sameCause": 1,
@@ -237,7 +237,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-16T23:28:03.706Z",
       "counters": {
-        "observations": 3714,
+        "observations": 3861,
         "failedAttempts": 17,
         "consecutive": 17,
         "sameCause": 1,
@@ -333,7 +333,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 761,
+        "observations": 810,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -718,9 +718,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-17T10:40:46.009Z",
+      "lastObservedAt": "2026-12-17T22:46:51.719Z",
       "counters": {
-        "observations": 661,
+        "observations": 710,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -865,9 +865,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-record-capture is claimed (README: self-test passes) but its proof bundle at 434e433: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
-      "lastObservedAt": "2026-12-17T10:40:46.009Z",
+      "lastObservedAt": "2026-12-17T22:46:51.719Z",
       "counters": {
-        "observations": 521,
+        "observations": 570,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -960,9 +960,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
-      "lastObservedAt": "2026-12-17T10:40:46.009Z",
+      "lastObservedAt": "2026-12-17T22:46:51.719Z",
       "counters": {
-        "observations": 494,
+        "observations": 543,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1188,14 +1188,14 @@
       "firstFailureAt": "2026-12-16T10:16:17.603Z",
       "lastObservedAt": "2026-12-16T10:16:17.603Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1215,13 +1215,6 @@
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-16T00:28:59.723Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-16T10:16:17.603Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, denk.halowerk.com).",
       "filter": "hb141:no-fit"
@@ -1229,7 +1222,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-17T00:04:27.616Z",
+    "at": "2026-12-18T00:06:33.655Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 5,
@@ -1240,48 +1233,15 @@
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 3310,
+    "elapsedMs": 5338,
     "intake": {
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
-  "computersAt": "2026-12-17T08:03:43.066Z",
+  "computersAt": "2026-12-17T20:12:51.397Z",
   "repo": {
     "at": "2026-12-17T06:00:22.201Z",
     "files": 915,
@@ -1369,16 +1329,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-15",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/herdr-hf-uploader/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797361330987
-      },
-      {
         "day": "2026-12-16",
         "eligible": true,
         "why": null,
@@ -1397,6 +1347,16 @@
         "reason": null,
         "commit": null,
         "at": 1797494627010
+      },
+      {
+        "day": "2026-12-18",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1797552529549
       }
     ]
   },
