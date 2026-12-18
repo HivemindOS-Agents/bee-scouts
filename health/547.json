@@ -1,16 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-17T18:45:10.513Z",
+  "at": "2026-12-18T01:07:40.684Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-l-final-newline-lint",
     "rp-547-s-publish-dataset",
     "failing: final-newline-lint x2",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -512,7 +512,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 392,
+        "observations": 436,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1154,7 +1154,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 389,
+        "observations": 411,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1182,7 +1182,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 389
+        "seen": 411
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1334,14 +1334,14 @@
       "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), 1 day ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
+      "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), 2 days ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-17T13:12:15.209Z",
+      "lastObservedAt": "2026-12-17T19:19:28.117Z",
       "counters": {
-        "observations": 264,
-        "failedAttempts": 3,
-        "consecutive": 2,
+        "observations": 286,
+        "failedAttempts": 4,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -1354,7 +1354,7 @@
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T01:04:06.033Z",
+      "lastTryAt": "2026-12-17T19:19:28.117Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -1376,7 +1376,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 102,
+        "observations": 124,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1410,14 +1410,14 @@
       "firstFailureAt": "2026-12-17T06:51:52.465Z",
       "lastObservedAt": "2026-12-17T06:51:52.465Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1470,13 +1470,6 @@
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-16T00:52:27.265Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, router.sasona.ai, code.halowerk.com, coinsbridge.online).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-17T00:45:21.716Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
@@ -1505,23 +1498,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-17T00:07:33.628Z",
+    "at": "2026-12-18T00:14:04.712Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 10,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 12 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3457,
+    "elapsedMs": 3974,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-547-D2-undelivered:build-tool"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1559,9 +1550,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-17T13:12:14.137Z",
+  "computersAt": "2026-12-17T19:19:27.450Z",
   "rateLimits": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "hosts": [
       {
         "host": "github.com",
