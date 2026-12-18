@@ -1,12 +1,13 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-18T13:29:45.863Z",
+  "at": "2026-12-18T13:34:36.036Z",
   "step": null,
   "reasons": [
-    "rp-667-s-agents"
+    "rp-667-s-agents",
+    "rp-667-s-pay-outside"
   ],
-  "failures": 0,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -264,6 +265,41 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-667-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service under the $0.02 cap was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-18T13:33:13.798Z",
+      "lastObservedAt": "2026-12-18T13:33:13.798Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-18T13:33:13.798Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -423,6 +459,11 @@
       },
       {
         "id": "rp-667-s-agents",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-667-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
       }
