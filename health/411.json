@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-18T06:00:20.138Z",
+  "at": "2026-12-18T06:37:19.062Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 17,
+        "observations": 22,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1053,7 +1053,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-18T05:42:06.893Z",
       "counters": {
-        "observations": 342,
+        "observations": 347,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1138,7 +1138,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 269,
+        "observations": 274,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1323,18 +1323,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
-      "firstFailureAt": "2026-12-17T06:42:50.213Z",
-      "lastObservedAt": "2026-12-17T06:42:50.213Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev). x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev gave no pric…",
+      "firstFailureAt": "2026-12-18T06:36:07.120Z",
+      "lastObservedAt": "2026-12-18T06:36:07.120Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1343,8 +1343,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:42:50.213Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T06:42:50.213Z",
+      "lastTryAt": "2026-12-18T06:36:07.120Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-20T06:36:07.120Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1363,6 +1363,13 @@
       "play": "pay-outside",
       "at": "2026-12-17T06:42:50.213Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-18T06:36:07.120Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev). x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev gave no pric…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1438,6 +1445,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-18T06:00:23.532Z",
+    "files": 1083,
+    "bytes": 3493147,
+    "code_files": 96,
+    "code_test_files": 36,
+    "code_bytes": 574709,
+    "docs_files": 464,
+    "logs_data_files": 518,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 5,
+    "code_file_share": 0.0886,
+    "code_nonmedia_byte_share": 0.1645,
+    "tools": 36,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-17: red · build + live ship 39%, under 50% · 164 commits · SF-9: 3 commits outside the step folder",
     "flagged": true,
@@ -1485,26 +1509,7 @@
         "buildShip": 0.3902439024390244,
         "offFolder": 3
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 6, 9456 tokens."
-  },
-  "repo": {
-    "at": "2026-12-18T06:00:23.532Z",
-    "files": 1083,
-    "bytes": 3493147,
-    "code_files": 96,
-    "code_test_files": 36,
-    "code_bytes": 574709,
-    "docs_files": 464,
-    "logs_data_files": 518,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 5,
-    "code_file_share": 0.0886,
-    "code_nonmedia_byte_share": 0.1645,
-    "tools": 36,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
