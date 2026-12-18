@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-18T04:12:08.244Z",
+  "at": "2026-12-18T06:00:20.138Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -64,7 +64,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 439,
+        "observations": 440,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -1269,35 +1269,57 @@
       "contradictions": []
     }
   },
-  "computers": [],
-  "computersAt": "2026-12-17T23:02:30.922Z",
-  "repo": {
-    "at": "2026-12-17T06:00:22.471Z",
-    "files": 1158,
-    "bytes": 4889944,
-    "code_files": 87,
-    "code_test_files": 36,
-    "code_bytes": 499673,
-    "docs_files": 548,
-    "logs_data_files": 503,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0751,
-    "code_nonmedia_byte_share": 0.1436,
-    "tools": 35,
-    "problems": []
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
   },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-11-22T00:16:58.208Z",
+    "balance": 1006270,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 245,
+    "refusals": 5,
+    "resumedAt": "2026-12-01T14:31:51.303Z",
+    "unit": "micro-USDC"
+  },
+  "computers": [],
+  "computersAt": "2026-12-18T05:13:09.378Z",
   "focus": {
-    "line": "Focus 2026-12-16: red · build + live ship 35%, under 50% · 49 commits",
+    "line": "Focus 2026-12-17: red · build + live ship 41%, under 50% · 37 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-10",
-        "verdict": "RED",
-        "commits": 125,
-        "buildShip": 0.304
-      },
       {
         "day": "2026-12-11",
         "verdict": "RED",
@@ -1333,8 +1355,33 @@
         "verdict": "RED",
         "commits": 49,
         "buildShip": 0.3469387755102041
+      },
+      {
+        "day": "2026-12-17",
+        "verdict": "RED",
+        "commits": 37,
+        "buildShip": 0.40540540540540543
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 40, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-18T06:00:23.818Z",
+    "files": 1167,
+    "bytes": 4903498,
+    "code_files": 87,
+    "code_test_files": 36,
+    "code_bytes": 499673,
+    "docs_files": 549,
+    "logs_data_files": 511,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0746,
+    "code_nonmedia_byte_share": 0.143,
+    "tools": 35,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1385,7 +1432,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797563469387
+        "at": 1797570794025
       }
     ]
   },
