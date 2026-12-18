@@ -1,23 +1,17 @@
 {
   "agent": "632",
-  "status": "paused",
-  "at": "2026-12-18T07:31:58.775Z",
-  "step": {
-    "id": "hl-632-t-c8448d16",
-    "kind": "selfTest",
-    "tool": "hardcoded-secret-scan",
-    "play": "build",
-    "action": "Build tools/hardcoded-secret-scan/ with a passing self-test: a step of yours names that folder and it is not on your branch.",
-    "openedAt": "2026-12-16T20:34:25.617Z"
-  },
+  "status": "degraded",
+  "at": "2026-12-18T21:38:10.548Z",
+  "step": null,
   "reasons": [
-    "its step on hardcoded-secret-scan has been open 35 h",
-    "failing: regex-grep-632 x4",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-632-t-opp-632-501",
+    "rp-632-t-hardcoded-secret-scan",
+    "rp-632-s-build-tool",
+    "failing: regex-grep-632 x4"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
-  "pausedAt": "2026-12-17T20:48:05.353Z",
+  "pausedAt": null,
   "ticket": null,
   "repairs": [
     {
@@ -916,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 177,
+        "observations": 227,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -944,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 177
+        "seen": 227
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1552,21 +1546,21 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…",
+      "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-17T00:23:10.234Z",
+      "lastObservedAt": "2026-12-18T21:22:08.482Z",
       "counters": {
-        "observations": 1415,
-        "failedAttempts": 21,
-        "consecutive": 2,
-        "sameCause": 2,
+        "observations": 1716,
+        "failedAttempts": 22,
+        "consecutive": 3,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 13,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1575,7 +1569,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (21 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…\n- 2026-12-16T08:35:51.500Z failed (not yet delivered): Not committed by the host: sample.env (file kind .env is not committed by the host). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1248]\n- 2026-12-16T09:10:12.134Z failed (not yet delivered): Not committed by the host: sample.env.example (file kind .example is not committed by the host). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1249]\n- 2026-12-16T09:44:51.707Z passed (not yet delivered):  [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1250]\n- 2026-12-17T00:04:52.471Z failed (not yet delivered): Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and… [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1266]\n- 2026-12-17T00:23:10.234Z failed (not yet delivered): Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and… [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1267]\nEscalated 2026-12-18T00:29:34.188Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-17T00:23:10.234Z",
+      "lastTryAt": "2026-12-18T21:22:08.482Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -1590,7 +1584,7 @@
         "was": "sha:547f1af5f1c200f8296a35cb725855f3c387b8223856166f830a8577d61979f8"
       },
       "recurredAt": "2026-12-17T00:04:52.471Z",
-      "reopenOn": "2026-12-18T00:23:10.234Z",
+      "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -1699,7 +1693,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-18T02:10:52.360Z",
+  "computersAt": "2026-12-18T20:45:48.853Z",
   "repo": {
     "at": "2026-12-18T06:00:23.110Z",
     "files": 3318,
@@ -1772,7 +1766,6 @@
   "publishable": {
     "tools": [
       "bracket-balance-632",
-      "bundle-preflight-check",
       "csv-schema-check",
       "diff-patch-check",
       "env-template-audit",
@@ -1788,60 +1781,8 @@
     "checked": 0,
     "byCapability": {}
   },
-  "pause": {
-    "pausedAt": "2026-12-17T20:48:05.353Z",
-    "held": {
-      "tool": "hardcoded-secret-scan",
-      "play": "build"
-    },
-    "continues": [
-      {
-        "what": "its held step: build on tools/hardcoded-secret-scan/",
-        "paths": [
-          "tools/hardcoded-secret-scan/",
-          "progress/hardcoded-secret-scan.md",
-          "LESSONS.md",
-          "notes/"
-        ],
-        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
-      },
-      {
-        "what": "an ask to another agent or a post about the held step",
-        "paths": [],
-        "why": "asking and posting change no file in its repository"
-      },
-      {
-        "what": "host writes",
-        "paths": [
-          "SELFTEST_OUTPUT.md",
-          "launch/LAUNCH-READINESS.json",
-          "repairs/",
-          "watchdog/",
-          "proofs/",
-          "logs/memory-reads/",
-          "logs/work/",
-          "logs/preflight/",
-          "health/",
-          "IDENTITY.md",
-          "IDENTITY.md.sig"
-        ],
-        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
-      }
-    ],
-    "repo": "https://github.com/HivemindOS-Agents/hivepunk-632"
-  },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-15",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "conflict-marker-page",
-        "reason": null,
-        "commit": null,
-        "at": 1797373135814
-      },
       {
         "day": "2026-12-16",
         "eligible": true,
@@ -1861,6 +1802,16 @@
         "reason": "its health loop holds this step to tools/hardcoded-secret-scan/",
         "commit": null,
         "at": 1797541489627
+      },
+      {
+        "day": "2026-12-18",
+        "eligible": false,
+        "why": "paused",
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/hardcoded-secret-scan/",
+        "commit": null,
+        "at": 1797628842265
       }
     ]
   },
@@ -1868,10 +1819,6 @@
     "rule": "hb130",
     "clear": false,
     "blocking": [
-      {
-        "id": "paused",
-        "why": "it is paused"
-      },
       {
         "id": "rp-632-t-hardcoded-secret-scan",
         "why": "an open money, security or identity repair (selftest-assert-failed)"
