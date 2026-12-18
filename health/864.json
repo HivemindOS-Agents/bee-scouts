@@ -1,10 +1,9 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-18T10:26:33.435Z",
+  "at": "2026-12-18T13:37:38.692Z",
   "step": null,
   "reasons": [
-    "rp-864-s-propose",
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
@@ -196,14 +195,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the trace shows only GET requests and the final output reports failure.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-16T08:13:49.233Z",
+      "lastObservedAt": "2026-12-18T13:23:34.349Z",
       "counters": {
-        "observations": 3078,
-        "failedAttempts": 21,
-        "consecutive": 21,
+        "observations": 3107,
+        "failedAttempts": 22,
+        "consecutive": 22,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -216,7 +215,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-16T08:13:49.233Z",
+      "lastTryAt": "2026-12-18T13:23:34.349Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -236,7 +235,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-16T23:28:03.706Z",
       "counters": {
-        "observations": 3912,
+        "observations": 3954,
         "failedAttempts": 17,
         "consecutive": 17,
         "sameCause": 1,
@@ -332,7 +331,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 827,
+        "observations": 841,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -717,9 +716,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-18T05:16:56.848Z",
+      "lastObservedAt": "2026-12-18T11:30:38.458Z",
       "counters": {
-        "observations": 727,
+        "observations": 741,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -864,9 +863,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-record-capture is claimed (README: self-test passes) but its proof bundle at 434e433: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
-      "lastObservedAt": "2026-12-18T05:16:56.848Z",
+      "lastObservedAt": "2026-12-18T11:30:38.458Z",
       "counters": {
-        "observations": 587,
+        "observations": 601,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -959,9 +958,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
-      "lastObservedAt": "2026-12-18T05:16:56.848Z",
+      "lastObservedAt": "2026-12-18T11:30:38.458Z",
       "counters": {
-        "observations": 560,
+        "observations": 574,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1180,46 +1179,46 @@
       "id": "rp-864-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "refused: the service is not a vetted entry of services/checked.json (search.cyberwarex.com).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-02T13:10:08.120Z",
-      "lastObservedAt": "2026-12-15T09:41:27.631Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: denk.halowerk.com).",
+      "firstFailureAt": "2026-12-18T13:36:22.806Z",
+      "lastObservedAt": "2026-12-18T13:36:22.806Z",
       "counters": {
-        "observations": 212,
-        "failedAttempts": 6,
+        "observations": 1,
+        "failedAttempts": 0,
         "consecutive": 0,
-        "sameCause": 1,
+        "sameCause": 0,
+        "sameCauseRun": 0,
         "acknowledgedFailed": 0,
-        "recurrences": 5,
-        "sameCauseRun": 1
+        "recurrences": 0,
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com).",
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-15T06:39:06.013Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "skip:step:own-outside-20261215T094118Z",
-      "closedAt": "2026-12-15T09:41:27.631Z",
-      "closedRecord": {
-        "kind": "skip",
-        "ref": "skip:step:own-outside-20261215T094118Z",
-        "ranAt": "2026-12-15T09:41:27.631Z"
-      },
-      "recurredAt": "2026-12-15T06:39:06.013Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "lastTryAt": "2026-12-18T13:36:22.806Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-20T13:36:22.806Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-18T13:36:22.806Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: denk.halowerk.com).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-18T00:06:33.655Z",
     "version": "watchdog-v1",
@@ -1399,8 +1398,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-s-tell-agents",
