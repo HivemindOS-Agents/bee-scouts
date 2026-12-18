@@ -1,12 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-17T23:35:39.114Z",
+  "at": "2026-12-18T00:42:08.517Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-mass-rows"
+    "rp-1071-t-mass-rows",
+    "rp-1071-s-build-tool"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1392,56 +1393,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: GOAL.md (its write did not land in the repository).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-16T21:31:59.881Z",
-      "counters": {
-        "observations": 420,
-        "failedAttempts": 14,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 12,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1083); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49909990560)",
-      "escalation": null,
-      "lastTryAt": "2026-12-16T21:31:59.881Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:ceb3df6349cf1bd10a0c7d2d382d96c6b57a54301778ff9b81b7e593bdf1575a",
-      "regressed": {
-        "at": "2026-12-16T13:55:08.234Z",
-        "input": "steps-2026-11-30",
-        "was": "sha:addd920ee968ca23cba74f2c646b619afd1660e69838f249324e1ee2d81318eb"
-      },
-      "closedAt": "2026-12-16T21:31:59.881Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49909990560",
-        "ranAt": "2026-12-16T21:31:59.881Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1083"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-16T13:55:08.234Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-mt-data-csv-profile",
       "artifact": "mt-data-csv-profile",
       "kind": "selfTest",
@@ -1499,7 +1450,7 @@
       "id": "rp-1071-t-mass-rows",
       "artifact": "mass-rows",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "AssertionError",
@@ -1521,9 +1472,15 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/mass-rows/. It stays parked until its files change. Latest cause: AssertionError\n- 2026-12-16T23:48:19.000Z failed (not yet delivered): AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49935052881]\n- 2026-12-17T00:39:00.000Z failed: AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49943209992]",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/mass-rows/. It stays parked until its files change. Latest cause: AssertionError\n- 2026-12-16T23:48:19.000Z failed (not yet delivered): AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49935052881]\n- 2026-12-17T00:39:00.000Z failed: AssertionError [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49943209992]\nEscalated 2026-12-18T00:42:08.517Z: parked 24 h with no new input.",
       "lastTryAt": "2026-12-17T00:39:00.000Z",
-      "receiver": null,
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-18T00:42:08.517Z",
+        "returned": "Escalated with its reason: AssertionError The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-18T00:42:08.517Z"
+      },
       "suspended": null,
       "fingerprint": {
         "id": "f53698d31",
@@ -1597,6 +1554,47 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "REGRESSED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: input.txt (it was empty).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2026-12-18T00:26:12.017Z",
+      "counters": {
+        "observations": 422,
+        "failedAttempts": 15,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 13,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-18T00:26:12.017Z",
+      "receiver": null,
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-18T00:26:12.017Z",
+        "input": "sha:34322c22deb55bffa0b033e7fe9de2a1ee6b44356f5e83629a090d3723f3f128",
+        "was": "sha:ceb3df6349cf1bd10a0c7d2d382d96c6b57a54301778ff9b81b7e593bdf1575a"
+      },
+      "recurredAt": "2026-12-18T00:26:12.017Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1648,23 +1646,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-17T00:03:30.705Z",
+    "at": "2026-12-18T00:08:07.248Z",
     "version": "watchdog-v1",
     "mode": "report",
-    "findingsOpen": 6,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
       "detail": "Its repair of oak-release-check has 20 failed attempts, 10 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3332,
+    "requests": 25,
+    "elapsedMs": 5923,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-1071-D22-tools/mt-data-jsonl-stats/mt_data_jsonl_stats.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1797,7 +1793,6 @@
       "punctuation-count-rows",
       "unique-lines",
       "vowel-count-rows",
-      "whitespace-count-rows",
       "word-count-rows",
       "word-freq-rows"
     ],
@@ -1810,16 +1805,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-15",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "tz-offset-rows",
-        "reason": null,
-        "commit": null,
-        "at": 1797374364608
-      },
       {
         "day": "2026-12-16",
         "eligible": true,
@@ -1839,6 +1824,16 @@
         "reason": null,
         "commit": null,
         "at": 1797510302931
+      },
+      {
+        "day": "2026-12-18",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "whitespace-count-rows",
+        "reason": null,
+        "commit": null,
+        "at": 1797553572017
       }
     ]
   },
@@ -1900,6 +1895,11 @@
       {
         "id": "rp-1071-t-mass-rows",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
