@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-17T23:50:36.290Z",
+  "at": "2026-12-18T03:17:52.249Z",
   "step": null,
   "reasons": [
     "rp-411-t-dataset-dedup-check",
@@ -1099,11 +1099,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-17T01:56:19.962Z",
+      "lastObservedAt": "2026-12-18T02:01:56.278Z",
       "counters": {
-        "observations": 304,
-        "failedAttempts": 5,
-        "consecutive": 5,
+        "observations": 325,
+        "failedAttempts": 6,
+        "consecutive": 6,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1116,7 +1116,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T01:56:19.962Z",
+      "lastTryAt": "2026-12-18T02:01:56.278Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1186,7 +1186,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 233,
+        "observations": 253,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1370,7 +1370,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-17T00:05:49.322Z",
+    "at": "2026-12-18T00:01:20.987Z",
     "version": "watchdog-v1",
     "mode": "report",
     "findingsOpen": 10,
@@ -1380,8 +1380,8 @@
       "detail": "Its repair of hive-receipt-validator has 3 failed attempts, 1 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 3549,
+    "requests": 24,
+    "elapsedMs": 3189,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1424,7 +1424,7 @@
   "computers": [],
   "computersAt": "2026-12-17T22:56:27.715Z",
   "rateLimits": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1509,7 +1509,6 @@
     "tools": [
       "aither-fusion-check",
       "beast-harness-config-check",
-      "dataset-schema-infer",
       "harness-request-checker",
       "md-inline-links",
       "openapi-drift-check",
@@ -1524,16 +1523,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-15",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797362430661
-      },
       {
         "day": "2026-12-16",
         "eligible": true,
@@ -1553,6 +1542,16 @@
         "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797533788649
+      },
+      {
+        "day": "2026-12-18",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1797563194676
       }
     ]
   },
