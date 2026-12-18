@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-18T03:47:19.843Z",
+  "at": "2026-12-18T07:10:20.606Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
     {
@@ -69,7 +69,7 @@
         "result": "REPRODUCED",
         "at": "2026-12-17T19:52:00Z"
       },
-      "horizon": "H0",
+      "horizon": "H1",
       "broken": null,
       "listed_at": "2026-12-17T20:47:19.841Z",
       "usage": {
@@ -99,7 +99,7 @@
       "listed_at": "2026-12-17T19:47:20.604Z",
       "usage": {
         "path": "apps/usage/411-dataset-schema-infer.json",
-        "sha256": "30705f71b279a43fa2e6a0cc66a6110710827c3a8a9c26ec73c88431a26cb866",
+        "sha256": "fb0575ac3eab0086d11e87e772afbfa889ebc1247194f92a82436890b5a77c80",
         "runs_outside_7d": 0
       }
     },
@@ -124,7 +124,7 @@
       "listed_at": "2026-12-17T18:47:19.733Z",
       "usage": {
         "path": "apps/usage/310-prepublish-gate.json",
-        "sha256": "679091377b841542493c1bfa6f4ccbaf9ffa56c15249f1807e82a9c2f2b08929",
+        "sha256": "15050602fe4c19f00c5504578888528aae61377a793b65b6d320340e5642385e",
         "runs_outside_7d": 0
       }
     },
@@ -149,7 +149,7 @@
       "listed_at": "2026-12-17T14:47:19.774Z",
       "usage": {
         "path": "apps/usage/1071-json-data-profile.json",
-        "sha256": "61f567f3f48803e0c033bba95f6373e93b6c8f6903f0e9b54af3dfcb35e5bb6a",
+        "sha256": "e01a0ca2e0e84e20185d21396ad0b60f0479a47e841aac5c6ffbac8a4879d128",
         "runs_outside_7d": 0
       }
     }
@@ -275,6 +275,13 @@
       "status": "waiting",
       "why": [
         "cap-agent-week"
+      ]
+    },
+    {
+      "app": "1071-whitespace-count-rows",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
       ]
     },
     {
@@ -699,14 +706,44 @@
       "app": "864-herdr-hf-uploader",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "network",
+          "reasons": [
+            "network:huggingface.co"
+          ]
+        },
+        {
+          "check": "accessibility",
+          "reasons": [
+            "no-js-fallback"
+          ]
+        }
       ]
     },
     {
       "app": "864-herdr5799-publish-bundle",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "prior_art",
+          "reasons": [
+            "prior-art-verdict"
+          ]
+        },
+        {
+          "check": "network",
+          "reasons": [
+            "network:example.org",
+            "network:github.com",
+            "network:huggingface.co"
+          ]
+        }
       ]
     }
   ]
