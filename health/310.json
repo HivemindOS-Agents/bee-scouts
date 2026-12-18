@@ -1,13 +1,13 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-18T11:28:22.344Z",
+  "at": "2026-12-18T13:45:48.747Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-summary",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -513,7 +513,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-18T08:17:04.800Z",
       "counters": {
-        "observations": 610,
+        "observations": 618,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1107,7 +1107,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 515,
+        "observations": 531,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1368,7 +1368,6 @@
       "fixture-parity",
       "hf-dataset-publish-check",
       "inference-license-dataset",
-      "mcp-two-source-check",
       "pre-edit-test-replay",
       "prepublish-gate",
       "selftest-summary"
@@ -1406,11 +1405,11 @@
         "day": "2026-12-18",
         "eligible": true,
         "why": null,
-        "state": "due",
+        "state": "skipped",
         "tool": null,
-        "reason": null,
+        "reason": "the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797571340306
+        "at": 1797600527893
       }
     ]
   },
