@@ -1,13 +1,14 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-18T06:50:54.855Z",
+  "at": "2026-12-18T09:09:35.951Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-summary",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-310-s-pay-outside",
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -511,9 +512,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-18T02:13:43.726Z",
+      "lastObservedAt": "2026-12-18T08:17:04.800Z",
       "counters": {
-        "observations": 590,
+        "observations": 600,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1107,7 +1108,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 475,
+        "observations": 495,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1181,34 +1182,38 @@
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
+      "state": "RECURRENCE_DETECTED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: mcp.naxytra.com, forge.fizzl.eu, agent-research-docs.loudtzu.workers.dev).",
-      "firstFailureAt": "2026-12-17T06:36:49.646Z",
-      "lastObservedAt": "2026-12-17T06:36:49.646Z",
+      "cause": "No vetted service under the cap was used, and the output did not report that none fits with a named comparison of services.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T06:42:39.555Z",
+      "lastObservedAt": "2026-12-18T09:08:22.410Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
+        "observations": 68,
+        "failedAttempts": 4,
+        "consecutive": 1,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1,
         "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of this play that ends done.",
+      "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:36:49.646Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T06:36:49.646Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
+      "lastTryAt": "2026-12-18T09:08:22.410Z",
+      "receiver": null,
+      "suspended": null,
+      "recurredAt": "2026-12-18T09:08:22.410Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "policySkips": [
@@ -1276,7 +1281,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-18T02:13:43.250Z",
+  "computersAt": "2026-12-18T08:17:04.084Z",
   "rateLimits": {
     "day": "2026-12-18",
     "hosts": [
@@ -1436,6 +1441,11 @@
         "id": "rp-310-s-research",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-310-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
