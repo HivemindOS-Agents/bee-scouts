@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-18T07:13:04.929Z",
+  "at": "2026-12-18T08:56:30.943Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1610,18 +1610,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: search.cyberwarex.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev). x402-bazaar-rank.x402-bazaar-rank-worker…",
-      "firstFailureAt": "2026-12-17T17:27:44.941Z",
-      "lastObservedAt": "2026-12-17T17:27:44.941Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com). denk.halowerk.com gave no price that matches its listing.…",
+      "firstFailureAt": "2026-12-18T08:55:14.144Z",
+      "lastObservedAt": "2026-12-18T08:55:14.144Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1630,8 +1630,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T17:27:44.941Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T17:27:44.941Z",
+      "lastTryAt": "2026-12-18T08:55:14.144Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-20T08:55:14.144Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1643,6 +1643,13 @@
       "play": "pay-outside",
       "at": "2026-12-17T17:27:44.941Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: search.cyberwarex.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev). x402-bazaar-rank.x402-bazaar-rank-worker…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-18T08:55:14.144Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com). denk.halowerk.com gave no price that matches its listing.…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1793,6 +1800,7 @@
       "letter-count-rows",
       "line-length-rows",
       "punctuation-count-rows",
+      "selftest-log-rows",
       "unique-lines",
       "vowel-count-rows",
       "whitespace-count-rows",
@@ -1836,7 +1844,7 @@
         "tool": "whitespace-count-rows",
         "reason": null,
         "commit": null,
-        "at": 1797576972649
+        "at": 1797579011696
       }
     ]
   },
