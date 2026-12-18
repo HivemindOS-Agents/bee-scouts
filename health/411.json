@@ -1,10 +1,9 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-18T03:17:52.249Z",
+  "at": "2026-12-18T05:40:56.368Z",
   "step": null,
   "reasons": [
-    "rp-411-t-dataset-dedup-check",
     "rp-411-t-terminal-bench-adapter",
     "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -256,16 +255,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL inline links exact output, exit 1",
+      "cause": "claimed but never committed: tools/markdown-link-check/links.py (D22)",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
-      "lastObservedAt": "2026-12-10T05:07:35.000Z",
+      "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 16,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -276,7 +275,7 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-10T05:39:56.207Z",
+      "lastTryAt": "2026-12-18T03:08:21.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -750,53 +749,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-411-t-dataset-dedup-check",
-      "artifact": "dataset-dedup-check",
-      "kind": "selfTest",
-      "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": "assertion_failure",
-      "cause": "FAIL jsonl whole dup",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-13T15:48:19.000Z",
-      "lastObservedAt": "2026-12-14T00:07:03.000Z",
-      "counters": {
-        "observations": 453,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-14T00:06:37.786Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/dataset-dedup-check/. It stays parked until its files change. Latest cause: FAIL jsonl whole dup\n- 2026-12-13T15:48:19.000Z failed (not yet delivered): FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49129944614]\n- 2026-12-14T00:07:03.000Z failed: FAIL jsonl whole dup [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49182813275]\nEscalated 2026-12-15T00:08:18.176Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-14T00:07:03.000Z",
-      "receiver": {
-        "who": "HivemindOS host: the repair rule (HB-065)",
-        "by": "rule",
-        "at": "2026-12-15T00:08:18.176Z",
-        "returned": "Escalated with its reason: FAIL jsonl whole dup The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
-        "returnedAt": "2026-12-15T00:08:18.176Z"
-      },
-      "suspended": null,
-      "fingerprint": {
-        "id": "f6b9738a5",
-        "check": "fail jsonl whole dup",
-        "field": null,
-        "seen": 453
-      },
-      "reopenOn": "2026-12-15T00:07:03.000Z",
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-411-l-dataset-schema-infer",
       "artifact": "dataset-schema-infer",
       "kind": "lab",
@@ -1101,7 +1053,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-18T02:01:56.278Z",
       "counters": {
-        "observations": 325,
+        "observations": 340,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1186,7 +1138,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 253,
+        "observations": 268,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1319,6 +1271,52 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-411-t-dataset-dedup-check",
+      "artifact": "dataset-dedup-check",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "runner": "assertion_failure",
+      "cause": "Its runner passed only on a check this same change edited (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50231358270); the base check failed on it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-13T15:48:19.000Z",
+      "lastObservedAt": "2026-12-18T05:20:34.000Z",
+      "counters": {
+        "observations": 453,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
+        "recurrences": 0,
+        "sameCauseRun": 2
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-14T00:07:03.000Z",
+      "receiver": null,
+      "suspended": null,
+      "originalAssertion": {
+        "sha256": "ac449d9f9b8fc726ff19d5591eea8cd1b8b9ce58ab1cc91d9b9671bc54a52832",
+        "ranAt": "2026-12-18T05:40:55.820Z",
+        "passed": false
+      },
+      "testEditHold": {
+        "since": "2026-12-18T05:20:34.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
+      "reopenOn": null,
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
       "id": "rp-411-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1422,7 +1420,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-17T22:56:27.715Z",
+  "computersAt": "2026-12-18T04:57:28.860Z",
   "rateLimits": {
     "day": "2026-12-18",
     "hosts": [
@@ -1508,7 +1506,6 @@
   "publishable": {
     "tools": [
       "aither-fusion-check",
-      "beast-harness-config-check",
       "harness-request-checker",
       "md-inline-links",
       "openapi-drift-check",
@@ -1551,7 +1548,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797563194676
+        "at": 1797571148131
       }
     ]
   },
@@ -1586,11 +1583,6 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-411-t-dataset-dedup-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-411-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
@@ -1599,6 +1591,11 @@
         "id": "rp-411-t-terminal-bench-adapter",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-411-t-dataset-dedup-check",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
