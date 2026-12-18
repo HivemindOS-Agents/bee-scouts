@@ -1,12 +1,10 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-18T22:13:12.084Z",
+  "at": "2026-12-18T22:15:03.460Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-t-hardcoded-secret-scan",
-    "rp-632-s-build-tool",
     "failing: regex-grep-632 x4"
   ],
   "failures": 4,
@@ -910,7 +908,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 229,
+        "observations": 230,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +936,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 229
+        "seen": 230
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1373,10 +1371,21 @@
         "field": null,
         "seen": 4
       },
+      "originalAssertion": {
+        "sha256": "db41a3585d4e9f56adebd8b93bab33e6517905dbb72a1eefecb1af0329470525",
+        "ranAt": "2026-12-18T22:15:02.919Z",
+        "passed": false
+      },
+      "testEditHold": {
+        "since": "2026-12-18T22:01:55.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-632-t-env-file-check",
@@ -1546,17 +1555,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and underscores; no key or secret files)).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2026-12-18T21:22:08.482Z",
+      "lastObservedAt": "2026-12-18T21:56:15.648Z",
       "counters": {
-        "observations": 1730,
+        "observations": 1736,
         "failedAttempts": 22,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 13,
@@ -1567,9 +1576,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:b26d7421-cb40-483b-bbc4-8f392121ca26:1275); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50396620793)",
       "escalation": "Parked after 2 failed steps of its build-tool play in a row with the same cause (21 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and…\n- 2026-12-16T08:35:51.500Z failed (not yet delivered): Not committed by the host: sample.env (file kind .env is not committed by the host). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1248]\n- 2026-12-16T09:10:12.134Z failed (not yet delivered): Not committed by the host: sample.env.example (file kind .example is not committed by the host). [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1249]\n- 2026-12-16T09:44:51.707Z passed (not yet delivered):  [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1250]\n- 2026-12-17T00:04:52.471Z failed (not yet delivered): Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and… [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1266]\n- 2026-12-17T00:23:10.234Z failed (not yet delivered): Not committed by the host: secret_scan.py (its path is not one the host commits (at most 3 folders deep, letters, digits, dots, dashes and… [step:build:b26d7421-cb40-483b-bbc4-8f392121ca26:1267]\nEscalated 2026-12-18T00:29:34.188Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-18T21:22:08.482Z",
+      "lastTryAt": "2026-12-18T21:56:15.648Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -1578,11 +1587,20 @@
         "returnedAt": "2026-12-18T00:29:34.188Z"
       },
       "suspended": null,
+      "resolvedIn": "sha:f3bfea19743a2fcfdf234fd4d713d0e0ff764e75f10b6f6820369124d2fe9f16",
       "regressed": {
         "at": "2026-12-17T00:04:52.471Z",
         "input": "steps-2026-11-30",
         "was": "sha:547f1af5f1c200f8296a35cb725855f3c387b8223856166f830a8577d61979f8"
       },
+      "closedAt": "2026-12-18T21:56:15.648Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50396620793",
+        "ranAt": "2026-12-18T21:56:15.648Z",
+        "judgeId": "build:b26d7421-cb40-483b-bbc4-8f392121ca26:1275"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-17T00:04:52.471Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1596,18 +1614,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
-      "firstFailureAt": "2026-12-17T06:59:28.597Z",
-      "lastObservedAt": "2026-12-17T06:59:28.597Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: other; compared: agent402.tools, agent-data-tools.revmesh2074.workers.dev, code.halowerk.com, api.aiskills402.com, api.sitecheck-api.wor…",
+      "firstFailureAt": "2026-12-18T22:13:45.968Z",
+      "lastObservedAt": "2026-12-18T22:13:45.968Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1616,8 +1634,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:59:28.597Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T06:59:28.597Z",
+      "lastTryAt": "2026-12-18T22:13:45.968Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-20T22:13:45.968Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1636,6 +1654,13 @@
       "play": "pay-outside",
       "at": "2026-12-17T06:59:28.597Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: forge.fizzl.eu).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-18T22:13:45.968Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: other; compared: agent402.tools, agent-data-tools.revmesh2074.workers.dev, code.halowerk.com, api.aiskills402.com, api.sitecheck-api.wor…",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1817,17 +1842,8 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "rp-632-t-hardcoded-secret-scan",
-        "why": "an open money, security or identity repair (selftest-assert-failed)"
-      },
-      {
-        "id": "rp-632-s-build-tool",
-        "why": "an open money, security or identity repair (step-failed)"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-632-s-propose",
@@ -1876,6 +1892,11 @@
       },
       {
         "id": "rp-632-t-conflict-marker-page",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-hardcoded-secret-scan",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       },
