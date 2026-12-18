@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-18T06:00:20.138Z",
+  "at": "2026-12-18T06:38:39.745Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "rp-1071-s-build-tool",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
@@ -1558,17 +1557,17 @@
       "id": "rp-1071-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Not committed by the host: input.txt (it was empty).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-18T00:26:12.017Z",
+      "lastObservedAt": "2026-12-18T06:06:10.214Z",
       "counters": {
-        "observations": 454,
+        "observations": 457,
         "failedAttempts": 15,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 13,
@@ -1579,16 +1578,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1141); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50237272276)",
       "escalation": null,
-      "lastTryAt": "2026-12-18T00:26:12.017Z",
+      "lastTryAt": "2026-12-18T06:06:10.214Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "sha:776e61bbc648273c67eca6cb4e22d41a47e087f21c3e56230aa84d19bb5590b0",
       "regressed": {
         "at": "2026-12-18T00:26:12.017Z",
         "input": "sha:34322c22deb55bffa0b033e7fe9de2a1ee6b44356f5e83629a090d3723f3f128",
         "was": "sha:ceb3df6349cf1bd10a0c7d2d382d96c6b57a54301778ff9b81b7e593bdf1575a"
       },
+      "closedAt": "2026-12-18T06:06:10.214Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50237272276",
+        "ranAt": "2026-12-18T06:06:10.214Z",
+        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1141"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-18T00:26:12.017Z",
       "reopenOn": null,
       "cause_code": "step-failed",
@@ -1719,6 +1727,23 @@
     }
   ],
   "computersAt": "2026-12-18T03:12:33.702Z",
+  "repo": {
+    "at": "2026-12-18T06:00:23.717Z",
+    "files": 3387,
+    "bytes": 13042537,
+    "code_files": 329,
+    "code_test_files": 152,
+    "code_bytes": 1721418,
+    "docs_files": 1771,
+    "logs_data_files": 1248,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0971,
+    "code_nonmedia_byte_share": 0.1708,
+    "tools": 145,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-17: red · build + live ship 46%, under 50% · 375 commits · SF-9: 97 commits outside the step folder",
     "flagged": true,
@@ -1766,35 +1791,16 @@
         "buildShip": 0.45866666666666667,
         "offFolder": 97
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 3, 6803 tokens."
-  },
-  "repo": {
-    "at": "2026-12-18T06:00:23.717Z",
-    "files": 3387,
-    "bytes": 13042537,
-    "code_files": 329,
-    "code_test_files": 152,
-    "code_bytes": 1721418,
-    "docs_files": 1771,
-    "logs_data_files": 1248,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0971,
-    "code_nonmedia_byte_share": 0.1708,
-    "tools": 145,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
       "consonant-count-rows",
       "digit-count-rows",
-      "int-sum-rows",
       "letter-count-rows",
       "line-length-rows",
       "punctuation-count-rows",
+      "selftest-log-rows",
       "unique-lines",
       "vowel-count-rows",
       "whitespace-count-rows",
@@ -1838,7 +1844,7 @@
         "tool": "whitespace-count-rows",
         "reason": null,
         "commit": null,
-        "at": 1797571765532
+        "at": 1797573901421
       }
     ]
   },
@@ -1900,11 +1906,6 @@
       {
         "id": "rp-1071-t-mass-rows",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
