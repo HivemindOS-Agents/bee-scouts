@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T10:43:10.029Z",
+  "at": "2026-12-19T10:59:44.718Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -511,7 +511,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 670,
+        "observations": 671,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1153,7 +1153,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 561,
+        "observations": 562,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1181,7 +1181,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 561
+        "seen": 562
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1338,7 +1338,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-19T07:57:35.532Z",
       "counters": {
-        "observations": 436,
+        "observations": 437,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -1375,7 +1375,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 274,
+        "observations": 275,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1506,6 +1506,39 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
@@ -1645,7 +1678,7 @@
         "tool": "fixed-string-search",
         "reason": null,
         "commit": null,
-        "at": 1797676891304
+        "at": 1797676995042
       }
     ]
   },
