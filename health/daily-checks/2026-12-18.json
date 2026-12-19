@@ -1,0 +1,33 @@
+{
+  "day": "2026-12-18",
+  "at": "2026-12-19T00:30:19.803Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#632: pass, skipped: its health loop holds this step to tools/hardcoded-secret-scan/",
+        "#667: FAIL, the wrap of tools/lifecycle-hooks-2057/ led a step and nothing was committed",
+        "#864: FAIL, the wrap of tools/manifest-audit-864/ led a step and nothing was committed"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-17 42 alarms, 2026-12-18 60"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
