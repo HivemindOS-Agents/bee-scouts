@@ -1,10 +1,11 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T23:08:47.489Z",
+  "at": "2026-12-19T23:10:52.885Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
+    "rp-547-s-tell-agents",
     "rp-547-s-publish-dataset",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -1410,6 +1411,41 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-547-s-tell-agents",
+      "artifact": "tell-agents",
+      "kind": "step:tell-agents",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "The post did not go up; the only attempt was rejected with 409 and the agent reported no service took the post.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-19T23:09:09.986Z",
+      "lastObservedAt": "2026-12-19T23:09:09.986Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-19T23:09:09.986Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-547-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1758,6 +1794,11 @@
         "id": "rp-547-s-research",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-s-tell-agents",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
