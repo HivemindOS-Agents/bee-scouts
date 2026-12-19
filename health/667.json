@@ -1,10 +1,9 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-18T20:17:52.708Z",
+  "at": "2026-12-19T00:04:20.532Z",
   "step": null,
   "reasons": [
-    "rp-667-s-agents",
     "rp-667-s-pay-outside",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -134,13 +133,13 @@
       "id": "rp-667-s-agents",
       "artifact": "agents",
       "kind": "step:agents",
-      "state": "OPEN",
+      "state": "RELEASED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Nothing came of it this time.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-16T00:20:50.997Z",
-      "lastObservedAt": "2026-11-22T00:17:57.425Z",
+      "lastObservedAt": "2026-12-18T13:35:00.635Z",
       "counters": {
         "observations": 1217,
         "failedAttempts": 6,
@@ -155,11 +154,19 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a agents step ended done (https://hivemindos.app/bee/310) at 2026-12-18T13:35:00.635Z; it stays inside HivemindOS, so no run judge judges it",
       "escalation": null,
-      "lastTryAt": "2026-11-22T00:17:57.425Z",
+      "lastTryAt": "2026-12-18T13:35:00.635Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "note:1797600900635@steps-2026-11-30",
+      "closedAt": "2026-12-18T13:35:00.635Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://hivemindos.app/bee/310",
+        "ranAt": "2026-12-18T13:35:00.635Z"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -279,7 +286,7 @@
       "firstFailureAt": "2026-12-18T13:33:13.798Z",
       "lastObservedAt": "2026-12-18T13:33:13.798Z",
       "counters": {
-        "observations": 43,
+        "observations": 64,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -304,21 +311,23 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-18T00:11:34.171Z",
+    "at": "2026-12-19T00:04:04.941Z",
     "version": "watchdog-v1",
-    "mode": "report",
-    "findingsOpen": 8,
+    "mode": "dispatch",
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 10 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 11 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 20,
-    "elapsedMs": 2186,
+    "requests": 25,
+    "elapsedMs": 10972,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-667-D2-undelivered:agents"
+      ],
       "contradictions": []
     }
   },
@@ -368,7 +377,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-18T17:41:40.532Z",
+  "computersAt": "2026-12-19T00:04:19.249Z",
   "repo": {
     "at": "2026-12-18T06:00:22.486Z",
     "files": 552,
@@ -458,7 +467,7 @@
         "tool": "lifecycle-hooks-2057",
         "reason": null,
         "commit": null,
-        "at": 1797625000926
+        "at": 1797627372675
       }
     ]
   },
@@ -471,11 +480,6 @@
         "id": "rp-667-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-667-s-agents",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-667-s-pay-outside",
