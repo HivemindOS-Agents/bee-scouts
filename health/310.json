@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-19T07:04:47.787Z",
+  "at": "2026-12-19T08:47:20.166Z",
   "step": {
     "id": "hl-310-t-3e8dec2c",
     "kind": "selfTest",
@@ -13,6 +13,7 @@
   "reasons": [
     "rp-310-l-selftest-summary",
     "rp-310-t-mcp-two-source-check",
+    "rp-310-l-mcp-two-source-check",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -519,9 +520,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-19T02:29:57.549Z",
+      "lastObservedAt": "2026-12-19T08:30:27.098Z",
       "counters": {
-        "observations": 687,
+        "observations": 694,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1115,7 +1116,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 669,
+        "observations": 683,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1197,7 +1198,7 @@
       "firstFailureAt": "2026-12-19T02:17:41.000Z",
       "lastObservedAt": "2026-12-19T02:17:41.000Z",
       "counters": {
-        "observations": 17,
+        "observations": 24,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1219,12 +1220,47 @@
         "id": "feced9974",
         "check": "assertionerror",
         "field": "md",
-        "seen": 17
+        "seen": 24
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-310-l-mcp-two-source-check",
+      "artifact": "mcp-two-source-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool mcp-two-source-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#632), today · fresh until 2026-12-26 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-19T08:30:27.098Z",
+      "lastObservedAt": "2026-12-19T08:30:27.098Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-19T08:30:27.098Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -1339,7 +1375,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-19T02:29:56.723Z",
+  "computersAt": "2026-12-19T08:30:24.818Z",
   "rateLimits": {
     "day": "2026-12-19",
     "hosts": [
@@ -1502,6 +1538,11 @@
       {
         "id": "rp-310-t-mcp-two-source-check",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-l-mcp-two-source-check",
+        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
