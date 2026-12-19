@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-19T06:00:19.740Z",
+  "at": "2026-12-19T06:43:42.912Z",
   "step": {
     "id": "hl-632-t-2e55fb32",
     "kind": "selfTest",
@@ -476,11 +476,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-18T21:39:48.094Z",
+      "lastObservedAt": "2026-12-19T06:08:31.251Z",
       "counters": {
-        "observations": 454,
-        "failedAttempts": 16,
-        "consecutive": 16,
+        "observations": 455,
+        "failedAttempts": 17,
+        "consecutive": 17,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -493,7 +493,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-18T21:39:48.094Z",
+      "lastTryAt": "2026-12-19T06:08:31.251Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -915,7 +915,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 330,
+        "observations": 335,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -943,7 +943,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 330
+        "seen": 335
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1621,18 +1621,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: other; compared: agent402.tools, agent-data-tools.revmesh2074.workers.dev, code.halowerk.com, api.aiskills402.com, api.sitecheck-api.wor…",
-      "firstFailureAt": "2026-12-18T22:13:45.968Z",
-      "lastObservedAt": "2026-12-18T22:13:45.968Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: vanbornlabs.com, api.aiskills402.com). vanbornlabs.com gave no price that matches its listing. Nothing was paid.",
+      "firstFailureAt": "2026-12-19T06:42:25.554Z",
+      "lastObservedAt": "2026-12-19T06:42:25.554Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1641,8 +1641,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-18T22:13:45.968Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-20T22:13:45.968Z",
+      "lastTryAt": "2026-12-19T06:42:25.554Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T06:42:25.554Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1661,6 +1661,13 @@
       "play": "pay-outside",
       "at": "2026-12-18T22:13:45.968Z",
       "reason": "No vetted outside service under $1 fits this step (capability: other; compared: agent402.tools, agent-data-tools.revmesh2074.workers.dev, code.halowerk.com, api.aiskills402.com, api.sitecheck-api.wor…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T06:42:25.554Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: vanbornlabs.com, api.aiskills402.com). vanbornlabs.com gave no price that matches its listing. Nothing was paid.",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1719,6 +1726,27 @@
   },
   "computers": [],
   "computersAt": "2026-12-19T02:46:32.458Z",
+  "repo": {
+    "at": "2026-12-19T06:00:22.175Z",
+    "files": 3340,
+    "bytes": 17264868,
+    "code_files": 225,
+    "code_test_files": 92,
+    "code_bytes": 1279511,
+    "docs_files": 1754,
+    "logs_data_files": 1292,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 15,
+    "code_file_share": 0.0674,
+    "code_nonmedia_byte_share": 0.1176,
+    "tools": 88,
+    "problems": [
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-18: red · build + live ship 17%, under 50% · 48 commits",
     "flagged": true,
@@ -1765,29 +1793,6 @@
         "commits": 48,
         "buildShip": 0.16666666666666666
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 0, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-19T06:00:22.175Z",
-    "files": 3340,
-    "bytes": 17264868,
-    "code_files": 225,
-    "code_test_files": 92,
-    "code_bytes": 1279511,
-    "docs_files": 1754,
-    "logs_data_files": 1292,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 15,
-    "code_file_share": 0.0674,
-    "code_nonmedia_byte_share": 0.1176,
-    "tools": 88,
-    "problems": [
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
