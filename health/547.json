@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T01:17:02.021Z",
+  "at": "2026-12-19T06:00:19.740Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -511,7 +511,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 614,
+        "observations": 649,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1153,7 +1153,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 505,
+        "observations": 540,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1181,7 +1181,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 505
+        "seen": 540
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1336,9 +1336,9 @@
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), 2 days ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-18T19:42:11.243Z",
+      "lastObservedAt": "2026-12-19T01:43:08.222Z",
       "counters": {
-        "observations": 380,
+        "observations": 415,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -1375,7 +1375,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 218,
+        "observations": 253,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1549,7 +1549,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-18T19:42:10.638Z",
+  "computersAt": "2026-12-19T01:43:07.423Z",
   "rateLimits": {
     "day": "2026-12-19",
     "hosts": [
@@ -1567,40 +1567,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-18T06:00:25.229Z",
-    "files": 3532,
-    "bytes": 17528467,
-    "code_files": 290,
-    "code_test_files": 123,
-    "code_bytes": 1392522,
-    "docs_files": 1875,
-    "logs_data_files": 1320,
-    "media_files": 38,
-    "media_bytes": 5769687,
-    "other_files": 9,
-    "code_file_share": 0.0821,
-    "code_nonmedia_byte_share": 0.1184,
-    "tools": 128,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-17: red · build + live ship 36%, under 50% · 106 commits",
+    "line": "Focus 2026-12-18: amber · build + live ship 11%, under 50% · 19 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-11",
-        "verdict": "RED",
-        "commits": 420,
-        "buildShip": 0.3047619047619048
-      },
       {
         "day": "2026-12-12",
         "verdict": "RED",
@@ -1636,7 +1606,39 @@
         "verdict": "RED",
         "commits": 106,
         "buildShip": 0.3584905660377358
+      },
+      {
+        "day": "2026-12-18",
+        "verdict": "AMBER",
+        "commits": 19,
+        "buildShip": 0.10526315789473684
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 14, 53146 tokens."
+  },
+  "repo": {
+    "at": "2026-12-19T06:00:23.162Z",
+    "files": 3540,
+    "bytes": 17558891,
+    "code_files": 290,
+    "code_test_files": 123,
+    "code_bytes": 1392522,
+    "docs_files": 1876,
+    "logs_data_files": 1327,
+    "media_files": 38,
+    "media_bytes": 5769687,
+    "other_files": 9,
+    "code_file_share": 0.0819,
+    "code_nonmedia_byte_share": 0.1181,
+    "tools": 128,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1686,7 +1688,7 @@
         "tool": "fixed-string-search",
         "reason": null,
         "commit": null,
-        "at": 1797642917623
+        "at": 1797649732900
       }
     ]
   },
