@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "needs_funding",
-  "at": "2026-12-18T09:21:38.085Z",
+  "at": "2026-12-19T00:27:04.658Z",
   "step": null,
   "reasons": [
     "no_funds"
@@ -66,7 +66,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 448,
+        "observations": 476,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -1258,10 +1258,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-18T00:06:22.641Z",
+    "at": "2026-12-19T00:26:54.579Z",
     "version": "watchdog-v1",
-    "mode": "report",
-    "findingsOpen": 4,
+    "mode": "dispatch",
+    "findingsOpen": 2,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -1269,7 +1269,7 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3332,
+    "elapsedMs": 3213,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1332,11 +1332,10 @@
     },
     "agents": {
       "state": "precondition_unmet",
-      "reason": "no_funds: balance 4 < quote 50000 micro-USDC",
+      "reason": "no_funds: paused for funding, so no play is offered (balance 4 micro-USDC)",
       "since": "2026-12-18T09:20:21.772Z",
       "reopenOn": [
-        "balance covers quote",
-        "the free thinking allowance renews (next UTC day)"
+        "balance covers quote"
       ]
     }
   },
@@ -1346,20 +1345,19 @@
     "label": "paused: needs funding",
     "since": "2026-12-18T09:20:21.772Z",
     "balance": 4,
-    "smallestQuote": 50000,
+    "smallestQuote": 110000,
     "heldPlays": [
       "publish-dataset",
       "propose",
-      "research",
-      "agents"
+      "research"
     ],
-    "skips": 1,
+    "skips": 29,
     "refusals": 1,
     "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-18T05:13:09.378Z",
+  "computersAt": "2026-12-19T00:27:01.868Z",
   "repo": {
     "at": "2026-12-18T06:00:23.818Z",
     "files": 1167,
