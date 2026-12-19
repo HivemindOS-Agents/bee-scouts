@@ -1,13 +1,12 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T15:29:04.489Z",
+  "at": "2026-12-19T18:10:07.437Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-l-final-newline-lint",
     "rp-547-s-publish-dataset",
-    "failing: final-newline-lint x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -452,7 +451,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 692,
+        "observations": 702,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -523,10 +522,10 @@
       "state": "ESCALATED",
       "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
-      "cause": "FAIL: blank-and-bare",
+      "cause": "Re-judged 2026-12-19 15:48 UTC: its runner passed at d3aca86 (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50506958408), on its edited test; it closes when the earlier failing check passes on this code or another owner's re-run passes.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:28:31.000Z",
-      "lastObservedAt": "2026-12-12T11:24:41.000Z",
+      "lastObservedAt": "2026-12-19T15:48:49.000Z",
       "counters": {
         "observations": 281,
         "failedAttempts": 4,
@@ -566,8 +565,14 @@
       "testEditHold": {
         "since": "2026-12-12T02:09:25.000Z",
         "receipts": [],
-        "requeuedAt": "2026-12-12T04:18:40.086Z",
+        "requeuedAt": "2026-12-19T15:48:49.000Z",
         "peerAskedAt": null
+      },
+      "rejudged": {
+        "at": "2026-12-19T15:48:49.000Z",
+        "input": "d3aca865fe7549cbc5ce54dd46e67a185497518d",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50506958408",
+        "verdict": "held"
       },
       "reopenOn": "2026-12-13T11:24:41.000Z",
       "cause_code": "test-edit-green",
@@ -915,7 +920,7 @@
       },
       "originalAssertion": {
         "sha256": "1ba5178d5423a0240e04bcdfd17f778009f4f17a4eb5bf26f67455673cf3afcc",
-        "ranAt": "2026-12-16T12:06:56.458Z",
+        "ranAt": "2026-12-19T17:17:27.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -1094,7 +1099,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 583,
+        "observations": 592,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1122,7 +1127,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 583
+        "seen": 592
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1279,7 +1284,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-19T14:10:07.163Z",
       "counters": {
-        "observations": 458,
+        "observations": 468,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -1316,7 +1321,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 296,
+        "observations": 306,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1644,11 +1649,9 @@
     "tools": [
       "consecutive-blank-lines-lint",
       "csv-header-check",
-      "duplicate-heading-lint",
       "empty-heading-lint",
-      "fence-close-lint",
       "heading-level-skip-lint",
-      "repair-log-rows",
+      "max-line-length-lint",
       "style-verify"
     ],
     "rejectedPlans": 0
@@ -1688,7 +1691,7 @@
         "tool": "fixed-string-search",
         "reason": null,
         "commit": null,
-        "at": 1797692601055
+        "at": 1797702732855
       }
     ]
   },
