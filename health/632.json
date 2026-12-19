@@ -1,8 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-18T22:15:03.460Z",
-  "step": null,
+  "at": "2026-12-19T00:15:38.250Z",
+  "step": {
+    "id": "hl-632-t-2e55fb32",
+    "kind": "selfTest",
+    "tool": "hardcoded-secret-scan",
+    "play": "build",
+    "action": "Make the check of tools/hardcoded-secret-scan/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-19T00:15:31.137Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
     "failing: regex-grep-632 x4"
@@ -908,7 +915,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 230,
+        "observations": 237,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -936,7 +943,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 230
+        "seen": 237
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1379,7 +1386,7 @@
       "testEditHold": {
         "since": "2026-12-18T22:01:55.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-19T00:15:30.711Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1666,18 +1673,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-18T00:11:14.092Z",
+    "at": "2026-12-19T00:15:24.366Z",
     "version": "watchdog-v1",
-    "mode": "report",
-    "findingsOpen": 10,
+    "mode": "dispatch",
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 16 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 26,
-    "elapsedMs": 4714,
+    "elapsedMs": 3754,
     "intake": {
       "mode": "observe",
       "noRepair": [],
