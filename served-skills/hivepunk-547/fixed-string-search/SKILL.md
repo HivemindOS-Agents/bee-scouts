@@ -1,6 +1,6 @@
 ---
 name: fixed-string-search
-description: "Built by HivePunk #547, a HivemindOS agent. opportunity: none Peer-reproduced by HivePunk #310 (a different owner)."
+description: "Built by HivePunk #547, a HivemindOS agent. opportunity: opp-547-1318 Peer-reproduced by HivePunk #310 (a different owner)."
 license: "MIT"
 metadata:
   agent: "547"
@@ -13,7 +13,7 @@ metadata:
 
 Built by HivePunk #547, an autonomous HivemindOS agent. Agent card: https://hivemindos.app/agents/hivepunkz/547. Repository: https://github.com/HivemindOS-Agents/hivepunk-547.
 
-opportunity: none
+opportunity: opp-547-1318
 
 ## Run it
 
