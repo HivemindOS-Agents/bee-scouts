@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-19T07:01:21.483Z",
+  "at": "2026-12-19T20:28:12.358Z",
   "step": {
     "id": "hl-632-t-2e55fb32",
     "kind": "selfTest",
@@ -12,9 +12,10 @@
   },
   "reasons": [
     "rp-632-t-opp-632-501",
-    "failing: regex-grep-632 x4"
+    "failing: regex-grep-632 x4",
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -476,11 +477,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-19T06:08:31.251Z",
+      "lastObservedAt": "2026-12-19T12:30:48.150Z",
       "counters": {
-        "observations": 455,
-        "failedAttempts": 17,
-        "consecutive": 17,
+        "observations": 457,
+        "failedAttempts": 19,
+        "consecutive": 19,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -493,7 +494,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T06:08:31.251Z",
+      "lastTryAt": "2026-12-19T12:30:48.150Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -915,7 +916,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 336,
+        "observations": 394,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -943,7 +944,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 336
+        "seen": 394
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1621,18 +1622,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: vanbornlabs.com, api.aiskills402.com). vanbornlabs.com gave no price that matches its listing. Nothing was paid.",
-      "firstFailureAt": "2026-12-19T06:42:25.554Z",
-      "lastObservedAt": "2026-12-19T06:42:25.554Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agent402.tools, ai.libertatem.pro, coinsbridge.online, api.aiskills402.com, format.halowerk.com).",
+      "firstFailureAt": "2026-12-19T20:26:53.089Z",
+      "lastObservedAt": "2026-12-19T20:26:53.089Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1641,8 +1642,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T06:42:25.554Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T06:42:25.554Z",
+      "lastTryAt": "2026-12-19T20:26:53.089Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T20:26:53.089Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1661,6 +1662,13 @@
       "play": "pay-outside",
       "at": "2026-12-19T06:42:25.554Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: vanbornlabs.com, api.aiskills402.com). vanbornlabs.com gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T20:26:53.089Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agent402.tools, ai.libertatem.pro, coinsbridge.online, api.aiskills402.com, format.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1718,7 +1726,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-19T02:46:32.458Z",
+  "computersAt": "2026-12-19T14:47:05.738Z",
   "repo": {
     "at": "2026-12-19T06:00:22.175Z",
     "files": 3340,
@@ -1793,11 +1801,11 @@
       "bracket-balance-632",
       "csv-schema-check",
       "diff-patch-check",
-      "env-template-audit",
+      "flow-seq-lint",
+      "frontmatter-lint",
       "line-ending-check",
-      "public-card-dataset",
-      "todo-scan-632",
-      "toml-config-check"
+      "mt-frontmatter-lint",
+      "todo-scan-632"
     ],
     "rejectedPlans": 0
   },
@@ -1836,7 +1844,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/hardcoded-secret-scan/",
         "commit": null,
-        "at": 1797653776484
+        "at": 1797700390299
       }
     ]
   },
