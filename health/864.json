@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-18T19:41:25.505Z",
+  "at": "2026-12-19T00:25:53.958Z",
   "step": null,
   "reasons": [
     "rp-864-l-hf-upload-asis",
@@ -199,7 +199,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-18T13:23:34.349Z",
       "counters": {
-        "observations": 3177,
+        "observations": 3225,
         "failedAttempts": 22,
         "consecutive": 22,
         "sameCause": 1,
@@ -234,7 +234,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-18T13:50:21.872Z",
       "counters": {
-        "observations": 4060,
+        "observations": 4132,
         "failedAttempts": 18,
         "consecutive": 18,
         "sameCause": 1,
@@ -330,7 +330,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 876,
+        "observations": 900,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -715,9 +715,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-18T17:35:09.352Z",
+      "lastObservedAt": "2026-12-18T23:36:53.602Z",
       "counters": {
-        "observations": 776,
+        "observations": 800,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -862,9 +862,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-record-capture is claimed (README: self-test passes) but its proof bundle at 434e433: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
-      "lastObservedAt": "2026-12-18T17:35:09.352Z",
+      "lastObservedAt": "2026-12-18T23:36:53.602Z",
       "counters": {
-        "observations": 636,
+        "observations": 660,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -957,9 +957,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
-      "lastObservedAt": "2026-12-18T17:35:09.352Z",
+      "lastObservedAt": "2026-12-18T23:36:53.602Z",
       "counters": {
-        "observations": 609,
+        "observations": 633,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1226,18 +1226,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-18T00:06:33.655Z",
+    "at": "2026-12-19T00:00:39.615Z",
     "version": "watchdog-v1",
-    "mode": "report",
-    "findingsOpen": 5,
+    "mode": "dispatch",
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 21 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 22 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 22,
-    "elapsedMs": 5338,
+    "requests": 23,
+    "elapsedMs": 3217,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1278,7 +1278,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-18T15:24:49.160Z",
+  "computersAt": "2026-12-18T21:27:28.506Z",
   "repo": {
     "at": "2026-12-18T06:00:22.900Z",
     "files": 921,
@@ -1353,7 +1353,6 @@
       "herdr5799-publish-bundle",
       "herdr5799-record-capture",
       "json-sidecar-check",
-      "manifest-audit-864",
       "opp-864-133"
     ],
     "rejectedPlans": 0
@@ -1365,16 +1364,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-16",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "herdr5799-publish-bundle",
-        "reason": null,
-        "commit": null,
-        "at": 1797438446684
-      },
       {
         "day": "2026-12-17",
         "eligible": true,
@@ -1394,6 +1383,16 @@
         "reason": null,
         "commit": null,
         "at": 1797617464865
+      },
+      {
+        "day": "2026-12-19",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "manifest-audit-864",
+        "reason": null,
+        "commit": null,
+        "at": 1797639247466
       }
     ]
   },
