@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T15:22:49.939Z",
+  "at": "2026-12-19T15:29:04.489Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -452,7 +452,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 689,
+        "observations": 692,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1094,7 +1094,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 580,
+        "observations": 583,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1122,7 +1122,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 580
+        "seen": 583
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1279,7 +1279,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-19T14:10:07.163Z",
       "counters": {
-        "observations": 455,
+        "observations": 458,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -1316,7 +1316,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 293,
+        "observations": 296,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1406,18 +1406,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: search.cyberwarex.com, mpp-agent-data.fmf-x402.workers.dev, api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-wor…",
-      "firstFailureAt": "2026-12-19T01:00:57.274Z",
-      "lastObservedAt": "2026-12-19T01:00:57.274Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz, x402-seller-pmlm.onrender.com, ai-data-marketplace-1042299154756.…",
+      "firstFailureAt": "2026-12-19T15:27:05.827Z",
+      "lastObservedAt": "2026-12-19T15:27:05.827Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1426,8 +1426,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T01:00:57.274Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T01:00:57.274Z",
+      "lastTryAt": "2026-12-19T15:27:05.827Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T15:27:05.827Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1472,6 +1472,13 @@
       "play": "pay-outside",
       "at": "2026-12-19T01:00:57.274Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: search.cyberwarex.com, mpp-agent-data.fmf-x402.workers.dev, api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-wor…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T15:27:05.827Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz, x402-seller-pmlm.onrender.com, ai-data-marketplace-1042299154756.…",
       "filter": "hb141:no-fit"
     },
     {
