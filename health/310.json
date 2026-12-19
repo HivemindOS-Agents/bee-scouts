@@ -1,22 +1,15 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-19T08:47:20.166Z",
-  "step": {
-    "id": "hl-310-t-3e8dec2c",
-    "kind": "selfTest",
-    "tool": "mcp-two-source-check",
-    "play": "build",
-    "action": "Make the self-test of tools/mcp-two-source-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-19T02:46:54.130Z"
-  },
+  "at": "2026-12-19T14:34:03.850Z",
+  "step": null,
   "reasons": [
     "rp-310-l-selftest-summary",
     "rp-310-t-mcp-two-source-check",
     "rp-310-l-mcp-two-source-check",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -522,7 +515,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-19T08:30:27.098Z",
       "counters": {
-        "observations": 694,
+        "observations": 717,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1116,7 +1109,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 683,
+        "observations": 729,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1198,7 +1191,7 @@
       "firstFailureAt": "2026-12-19T02:17:41.000Z",
       "lastObservedAt": "2026-12-19T02:17:41.000Z",
       "counters": {
-        "observations": 24,
+        "observations": 46,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1220,7 +1213,7 @@
         "id": "feced9974",
         "check": "assertionerror",
         "field": "md",
-        "seen": 24
+        "seen": 46
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1239,7 +1232,7 @@
       "firstFailureAt": "2026-12-19T08:30:27.098Z",
       "lastObservedAt": "2026-12-19T08:30:27.098Z",
       "counters": {
-        "observations": 1,
+        "observations": 24,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1375,7 +1368,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-19T08:30:24.818Z",
+  "computersAt": "2026-12-19T14:34:01.423Z",
   "rateLimits": {
     "day": "2026-12-19",
     "hosts": [
@@ -1458,11 +1451,10 @@
       "backlog-csv-lint",
       "backlog-publish-gate",
       "fixture-parity",
-      "hf-dataset-publish-check",
       "inference-license-dataset",
+      "jsonl-line-validator",
       "pre-edit-test-replay",
-      "prepublish-gate",
-      "selftest-summary"
+      "prepublish-gate"
     ],
     "rejectedPlans": 0
   },
@@ -1501,7 +1493,7 @@
         "tool": null,
         "reason": "the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797658663848
+        "at": 1797689813317
       }
     ]
   },
