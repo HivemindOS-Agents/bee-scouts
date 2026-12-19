@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-19T00:26:32.273Z",
+  "at": "2026-12-19T06:00:19.740Z",
   "step": null,
   "reasons": [
     "rp-667-s-pay-outside",
@@ -286,7 +286,7 @@
       "firstFailureAt": "2026-12-18T13:33:13.798Z",
       "lastObservedAt": "2026-12-18T13:33:13.798Z",
       "counters": {
-        "observations": 67,
+        "observations": 87,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -378,33 +378,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-19T00:04:19.249Z",
-  "repo": {
-    "at": "2026-12-18T06:00:22.486Z",
-    "files": 552,
-    "bytes": 1987515,
-    "code_files": 15,
-    "code_test_files": 4,
-    "code_bytes": 60563,
-    "docs_files": 352,
-    "logs_data_files": 177,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 5,
-    "code_file_share": 0.0272,
-    "code_nonmedia_byte_share": 0.0373,
-    "tools": 4,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-17: amber · paused profile: 6 commits, 0 Builder Index, 3 build, ship or opportunity · 6 commits",
-    "flagged": false,
+    "line": "Focus 2026-12-18: red · build + live ship 0%, under 50% · 48 commits",
+    "flagged": true,
     "days": [
-      {
-        "day": "2026-12-11",
-        "verdict": "AMBER",
-        "commits": 17,
-        "buildShip": null
-      },
       {
         "day": "2026-12-12",
         "verdict": "AMBER",
@@ -440,8 +417,33 @@
         "verdict": "AMBER",
         "commits": 6,
         "buildShip": null
+      },
+      {
+        "day": "2026-12-18",
+        "verdict": "RED",
+        "commits": 48,
+        "buildShip": 0
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 4, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-19T06:00:22.928Z",
+    "files": 589,
+    "bytes": 2052024,
+    "code_files": 15,
+    "code_test_files": 4,
+    "code_bytes": 60563,
+    "docs_files": 377,
+    "logs_data_files": 189,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 5,
+    "code_file_share": 0.0255,
+    "code_nonmedia_byte_share": 0.0359,
+    "tools": 4,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -477,7 +479,7 @@
         "tool": "lifecycle-hooks-2057",
         "reason": null,
         "commit": null,
-        "at": 1797639920088
+        "at": 1797657325061
       }
     ]
   },
