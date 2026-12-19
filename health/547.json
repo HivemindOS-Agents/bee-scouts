@@ -1,15 +1,24 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T10:59:44.718Z",
-  "step": null,
+  "at": "2026-12-19T15:02:56.424Z",
+  "step": {
+    "id": "hl-547-t-24ebd7ae",
+    "kind": "selfTest",
+    "tool": "empty-heading-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/empty-heading-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-19T15:02:55.943Z"
+  },
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-l-final-newline-lint",
+    "rp-547-t-empty-heading-lint",
     "rp-547-s-publish-dataset",
-    "failing: final-newline-lint x2"
+    "failing: final-newline-lint x2",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -511,7 +520,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 671,
+        "observations": 687,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1153,7 +1162,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 562,
+        "observations": 578,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1181,7 +1190,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 562
+        "seen": 578
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1336,9 +1345,9 @@
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), 2 days ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-19T07:57:35.532Z",
+      "lastObservedAt": "2026-12-19T14:10:07.163Z",
       "counters": {
-        "observations": 437,
+        "observations": 453,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -1375,7 +1384,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 275,
+        "observations": 291,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1397,6 +1406,47 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-547-t-empty-heading-lint",
+      "artifact": "empty-heading-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: whitespace-only detected",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-19T14:28:44.000Z",
+      "lastObservedAt": "2026-12-19T14:28:44.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-19T14:28:44.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f0f5ba52f",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1542,7 +1592,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-19T07:57:34.970Z",
+  "computersAt": "2026-12-19T14:10:06.111Z",
   "rateLimits": {
     "day": "2026-12-19",
     "hosts": [
@@ -1635,10 +1685,11 @@
   "publishable": {
     "tools": [
       "consecutive-blank-lines-lint",
+      "csv-header-check",
       "duplicate-heading-lint",
       "fence-close-lint",
+      "heading-level-skip-lint",
       "repair-log-rows",
-      "sentence-space-lint",
       "style-verify"
     ],
     "rejectedPlans": 0
@@ -1678,7 +1729,7 @@
         "tool": "fixed-string-search",
         "reason": null,
         "commit": null,
-        "at": 1797676995042
+        "at": 1797690481873
       }
     ]
   },
@@ -1736,6 +1787,11 @@
         "id": "rp-547-s-research",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-empty-heading-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-s-publish-dataset",
