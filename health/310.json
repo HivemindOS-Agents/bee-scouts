@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-19T03:04:05.964Z",
+  "at": "2026-12-19T06:00:19.740Z",
   "step": {
     "id": "hl-310-t-3e8dec2c",
     "kind": "selfTest",
@@ -13,9 +13,9 @@
   "reasons": [
     "rp-310-l-selftest-summary",
     "rp-310-t-mcp-two-source-check",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -521,7 +521,7 @@
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
       "lastObservedAt": "2026-12-19T02:29:57.549Z",
       "counters": {
-        "observations": 672,
+        "observations": 682,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1115,7 +1115,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 639,
+        "observations": 659,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1197,7 +1197,7 @@
       "firstFailureAt": "2026-12-19T02:17:41.000Z",
       "lastObservedAt": "2026-12-19T02:17:41.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1219,7 +1219,7 @@
         "id": "feced9974",
         "check": "assertionerror",
         "field": "md",
-        "seen": 2
+        "seen": 12
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1351,33 +1351,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-18T06:00:23.424Z",
-    "files": 874,
-    "bytes": 2886006,
-    "code_files": 79,
-    "code_test_files": 29,
-    "code_bytes": 593338,
-    "docs_files": 361,
-    "logs_data_files": 428,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0904,
-    "code_nonmedia_byte_share": 0.2056,
-    "tools": 27,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-17: red · build + live ship 40%, under 50% · 114 commits · SF-9: 9 commits outside the step folder",
+    "line": "Focus 2026-12-18: red · build + live ship 10%, under 50% · 70 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-11",
-        "verdict": "RED",
-        "commits": 168,
-        "buildShip": 0.2619047619047619
-      },
       {
         "day": "2026-12-12",
         "verdict": "RED",
@@ -1414,8 +1391,33 @@
         "commits": 114,
         "buildShip": 0.40350877192982454,
         "offFolder": 9
+      },
+      {
+        "day": "2026-12-18",
+        "verdict": "RED",
+        "commits": 70,
+        "buildShip": 0.1
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 19, 46738 tokens."
+  },
+  "repo": {
+    "at": "2026-12-19T06:00:21.561Z",
+    "files": 902,
+    "bytes": 2956271,
+    "code_files": 79,
+    "code_test_files": 29,
+    "code_bytes": 599000,
+    "docs_files": 371,
+    "logs_data_files": 446,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0876,
+    "code_nonmedia_byte_share": 0.2026,
+    "tools": 27,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1465,7 +1467,7 @@
         "tool": null,
         "reason": "the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797646368829
+        "at": 1797658663848
       }
     ]
   },
