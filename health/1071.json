@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-19T06:00:19.740Z",
+  "at": "2026-12-19T07:14:34.228Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1610,18 +1610,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: api.agentsearchhq.com, horizonpulse.dev, beggar-bot-demand.beggarbot.workers.dev, agent-data-tools.revmesh2074.workers.d…",
-      "firstFailureAt": "2026-12-19T00:59:54.812Z",
-      "lastObservedAt": "2026-12-19T00:59:54.812Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: search.cyberwarex.com, router.sasona.ai, x402.freeq.one).",
+      "firstFailureAt": "2026-12-19T07:13:15.592Z",
+      "lastObservedAt": "2026-12-19T07:13:15.592Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1630,8 +1630,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T00:59:54.812Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T00:59:54.812Z",
+      "lastTryAt": "2026-12-19T07:13:15.592Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T07:13:15.592Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1657,6 +1657,13 @@
       "play": "pay-outside",
       "at": "2026-12-19T00:59:54.812Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: api.agentsearchhq.com, horizonpulse.dev, beggar-bot-demand.beggarbot.workers.dev, agent-data-tools.revmesh2074.workers.d…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T07:13:15.592Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: search.cyberwarex.com, router.sasona.ai, x402.freeq.one).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1736,6 +1743,23 @@
     }
   ],
   "computersAt": "2026-12-19T03:47:56.644Z",
+  "repo": {
+    "at": "2026-12-19T06:00:21.636Z",
+    "files": 3422,
+    "bytes": 13163690,
+    "code_files": 331,
+    "code_test_files": 153,
+    "code_bytes": 1732814,
+    "docs_files": 1786,
+    "logs_data_files": 1266,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0967,
+    "code_nonmedia_byte_share": 0.1699,
+    "tools": 146,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-18: red · build + live ship 24%, under 50% · 68 commits",
     "flagged": true,
@@ -1783,26 +1807,7 @@
         "commits": 68,
         "buildShip": 0.23529411764705882
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $3.35 known, 58 with no cost read.",
-    "noop": "No-op steps 3, 4361 tokens."
-  },
-  "repo": {
-    "at": "2026-12-19T06:00:21.636Z",
-    "files": 3422,
-    "bytes": 13163690,
-    "code_files": 331,
-    "code_test_files": 153,
-    "code_bytes": 1732814,
-    "docs_files": 1786,
-    "logs_data_files": 1266,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0967,
-    "code_nonmedia_byte_share": 0.1699,
-    "tools": 146,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
