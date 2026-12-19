@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-19T06:00:19.740Z",
+  "at": "2026-12-19T06:43:45.470Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter"
@@ -259,7 +259,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 205,
+        "observations": 213,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1137,7 +1137,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 457,
+        "observations": 465,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1326,14 +1326,14 @@
       "firstFailureAt": "2026-12-18T06:36:07.120Z",
       "lastObservedAt": "2026-12-18T06:36:07.120Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1350,13 +1350,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-17T06:42:50.213Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: horizonpulse.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -1437,6 +1430,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-19T06:00:22.863Z",
+    "files": 1099,
+    "bytes": 3532512,
+    "code_files": 96,
+    "code_test_files": 36,
+    "code_bytes": 574709,
+    "docs_files": 468,
+    "logs_data_files": 530,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 5,
+    "code_file_share": 0.0874,
+    "code_nonmedia_byte_share": 0.1627,
+    "tools": 36,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-18: red · build + live ship 16%, under 50% · 77 commits",
     "flagged": true,
@@ -1484,26 +1494,7 @@
         "commits": 77,
         "buildShip": 0.15584415584415584
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 59, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-19T06:00:22.863Z",
-    "files": 1099,
-    "bytes": 3532512,
-    "code_files": 96,
-    "code_test_files": 36,
-    "code_bytes": 574709,
-    "docs_files": 468,
-    "logs_data_files": 530,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 5,
-    "code_file_share": 0.0874,
-    "code_nonmedia_byte_share": 0.1627,
-    "tools": 36,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1550,7 +1541,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797657623531
+        "at": 1797660615288
       }
     ]
   },
