@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-18T08:56:30.943Z",
+  "at": "2026-12-19T00:59:19.591Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1655,10 +1655,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-18T00:08:07.248Z",
+    "at": "2026-12-19T00:08:49.023Z",
     "version": "watchdog-v1",
-    "mode": "report",
-    "findingsOpen": 5,
+    "mode": "dispatch",
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
@@ -1666,10 +1666,12 @@
     },
     "notChecked": [],
     "requests": 25,
-    "elapsedMs": 5923,
+    "elapsedMs": 3555,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-1071-D22-tools/mt-data-line-stats/text_stats.py"
+      ],
       "contradictions": []
     }
   },
@@ -1726,7 +1728,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-18T03:12:33.702Z",
+  "computersAt": "2026-12-18T21:33:41.765Z",
   "repo": {
     "at": "2026-12-18T06:00:23.717Z",
     "files": 3387,
@@ -1817,16 +1819,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-16",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "duration-rows",
-        "reason": null,
-        "commit": null,
-        "at": 1797464850193
-      },
-      {
         "day": "2026-12-17",
         "eligible": true,
         "why": null,
@@ -1844,7 +1836,17 @@
         "tool": "whitespace-count-rows",
         "reason": null,
         "commit": null,
-        "at": 1797579011696
+        "at": 1797619593565
+      },
+      {
+        "day": "2026-12-19",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/whitespace-count-rows/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797641890368
       }
     ]
   },
