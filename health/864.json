@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-19T06:00:19.740Z",
+  "at": "2026-12-19T06:44:55.918Z",
   "step": null,
   "reasons": [
     "rp-864-l-hf-upload-asis",
@@ -200,7 +200,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-18T13:23:34.349Z",
       "counters": {
-        "observations": 3285,
+        "observations": 3297,
         "failedAttempts": 22,
         "consecutive": 22,
         "sameCause": 1,
@@ -235,7 +235,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-18T13:50:21.872Z",
       "counters": {
-        "observations": 4222,
+        "observations": 4240,
         "failedAttempts": 18,
         "consecutive": 18,
         "sameCause": 1,
@@ -331,7 +331,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 930,
+        "observations": 936,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -718,7 +718,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-19T05:43:37.810Z",
       "counters": {
-        "observations": 830,
+        "observations": 836,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -865,7 +865,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-19T05:43:37.810Z",
       "counters": {
-        "observations": 690,
+        "observations": 696,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -960,7 +960,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-19T05:43:37.810Z",
       "counters": {
-        "observations": 663,
+        "observations": 669,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1182,18 +1182,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: denk.halowerk.com).",
-      "firstFailureAt": "2026-12-18T19:40:08.497Z",
-      "lastObservedAt": "2026-12-18T19:40:08.497Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, vanbornlabs.com, denk.halowerk.com, detect.halowerk.com, api.xsi-ai.com).",
+      "firstFailureAt": "2026-12-19T06:43:38.492Z",
+      "lastObservedAt": "2026-12-19T06:43:38.492Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1202,8 +1202,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-18T19:40:08.497Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-20T19:40:08.497Z",
+      "lastTryAt": "2026-12-19T06:43:38.492Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T06:43:38.492Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1222,6 +1222,13 @@
       "play": "pay-outside",
       "at": "2026-12-18T19:40:08.497Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: denk.halowerk.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T06:43:38.492Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, vanbornlabs.com, denk.halowerk.com, detect.halowerk.com, api.xsi-ai.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1280,6 +1287,23 @@
   },
   "computers": [],
   "computersAt": "2026-12-19T03:34:13.040Z",
+  "repo": {
+    "at": "2026-12-19T06:00:22.177Z",
+    "files": 948,
+    "bytes": 3164885,
+    "code_files": 75,
+    "code_test_files": 26,
+    "code_bytes": 512043,
+    "docs_files": 391,
+    "logs_data_files": 476,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0791,
+    "code_nonmedia_byte_share": 0.1618,
+    "tools": 26,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-18: red · build + live ship 5%, under 50% · 41 commits",
     "flagged": true,
@@ -1326,26 +1350,7 @@
         "commits": 41,
         "buildShip": 0.04878048780487805
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.08 known, 59 with no cost read.",
-    "noop": "No-op steps 30, 128243 tokens."
-  },
-  "repo": {
-    "at": "2026-12-19T06:00:22.177Z",
-    "files": 948,
-    "bytes": 3164885,
-    "code_files": 75,
-    "code_test_files": 26,
-    "code_bytes": 512043,
-    "docs_files": 391,
-    "logs_data_files": 476,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0791,
-    "code_nonmedia_byte_share": 0.1618,
-    "tools": 26,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
