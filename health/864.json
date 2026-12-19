@@ -1,14 +1,15 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-19T00:25:53.958Z",
+  "at": "2026-12-19T06:00:19.740Z",
   "step": null,
   "reasons": [
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
-    "rp-864-l-herdr5799-data-check"
+    "rp-864-l-herdr5799-data-check",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -199,7 +200,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-18T13:23:34.349Z",
       "counters": {
-        "observations": 3225,
+        "observations": 3285,
         "failedAttempts": 22,
         "consecutive": 22,
         "sameCause": 1,
@@ -234,7 +235,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-18T13:50:21.872Z",
       "counters": {
-        "observations": 4132,
+        "observations": 4222,
         "failedAttempts": 18,
         "consecutive": 18,
         "sameCause": 1,
@@ -330,7 +331,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 900,
+        "observations": 930,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -715,9 +716,9 @@
       "cause": "HiveOS Evidence Lab: the tool hf-upload-asis is claimed (README: self-test passes) but its proof bundle at eea4243: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
-      "lastObservedAt": "2026-12-18T23:36:53.602Z",
+      "lastObservedAt": "2026-12-19T05:43:37.810Z",
       "counters": {
-        "observations": 800,
+        "observations": 830,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -862,9 +863,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-record-capture is claimed (README: self-test passes) but its proof bundle at 434e433: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
-      "lastObservedAt": "2026-12-18T23:36:53.602Z",
+      "lastObservedAt": "2026-12-19T05:43:37.810Z",
       "counters": {
-        "observations": 660,
+        "observations": 690,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -957,9 +958,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
-      "lastObservedAt": "2026-12-18T23:36:53.602Z",
+      "lastObservedAt": "2026-12-19T05:43:37.810Z",
       "counters": {
-        "observations": 633,
+        "observations": 663,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1278,34 +1279,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-18T21:27:28.506Z",
-  "repo": {
-    "at": "2026-12-18T06:00:22.900Z",
-    "files": 921,
-    "bytes": 3095041,
-    "code_files": 75,
-    "code_test_files": 26,
-    "code_bytes": 512043,
-    "docs_files": 381,
-    "logs_data_files": 460,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 5,
-    "code_file_share": 0.0814,
-    "code_nonmedia_byte_share": 0.1654,
-    "tools": 26,
-    "problems": []
-  },
+  "computersAt": "2026-12-19T03:34:13.040Z",
   "focus": {
-    "line": "Focus 2026-12-17: green · build + live ship 50% · 74 commits",
+    "line": "Focus 2026-12-18: red · build + live ship 5%, under 50% · 41 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-11",
-        "verdict": "RED",
-        "commits": 179,
-        "buildShip": 0.44692737430167595
-      },
       {
         "day": "2026-12-12",
         "verdict": "RED",
@@ -1341,8 +1319,33 @@
         "verdict": "GREEN",
         "commits": 74,
         "buildShip": 0.5
+      },
+      {
+        "day": "2026-12-18",
+        "verdict": "RED",
+        "commits": 41,
+        "buildShip": 0.04878048780487805
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.08 known, 59 with no cost read.",
+    "noop": "No-op steps 30, 128243 tokens."
+  },
+  "repo": {
+    "at": "2026-12-19T06:00:22.177Z",
+    "files": 948,
+    "bytes": 3164885,
+    "code_files": 75,
+    "code_test_files": 26,
+    "code_bytes": 512043,
+    "docs_files": 391,
+    "logs_data_files": 476,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0791,
+    "code_nonmedia_byte_share": 0.1618,
+    "tools": 26,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1353,6 +1356,7 @@
       "herdr5799-publish-bundle",
       "herdr5799-record-capture",
       "json-sidecar-check",
+      "manifest-audit-864",
       "opp-864-133"
     ],
     "rejectedPlans": 0
@@ -1392,7 +1396,7 @@
         "tool": "manifest-audit-864",
         "reason": null,
         "commit": null,
-        "at": 1797639247466
+        "at": 1797649143069
       }
     ]
   },
