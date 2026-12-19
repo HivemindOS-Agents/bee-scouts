@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T00:58:16.774Z",
+  "at": "2026-12-19T01:02:29.181Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -511,7 +511,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 605,
+        "observations": 607,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1153,7 +1153,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-14T03:21:12.000Z",
       "counters": {
-        "observations": 496,
+        "observations": 498,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1181,7 +1181,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 496
+        "seen": 498
       },
       "reopenOn": "2026-12-15T03:21:12.000Z",
       "cause_code": "selftest-assert-failed",
@@ -1338,7 +1338,7 @@
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
       "lastObservedAt": "2026-12-18T19:42:11.243Z",
       "counters": {
-        "observations": 371,
+        "observations": 373,
         "failedAttempts": 4,
         "consecutive": 3,
         "sameCause": 1,
@@ -1375,7 +1375,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 209,
+        "observations": 211,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1405,18 +1405,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best). x402.opendata.best gave no price that matches its listing. Nothing was paid.",
-      "firstFailureAt": "2026-12-17T06:51:52.465Z",
-      "lastObservedAt": "2026-12-17T06:51:52.465Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: search.cyberwarex.com, mpp-agent-data.fmf-x402.workers.dev, api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-wor…",
+      "firstFailureAt": "2026-12-19T01:00:57.274Z",
+      "lastObservedAt": "2026-12-19T01:00:57.274Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1425,8 +1425,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T06:51:52.465Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-19T06:51:52.465Z",
+      "lastTryAt": "2026-12-19T01:00:57.274Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T01:00:57.274Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1471,6 +1471,13 @@
       "play": "pay-outside",
       "at": "2026-12-17T06:51:52.465Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best). x402.opendata.best gave no price that matches its listing. Nothing was paid.",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T01:00:57.274Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: search.cyberwarex.com, mpp-agent-data.fmf-x402.workers.dev, api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-wor…",
       "filter": "hb141:no-fit"
     },
     {
@@ -1546,6 +1553,12 @@
   "rateLimits": {
     "day": "2026-12-19",
     "hosts": [
+      {
+        "host": "api.cdp.coinbase.com",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      },
       {
         "host": "github.com",
         "today": 0,
@@ -1673,7 +1686,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797641799397
+        "at": 1797641924560
       }
     ]
   },
