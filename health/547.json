@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T20:31:38.311Z",
+  "at": "2026-12-19T21:41:24.466Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -450,7 +450,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 712,
+        "observations": 716,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1416,18 +1416,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz, x402-seller-pmlm.onrender.com, ai-data-marketplace-1042299154756.…",
-      "firstFailureAt": "2026-12-19T15:27:05.827Z",
-      "lastObservedAt": "2026-12-19T15:27:05.827Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
+      "firstFailureAt": "2026-12-19T21:39:44.555Z",
+      "lastObservedAt": "2026-12-19T21:39:44.555Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1436,8 +1436,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T15:27:05.827Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T15:27:05.827Z",
+      "lastTryAt": "2026-12-19T21:39:44.555Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T21:39:44.555Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1489,6 +1489,13 @@
       "play": "pay-outside",
       "at": "2026-12-19T15:27:05.827Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz, x402-seller-pmlm.onrender.com, ai-data-marketplace-1042299154756.…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-547-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T21:39:44.555Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: denk.halowerk.com).",
       "filter": "hb141:no-fit"
     },
     {
