@@ -1,10 +1,18 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-19T02:29:59.210Z",
-  "step": null,
+  "at": "2026-12-19T02:46:54.130Z",
+  "step": {
+    "id": "hl-310-t-3e8dec2c",
+    "kind": "selfTest",
+    "tool": "mcp-two-source-check",
+    "play": "build",
+    "action": "Make the self-test of tools/mcp-two-source-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-19T02:46:54.130Z"
+  },
   "reasons": [
     "rp-310-l-selftest-summary",
+    "rp-310-t-mcp-two-source-check",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -511,9 +519,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-18T20:25:56.801Z",
+      "lastObservedAt": "2026-12-19T02:29:57.549Z",
       "counters": {
-        "observations": 670,
+        "observations": 671,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1107,7 +1115,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 635,
+        "observations": 637,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1176,6 +1184,47 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-310-t-mcp-two-source-check",
+      "artifact": "mcp-two-source-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: md mismatch row: '# Two-source check report\\n\\n| metric | count |\\n|---|---|\\n| primary | 3 |\\n| secondary | 3 |\\n| matched | 2 |\\n| matched_clean | 1 |\\n| matched_with_mismatches | 1",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-19T02:17:41.000Z",
+      "lastObservedAt": "2026-12-19T02:17:41.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-19T02:17:41.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "feced9974",
+        "check": "assertionerror",
+        "field": "md",
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -1449,6 +1498,11 @@
         "id": "rp-310-s-research",
         "cause_code": "service-unavailable",
         "cause_class": "external"
+      },
+      {
+        "id": "rp-310-t-mcp-two-source-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
