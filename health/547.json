@@ -1,15 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T18:10:07.437Z",
+  "at": "2026-12-19T20:31:38.311Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
-    "rp-547-l-final-newline-lint",
     "rp-547-s-publish-dataset",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -451,7 +450,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-17T03:41:12.193Z",
       "counters": {
-        "observations": 702,
+        "observations": 712,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1276,17 +1275,17 @@
       "id": "rp-547-l-final-newline-lint",
       "artifact": "final-newline-lint",
       "kind": "lab",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool final-newline-lint is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#310), 2 days ago · fresh until 2026-12-22 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T18:00:41.974Z",
-      "lastObservedAt": "2026-12-19T14:10:07.163Z",
+      "lastObservedAt": "2026-12-19T20:15:02.896Z",
       "counters": {
-        "observations": 468,
+        "observations": 477,
         "failedAttempts": 4,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -1297,12 +1296,18 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #310 came back REPRODUCED at 8f39940 (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-547/prf-547-final-newline-lint-8f39940.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-17T19:19:28.117Z",
+      "lastTryAt": "2026-12-19T20:15:02.896Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
+      "closedAt": "2026-12-19T20:15:02.896Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-547/prf-547-final-newline-lint-8f39940.json",
+        "ranAt": "2026-12-19T20:15:02.896Z"
+      },
       "recurredAt": "2026-12-16T06:13:51.464Z",
       "reopenOn": null,
       "cause_code": "lab-mismatch",
@@ -1321,7 +1326,7 @@
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
       "lastObservedAt": "2026-12-16T19:32:04.005Z",
       "counters": {
-        "observations": 306,
+        "observations": 309,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1555,7 +1560,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-19T14:10:06.111Z",
+  "computersAt": "2026-12-19T20:15:02.198Z",
   "rateLimits": {
     "day": "2026-12-19",
     "hosts": [
@@ -1647,11 +1652,13 @@
   },
   "publishable": {
     "tools": [
-      "consecutive-blank-lines-lint",
+      "bullet-style-lint",
       "csv-header-check",
       "empty-heading-lint",
       "heading-level-skip-lint",
+      "heading-space-lint",
       "max-line-length-lint",
+      "no-tab-lint",
       "style-verify"
     ],
     "rejectedPlans": 0
@@ -1691,7 +1698,7 @@
         "tool": "fixed-string-search",
         "reason": null,
         "commit": null,
-        "at": 1797702732855
+        "at": 1797707023536
       }
     ]
   },
@@ -1738,11 +1745,6 @@
       {
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-l-final-newline-lint",
-        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       },
       {
