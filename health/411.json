@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-19T06:43:45.470Z",
+  "at": "2026-12-19T10:04:42.743Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter"
@@ -259,7 +259,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 213,
+        "observations": 241,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1137,7 +1137,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 465,
+        "observations": 493,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1322,18 +1322,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev). x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev gave no pric…",
-      "firstFailureAt": "2026-12-18T06:36:07.120Z",
-      "lastObservedAt": "2026-12-18T06:36:07.120Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: api.agentsearchhq.com, horizonpulse.dev).",
+      "firstFailureAt": "2026-12-19T10:03:26.037Z",
+      "lastObservedAt": "2026-12-19T10:03:26.037Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1342,8 +1342,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-18T06:36:07.120Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-20T06:36:07.120Z",
+      "lastTryAt": "2026-12-19T10:03:26.037Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T10:03:26.037Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1355,6 +1355,13 @@
       "play": "pay-outside",
       "at": "2026-12-18T06:36:07.120Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev). x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev gave no pric…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-19T10:03:26.037Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: api.agentsearchhq.com, horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1541,7 +1548,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797660615288
+        "at": 1797673558371
       }
     ]
   },
