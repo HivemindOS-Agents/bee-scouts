@@ -1,12 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-19T14:34:03.850Z",
+  "status": "degraded",
+  "at": "2026-12-19T14:51:25.553Z",
   "step": null,
   "reasons": [
-    "rp-310-l-selftest-summary",
-    "rp-310-t-mcp-two-source-check",
-    "rp-310-l-mcp-two-source-check",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
@@ -69,66 +66,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-310-t-hf-card-completeness",
-      "artifact": "hf-card-completeness",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "- README.md documents the jsonl fixture",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-08T10:19:43.000Z",
-      "lastObservedAt": "2026-12-08T10:52:17.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-08T10:51:47.857Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735)",
-      "escalation": null,
-      "lastTryAt": "2026-12-08T10:52:17.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "23892f31ac60065ac91307d1243f19c7a752aeb0",
-      "fingerprint": {
-        "id": "f146279b3",
-        "check": "- readme.md documents the jsonl fixture",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-08T10:52:17.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735",
-        "ranAt": "2026-12-08T10:52:17.000Z",
-        "sha": "23892f31ac60065ac91307d1243f19c7a752aeb0"
-      },
-      "originalAssertion": {
-        "sha256": "8cf7a075959daa75c24b4c2ae0606a8f996c9420e1191b3e0580d53cf972bbb0",
-        "ranAt": "2026-12-08T10:52:17.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-08T10:52:17.000Z",
-        "input": "23892f31ac60065ac91307d1243f19c7a752aeb0",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48044036735",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-310-t-hf-spaces-mcp-inventory",
       "artifact": "hf-spaces-mcp-inventory",
       "kind": "selfTest",
@@ -175,126 +112,6 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
-      "id": "rp-310-t-hf-mcp-spaces-inventory",
-      "artifact": "hf-mcp-spaces-inventory",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL inv stats: got {'entries_seen': 4, 'skipped_no_id': 1, 'duplicates_removed': 1} want {'entries_seen': 5, 'skipped_no_id': 1, 'duplicates_removed': 1}",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-10T04:47:18.000Z",
-      "lastObservedAt": "2026-12-10T05:20:19.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-10T05:19:51.033Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48478717420)",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T05:20:19.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "0dfd53b7547bc7b0a09e988665054f84abf53331",
-      "fingerprint": {
-        "id": "f96ba0c7d",
-        "check": "fail inv stats",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-10T05:20:19.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48478717420",
-        "ranAt": "2026-12-10T05:20:19.000Z",
-        "sha": "0dfd53b7547bc7b0a09e988665054f84abf53331"
-      },
-      "originalAssertion": {
-        "sha256": "09cd48f8e47bc8875e0e4f9d1fcab926d2e26060e08b86af438252e409e3eeb6",
-        "ranAt": "2026-12-10T05:20:19.000Z",
-        "passed": true
-      },
-      "rejudged": {
-        "at": "2026-12-10T05:20:19.000Z",
-        "input": "0dfd53b7547bc7b0a09e988665054f84abf53331",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48478717420",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-310-t-hf-package-reconcile",
-      "artifact": "hf-package-reconcile",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL pass ok: got False want True",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-10T14:20:49.000Z",
-      "lastObservedAt": "2026-12-10T15:25:34.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-10T14:52:21.916Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48580069768)",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T15:25:34.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "39252ec96578ea1746d94b42268e73855d8c6f78",
-      "fingerprint": {
-        "id": "f6ba47d88",
-        "check": "fail pass ok",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-10T15:25:34.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48580069768",
-        "ranAt": "2026-12-10T15:25:34.000Z",
-        "sha": "39252ec96578ea1746d94b42268e73855d8c6f78"
-      },
-      "originalAssertion": {
-        "sha256": "331ed55caed5a54e1c14cf3963dbb80702bc7cfa5591e8468770b496c4bae924",
-        "ranAt": "2026-12-10T15:25:34.000Z",
-        "passed": true
-      },
-      "rejudged": {
-        "at": "2026-12-10T15:25:34.000Z",
-        "input": "39252ec96578ea1746d94b42268e73855d8c6f78",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48580069768",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-310-l-hf-package-reconcile",
@@ -507,17 +324,17 @@
       "id": "rp-310-l-selftest-summary",
       "artifact": "selftest-summary",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-19T08:30:27.098Z",
+      "lastObservedAt": "2026-12-19T14:34:02.329Z",
       "counters": {
         "observations": 717,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -528,11 +345,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-12T09:40:07.235Z",
+      "lastTryAt": "2026-12-19T14:34:02.329Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-19T14:34:02.329Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-19T14:34:02.329Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1109,7 +932,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 729,
+        "observations": 731,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1183,17 +1006,17 @@
       "id": "rp-310-t-mcp-two-source-check",
       "artifact": "mcp-two-source-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "AssertionError: md mismatch row: '# Two-source check report\\n\\n| metric | count |\\n|---|---|\\n| primary | 3 |\\n| secondary | 3 |\\n| matched | 2 |\\n| matched_clean | 1 |\\n| matched_with_mismatches | 1",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-19T02:17:41.000Z",
-      "lastObservedAt": "2026-12-19T02:17:41.000Z",
+      "lastObservedAt": "2026-12-19T14:17:02.000Z",
       "counters": {
         "observations": 46,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1204,16 +1027,35 @@
         "at": "2026-12-19T02:47:06.747Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50497774465)",
       "escalation": null,
-      "lastTryAt": "2026-12-19T02:47:06.747Z",
+      "lastTryAt": "2026-12-19T14:17:02.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "9153abbce51d24f2423e1f69166e01b9c6172a2e",
       "fingerprint": {
         "id": "feced9974",
         "check": "assertionerror",
         "field": "md",
         "seen": 46
+      },
+      "closedAt": "2026-12-19T14:17:02.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50497774465",
+        "ranAt": "2026-12-19T14:17:02.000Z",
+        "sha": "9153abbce51d24f2423e1f69166e01b9c6172a2e"
+      },
+      "originalAssertion": {
+        "sha256": "c4dd3cbd97fbe703f66ab4d2217f1aa98e665b5e9e8ed8850a00b62da662d1d4",
+        "ranAt": "2026-12-19T14:17:02.000Z",
+        "passed": false
+      },
+      "rejudged": {
+        "at": "2026-12-19T14:17:02.000Z",
+        "input": "9153abbce51d24f2423e1f69166e01b9c6172a2e",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50497774465",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1224,17 +1066,17 @@
       "id": "rp-310-l-mcp-two-source-check",
       "artifact": "mcp-two-source-check",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool mcp-two-source-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#632), today · fresh until 2026-12-26 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-19T08:30:27.098Z",
-      "lastObservedAt": "2026-12-19T08:30:27.098Z",
+      "lastObservedAt": "2026-12-19T14:34:02.329Z",
       "counters": {
         "observations": 24,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1245,11 +1087,17 @@
         "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-19T08:30:27.098Z",
+      "lastTryAt": "2026-12-19T14:34:02.329Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-19T14:34:02.329Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-19T14:34:02.329Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1450,6 +1298,7 @@
     "tools": [
       "backlog-csv-lint",
       "backlog-publish-gate",
+      "csv-header-check",
       "fixture-parity",
       "inference-license-dataset",
       "jsonl-line-validator",
@@ -1513,11 +1362,6 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-310-l-selftest-summary",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-310-t-two-source-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
@@ -1526,16 +1370,6 @@
         "id": "rp-310-s-research",
         "cause_code": "service-unavailable",
         "cause_class": "external"
-      },
-      {
-        "id": "rp-310-t-mcp-two-source-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-310-l-mcp-two-source-check",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
