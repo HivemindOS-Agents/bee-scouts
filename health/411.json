@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-18T10:34:12.502Z",
+  "at": "2026-12-19T00:56:41.749Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 45,
+        "observations": 161,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1053,7 +1053,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-18T05:42:06.893Z",
       "counters": {
-        "observations": 370,
+        "observations": 442,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1138,7 +1138,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 297,
+        "observations": 413,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1368,10 +1368,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-18T00:01:20.987Z",
+    "at": "2026-12-19T00:00:38.443Z",
     "version": "watchdog-v1",
-    "mode": "report",
-    "findingsOpen": 10,
+    "mode": "dispatch",
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1379,7 +1379,7 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3189,
+    "elapsedMs": 3578,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1420,14 +1420,14 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-18T04:57:28.860Z",
+  "computersAt": "2026-12-18T23:14:43.421Z",
   "rateLimits": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "hosts": [
       {
         "host": "huggingface.co",
         "today": 0,
-        "week": 10,
+        "week": 8,
         "rising": false
       },
       {
@@ -1522,16 +1522,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-16",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/dataset-schema-infer/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797458807798
-      },
-      {
         "day": "2026-12-17",
         "eligible": true,
         "why": null,
@@ -1549,7 +1539,17 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/dataset-dedup-check/",
         "commit": null,
-        "at": 1797579072716
+        "at": 1797637723788
+      },
+      {
+        "day": "2026-12-19",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1797641734645
       }
     ]
   },
