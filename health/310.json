@@ -1,13 +1,13 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-18T18:40:09.934Z",
+  "at": "2026-12-19T02:29:59.210Z",
   "step": null,
   "reasons": [
     "rp-310-l-selftest-summary",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -511,9 +511,9 @@
       "cause": "HiveOS Evidence Lab: the tool selftest-summary is claimed (README: self-test passes) but its proof bundle at 7e6c2b5: tried, didn't hold · #1071 could not re-run it on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T09:40:07.235Z",
-      "lastObservedAt": "2026-12-18T14:22:43.160Z",
+      "lastObservedAt": "2026-12-18T20:25:56.801Z",
       "counters": {
-        "observations": 638,
+        "observations": 670,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1107,7 +1107,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-16T21:59:12.201Z",
       "counters": {
-        "observations": 571,
+        "observations": 635,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1236,10 +1236,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-18T00:12:12.623Z",
+    "at": "2026-12-19T00:08:30.344Z",
     "version": "watchdog-v1",
-    "mode": "report",
-    "findingsOpen": 12,
+    "mode": "dispatch",
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
@@ -1247,11 +1247,11 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3317,
+    "elapsedMs": 4358,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-310-D22-tools/hf-mcp-fixture-builder/self_test.py"
+        "wd-310-D22-tools/hf-mcp-dataset-builder/hf_mcp_dataset_builder.py"
       ],
       "contradictions": []
     }
@@ -1290,9 +1290,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-18T14:22:42.560Z",
+  "computersAt": "2026-12-19T02:29:56.723Z",
   "rateLimits": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1375,7 +1375,6 @@
       "fixture-parity",
       "hf-dataset-publish-check",
       "inference-license-dataset",
-      "mcp-two-source-check",
       "pre-edit-test-replay",
       "prepublish-gate",
       "selftest-summary"
@@ -1389,16 +1388,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-16",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797452080158
-      },
       {
         "day": "2026-12-17",
         "eligible": true,
@@ -1418,6 +1407,16 @@
         "reason": "the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797600527893
+      },
+      {
+        "day": "2026-12-19",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1797646368829
       }
     ]
   },
