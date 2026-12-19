@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-19T10:04:42.743Z",
+  "at": "2026-12-19T12:37:16.329Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter"
@@ -259,7 +259,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 241,
+        "observations": 265,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1137,7 +1137,7 @@
       "firstFailureAt": "2026-12-16T06:34:28.000Z",
       "lastObservedAt": "2026-12-16T09:17:05.000Z",
       "counters": {
-        "observations": 493,
+        "observations": 508,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1385,41 +1385,8 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
-  "computersAt": "2026-12-19T05:20:04.435Z",
+  "computersAt": "2026-12-19T11:25:02.750Z",
   "rateLimits": {
     "day": "2026-12-19",
     "hosts": [
@@ -1506,10 +1473,14 @@
   "publishable": {
     "tools": [
       "aither-fusion-check",
-      "harness-request-checker",
+      "frontmatter-unclosed-check",
+      "heading-skip-check",
+      "markdown-crlf-check",
+      "markdown-duplicate-heading-check",
+      "markdown-tab-indent-check",
+      "markdown-trailing-newline-check",
       "md-inline-links",
-      "openapi-drift-check",
-      "superqode-workbench-check"
+      "openapi-drift-check"
     ],
     "rejectedPlans": 0
   },
@@ -1548,7 +1519,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797673558371
+        "at": 1797683746516
       }
     ]
   },
