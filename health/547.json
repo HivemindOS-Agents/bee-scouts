@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-19T23:10:52.885Z",
+  "at": "2026-12-20T00:36:06.929Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
@@ -216,66 +216,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-547-t-line-length-search",
-      "artifact": "line-length-search",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: no-bounds-nonempty",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T07:05:37.000Z",
-      "lastObservedAt": "2026-12-09T07:39:48.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-09T07:39:16.757Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48253837278)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T07:39:48.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "67add2a561b2f073213557abb1e8bda8dc823f24",
-      "fingerprint": {
-        "id": "f54f21107",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-09T07:39:48.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48253837278",
-        "ranAt": "2026-12-09T07:39:48.000Z",
-        "sha": "67add2a561b2f073213557abb1e8bda8dc823f24"
-      },
-      "originalAssertion": {
-        "sha256": "33d9459392144573bf9787905d7ed53a996619bcab892507651849b77ab5422a",
-        "ranAt": "2026-12-09T07:39:48.000Z",
-        "passed": true
-      },
-      "rejudged": {
-        "at": "2026-12-09T07:39:48.000Z",
-        "input": "67add2a561b2f073213557abb1e8bda8dc823f24",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48253837278",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-547-l-artifact-link-lint",
       "artifact": "artifact-link-lint",
       "kind": "lab",
@@ -449,11 +389,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-17T03:41:12.193Z",
+      "lastObservedAt": "2026-12-20T00:02:00.144Z",
       "counters": {
-        "observations": 716,
-        "failedAttempts": 12,
-        "consecutive": 12,
+        "observations": 717,
+        "failedAttempts": 13,
+        "consecutive": 13,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -466,7 +406,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-17T03:41:12.193Z",
+      "lastTryAt": "2026-12-20T00:02:00.144Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1319,17 +1259,17 @@
       "id": "rp-547-s-research",
       "artifact": "research",
       "kind": "step:research",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-16T19:32:04.005Z",
-      "lastObservedAt": "2026-12-16T19:32:04.005Z",
+      "lastObservedAt": "2026-12-20T00:19:57.208Z",
       "counters": {
         "observations": 309,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1340,11 +1280,20 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a research step ended done (research-20807:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1334:1797725887864:60c57783-030b-4ee2-a85f-c07bc629f275); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/work/research-20807-9edd7884-dd64-454b-8073-29a7d3cf2ae5-1334-1797725887864-60",
       "escalation": null,
-      "lastTryAt": "2026-12-16T19:32:04.005Z",
+      "lastTryAt": "2026-12-20T00:19:57.208Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "research-20807:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1334:1797725887864:60c57783-030b-4ee2-a85f-c07bc629f275@steps-2026-11-30",
+      "closedAt": "2026-12-20T00:19:57.208Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/work/research-20807-9edd7884-dd64-454b-8073-29a7d3cf2ae5-1334-1797725887864-60",
+        "ranAt": "2026-12-20T00:19:57.208Z",
+        "judgeId": "research-20807:9edd7884-dd64-454b-8073-29a7d3cf2ae5:1334:1797725887864:60c57783-030b-4ee2-a85f-c07bc629f275"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "reopenOn": null,
       "cause_code": "service-unavailable",
       "cause_class": "external",
@@ -1422,7 +1371,7 @@
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
       "lastObservedAt": "2026-12-19T23:09:09.986Z",
       "counters": {
-        "observations": 1,
+        "observations": 6,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1551,18 +1500,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-19T00:01:04.688Z",
+    "at": "2026-12-20T00:00:45.340Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 4,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 12 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 3690,
+    "requests": 23,
+    "elapsedMs": 2902,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1605,18 +1554,18 @@
   "computers": [],
   "computersAt": "2026-12-19T20:15:02.198Z",
   "rateLimits": {
-    "day": "2026-12-19",
+    "day": "2026-12-20",
     "hosts": [
       {
-        "host": "api.cdp.coinbase.com",
+        "host": "github.com",
         "today": 1,
-        "week": 1,
+        "week": 8,
         "rising": false
       },
       {
-        "host": "github.com",
+        "host": "api.cdp.coinbase.com",
         "today": 0,
-        "week": 7,
+        "week": 1,
         "rising": false
       }
     ]
@@ -1789,11 +1738,6 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-547-s-research",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-s-tell-agents",
