@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-20T00:11:56.651Z",
+  "at": "2026-12-20T04:29:01.780Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 377,
+        "observations": 545,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1417,7 +1417,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "limit_used: its on-chain daily limit is used for today",
+      "reopenOn": [
+        "next UTC day",
+        "daily limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -1572,7 +1577,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797725175499
+        "at": 1797740869701
       }
     ]
   },
