@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-20T09:00:51.115Z",
+  "at": "2026-12-20T10:07:36.001Z",
   "step": {
     "id": "hl-1071-t-8833f3c5",
     "kind": "selfTest",
@@ -13,6 +13,7 @@
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-t-percent-count-check",
+    "rp-1071-l-percent-count-check",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -1623,7 +1624,7 @@
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
       "lastObservedAt": "2026-12-20T03:50:43.000Z",
       "counters": {
-        "observations": 22,
+        "observations": 27,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1645,12 +1646,47 @@
         "id": "f6247963c",
         "check": "fail file count",
         "field": null,
-        "seen": 22
+        "seen": 27
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-1071-l-percent-count-check",
+      "artifact": "percent-count-check",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool percent-count-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-27 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-20T10:06:01.689Z",
+      "lastObservedAt": "2026-12-20T10:06:01.689Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-20T10:06:01.689Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-1071-s-pay-outside",
@@ -1791,7 +1827,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-20T04:05:43.661Z",
+  "computersAt": "2026-12-20T10:06:00.822Z",
   "repo": {
     "at": "2026-12-20T06:00:24.400Z",
     "files": 3559,
@@ -1909,7 +1945,7 @@
         "tool": "exclamation-count-check",
         "reason": null,
         "commit": null,
-        "at": 1797754173177
+        "at": 1797761182166
       }
     ]
   },
@@ -1976,6 +2012,11 @@
       {
         "id": "rp-1071-t-percent-count-check",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-l-percent-count-check",
+        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
