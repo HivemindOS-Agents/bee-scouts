@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-20T04:29:01.780Z",
+  "at": "2026-12-20T06:00:20.545Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 545,
+        "observations": 600,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1046,16 +1046,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "INVALID_FORMAT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-19T05:44:09.858Z",
+      "lastObservedAt": "2026-12-20T04:30:00.012Z",
       "counters": {
-        "observations": 443,
-        "failedAttempts": 8,
-        "consecutive": 8,
+        "observations": 444,
+        "failedAttempts": 9,
+        "consecutive": 9,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1068,7 +1068,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T05:44:09.858Z",
+      "lastTryAt": "2026-12-20T04:30:00.012Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1462,33 +1462,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-19T06:00:22.863Z",
-    "files": 1099,
-    "bytes": 3532512,
-    "code_files": 96,
-    "code_test_files": 36,
-    "code_bytes": 574709,
-    "docs_files": 468,
-    "logs_data_files": 530,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 5,
-    "code_file_share": 0.0874,
-    "code_nonmedia_byte_share": 0.1627,
-    "tools": 36,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-18: red · build + live ship 16%, under 50% · 77 commits",
+    "line": "Focus 2026-12-19: red · build + live ship 29%, under 50% · 95 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-12",
-        "verdict": "RED",
-        "commits": 152,
-        "buildShip": 0.11842105263157894
-      },
       {
         "day": "2026-12-13",
         "verdict": "RED",
@@ -1525,8 +1502,33 @@
         "verdict": "RED",
         "commits": 77,
         "buildShip": 0.15584415584415584
+      },
+      {
+        "day": "2026-12-19",
+        "verdict": "RED",
+        "commits": 95,
+        "buildShip": 0.29473684210526313
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
+    "noop": "No-op steps 59, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-20T06:00:23.644Z",
+    "files": 1171,
+    "bytes": 3685975,
+    "code_files": 108,
+    "code_test_files": 42,
+    "code_bytes": 599087,
+    "docs_files": 505,
+    "logs_data_files": 553,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 5,
+    "code_file_share": 0.0922,
+    "code_nonmedia_byte_share": 0.1625,
+    "tools": 42,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1577,7 +1579,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797740869701
+        "at": 1797746384588
       }
     ]
   },
