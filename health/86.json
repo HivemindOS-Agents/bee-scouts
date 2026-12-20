@@ -1,10 +1,12 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-20T17:56:19.447Z",
+  "status": "repairing",
+  "at": "2026-12-20T18:16:25.419Z",
   "step": null,
-  "reasons": [],
-  "failures": 0,
+  "reasons": [
+    "rp-86-s-pay-outside"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -64,7 +66,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 485,
+        "observations": 487,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -1084,49 +1086,6 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
-      "id": "rp-86-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "No vetted service under $1 was used, and the output did not report that none fits while naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-06T07:46:24.414Z",
-      "lastObservedAt": "2026-12-13T08:33:14.536Z",
-      "counters": {
-        "observations": 30,
-        "failedAttempts": 3,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 2,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: code; compared: www.x402financialdata.com).",
-      "escalation": null,
-      "lastTryAt": "2026-12-13T06:24:38.292Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "skip:step:own-outside-20261213T083307Z",
-      "closedAt": "2026-12-13T08:33:14.536Z",
-      "closedRecord": {
-        "kind": "skip",
-        "ref": "skip:step:own-outside-20261213T083307Z",
-        "ranAt": "2026-12-13T08:33:14.536Z"
-      },
-      "recurredAt": "2026-12-13T06:24:38.292Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-86-l-normalize-tmp-paths",
       "artifact": "normalize-tmp-paths",
       "kind": "lab",
@@ -1248,6 +1207,48 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
+      "id": "rp-86-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "ESCALATED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "refused: the service is not a vetted entry of services/checked.json (search.cyberwarex.com).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-06T07:46:24.414Z",
+      "lastObservedAt": "2026-12-20T18:14:54.426Z",
+      "counters": {
+        "observations": 32,
+        "failedAttempts": 4,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 3,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": "Escalated 2026-12-20T18:14:54.426Z: episode 4 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: refused: the service is not a vetted entry of services/checked.json (search.cyberwarex.com).",
+      "lastTryAt": "2026-12-20T18:14:54.426Z",
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-20T18:16:24.745Z",
+        "returned": "Escalated with its reason: refused: the service is not a vetted entry of services/checked.json (search.cyberwarex.com). The next try changes approach: Change the implementation where the test failed, and run the test again. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-20T18:16:24.745Z"
+      },
+      "suspended": null,
+      "recurredAt": "2026-12-20T18:14:54.426Z",
+      "reopenOn": "2026-12-21T18:14:54.426Z",
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -1293,7 +1294,15 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: refused: the service is not a vetted entry of services/checked.json (search.cyberwarex.com).",
+      "since": "2026-12-20T18:14:54.426Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-21T18:14:54.426Z)"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -1468,6 +1477,11 @@
         "id": "rp-86-t-selftest-output",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-s-pay-outside",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
