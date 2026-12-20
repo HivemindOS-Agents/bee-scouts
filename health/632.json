@@ -1,14 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-20T10:51:12.903Z",
+  "at": "2026-12-20T15:14:25.384Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
+    "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -909,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 462,
+        "observations": 493,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -937,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 462
+        "seen": 493
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1609,6 +1610,41 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-632-l-regex-grep-632",
+      "artifact": "regex-grep-632",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-27 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-20T15:10:15.616Z",
+      "lastObservedAt": "2026-12-20T15:10:15.616Z",
+      "counters": {
+        "observations": 2,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-20T15:10:15.616Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
+    },
+    {
       "id": "rp-632-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1726,7 +1762,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-20T09:06:33.879Z",
+  "computersAt": "2026-12-20T15:10:14.643Z",
   "repo": {
     "at": "2026-12-20T06:00:24.244Z",
     "files": 3394,
@@ -1844,7 +1880,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797763631308
+        "at": 1797768861960
       }
     ]
   },
@@ -1917,6 +1953,11 @@
         "id": "rp-632-t-trailing-ws-632",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-l-regex-grep-632",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
