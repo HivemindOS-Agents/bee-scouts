@@ -1,15 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-20T15:14:25.384Z",
+  "at": "2026-12-20T22:19:16.903Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 493,
+        "observations": 526,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 493
+        "seen": 526
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1619,9 +1619,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-20T15:10:15.616Z",
+      "lastObservedAt": "2026-12-20T21:24:58.027Z",
       "counters": {
-        "observations": 2,
+        "observations": 35,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1655,14 +1655,14 @@
       "firstFailureAt": "2026-12-20T10:49:53.294Z",
       "lastObservedAt": "2026-12-20T10:49:53.294Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1679,13 +1679,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-18T22:13:45.968Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: other; compared: agent402.tools, agent-data-tools.revmesh2074.workers.dev, code.halowerk.com, api.aiskills402.com, api.sitecheck-api.wor…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
@@ -1762,7 +1755,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-20T15:10:14.643Z",
+  "computersAt": "2026-12-20T21:24:57.155Z",
   "repo": {
     "at": "2026-12-20T06:00:24.244Z",
     "files": 3394,
@@ -1835,13 +1828,13 @@
   "publishable": {
     "tools": [
       "bracket-balance-632",
-      "csv-schema-check",
       "flow-seq-lint",
       "frontmatter-flow-guard",
       "frontmatter-lint",
       "line-ending-check",
       "mt-frontmatter-lint",
-      "todo-scan-632"
+      "todo-scan-632",
+      "yaml-flow-cases-632"
     ],
     "rejectedPlans": 0
   },
@@ -1880,7 +1873,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797768861960
+        "at": 1797781060381
       }
     ]
   },
