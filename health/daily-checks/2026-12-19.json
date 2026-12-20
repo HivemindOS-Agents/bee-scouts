@@ -1,0 +1,35 @@
+{
+  "day": "2026-12-19",
+  "at": "2026-12-20T00:30:19.703Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#310: pass, skipped: the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
+        "#411: FAIL, neither an app-wrap commit nor a recorded skip reason",
+        "#547: FAIL, the wrap of tools/fixed-string-search/ led a step and nothing was committed",
+        "#632: pass, skipped: its health loop holds this step to tools/hardcoded-secret-scan/",
+        "#1071: pass, skipped: the app it started in tools/whitespace-count-rows/ in the last 7 days has its files (one new app a week)"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "pass: 2026-12-18 60 alarms, 2026-12-19 57"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    }
+  ]
+}
