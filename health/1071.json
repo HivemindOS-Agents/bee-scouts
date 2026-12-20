@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-20T06:00:20.545Z",
+  "at": "2026-12-20T06:43:44.272Z",
   "step": {
     "id": "hl-1071-t-8833f3c5",
     "kind": "selfTest",
@@ -1623,7 +1623,7 @@
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
       "lastObservedAt": "2026-12-20T03:50:43.000Z",
       "counters": {
-        "observations": 7,
+        "observations": 12,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1645,7 +1645,7 @@
         "id": "f6247963c",
         "check": "fail file count",
         "field": null,
-        "seen": 7
+        "seen": 12
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1659,18 +1659,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, sipiteno.com). agensi.opendata.best gave no price that matches its listing. No…",
-      "firstFailureAt": "2026-12-19T18:45:16.130Z",
-      "lastObservedAt": "2026-12-19T18:45:16.130Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev, denk.halowerk.com).",
+      "firstFailureAt": "2026-12-20T06:42:24.585Z",
+      "lastObservedAt": "2026-12-20T06:42:24.585Z",
       "counters": {
-        "observations": 4,
+        "observations": 5,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 5
       },
       "delivery": {
         "state": "unknown",
@@ -1679,8 +1679,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T18:45:16.130Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T18:45:16.130Z",
+      "lastTryAt": "2026-12-20T06:42:24.585Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T06:42:24.585Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1713,6 +1713,13 @@
       "play": "pay-outside",
       "at": "2026-12-19T18:45:16.130Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, sipiteno.com). agensi.opendata.best gave no price that matches its listing. No…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-20T06:42:24.585Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev, denk.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1792,6 +1799,23 @@
     }
   ],
   "computersAt": "2026-12-20T04:05:43.661Z",
+  "repo": {
+    "at": "2026-12-20T06:00:24.400Z",
+    "files": 3559,
+    "bytes": 13509538,
+    "code_files": 355,
+    "code_test_files": 165,
+    "code_bytes": 1774253,
+    "docs_files": 1865,
+    "logs_data_files": 1300,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0997,
+    "code_nonmedia_byte_share": 0.1682,
+    "tools": 158,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-19: red · build + live ship 28%, under 50% · 143 commits",
     "flagged": true,
@@ -1839,26 +1863,7 @@
         "commits": 143,
         "buildShip": 0.27972027972027974
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $3.35 known, 58 with no cost read.",
-    "noop": "No-op steps 22, 2144 tokens."
-  },
-  "repo": {
-    "at": "2026-12-20T06:00:24.400Z",
-    "files": 3559,
-    "bytes": 13509538,
-    "code_files": 355,
-    "code_test_files": 165,
-    "code_bytes": 1774253,
-    "docs_files": 1865,
-    "logs_data_files": 1300,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0997,
-    "code_nonmedia_byte_share": 0.1682,
-    "tools": 158,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
