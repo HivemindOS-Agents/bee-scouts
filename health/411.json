@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-19T15:43:10.012Z",
+  "at": "2026-12-20T00:03:40.637Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter"
@@ -259,7 +259,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 285,
+        "observations": 372,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1367,7 +1367,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-19T00:00:38.443Z",
+    "at": "2026-12-20T00:03:32.059Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 7,
@@ -1378,7 +1378,7 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3578,
+    "elapsedMs": 3432,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1409,12 +1409,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -1423,21 +1418,33 @@
       "state": "offered"
     }
   },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-12-19T18:55:32.008Z",
+    "balance": 1005711,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 0,
+    "refusals": 1,
+    "resumedAt": "2026-12-20T00:03:38.335Z",
+    "unit": "micro-USDC"
+  },
   "computers": [],
-  "computersAt": "2026-12-19T11:25:02.750Z",
+  "computersAt": "2026-12-20T00:03:39.032Z",
   "rateLimits": {
-    "day": "2026-12-19",
+    "day": "2026-12-20",
     "hosts": [
-      {
-        "host": "huggingface.co",
-        "today": 0,
-        "week": 8,
-        "rising": false
-      },
       {
         "host": "github.com",
         "today": 0,
         "week": 7,
+        "rising": false
+      },
+      {
+        "host": "huggingface.co",
+        "today": 0,
+        "week": 4,
         "rising": false
       }
     ]
@@ -1557,7 +1564,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797683841696
+        "at": 1797706430559
       }
     ]
   },
