@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-20T04:38:52.909Z",
+  "at": "2026-12-20T06:00:20.545Z",
   "step": {
     "id": "hl-1071-t-8833f3c5",
     "kind": "selfTest",
@@ -1623,7 +1623,7 @@
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
       "lastObservedAt": "2026-12-20T03:50:43.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 7,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1645,7 +1645,7 @@
         "id": "f6247963c",
         "check": "fail file count",
         "field": null,
-        "seen": 2
+        "seen": 7
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1792,33 +1792,10 @@
     }
   ],
   "computersAt": "2026-12-20T04:05:43.661Z",
-  "repo": {
-    "at": "2026-12-19T06:00:21.636Z",
-    "files": 3422,
-    "bytes": 13163690,
-    "code_files": 331,
-    "code_test_files": 153,
-    "code_bytes": 1732814,
-    "docs_files": 1786,
-    "logs_data_files": 1266,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0967,
-    "code_nonmedia_byte_share": 0.1699,
-    "tools": 146,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-18: red · build + live ship 24%, under 50% · 68 commits",
+    "line": "Focus 2026-12-19: red · build + live ship 28%, under 50% · 143 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-12",
-        "verdict": "RED",
-        "commits": 266,
-        "buildShip": 0.32706766917293234
-      },
       {
         "day": "2026-12-13",
         "verdict": "RED",
@@ -1855,8 +1832,33 @@
         "verdict": "RED",
         "commits": 68,
         "buildShip": 0.23529411764705882
+      },
+      {
+        "day": "2026-12-19",
+        "verdict": "RED",
+        "commits": 143,
+        "buildShip": 0.27972027972027974
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $3.35 known, 58 with no cost read.",
+    "noop": "No-op steps 22, 2144 tokens."
+  },
+  "repo": {
+    "at": "2026-12-20T06:00:24.400Z",
+    "files": 3559,
+    "bytes": 13509538,
+    "code_files": 355,
+    "code_test_files": 165,
+    "code_bytes": 1774253,
+    "docs_files": 1865,
+    "logs_data_files": 1300,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0997,
+    "code_nonmedia_byte_share": 0.1682,
+    "tools": 158,
+    "problems": []
   },
   "publishable": {
     "tools": [
