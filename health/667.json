@@ -1,13 +1,12 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-19T06:00:19.740Z",
+  "at": "2026-12-20T00:28:44.787Z",
   "step": null,
   "reasons": [
-    "rp-667-s-pay-outside",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-667-s-propose"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -101,14 +100,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue or pull request was opened; the trace shows only GET requests and the output reports failure.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-18T19:38:28.838Z",
+      "lastObservedAt": "2026-12-20T00:23:22.794Z",
       "counters": {
-        "observations": 1549,
-        "failedAttempts": 11,
-        "consecutive": 4,
+        "observations": 1552,
+        "failedAttempts": 12,
+        "consecutive": 5,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -121,7 +120,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-18T19:38:28.838Z",
+      "lastTryAt": "2026-12-20T00:23:22.794Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -278,55 +277,64 @@
       "id": "rp-667-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted service under the $0.02 cap was used, and the output did not report that none fits while naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-18T13:33:13.798Z",
-      "lastObservedAt": "2026-12-18T13:33:13.798Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com). agensi.opendata.best gave no price that matches its listin…",
+      "firstFailureAt": "2026-12-20T00:27:14.356Z",
+      "lastObservedAt": "2026-12-20T00:27:14.356Z",
       "counters": {
-        "observations": 87,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-18T13:33:13.798Z",
-      "receiver": null,
-      "suspended": null,
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "lastTryAt": "2026-12-20T00:27:14.356Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T00:27:14.356Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-667-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-20T00:27:14.356Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com). agensi.opendata.best gave no price that matches its listin…",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
-    "at": "2026-12-19T00:04:04.941Z",
+    "at": "2026-12-20T00:04:13.445Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 11 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 10972,
+    "requests": 24,
+    "elapsedMs": 5029,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-667-D2-undelivered:agents"
+        "wd-667-D32-tools/",
+        "wd-667-D32-tools/yaml-keys-check/"
       ],
       "contradictions": []
     }
@@ -377,7 +385,24 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-19T00:04:19.249Z",
+  "computersAt": "2026-12-20T00:04:23.062Z",
+  "repo": {
+    "at": "2026-12-19T06:00:22.928Z",
+    "files": 589,
+    "bytes": 2052024,
+    "code_files": 15,
+    "code_test_files": 4,
+    "code_bytes": 60563,
+    "docs_files": 377,
+    "logs_data_files": 189,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 5,
+    "code_file_share": 0.0255,
+    "code_nonmedia_byte_share": 0.0359,
+    "tools": 4,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-18: red · build + live ship 0%, under 50% · 48 commits",
     "flagged": true,
@@ -424,26 +449,7 @@
         "commits": 48,
         "buildShip": 0
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.00 known, 60 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-19T06:00:22.928Z",
-    "files": 589,
-    "bytes": 2052024,
-    "code_files": 15,
-    "code_test_files": 4,
-    "code_bytes": 60563,
-    "docs_files": 377,
-    "logs_data_files": 189,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 5,
-    "code_file_share": 0.0255,
-    "code_nonmedia_byte_share": 0.0359,
-    "tools": 4,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -490,11 +496,6 @@
     "shown": [
       {
         "id": "rp-667-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-667-s-pay-outside",
         "cause_code": "step-failed",
         "cause_class": "defect"
       }
