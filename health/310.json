@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-19T18:52:49.552Z",
+  "at": "2026-12-20T00:37:21.176Z",
   "step": null,
   "reasons": [
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1118,10 +1118,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-19T00:08:30.344Z",
+    "at": "2026-12-20T00:00:57.910Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
@@ -1129,13 +1129,10 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 4358,
+    "elapsedMs": 3184,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-310-D2-undelivered:research",
-        "wd-310-D22-tools/hf-mcp-dataset-builder/hf_mcp_dataset_builder.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1173,14 +1170,14 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-19T14:34:01.423Z",
+  "computersAt": "2026-12-19T20:34:51.627Z",
   "rateLimits": {
-    "day": "2026-12-19",
+    "day": "2026-12-20",
     "hosts": [
       {
         "host": "huggingface.co",
         "today": 0,
-        "week": 3,
+        "week": 6,
         "rising": false
       }
     ]
@@ -1272,16 +1269,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-17",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/selftest-run-record/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797545459385
-      },
-      {
         "day": "2026-12-18",
         "eligible": true,
         "why": null,
@@ -1299,7 +1286,17 @@
         "tool": null,
         "reason": "the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797704127719
+        "at": 1797723659709
+      },
+      {
+        "day": "2026-12-20",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1797726973513
       }
     ]
   },
