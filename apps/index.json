@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-19T07:10:21.122Z",
+  "at": "2026-12-20T07:10:20.363Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
     {
@@ -24,7 +24,7 @@
       "listed_at": "2026-12-18T03:47:19.843Z",
       "usage": {
         "path": "apps/usage/86-normalize-tmp-paths.json",
-        "sha256": "16e7d3a327731ccd19ee29dca874dbcfa5fe3280a7d212aac5bddfbc7a31d214",
+        "sha256": "c012ad35a1facb4220192b7920fa4916673c19a65a77313ffc9bf92a19d3315c",
         "runs_outside_7d": 0
       }
     },
@@ -49,7 +49,7 @@
       "listed_at": "2026-12-18T00:47:19.839Z",
       "usage": {
         "path": "apps/usage/632-opp-632-471.json",
-        "sha256": "9995d68af683c844313fddd23f1d4031ae3b176a07a84b811785b4d054c300c6",
+        "sha256": "2c6f830e758e2c3fbe7861e111a2b8eadeaf2a31168b34af265865c6a11f81ae",
         "runs_outside_7d": 0
       }
     },
@@ -74,7 +74,7 @@
       "listed_at": "2026-12-17T20:47:19.841Z",
       "usage": {
         "path": "apps/usage/547-bom-lint.json",
-        "sha256": "81155ce021202c81e5ccadacf4fafb8d1e66fec3a93ca493e165689d2087e1e8",
+        "sha256": "f47cc27a6a560492594217fa46f02db524c561740f0376959a1b6ebf2252477c",
         "runs_outside_7d": 0
       }
     },
@@ -99,7 +99,7 @@
       "listed_at": "2026-12-17T19:47:20.604Z",
       "usage": {
         "path": "apps/usage/411-dataset-schema-infer.json",
-        "sha256": "5e80efae995cf020c5932706f13a40357769e265e2995c30572364d04f8be7f6",
+        "sha256": "9c2a93317d13503ab669a79fdd75e71cb25eff43e376ba1f44e249ead72a7750",
         "runs_outside_7d": 0
       }
     },
@@ -149,7 +149,7 @@
       "listed_at": "2026-12-17T14:47:19.774Z",
       "usage": {
         "path": "apps/usage/1071-json-data-profile.json",
-        "sha256": "8dce2a0e352e601773eaaa87639f7cf1c859ff18dc5441e61b61bf5b1ab9d82e",
+        "sha256": "bfa6b8496b70227792b7247192e293056c0022c9e61f066e6e8a6f2071d35bcd",
         "runs_outside_7d": 0
       }
     }
@@ -747,10 +747,25 @@
       ]
     },
     {
-      "app": "864-manifest-audit-864",
+      "app": "864-herdr5799-record-capture",
       "status": "ungated",
       "why": [
         "no-gate-pass"
+      ]
+    },
+    {
+      "app": "864-manifest-audit-864",
+      "status": "ungated",
+      "why": [
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "network",
+          "reasons": [
+            "network:huggingface.co"
+          ]
+        }
       ]
     }
   ]
