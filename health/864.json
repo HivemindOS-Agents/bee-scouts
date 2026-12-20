@@ -1,16 +1,16 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-20T01:15:11.091Z",
+  "at": "2026-12-20T06:00:20.545Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
     "rp-864-l-hf-upload-asis",
     "rp-864-l-herdr5799-record-capture",
     "rp-864-l-herdr5799-data-check",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -201,7 +201,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-19T13:28:12.528Z",
       "counters": {
-        "observations": 3504,
+        "observations": 3556,
         "failedAttempts": 23,
         "consecutive": 23,
         "sameCause": 1,
@@ -236,7 +236,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-19T20:04:08.572Z",
       "counters": {
-        "observations": 4643,
+        "observations": 4773,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -332,7 +332,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1039,
+        "observations": 1065,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -719,7 +719,7 @@
       "firstFailureAt": "2026-12-11T19:21:18.426Z",
       "lastObservedAt": "2026-12-20T00:15:01.491Z",
       "counters": {
-        "observations": 939,
+        "observations": 965,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -866,7 +866,7 @@
       "firstFailureAt": "2026-12-13T02:18:07.141Z",
       "lastObservedAt": "2026-12-20T00:15:01.491Z",
       "counters": {
-        "observations": 799,
+        "observations": 825,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -961,7 +961,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-20T00:15:01.491Z",
       "counters": {
-        "observations": 772,
+        "observations": 798,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1289,34 +1289,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-19T22:01:52.206Z",
-  "repo": {
-    "at": "2026-12-19T06:00:22.177Z",
-    "files": 948,
-    "bytes": 3164885,
-    "code_files": 75,
-    "code_test_files": 26,
-    "code_bytes": 512043,
-    "docs_files": 391,
-    "logs_data_files": 476,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0791,
-    "code_nonmedia_byte_share": 0.1618,
-    "tools": 26,
-    "problems": []
-  },
+  "computersAt": "2026-12-20T04:11:22.036Z",
   "focus": {
-    "line": "Focus 2026-12-18: red · build + live ship 5%, under 50% · 41 commits",
+    "line": "Focus 2026-12-19: red · build + live ship 17%, under 50% · 75 commits · SF-9: 7 commits outside the step folder",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-12",
-        "verdict": "RED",
-        "commits": 159,
-        "buildShip": 0.2641509433962264
-      },
       {
         "day": "2026-12-13",
         "verdict": "RED",
@@ -1352,8 +1329,34 @@
         "verdict": "RED",
         "commits": 41,
         "buildShip": 0.04878048780487805
+      },
+      {
+        "day": "2026-12-19",
+        "verdict": "RED",
+        "commits": 75,
+        "buildShip": 0.17333333333333334,
+        "offFolder": 7
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.70 known, 58 with no cost read.",
+    "noop": "No-op steps 19, 63900 tokens."
+  },
+  "repo": {
+    "at": "2026-12-20T06:00:23.430Z",
+    "files": 989,
+    "bytes": 3261265,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 408,
+    "logs_data_files": 497,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0779,
+    "code_nonmedia_byte_share": 0.1597,
+    "tools": 27,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1361,7 +1364,9 @@
       "herdr-5799-dataset-check",
       "herdr-publish-status",
       "herdr5799-data-check",
+      "herdr5799-dataset-validate",
       "herdr5799-publish-bundle",
+      "herdr5799-record-capture",
       "json-sidecar-check",
       "manifest-audit-864",
       "opp-864-133"
@@ -1403,7 +1408,7 @@
         "tool": "herdr5799-record-capture",
         "reason": null,
         "commit": null,
-        "at": 1797728601380
+        "at": 1797737045943
       }
     ]
   },
