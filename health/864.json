@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-20T06:36:16.457Z",
+  "at": "2026-12-20T07:13:22.229Z",
   "step": null,
   "reasons": [
     "rp-864-s-tell-agents",
@@ -199,7 +199,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-19T13:28:12.528Z",
       "counters": {
-        "observations": 3564,
+        "observations": 3572,
         "failedAttempts": 23,
         "consecutive": 23,
         "sameCause": 1,
@@ -234,7 +234,7 @@
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
       "lastObservedAt": "2026-12-19T20:04:08.572Z",
       "counters": {
-        "observations": 4793,
+        "observations": 4813,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -330,7 +330,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1069,
+        "observations": 1073,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -971,7 +971,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-20T06:24:36.541Z",
       "counters": {
-        "observations": 802,
+        "observations": 806,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1193,18 +1193,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, vanbornlabs.com, denk.halowerk.com, detect.halowerk.com, api.xsi-ai.com).",
-      "firstFailureAt": "2026-12-19T06:43:38.492Z",
-      "lastObservedAt": "2026-12-19T06:43:38.492Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.mekler.ai, agent-data-tools.revmesh2074.workers.dev, api.xsi-ai.com, denk.halowerk.com, api.aiskills402.com).",
+      "firstFailureAt": "2026-12-20T07:12:10.620Z",
+      "lastObservedAt": "2026-12-20T07:12:10.620Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1213,8 +1213,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T06:43:38.492Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-21T06:43:38.492Z",
+      "lastTryAt": "2026-12-20T07:12:10.620Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T07:12:10.620Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1240,6 +1240,13 @@
       "play": "pay-outside",
       "at": "2026-12-19T06:43:38.492Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, vanbornlabs.com, denk.halowerk.com, detect.halowerk.com, api.xsi-ai.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-20T07:12:10.620Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.mekler.ai, agent-data-tools.revmesh2074.workers.dev, api.xsi-ai.com, denk.halowerk.com, api.aiskills402.com).",
       "filter": "hb141:no-fit"
     }
   ],
