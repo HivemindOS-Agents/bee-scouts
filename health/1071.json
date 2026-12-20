@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-19T18:46:34.545Z",
+  "at": "2026-12-20T00:21:25.045Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1669,10 +1669,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-19T00:08:49.023Z",
+    "at": "2026-12-20T00:03:02.140Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
@@ -1680,11 +1680,11 @@
     },
     "notChecked": [],
     "requests": 25,
-    "elapsedMs": 3555,
+    "elapsedMs": 4156,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-1071-D22-tools/mt-data-line-stats/text_stats.py"
+        "wd-1071-D22-tools/whitespace-count-rows/input.txt"
       ],
       "contradictions": []
     }
@@ -1742,7 +1742,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-19T15:58:31.934Z",
+  "computersAt": "2026-12-19T22:05:42.702Z",
   "repo": {
     "at": "2026-12-19T06:00:21.636Z",
     "files": 3422,
@@ -1811,17 +1811,17 @@
   },
   "publishable": {
     "tools": [
-      "consonant-count-rows",
-      "digit-count-rows",
-      "letter-count-rows",
+      "blank-line-count-check",
+      "colon-count-check",
+      "comma-count-check",
       "line-count-check",
-      "punctuation-count-rows",
+      "paragraph-count-check",
+      "period-count-check",
       "run-all-state-model",
       "selftest-log-rows",
-      "unique-lines",
-      "vowel-count-rows",
-      "whitespace-count-rows",
-      "word-count-rows"
+      "semicolon-count-check",
+      "sentence-count-check",
+      "whitespace-count-rows"
     ],
     "rejectedPlans": 0
   },
@@ -1832,16 +1832,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-17",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "speed-rows",
-        "reason": null,
-        "commit": null,
-        "at": 1797510302931
-      },
       {
         "day": "2026-12-18",
         "eligible": true,
@@ -1860,7 +1850,17 @@
         "tool": null,
         "reason": "the app it started in tools/whitespace-count-rows/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1797694909884
+        "at": 1797723033334
+      },
+      {
+        "day": "2026-12-20",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1797726014867
       }
     ]
   },
