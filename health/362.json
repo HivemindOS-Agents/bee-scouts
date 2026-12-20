@@ -1,14 +1,58 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-20T18:07:26.386Z",
+  "at": "2026-12-20T18:12:53.278Z",
   "step": null,
   "reasons": [],
-  "failures": 0,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
-  "repairs": [],
+  "repairs": [
+    {
+      "id": "rp-362-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
+      "firstFailureAt": "2026-12-20T18:11:37.143Z",
+      "lastObservedAt": "2026-12-20T18:11:37.143Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-20T18:11:37.143Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T18:11:37.143Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
+    }
+  ],
+  "policySkips": [
+    {
+      "repair": "rp-362-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-20T18:11:37.143Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-20T18:07:17.106Z",
     "version": "watchdog-v1",
