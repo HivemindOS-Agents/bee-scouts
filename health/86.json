@@ -1,11 +1,9 @@
 {
   "agent": "86",
-  "status": "needs_funding",
-  "at": "2026-12-20T06:00:20.545Z",
+  "status": "ok",
+  "at": "2026-12-20T17:56:19.447Z",
   "step": null,
-  "reasons": [
-    "no_funds"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -58,7 +56,7 @@
       "id": "rp-86-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
-      "state": "PARKED",
+      "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "the thinking call failed and no issue or pull request was opened.",
@@ -66,7 +64,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 484,
+        "observations": 485,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -83,17 +81,12 @@
       "escalation": null,
       "lastTryAt": "2026-12-12T17:04:31.260Z",
       "receiver": null,
-      "suspended": {
-        "state": "precondition_unmet",
-        "reason": "play precondition unmet: no_funds: balance 4 < quote 110000 micro-USDC",
-        "since": "2026-12-18T09:21:37.827Z",
-        "held": "RECURRENCE_DETECTED"
-      },
+      "suspended": null,
       "loggingGap": true,
       "reopenOn": null,
-      "cause_code": "needs-funding",
-      "cause_class": "funding",
-      "cause_line": "The play is paused because funds do not cover the next quote."
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-86-t-hf-space-mcp-config",
@@ -1258,10 +1251,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-19T00:26:54.579Z",
+    "at": "2026-12-20T17:56:09.913Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 2,
+    "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -1269,7 +1262,7 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3213,
+    "elapsedMs": 3325,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1278,39 +1271,19 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 4 < quote 110000 micro-USDC",
-      "since": "2026-12-18T09:20:21.772Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "propose": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 4 < quote 110000 micro-USDC",
-      "since": "2026-12-18T09:20:21.772Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "research": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: balance 4 < quote 110000 micro-USDC",
-      "since": "2026-12-18T09:20:21.772Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "tell-agents": {
       "state": "offered"
     },
     "build-tool": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 4 micro-USDC)",
-      "since": "2026-12-18T09:20:21.772Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "media": {
       "state": "paused",
@@ -1323,41 +1296,43 @@
       "state": "offered"
     },
     "routine": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 4 micro-USDC)",
-      "since": "2026-12-18T09:20:21.772Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     },
     "agents": {
-      "state": "precondition_unmet",
-      "reason": "no_funds: paused for funding, so no play is offered (balance 4 micro-USDC)",
-      "since": "2026-12-18T09:20:21.772Z",
-      "reopenOn": [
-        "balance covers quote"
-      ]
+      "state": "offered"
     }
   },
-  "label": "paused: needs funding",
   "funding": {
-    "state": "needs_funding",
-    "label": "paused: needs funding",
+    "state": "ok",
+    "label": null,
     "since": "2026-12-18T09:20:21.772Z",
-    "balance": 4,
-    "smallestQuote": 110000,
-    "heldPlays": [
-      "publish-dataset",
-      "propose",
-      "research"
-    ],
+    "balance": 1000003,
+    "smallestQuote": null,
+    "heldPlays": [],
     "skips": 37,
     "refusals": 1,
-    "resumedAt": null,
+    "resumedAt": "2026-12-20T17:56:16.901Z",
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-19T00:27:01.868Z",
+  "computersAt": "2026-12-20T17:56:17.599Z",
+  "repo": {
+    "at": "2026-12-20T06:00:23.499Z",
+    "files": 1174,
+    "bytes": 4905752,
+    "code_files": 87,
+    "code_test_files": 36,
+    "code_bytes": 499673,
+    "docs_files": 549,
+    "logs_data_files": 518,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0741,
+    "code_nonmedia_byte_share": 0.1429,
+    "tools": 35,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-19: green · paused profile: 9 commits, repairs only · 9 commits",
     "flagged": false,
@@ -1404,26 +1379,7 @@
         "commits": 9,
         "buildShip": null
       }
-    ],
-    "cost": "Last 7 days: 27 steps, $0.00 known, 27 with no cost read.",
-    "noop": "No-op steps 17, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-20T06:00:23.499Z",
-    "files": 1174,
-    "bytes": 4905752,
-    "code_files": 87,
-    "code_test_files": 36,
-    "code_bytes": 499673,
-    "docs_files": 549,
-    "logs_data_files": 518,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0741,
-    "code_nonmedia_byte_share": 0.1429,
-    "tools": 35,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1480,14 +1436,14 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "needs_funding",
-        "why": "paused: needs funding (23 Nov rule)"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
+      {
+        "id": "rp-86-s-propose",
+        "cause_code": "model-output",
+        "cause_class": "host-cause"
+      },
       {
         "id": "rp-86-t-hf-space-mcp-config",
         "cause_code": "test-edit-green",
@@ -1514,6 +1470,6 @@
         "cause_class": "host-cause"
       }
     ],
-    "needsFunding": true
+    "needsFunding": false
   }
 }
