@@ -1,10 +1,16 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-21T21:45:09.127Z",
-  "step": null,
+  "at": "2026-12-21T23:27:03.851Z",
+  "step": {
+    "id": "hl-547-t-2feee24d",
+    "kind": "selfTest",
+    "tool": "final-newline-lint",
+    "play": "build",
+    "action": "Make the check of tools/final-newline-lint/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-21T23:27:03.851Z"
+  },
   "reasons": [
-    "rp-547-t-final-newline-lint",
     "rp-547-s-tell-agents",
     "rp-547-s-publish-dataset",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -985,53 +991,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-547-t-final-newline-lint",
-      "artifact": "final-newline-lint",
-      "kind": "selfTest",
-      "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
-      "runner": "assertion_failure",
-      "cause": "FAIL: fixture-finding-count",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-14T02:26:12.000Z",
-      "lastObservedAt": "2026-12-14T03:21:12.000Z",
-      "counters": {
-        "observations": 592,
-        "failedAttempts": 2,
-        "consecutive": 2,
-        "sameCause": 2,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 2
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-14T02:45:37.680Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
-      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/final-newline-lint/. It stays parked until its files change. Latest cause: FAIL: fixture-finding-count\n- 2026-12-14T02:26:12.000Z failed (not yet delivered): FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49198342084]\n- 2026-12-14T03:21:12.000Z failed: FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49204672611]\nEscalated 2026-12-15T03:27:34.091Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-14T03:21:12.000Z",
-      "receiver": {
-        "who": "HivemindOS host: the repair rule (HB-065)",
-        "by": "rule",
-        "at": "2026-12-15T03:27:34.091Z",
-        "returned": "Escalated with its reason: FAIL: fixture-finding-count The next try changes approach: Stop the unchanged approach: the same cause came back. Change the file, source or method, or ask for a fix. It closes only on its own proof, never on a note.",
-        "returnedAt": "2026-12-15T03:27:34.091Z"
-      },
-      "suspended": null,
-      "fingerprint": {
-        "id": "f9af0c220",
-        "check": "fail",
-        "field": null,
-        "seen": 592
-      },
-      "reopenOn": "2026-12-15T03:21:12.000Z",
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
       "id": "rp-547-l-duplicate-heading-lint",
       "artifact": "duplicate-heading-lint",
       "kind": "lab",
@@ -1328,7 +1287,7 @@
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
       "lastObservedAt": "2026-12-20T23:41:04.287Z",
       "counters": {
-        "observations": 178,
+        "observations": 185,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1350,6 +1309,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-547-t-final-newline-lint",
+      "artifact": "final-newline-lint",
+      "kind": "selfTest",
+      "state": "OPEN",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "runner": "assertion_failure",
+      "cause": "Its runner passed only on a check this same change edited (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50784879664); the base check failed on it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-14T02:26:12.000Z",
+      "lastObservedAt": "2026-12-21T10:55:16.000Z",
+      "counters": {
+        "observations": 592,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
+        "recurrences": 0,
+        "sameCauseRun": 2
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-14T03:21:12.000Z",
+      "receiver": null,
+      "suspended": null,
+      "testEditHold": {
+        "since": "2026-12-21T10:55:16.000Z",
+        "receipts": [],
+        "requeuedAt": "2026-12-21T23:27:03.675Z",
+        "peerAskedAt": null
+      },
+      "reopenOn": null,
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-547-s-pay-outside",
@@ -1687,14 +1687,14 @@
         "cause_class": "host-cause"
       },
       {
-        "id": "rp-547-t-final-newline-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
         "id": "rp-547-s-tell-agents",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-547-t-final-newline-lint",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-s-publish-dataset",
