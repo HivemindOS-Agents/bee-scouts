@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-20T18:39:27.784Z",
+  "at": "2026-12-21T01:33:57.493Z",
   "step": null,
   "reasons": [
     "7 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1111,10 +1111,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-20T00:00:57.910Z",
+    "at": "2026-12-21T00:06:45.715Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 6,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
@@ -1122,7 +1122,7 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3184,
+    "elapsedMs": 3281,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1163,19 +1163,19 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-20T14:51:59.467Z",
+  "computersAt": "2026-12-20T20:57:07.843Z",
   "rateLimits": {
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 2,
-        "week": 8,
+        "today": 0,
+        "week": 12,
         "rising": false
       },
       {
         "host": "api.cdp.coinbase.com",
-        "today": 1,
+        "today": 0,
         "week": 1,
         "rising": false
       }
@@ -1252,7 +1252,6 @@
       "backlog-publish-gate",
       "csv-header-check",
       "env-file-lint",
-      "input-presence-check",
       "json-key-check",
       "jsonl-line-validator",
       "line-count-check",
@@ -1267,16 +1266,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-18",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/prepublish-gate/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797600527893
-      },
       {
         "day": "2026-12-19",
         "eligible": true,
@@ -1296,6 +1285,16 @@
         "reason": null,
         "commit": null,
         "at": 1797774241923
+      },
+      {
+        "day": "2026-12-21",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "input-presence-check",
+        "reason": null,
+        "commit": null,
+        "at": 1797815822446
       }
     ]
   },
