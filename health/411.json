@@ -1,14 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-21T06:00:19.741Z",
+  "at": "2026-12-21T10:11:32.243Z",
   "step": null,
   "reasons": [
     "rp-411-s-propose",
     "rp-411-t-terminal-bench-adapter",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -261,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 845,
+        "observations": 873,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1054,7 +1054,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-21T03:13:59.860Z",
       "counters": {
-        "observations": 537,
+        "observations": 621,
         "failedAttempts": 12,
         "consecutive": 12,
         "sameCause": 1,
@@ -1328,14 +1328,14 @@
       "firstFailureAt": "2026-12-20T09:43:14.009Z",
       "lastObservedAt": "2026-12-20T09:43:14.009Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1352,13 +1352,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-19T10:03:26.037Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: api.agentsearchhq.com, horizonpulse.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -1442,7 +1435,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-21T03:48:52.444Z",
+  "computersAt": "2026-12-21T09:50:08.437Z",
   "rateLimits": {
     "day": "2026-12-21",
     "hosts": [
@@ -1465,6 +1458,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-21T06:00:22.687Z",
+    "files": 1207,
+    "bytes": 3806090,
+    "code_files": 108,
+    "code_test_files": 42,
+    "code_bytes": 599087,
+    "docs_files": 514,
+    "logs_data_files": 579,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0895,
+    "code_nonmedia_byte_share": 0.1574,
+    "tools": 42,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-20: green · build + live ship 67% · 205 commits",
@@ -1513,26 +1523,7 @@
         "commits": 205,
         "buildShip": 0.6731707317073171
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $6.36 known, 42 with no cost read.",
-    "noop": "No-op steps 34, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-21T06:00:22.687Z",
-    "files": 1207,
-    "bytes": 3806090,
-    "code_files": 108,
-    "code_test_files": 42,
-    "code_bytes": 599087,
-    "docs_files": 514,
-    "logs_data_files": 579,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0895,
-    "code_nonmedia_byte_share": 0.1574,
-    "tools": 42,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
