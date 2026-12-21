@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-21T01:33:57.493Z",
+  "at": "2026-12-21T06:00:19.741Z",
   "step": null,
   "reasons": [
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1163,7 +1163,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-20T20:57:07.843Z",
+  "computersAt": "2026-12-21T03:00:08.202Z",
   "rateLimits": {
     "day": "2026-12-21",
     "hosts": [
@@ -1181,33 +1181,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-20T06:00:23.959Z",
-    "files": 984,
-    "bytes": 3167939,
-    "code_files": 91,
-    "code_test_files": 35,
-    "code_bytes": 621146,
-    "docs_files": 408,
-    "logs_data_files": 479,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0925,
-    "code_nonmedia_byte_share": 0.1961,
-    "tools": 33,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-19: red · build + live ship 21%, under 50% · 135 commits",
+    "line": "Focus 2026-12-20: red · build + live ship 39%, under 50% · 110 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-13",
-        "verdict": "RED",
-        "commits": 158,
-        "buildShip": 0.21518987341772153
-      },
       {
         "day": "2026-12-14",
         "verdict": "RED",
@@ -1244,14 +1221,40 @@
         "verdict": "RED",
         "commits": 135,
         "buildShip": 0.21481481481481482
+      },
+      {
+        "day": "2026-12-20",
+        "verdict": "RED",
+        "commits": 110,
+        "buildShip": 0.39090909090909093
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.83 known, 56 with no cost read.",
+    "noop": "No-op steps 42, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-21T06:00:22.504Z",
+    "files": 1039,
+    "bytes": 3376543,
+    "code_files": 93,
+    "code_test_files": 36,
+    "code_bytes": 623992,
+    "docs_files": 426,
+    "logs_data_files": 513,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0895,
+    "code_nonmedia_byte_share": 0.1848,
+    "tools": 34,
+    "problems": []
   },
   "publishable": {
     "tools": [
       "backlog-publish-gate",
       "csv-header-check",
       "env-file-lint",
+      "input-presence-check",
       "json-key-check",
       "jsonl-line-validator",
       "line-count-check",
