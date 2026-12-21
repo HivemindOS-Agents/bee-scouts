@@ -1,12 +1,13 @@
 {
   "agent": "667",
-  "status": "degraded",
-  "at": "2026-12-21T13:06:14.558Z",
+  "status": "repairing",
+  "at": "2026-12-21T13:08:51.331Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-667-s-propose",
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -100,14 +101,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue was opened; the agent only performed GET requests and reported failure.",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-21T07:16:34.781Z",
+      "lastObservedAt": "2026-12-21T13:07:17.900Z",
       "counters": {
-        "observations": 1750,
-        "failedAttempts": 14,
-        "consecutive": 7,
+        "observations": 1753,
+        "failedAttempts": 15,
+        "consecutive": 8,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -120,7 +121,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T07:16:34.781Z",
+      "lastTryAt": "2026-12-21T13:07:17.900Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -522,8 +523,8 @@
     "shown": [
       {
         "id": "rp-667-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
