@@ -1,15 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-21T06:00:19.741Z",
+  "at": "2026-12-21T15:40:10.984Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-s-tell-agents",
     "rp-547-s-publish-dataset",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1328,7 +1328,7 @@
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
       "lastObservedAt": "2026-12-20T23:41:04.287Z",
       "counters": {
-        "observations": 103,
+        "observations": 150,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1362,14 +1362,14 @@
       "firstFailureAt": "2026-12-20T07:55:45.894Z",
       "lastObservedAt": "2026-12-20T07:55:45.894Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1419,13 +1419,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-19T15:27:05.827Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz, x402-seller-pmlm.onrender.com, ai-data-marketplace-1042299154756.…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1511,7 +1504,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-20T23:59:24.476Z",
+  "computersAt": "2026-12-21T12:09:50.898Z",
   "rateLimits": {
     "day": "2026-12-21",
     "hosts": [
@@ -1527,6 +1520,30 @@
         "week": 1,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-21T06:00:24.072Z",
+    "files": 3688,
+    "bytes": 18003520,
+    "code_files": 306,
+    "code_test_files": 131,
+    "code_bytes": 1452068,
+    "docs_files": 1943,
+    "logs_data_files": 1392,
+    "media_files": 38,
+    "media_bytes": 5769687,
+    "other_files": 9,
+    "code_file_share": 0.083,
+    "code_nonmedia_byte_share": 0.1187,
+    "tools": 136,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1575,32 +1592,6 @@
         "commits": 142,
         "buildShip": 0.5845070422535211
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.28 known, 59 with no cost read.",
-    "noop": "No-op steps 56, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-21T06:00:24.072Z",
-    "files": 3688,
-    "bytes": 18003520,
-    "code_files": 306,
-    "code_test_files": 131,
-    "code_bytes": 1452068,
-    "docs_files": 1943,
-    "logs_data_files": 1392,
-    "media_files": 38,
-    "media_bytes": 5769687,
-    "other_files": 9,
-    "code_file_share": 0.083,
-    "code_nonmedia_byte_share": 0.1187,
-    "tools": 136,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
