@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-21T21:02:36.884Z",
+  "at": "2026-12-21T21:04:48.625Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -136,18 +136,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
-      "firstFailureAt": "2026-12-20T18:11:37.143Z",
-      "lastObservedAt": "2026-12-20T18:11:37.143Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: www.blockchainiq.co).",
+      "firstFailureAt": "2026-12-21T21:03:30.956Z",
+      "lastObservedAt": "2026-12-21T21:03:30.956Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -156,8 +156,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T18:11:37.143Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T18:11:37.143Z",
+      "lastTryAt": "2026-12-21T21:03:30.956Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T21:03:30.956Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -169,6 +169,13 @@
       "play": "pay-outside",
       "at": "2026-12-20T18:11:37.143Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-362-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-21T21:03:30.956Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: www.blockchainiq.co).",
       "filter": "hb141:no-fit"
     }
   ],
