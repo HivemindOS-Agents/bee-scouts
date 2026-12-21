@@ -1,12 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-21T04:43:36.228Z",
+  "at": "2026-12-21T04:59:52.157Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "rp-1071-t-percent-count-check",
-    "rp-1071-l-percent-count-check",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -74,47 +72,6 @@
       "cause_code": "publish-parked",
       "cause_class": "external",
       "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
-    },
-    {
-      "id": "rp-1071-l-llmd-component-version-gap",
-      "artifact": "llmd-component-version-gap",
-      "kind": "lab",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool llmd-component-version-gap is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#65), today · fresh until 2026-12-08 · checked once another operator re-runs it.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T19:11:15.242Z",
-      "lastObservedAt": "2026-12-02T01:16:52.560Z",
-      "counters": {
-        "observations": 28,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: re-run by #65 came back REPRODUCED at 55cb0f9",
-      "escalation": null,
-      "lastTryAt": "2026-12-02T01:16:52.560Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-02T01:16:52.560Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": "55cb0f9",
-        "ranAt": "2026-12-02T01:16:52.560Z"
-      },
-      "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
@@ -1641,26 +1598,37 @@
         "field": null,
         "seen": 112
       },
+      "originalAssertion": {
+        "sha256": "e3f5e355829d523567f3e2e9b7878bd856a7ac3bcec045017b47df4b0debb9b4",
+        "ranAt": "2026-12-21T04:59:51.994Z",
+        "passed": false
+      },
+      "testEditHold": {
+        "since": "2026-12-21T04:28:29.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-l-percent-count-check",
       "artifact": "percent-count-check",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool percent-count-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
-      "lastObservedAt": "2026-12-20T22:28:11.448Z",
+      "lastObservedAt": "2026-12-21T04:43:34.414Z",
       "counters": {
         "observations": 87,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1671,11 +1639,17 @@
         "at": "2026-12-21T04:27:33.544Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
       "escalation": null,
-      "lastTryAt": "2026-12-21T04:27:33.544Z",
+      "lastTryAt": "2026-12-21T04:43:34.414Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2026-12-21T04:43:34.414Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": null,
+        "ranAt": "2026-12-21T04:43:34.414Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -2010,13 +1984,8 @@
       },
       {
         "id": "rp-1071-t-percent-count-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-l-percent-count-check",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
