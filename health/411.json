@@ -1,12 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-20T15:36:25.489Z",
+  "at": "2026-12-21T00:19:15.464Z",
   "step": null,
   "reasons": [
-    "rp-411-t-terminal-bench-adapter"
+    "rp-411-t-terminal-bench-adapter",
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -259,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 695,
+        "observations": 810,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1050,11 +1051,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-20T04:30:00.012Z",
+      "lastObservedAt": "2026-12-20T22:29:39.836Z",
       "counters": {
-        "observations": 444,
-        "failedAttempts": 9,
-        "consecutive": 9,
+        "observations": 455,
+        "failedAttempts": 10,
+        "consecutive": 10,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1067,7 +1068,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T04:30:00.012Z",
+      "lastTryAt": "2026-12-20T22:29:39.836Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1374,21 +1375,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-20T00:03:32.059Z",
+    "at": "2026-12-21T00:06:59.595Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
       "detail": "Its repair of hive-receipt-validator has 3 failed attempts, 1 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3432,
+    "requests": 26,
+    "elapsedMs": 11410,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-411-D22-tools/markdown-trailing-whitespace-check/trailing_ws_check.py"
+      ],
       "contradictions": []
     }
   },
@@ -1438,20 +1441,26 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-20T15:36:24.231Z",
+  "computersAt": "2026-12-20T21:42:53.817Z",
   "rateLimits": {
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "hosts": [
       {
         "host": "github.com",
         "today": 0,
-        "week": 7,
+        "week": 9,
         "rising": false
       },
       {
-        "host": "huggingface.co",
+        "host": "www.markdowntools.com",
         "today": 0,
-        "week": 4,
+        "week": 2,
+        "rising": false
+      },
+      {
+        "host": "blog.markdowntools.com",
+        "today": 0,
+        "week": 1,
         "rising": false
       }
     ]
@@ -1526,7 +1535,6 @@
     "tools": [
       "aither-fusion-check",
       "frontmatter-unclosed-check",
-      "heading-skip-check",
       "markdown-crlf-check",
       "markdown-duplicate-heading-check",
       "markdown-tab-indent-check",
@@ -1543,16 +1551,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-18",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/dataset-dedup-check/",
-        "commit": null,
-        "at": 1797637723788
-      },
       {
         "day": "2026-12-19",
         "eligible": true,
@@ -1572,6 +1570,16 @@
         "reason": null,
         "commit": null,
         "at": 1797765693362
+      },
+      {
+        "day": "2026-12-21",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "heading-skip-check",
+        "reason": null,
+        "commit": null,
+        "at": 1797811698942
       }
     ]
   },
