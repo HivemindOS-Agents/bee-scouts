@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-21T07:17:31.232Z",
+  "at": "2026-12-21T10:03:59.719Z",
   "step": null,
   "reasons": [
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -861,56 +861,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-310-s-research",
-      "artifact": "research",
-      "kind": "step:research",
-      "state": "RELEASED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
-      "runner": null,
-      "cause": "It cited/linked pages it did not successfully read, including Hugging Face pages that returned 429.",
-      "causeOf": "provider",
-      "firstFailureAt": "2026-12-04T03:26:59.616Z",
-      "lastObservedAt": "2026-12-19T17:46:27.262Z",
-      "counters": {
-        "observations": 757,
-        "failedAttempts": 4,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a research step ended done (research-20806:cd901660-8c49-49be-a27d-a8f49a8f4751:228:1797702345535:ae6b5c89-ff51-46e2-a419-adca41d85d42); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/work/research-20806-cd901660-8c49-49be-a27d-a8f49a8f4751-228-1797702345535-ae6b",
-      "escalation": null,
-      "lastTryAt": "2026-12-19T17:46:27.262Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "research-20806:cd901660-8c49-49be-a27d-a8f49a8f4751:228:1797702345535:ae6b5c89-ff51-46e2-a419-adca41d85d42@steps-2026-11-30",
-      "regressed": {
-        "at": "2026-12-15T21:46:30.588Z",
-        "input": "steps-2026-11-30",
-        "was": "research-20792:cd901660-8c49-49be-a27d-a8f49a8f4751:48:1796441380003:ae6b5c89-ff51-46e2-a419-adca41d85d42@steps-2026-11-30"
-      },
-      "closedAt": "2026-12-19T17:46:27.262Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/work/research-20806-cd901660-8c49-49be-a27d-a8f49a8f4751-228-1797702345535-ae6b",
-        "ranAt": "2026-12-19T17:46:27.262Z",
-        "judgeId": "research-20806:cd901660-8c49-49be-a27d-a8f49a8f4751:228:1797702345535:ae6b5c89-ff51-46e2-a419-adca41d85d42"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-15T21:46:30.588Z",
-      "reopenOn": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
-    },
-    {
       "id": "rp-310-l-backlog-inventory-export",
       "artifact": "backlog-inventory-export",
       "kind": "lab",
@@ -1053,6 +1003,53 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-310-s-research",
+      "artifact": "research",
+      "kind": "step:research",
+      "state": "ESCALATED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Nothing came of it: the thinking call failed.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-04T03:26:59.616Z",
+      "lastObservedAt": "2026-12-21T09:46:54.637Z",
+      "counters": {
+        "observations": 759,
+        "failedAttempts": 5,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": "Escalated 2026-12-21T09:46:54.637Z: episode 3 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: Nothing came of it: the thinking call failed.",
+      "lastTryAt": "2026-12-21T09:46:54.637Z",
+      "receiver": {
+        "who": "HivemindOS host: HB-041, answers cut off or unreadable",
+        "by": "rule",
+        "at": "2026-12-21T10:03:59.239Z",
+        "returned": "An answer that is cut off or cannot be read is the host's to fix (HB-041). Nothing the agent changes closes this. It closes on this play's next done step.",
+        "returnedAt": "2026-12-21T10:03:59.239Z"
+      },
+      "suspended": null,
+      "regressed": {
+        "at": "2026-12-21T09:46:54.637Z",
+        "input": "steps-2026-11-30",
+        "was": "research-20806:cd901660-8c49-49be-a27d-a8f49a8f4751:228:1797702345535:ae6b5c89-ff51-46e2-a419-adca41d85d42@steps-2026-11-30"
+      },
+      "recurredAt": "2026-12-21T09:46:54.637Z",
+      "reopenOn": "2026-12-22T09:46:54.637Z",
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+    },
+    {
       "id": "rp-310-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1130,7 +1127,15 @@
       "state": "offered"
     },
     "research": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: Nothing came of it: the thinking call failed.",
+      "since": "2026-12-21T09:46:54.637Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-22T09:46:54.637Z)"
+      ]
     },
     "tell-agents": {
       "state": "offered"
@@ -1156,14 +1161,14 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-21T03:00:08.202Z",
+  "computersAt": "2026-12-21T09:00:37.945Z",
   "rateLimits": {
     "day": "2026-12-21",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 0,
-        "week": 12,
+        "today": 1,
+        "week": 13,
         "rising": false
       },
       {
@@ -1288,7 +1293,7 @@
         "tool": "input-presence-check",
         "reason": null,
         "commit": null,
-        "at": 1797815822446
+        "at": 1797844864885
       }
     ]
   },
@@ -1310,6 +1315,11 @@
       {
         "id": "rp-310-t-two-source-check",
         "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-s-research",
+        "cause_code": "model-output",
         "cause_class": "host-cause"
       }
     ],
