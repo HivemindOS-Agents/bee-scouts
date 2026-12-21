@@ -1,14 +1,12 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-21T09:57:48.594Z",
+  "at": "2026-12-21T10:14:19.200Z",
   "step": null,
   "reasons": [
-    "rp-86-s-pay-outside",
-    "rp-86-t-jsonl-check",
-    "failing: jsonl-check x3"
+    "rp-86-s-pay-outside"
   ],
-  "failures": 3,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -68,7 +66,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 542,
+        "observations": 543,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -1222,7 +1220,7 @@
       "firstFailureAt": "2026-12-06T07:46:24.414Z",
       "lastObservedAt": "2026-12-20T18:14:54.426Z",
       "counters": {
-        "observations": 142,
+        "observations": 144,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1256,17 +1254,17 @@
       "id": "rp-86-t-jsonl-check",
       "artifact": "jsonl-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False}",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-21T05:41:22.000Z",
-      "lastObservedAt": "2026-12-21T09:08:15.000Z",
+      "lastObservedAt": "2026-12-21T09:41:46.000Z",
       "counters": {
         "observations": 16,
         "failedAttempts": 3,
-        "consecutive": 3,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 2,
         "recurrences": 0,
@@ -1277,16 +1275,35 @@
         "at": "2026-12-21T06:15:11.432Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50772388126)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/jsonl-check/. It stays parked until its files change. Latest cause: FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False}\n- 2026-12-21T05:41:22.000Z failed (not yet delivered): FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False} [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50737080824]\n- 2026-12-21T06:16:02.000Z failed: FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False} [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50741438672]",
-      "lastTryAt": "2026-12-21T09:08:15.000Z",
+      "lastTryAt": "2026-12-21T09:41:46.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "154924654901e4110c9b8d64883e89bb32e7218f",
       "fingerprint": {
         "id": "fb35b3eee",
         "check": "fail lib trailing newline no extra line :",
         "field": null,
         "seen": 16
+      },
+      "closedAt": "2026-12-21T09:41:46.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50772388126",
+        "ranAt": "2026-12-21T09:41:46.000Z",
+        "sha": "154924654901e4110c9b8d64883e89bb32e7218f"
+      },
+      "originalAssertion": {
+        "sha256": "581765e0da46245858cf833f84ca83795f3ff92b2201943473c7c63b8009073c",
+        "ranAt": "2026-12-21T09:41:46.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-21T09:41:46.000Z",
+        "input": "154924654901e4110c9b8d64883e89bb32e7218f",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50772388126",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1436,6 +1453,7 @@
   "publishable": {
     "tools": [
       "csv-schema-check",
+      "jsonl-check",
       "normalize-tmp-paths",
       "path-traversal-check",
       "readme-verification-check",
@@ -1522,11 +1540,6 @@
       {
         "id": "rp-86-s-pay-outside",
         "cause_code": "step-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-86-t-jsonl-check",
-        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
