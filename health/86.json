@@ -1,10 +1,18 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-21T06:00:19.741Z",
-  "step": null,
+  "at": "2026-12-21T06:13:41.887Z",
+  "step": {
+    "id": "hl-86-t-bb30076a",
+    "kind": "selfTest",
+    "tool": "jsonl-check",
+    "play": "build",
+    "action": "Make the self-test of tools/jsonl-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-21T06:13:39.387Z"
+  },
   "reasons": [
-    "rp-86-s-pay-outside"
+    "rp-86-s-pay-outside",
+    "rp-86-t-jsonl-check"
   ],
   "failures": 1,
   "ignored": 0,
@@ -66,7 +74,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 523,
+        "observations": 524,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -1220,7 +1228,7 @@
       "firstFailureAt": "2026-12-06T07:46:24.414Z",
       "lastObservedAt": "2026-12-20T18:14:54.426Z",
       "counters": {
-        "observations": 104,
+        "observations": 106,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1249,6 +1257,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-86-t-jsonl-check",
+      "artifact": "jsonl-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False}",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-21T05:41:22.000Z",
+      "lastObservedAt": "2026-12-21T05:41:22.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-21T05:41:22.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fb35b3eee",
+        "check": "fail lib trailing newline no extra line :",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1324,7 +1373,24 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-21T00:06:08.608Z",
+  "computersAt": "2026-12-21T06:13:39.387Z",
+  "repo": {
+    "at": "2026-12-21T06:00:23.932Z",
+    "files": 1230,
+    "bytes": 5046298,
+    "code_files": 93,
+    "code_test_files": 39,
+    "code_bytes": 532555,
+    "docs_files": 571,
+    "logs_data_files": 546,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0756,
+    "code_nonmedia_byte_share": 0.1464,
+    "tools": 38,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-20: red · build + live ship 3%, under 50% · 29 commits",
     "flagged": true,
@@ -1371,26 +1437,7 @@
         "commits": 29,
         "buildShip": 0.034482758620689655
       }
-    ],
-    "cost": "Last 7 days: 34 steps, $0.00 known, 34 with no cost read.",
-    "noop": "No-op steps 24, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-21T06:00:23.932Z",
-    "files": 1230,
-    "bytes": 5046298,
-    "code_files": 93,
-    "code_test_files": 39,
-    "code_bytes": 532555,
-    "docs_files": 571,
-    "logs_data_files": 546,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0756,
-    "code_nonmedia_byte_share": 0.1464,
-    "tools": 38,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1481,6 +1528,11 @@
       {
         "id": "rp-86-s-pay-outside",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-86-t-jsonl-check",
+        "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
       }
     ],
