@@ -1,15 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-21T20:41:00.009Z",
+  "at": "2026-12-21T21:34:14.009Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 623,
+        "observations": 627,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 623
+        "seen": 627
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1621,7 +1621,7 @@
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
       "lastObservedAt": "2026-12-21T15:55:53.309Z",
       "counters": {
-        "observations": 132,
+        "observations": 136,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1651,18 +1651,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
-      "firstFailureAt": "2026-12-21T16:34:45.888Z",
-      "lastObservedAt": "2026-12-21T16:34:45.888Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
+      "firstFailureAt": "2026-12-21T21:32:53.374Z",
+      "lastObservedAt": "2026-12-21T21:32:53.374Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1671,8 +1671,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T16:34:45.888Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T16:34:45.888Z",
+      "lastTryAt": "2026-12-21T21:32:53.374Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T21:32:53.374Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1691,6 +1691,13 @@
       "play": "pay-outside",
       "at": "2026-12-21T16:34:45.888Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-21T21:32:53.374Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
       "filter": "hb141:no-fit"
     }
   ],
