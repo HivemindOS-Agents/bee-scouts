@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-21T23:14:12.287Z",
+  "at": "2026-12-21T23:16:49.401Z",
   "step": null,
   "reasons": [
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -148,7 +148,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-21T22:01:09.516Z",
       "counters": {
-        "observations": 3880,
+        "observations": 3881,
         "failedAttempts": 26,
         "consecutive": 26,
         "sameCause": 1,
@@ -288,7 +288,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1226,
+        "observations": 1227,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1221,6 +1221,44 @@
         "wd-864-D32-tools/"
       ],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "precondition_unmet",
+      "reason": "limit_used: its on-chain daily limit is used for today",
+      "reopenOn": [
+        "next UTC day",
+        "daily limit raised"
+      ]
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [],
