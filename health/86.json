@@ -1,13 +1,14 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-21T06:31:31.137Z",
+  "at": "2026-12-21T06:47:49.566Z",
   "step": null,
   "reasons": [
     "rp-86-s-pay-outside",
-    "rp-86-t-jsonl-check"
+    "rp-86-t-jsonl-check",
+    "failing: jsonl-check x2"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -67,7 +68,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 525,
+        "observations": 526,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -1221,7 +1222,7 @@
       "firstFailureAt": "2026-12-06T07:46:24.414Z",
       "lastObservedAt": "2026-12-20T18:14:54.426Z",
       "counters": {
-        "observations": 108,
+        "observations": 110,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1255,21 +1256,21 @@
       "id": "rp-86-t-jsonl-check",
       "artifact": "jsonl-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False}",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-21T05:41:22.000Z",
-      "lastObservedAt": "2026-12-21T05:41:22.000Z",
+      "lastObservedAt": "2026-12-21T06:16:02.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1277,17 +1278,17 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-21T06:15:11.432Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/jsonl-check/. It stays parked until its files change. Latest cause: FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False}\n- 2026-12-21T05:41:22.000Z failed (not yet delivered): FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False} [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50737080824]\n- 2026-12-21T06:16:02.000Z failed: FAIL lib trailing newline no extra line :: {'lines': 2, 'valid': 1, 'blank': 1, 'invalid': 1, 'ok': False} [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50741438672]",
+      "lastTryAt": "2026-12-21T06:16:02.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fb35b3eee",
         "check": "fail lib trailing newline no extra line :",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-22T06:16:02.000Z",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
