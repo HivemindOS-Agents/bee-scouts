@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-21T18:38:40.274Z",
+  "at": "2026-12-21T21:57:37.197Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -149,7 +149,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-21T13:57:32.031Z",
       "counters": {
-        "observations": 3875,
+        "observations": 3879,
         "failedAttempts": 25,
         "consecutive": 25,
         "sameCause": 1,
@@ -289,7 +289,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1221,
+        "observations": 1224,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1248,7 +1248,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "limit_used: its on-chain daily limit is used for today",
+      "reopenOn": [
+        "next UTC day",
+        "daily limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
