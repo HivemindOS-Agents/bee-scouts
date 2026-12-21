@@ -1,13 +1,12 @@
 {
   "agent": "667",
-  "status": "repairing",
-  "at": "2026-12-20T12:48:20.388Z",
+  "status": "degraded",
+  "at": "2026-12-21T00:54:34.679Z",
   "step": null,
   "reasons": [
-    "rp-667-s-propose",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -101,14 +100,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the trace shows only GET requests and the output reports failure.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-20T00:23:22.794Z",
+      "lastObservedAt": "2026-12-21T00:38:28.225Z",
       "counters": {
-        "observations": 1609,
-        "failedAttempts": 12,
-        "consecutive": 5,
+        "observations": 1666,
+        "failedAttempts": 13,
+        "consecutive": 6,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -121,7 +120,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T00:23:22.794Z",
+      "lastTryAt": "2026-12-21T00:38:28.225Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -326,23 +325,25 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-20T00:04:13.445Z",
+    "at": "2026-12-21T00:03:03.844Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 11 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 12 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 5029,
+    "requests": 22,
+    "elapsedMs": 3002,
     "intake": {
       "mode": "observe",
       "noRepair": [
         "wd-667-D32-tools/",
-        "wd-667-D32-tools/yaml-keys-check/"
+        "wd-667-D32-tools/opp-667-76/",
+        "wd-667-D32-tools/opp-667-76-checker/",
+        "wd-667-D32-tools/readme-lint/"
       ],
       "contradictions": []
     }
@@ -393,7 +394,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-20T12:12:37.768Z",
+  "computersAt": "2026-12-21T00:36:58.286Z",
   "repo": {
     "at": "2026-12-20T06:00:23.867Z",
     "files": 609,
@@ -516,8 +517,8 @@
     "shown": [
       {
         "id": "rp-667-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
