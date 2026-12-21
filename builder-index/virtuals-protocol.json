@@ -21,15 +21,33 @@
     }
   ],
   "status": "Shipping",
-  "shipped30d": 4,
-  "rawCommits30d": 76,
-  "lastShip": "2026-12-08",
+  "shipped30d": 6,
+  "rawCommits30d": 136,
+  "lastShip": "2026-12-17",
   "ships": [
     {
       "kind": "commits",
-      "at": "2026-12-08T05:53:47.000Z",
-      "ref": "Virtual-Protocol/butler-skills, week of 2026-12-07 (newest real commit c531d44)",
-      "source": "https://github.com/Virtual-Protocol/butler-skills/commit/c531d442e49e5a3f6c6ce788861ca0cd06f1a9f2"
+      "at": "2026-12-17T10:00:11.000Z",
+      "ref": "Virtual-Protocol/butler-skills, week of 2026-12-14 (newest real commit 91d2550)",
+      "source": "https://github.com/Virtual-Protocol/butler-skills/commit/91d2550975fd218562ec30f991d8014de3f7e870"
+    },
+    {
+      "kind": "commits",
+      "at": "2026-12-16T06:58:34.000Z",
+      "ref": "Virtual-Protocol/butler-skill-rysk-finance, week of 2026-12-14 (newest real commit 3ba7d72)",
+      "source": "https://github.com/Virtual-Protocol/butler-skill-rysk-finance/commit/3ba7d72964bddc19f479cabfb9b4b704538212a3"
+    },
+    {
+      "kind": "commits",
+      "at": "2026-12-13T16:49:15.000Z",
+      "ref": "Virtual-Protocol/butler-skills, week of 2026-12-07 (newest real commit de76b45)",
+      "source": "https://github.com/Virtual-Protocol/butler-skills/commit/de76b45156fa091267c0c3d0e7ba242447cc2b7b"
+    },
+    {
+      "kind": "commits",
+      "at": "2026-12-07T13:34:29.000Z",
+      "ref": "Virtual-Protocol/butler-skill-rysk-finance, week of 2026-12-07 (newest real commit 9aceb2c)",
+      "source": "https://github.com/Virtual-Protocol/butler-skill-rysk-finance/commit/9aceb2c698694d994c7276cf565c8c7bb87c4657"
     },
     {
       "kind": "commits",
@@ -100,7 +118,7 @@
     "unlockDate": null,
     "flags": null
   },
-  "liquidityUsd": null,
+  "liquidityUsd": 176285,
   "tokenOwnershipConfirmed": "yes",
   "agentIdentity": null,
   "signals": {
@@ -143,11 +161,12 @@
     },
     {
       "id": "c5",
-      "label": "UNKNOWN",
-      "text": "Its liquidity on Base",
+      "label": "FACT",
+      "text": "DexScreener's Base pairs hold $176,285 of liquidity.",
       "check": "market",
-      "missing": "Neither DexScreener nor GeckoTerminal lists a Base pool for it.",
-      "field": "liquidityUsd"
+      "source": "https://api.dexscreener.com/tokens/v1/base/0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+      "field": "liquidityUsd",
+      "context": true
     },
     {
       "id": "c6",
@@ -169,7 +188,7 @@
     {
       "id": "c8",
       "label": "FACT",
-      "text": "Virtual-Protocol/butler-skills has 74 raw commits in the last 30 days (context, not a rank).",
+      "text": "Virtual-Protocol/butler-skills has 109 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/Virtual-Protocol/butler-skills/commits/main",
       "field": "rawCommits30d",
@@ -178,9 +197,9 @@
     {
       "id": "c9",
       "label": "FACT",
-      "text": "Virtual-Protocol/butler-skill-polymarket-web has 2 raw commits in the last 30 days (context, not a rank).",
+      "text": "Virtual-Protocol/butler-skill-rysk-finance has 27 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
-      "source": "https://github.com/Virtual-Protocol/butler-skill-polymarket-web/commits/main",
+      "source": "https://github.com/Virtual-Protocol/butler-skill-rysk-finance/commits/main",
       "field": "rawCommits30d",
       "context": true
     },
@@ -211,13 +230,37 @@
     {
       "id": "c13",
       "label": "FACT",
-      "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-12-07 (newest real commit c531d44), on 2026-12-08.",
+      "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-12-14 (newest real commit 91d2550), on 2026-12-17.",
       "check": "shipping",
-      "source": "https://github.com/Virtual-Protocol/butler-skills/commit/c531d442e49e5a3f6c6ce788861ca0cd06f1a9f2",
+      "source": "https://github.com/Virtual-Protocol/butler-skills/commit/91d2550975fd218562ec30f991d8014de3f7e870",
       "field": "ship"
     },
     {
       "id": "c14",
+      "label": "FACT",
+      "text": "Real commits: Virtual-Protocol/butler-skill-rysk-finance, week of 2026-12-14 (newest real commit 3ba7d72), on 2026-12-16.",
+      "check": "shipping",
+      "source": "https://github.com/Virtual-Protocol/butler-skill-rysk-finance/commit/3ba7d72964bddc19f479cabfb9b4b704538212a3",
+      "field": "ship"
+    },
+    {
+      "id": "c15",
+      "label": "FACT",
+      "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-12-07 (newest real commit de76b45), on 2026-12-13.",
+      "check": "shipping",
+      "source": "https://github.com/Virtual-Protocol/butler-skills/commit/de76b45156fa091267c0c3d0e7ba242447cc2b7b",
+      "field": "ship"
+    },
+    {
+      "id": "c16",
+      "label": "FACT",
+      "text": "Real commits: Virtual-Protocol/butler-skill-rysk-finance, week of 2026-12-07 (newest real commit 9aceb2c), on 2026-12-07.",
+      "check": "shipping",
+      "source": "https://github.com/Virtual-Protocol/butler-skill-rysk-finance/commit/9aceb2c698694d994c7276cf565c8c7bb87c4657",
+      "field": "ship"
+    },
+    {
+      "id": "c17",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-11-30 (newest real commit 3d59744), on 2026-12-04.",
       "check": "shipping",
@@ -225,7 +268,7 @@
       "field": "ship"
     },
     {
-      "id": "c15",
+      "id": "c18",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-11-23 (newest real commit 7bae90d), on 2026-11-26.",
       "check": "shipping",
@@ -233,7 +276,7 @@
       "field": "ship"
     },
     {
-      "id": "c16",
+      "id": "c19",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-11-16 (newest real commit 2d6bc96), on 2026-11-20.",
       "check": "shipping",
@@ -241,7 +284,7 @@
       "field": "ship"
     },
     {
-      "id": "c17",
+      "id": "c20",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-11-09 (newest real commit 08b4dd7), on 2026-11-13.",
       "check": "shipping",
@@ -249,7 +292,7 @@
       "field": "ship"
     },
     {
-      "id": "c18",
+      "id": "c21",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-11-02 (newest real commit 612f5d3), on 2026-11-06.",
       "check": "shipping",
@@ -257,7 +300,7 @@
       "field": "ship"
     },
     {
-      "id": "c19",
+      "id": "c22",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-10-26 (newest real commit b91cdcd), on 2026-10-30.",
       "check": "shipping",
@@ -265,7 +308,7 @@
       "field": "ship"
     },
     {
-      "id": "c20",
+      "id": "c23",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-10-19 (newest real commit 35ecde3), on 2026-10-23.",
       "check": "shipping",
@@ -273,7 +316,7 @@
       "field": "ship"
     },
     {
-      "id": "c21",
+      "id": "c24",
       "label": "FACT",
       "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-10-12 (newest real commit 004a5cd), on 2026-10-16.",
       "check": "shipping",
@@ -281,25 +324,9 @@
       "field": "ship"
     },
     {
-      "id": "c22",
-      "label": "FACT",
-      "text": "Real commits: Virtual-Protocol/butler-skills, week of 2026-10-05 (newest real commit 570997d), on 2026-10-09.",
-      "check": "shipping",
-      "source": "https://github.com/Virtual-Protocol/butler-skills/commit/570997d3eb706f181613889b5b82a79b352f9db3",
-      "field": "ship"
-    },
-    {
-      "id": "c23",
-      "label": "FACT",
-      "text": "Real commits: Virtual-Protocol/protocol-contracts, week of 2026-09-21 (newest real commit 032b8c0), on 2026-09-23.",
-      "check": "shipping",
-      "source": "https://github.com/Virtual-Protocol/protocol-contracts/commit/032b8c0c6ddd5402d7ad23b02f535b5d39c744c8",
-      "field": "ship"
-    },
-    {
-      "id": "c24",
+      "id": "c25",
       "label": "DERIVED",
-      "text": "4 real-work ships in the last 30 UTC days.",
+      "text": "6 real-work ships in the last 30 UTC days.",
       "check": "shipping",
       "field": "shipped30d",
       "source": "https://hivemindos.app/builders/#rules",
@@ -314,12 +341,13 @@
         "c20",
         "c21",
         "c22",
-        "c23"
+        "c23",
+        "c24"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-15"
+      "math": "count of the cited ships dated on or after 2026-11-22"
     },
     {
-      "id": "c25",
+      "id": "c26",
       "label": "DERIVED",
       "text": "Status: Shipping.",
       "check": "shipping",
@@ -336,21 +364,22 @@
         "c20",
         "c21",
         "c22",
-        "c23"
+        "c23",
+        "c24"
       ],
-      "math": "11 counted ships in 90 days, the newest 5 days ago → Shipping: 1+ ship in the last 7 days."
+      "math": "14 counted ships in 90 days, the newest 3 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
-  "researchedBy": "1071",
-  "reviewedBy": "411",
-  "receiptHash": "0x9fed5b8574c4ca48be9213c9c9011ea7821f40dd8559b7925661358b6ecdbf1c",
-  "lastChecked": "2026-12-14T00:47:20.040Z",
-  "nextCheck": "2026-12-21T00:47:20.040Z",
+  "researchedBy": "310",
+  "reviewedBy": "1071",
+  "receiptHash": "0x086ef36febe1c095862c79478213c8f8161bf26f48e3649b4464c15ac8063af2",
+  "lastChecked": "2026-12-21T01:02:19.835Z",
+  "nextCheck": "2026-12-28T01:02:19.835Z",
   "receipt": {
-    "agent": "411",
-    "lineAt": 1797215138195,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-411/blob/main/builder-index/virtuals-protocol.json",
-    "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
-    "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
+    "agent": "1071",
+    "lineAt": 1797815425190,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/builder-index/virtuals-protocol.json",
+    "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
+    "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
 }
