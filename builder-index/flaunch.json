@@ -21,11 +21,29 @@
       "label": "FlaunchZap"
     }
   ],
-  "status": "Quiet",
-  "shipped30d": 0,
-  "rawCommits30d": 0,
-  "lastShip": "2026-10-21",
+  "status": "Shipping",
+  "shipped30d": 3,
+  "rawCommits30d": 31,
+  "lastShip": "2026-12-17",
   "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-12-17T22:10:40.000Z",
+      "ref": "flayerlabs/neo-runner, week of 2026-12-14 (newest real commit 6ce3c5e)",
+      "source": "https://github.com/flayerlabs/neo-runner/commit/6ce3c5e1ee927ba881b550b6b1a464f056ca98eb"
+    },
+    {
+      "kind": "release",
+      "at": "2026-12-16T07:06:10.000Z",
+      "ref": "flayerlabs/neo-runner v0.4.2",
+      "source": "https://github.com/flayerlabs/neo-runner/releases/tag/v0.4.2"
+    },
+    {
+      "kind": "release",
+      "at": "2026-12-15T23:29:46.000Z",
+      "ref": "flayerlabs/neo-runner v0.4.1",
+      "source": "https://github.com/flayerlabs/neo-runner/releases/tag/v0.4.1"
+    },
     {
       "kind": "commits",
       "at": "2026-10-21T15:45:56.000Z",
@@ -37,24 +55,6 @@
       "at": "2026-09-22T13:07:11.000Z",
       "ref": "flayerlabs/flaunch-sdk, week of 2026-09-21 (newest real commit 040f34a)",
       "source": "https://github.com/flayerlabs/flaunch-sdk/commit/040f34a9650a23477e6a7a28a07804030aefd805"
-    },
-    {
-      "kind": "changelog",
-      "at": "2026-09-22T00:00:00.000Z",
-      "ref": "flayerlabs/flaunch-sdk changelog: [0.17.1] - 2026-09-22",
-      "source": "https://github.com/flayerlabs/flaunch-sdk/blob/master/CHANGELOG.md"
-    },
-    {
-      "kind": "commits",
-      "at": "2026-09-17T14:33:28.000Z",
-      "ref": "flayerlabs/flaunch-sdk, week of 2026-09-14 (newest real commit c54ea49)",
-      "source": "https://github.com/flayerlabs/flaunch-sdk/commit/c54ea49bfb7a5dfded654847b373da34b41383d6"
-    },
-    {
-      "kind": "changelog",
-      "at": "2026-09-17T00:00:00.000Z",
-      "ref": "flayerlabs/flaunch-sdk changelog: [0.17.0] - 2026-09-17",
-      "source": "https://github.com/flayerlabs/flaunch-sdk/blob/master/CHANGELOG.md"
     }
   ],
   "contractVerified": true,
@@ -118,18 +118,18 @@
     {
       "id": "c6",
       "label": "FACT",
-      "text": "flayerlabs/flaunch-sdk has 0 raw commits in the last 30 days (context, not a rank).",
+      "text": "flayerlabs/neo-runner has 31 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
-      "source": "https://github.com/flayerlabs/flaunch-sdk/commits/master",
+      "source": "https://github.com/flayerlabs/neo-runner/commits/main",
       "field": "rawCommits30d",
       "context": true
     },
     {
       "id": "c7",
       "label": "FACT",
-      "text": "flayerlabs/flaunch-gitbook has 0 raw commits in the last 30 days (context, not a rank).",
+      "text": "flayerlabs/flaunch-sdk has 0 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
-      "source": "https://github.com/flayerlabs/flaunch-gitbook/commits/main",
+      "source": "https://github.com/flayerlabs/flaunch-sdk/commits/master",
       "field": "rawCommits30d",
       "context": true
     },
@@ -144,13 +144,37 @@
     {
       "id": "c9",
       "label": "FACT",
+      "text": "Real commits: flayerlabs/neo-runner, week of 2026-12-14 (newest real commit 6ce3c5e), on 2026-12-17.",
+      "check": "shipping",
+      "source": "https://github.com/flayerlabs/neo-runner/commit/6ce3c5e1ee927ba881b550b6b1a464f056ca98eb",
+      "field": "ship"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "Release: flayerlabs/neo-runner v0.4.2, on 2026-12-16.",
+      "check": "shipping",
+      "source": "https://github.com/flayerlabs/neo-runner/releases/tag/v0.4.2",
+      "field": "ship"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "Release: flayerlabs/neo-runner v0.4.1, on 2026-12-15.",
+      "check": "shipping",
+      "source": "https://github.com/flayerlabs/neo-runner/releases/tag/v0.4.1",
+      "field": "ship"
+    },
+    {
+      "id": "c12",
+      "label": "FACT",
       "text": "Real commits: flayerlabs/flaunch-sdk, week of 2026-10-19 (newest real commit aed2cdc), on 2026-10-21.",
       "check": "shipping",
       "source": "https://github.com/flayerlabs/flaunch-sdk/commit/aed2cdcd44efca025257d4463424d9d7181fc1c1",
       "field": "ship"
     },
     {
-      "id": "c10",
+      "id": "c13",
       "label": "FACT",
       "text": "Real commits: flayerlabs/flaunch-sdk, week of 2026-09-21 (newest real commit 040f34a), on 2026-09-22.",
       "check": "shipping",
@@ -158,33 +182,9 @@
       "field": "ship"
     },
     {
-      "id": "c11",
-      "label": "FACT",
-      "text": "Changelog entry: flayerlabs/flaunch-sdk changelog: [0.17.1] - 2026-09-22, on 2026-09-22.",
-      "check": "shipping",
-      "source": "https://github.com/flayerlabs/flaunch-sdk/blob/master/CHANGELOG.md",
-      "field": "ship"
-    },
-    {
-      "id": "c12",
-      "label": "FACT",
-      "text": "Real commits: flayerlabs/flaunch-sdk, week of 2026-09-14 (newest real commit c54ea49), on 2026-09-17.",
-      "check": "shipping",
-      "source": "https://github.com/flayerlabs/flaunch-sdk/commit/c54ea49bfb7a5dfded654847b373da34b41383d6",
-      "field": "ship"
-    },
-    {
-      "id": "c13",
-      "label": "FACT",
-      "text": "Changelog entry: flayerlabs/flaunch-sdk changelog: [0.17.0] - 2026-09-17, on 2026-09-17.",
-      "check": "shipping",
-      "source": "https://github.com/flayerlabs/flaunch-sdk/blob/master/CHANGELOG.md",
-      "field": "ship"
-    },
-    {
       "id": "c14",
       "label": "DERIVED",
-      "text": "0 real-work ships in the last 30 UTC days.",
+      "text": "3 real-work ships in the last 30 UTC days.",
       "check": "shipping",
       "field": "shipped30d",
       "source": "https://hivemindos.app/builders/#rules",
@@ -195,12 +195,12 @@
         "c12",
         "c13"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-15"
+      "math": "count of the cited ships dated on or after 2026-11-22"
     },
     {
       "id": "c15",
       "label": "DERIVED",
-      "text": "Status: Quiet.",
+      "text": "Status: Shipping.",
       "check": "shipping",
       "field": "status",
       "source": "https://hivemindos.app/builders/#rules",
@@ -211,19 +211,19 @@
         "c12",
         "c13"
       ],
-      "math": "5 counted ships in 90 days, the newest 53 days ago → Quiet: not Active, and the last ship was 30 to 90 days ago."
+      "math": "5 counted ships in 90 days, the newest 3 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
-  "researchedBy": "310",
-  "reviewedBy": "547",
-  "receiptHash": "0x6848823b589c262523f60b237c5e9f38d0c9fbfeab4eee207991273962282f56",
-  "lastChecked": "2026-12-14T01:17:19.879Z",
-  "nextCheck": "2026-12-21T01:17:19.879Z",
+  "researchedBy": "547",
+  "reviewedBy": "310",
+  "receiptHash": "0x319a42f68d00d59b42f37ae911a036b72d32221c6255550781ea8ab910c3de64",
+  "lastChecked": "2026-12-21T01:52:19.970Z",
+  "nextCheck": "2026-12-28T01:52:19.970Z",
   "receipt": {
-    "agent": "547",
-    "lineAt": 1797220709559,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/flaunch.json",
-    "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
-    "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
+    "agent": "310",
+    "lineAt": 1797818243469,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/builder-index/flaunch.json",
+    "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
+    "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
   }
 }
