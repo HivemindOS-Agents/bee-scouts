@@ -1,10 +1,9 @@
 {
   "agent": "362",
-  "status": "repairing",
-  "at": "2026-12-21T14:02:53.876Z",
+  "status": "degraded",
+  "at": "2026-12-21T14:20:20.389Z",
   "step": null,
   "reasons": [
-    "rp-362-t-lore-card",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -76,17 +75,17 @@
       "id": "rp-362-t-lore-card",
       "artifact": "lore-card",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
       "cause": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/bee-self-test/bee-self-test/work/tools/lore-card/sample_card.json'",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-21T13:13:02.000Z",
-      "lastObservedAt": "2026-12-21T13:13:02.000Z",
+      "lastObservedAt": "2026-12-21T13:47:08.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -97,16 +96,35 @@
         "at": "2026-12-21T13:46:31.792Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50814496306)",
       "escalation": null,
-      "lastTryAt": "2026-12-21T13:46:31.792Z",
+      "lastTryAt": "2026-12-21T13:47:08.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "875666d7afab8a3db18d21a73eb8120793bd6f15",
       "fingerprint": {
         "id": "f0def1007",
         "check": "filenotfounderror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-21T13:47:08.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50814496306",
+        "ranAt": "2026-12-21T13:47:08.000Z",
+        "sha": "875666d7afab8a3db18d21a73eb8120793bd6f15"
+      },
+      "originalAssertion": {
+        "sha256": "dc6003407a4bc4e539d7f601bd1b4c6ef8c0fb0ab4f48012613dadad9febef5e",
+        "ranAt": "2026-12-21T13:47:08.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-21T13:47:08.000Z",
+        "input": "875666d7afab8a3db18d21a73eb8120793bd6f15",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50814496306",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -242,6 +260,7 @@
   },
   "publishable": {
     "tools": [
+      "lore-card",
       "lore-draft",
       "meme-lore"
     ],
@@ -280,13 +299,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-362-t-lore-card",
-        "cause_code": "selftest-missing-input",
-        "cause_class": "defect"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
