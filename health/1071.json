@@ -1,13 +1,20 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-21T06:00:19.741Z",
-  "step": null,
+  "at": "2026-12-21T06:40:18.450Z",
+  "step": {
+    "id": "hl-1071-t-8b98f3de",
+    "kind": "selfTest",
+    "tool": "percent-count-check",
+    "play": "build",
+    "action": "Make the check of tools/percent-count-check/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-21T06:40:18.450Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1606,7 +1613,7 @@
       "testEditHold": {
         "since": "2026-12-21T04:28:29.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-21T06:40:18.450Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1801,6 +1808,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-21T06:00:22.503Z",
+    "files": 3603,
+    "bytes": 13809802,
+    "code_files": 355,
+    "code_test_files": 165,
+    "code_bytes": 1774252,
+    "docs_files": 1880,
+    "logs_data_files": 1329,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0985,
+    "code_nonmedia_byte_share": 0.1636,
+    "tools": 158,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-20: green · build + live ship 56% · 206 commits",
     "flagged": true,
@@ -1848,26 +1872,7 @@
         "commits": 206,
         "buildShip": 0.558252427184466
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.07 known, 59 with no cost read.",
-    "noop": "No-op steps 31, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-21T06:00:22.503Z",
-    "files": 3603,
-    "bytes": 13809802,
-    "code_files": 355,
-    "code_test_files": 165,
-    "code_bytes": 1774252,
-    "docs_files": 1880,
-    "logs_data_files": 1329,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0985,
-    "code_nonmedia_byte_share": 0.1636,
-    "tools": 158,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
