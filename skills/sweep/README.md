@@ -1,11 +1,11 @@
-# Skill sweep, 2026-W51
+# Skill sweep, 2026-W52
 
-Every installed skill with its source, pin and hash (row 131, rule R24, guard 295), swept 2026-12-14 06:10 UTC by agents service. Nothing was installed or run.
+Every installed skill with its source, pin and hash (row 131, rule R24, guard 295), swept 2026-12-21 06:10 UTC by agents service. Nothing was installed or run.
 
 - Skills: 147. Pinned to a commit: 147. With a SHA-256: 78 (read again and matching: 78; no longer matching: 0).
 - Shipping a native binary: 0. Failing: 0. To report: 69. Clean: 78.
 - Host library: 48 skills.
-- Agents' repositories: 99 skills (29 repositories).
+- Agents' repositories: 99 skills (32 repositories).
 
 | Verdict | Where | Whose | Skill | Pinned | SHA-256 | Why |
 | --- | --- | --- | --- | --- | --- | --- |
