@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-21T06:00:19.741Z",
+  "at": "2026-12-21T07:17:31.232Z",
   "step": null,
   "reasons": [
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1063,14 +1063,14 @@
       "firstFailureAt": "2026-12-20T10:14:24.268Z",
       "lastObservedAt": "2026-12-20T10:14:24.268Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1087,13 +1087,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-310-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-19T07:03:35.309Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: other; compared: horizonpulse.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-310-s-pay-outside",
       "play": "pay-outside",
@@ -1181,6 +1174,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-21T06:00:22.504Z",
+    "files": 1039,
+    "bytes": 3376543,
+    "code_files": 93,
+    "code_test_files": 36,
+    "code_bytes": 623992,
+    "docs_files": 426,
+    "logs_data_files": 513,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0895,
+    "code_nonmedia_byte_share": 0.1848,
+    "tools": 34,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-20: red · build + live ship 39%, under 50% · 110 commits",
     "flagged": true,
@@ -1228,26 +1238,7 @@
         "commits": 110,
         "buildShip": 0.39090909090909093
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.83 known, 56 with no cost read.",
-    "noop": "No-op steps 42, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-21T06:00:22.504Z",
-    "files": 1039,
-    "bytes": 3376543,
-    "code_files": 93,
-    "code_test_files": 36,
-    "code_bytes": 623992,
-    "docs_files": 426,
-    "logs_data_files": 513,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0895,
-    "code_nonmedia_byte_share": 0.1848,
-    "tools": 34,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
