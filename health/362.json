@@ -1,9 +1,17 @@
 {
   "agent": "362",
-  "status": "degraded",
-  "at": "2026-12-21T12:54:25.317Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-21T13:45:58.496Z",
+  "step": {
+    "id": "hl-362-t-33458d2f",
+    "kind": "selfTest",
+    "tool": "lore-card",
+    "play": "build",
+    "action": "Make the self-test of tools/lore-card/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-21T13:45:58.496Z"
+  },
   "reasons": [
+    "rp-362-t-lore-card",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -65,6 +73,47 @@
         "input": "2f5a1e081f51e5f0e817c9fa882a29cb94c59202",
         "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50796539159",
         "verdict": "closed"
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
+    },
+    {
+      "id": "rp-362-t-lore-card",
+      "artifact": "lore-card",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/bee-self-test/bee-self-test/work/tools/lore-card/sample_card.json'",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-21T13:13:02.000Z",
+      "lastObservedAt": "2026-12-21T13:13:02.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-21T13:13:02.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f0def1007",
+        "check": "filenotfounderror",
+        "field": null,
+        "seen": 1
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -230,7 +279,7 @@
         "tool": "meme-lore",
         "reason": null,
         "commit": null,
-        "at": 1797854650164
+        "at": 1797858721870
       }
     ]
   },
@@ -238,7 +287,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-362-t-lore-card",
+        "cause_code": "selftest-missing-input",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
