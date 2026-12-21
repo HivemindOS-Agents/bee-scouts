@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-21T00:23:18.482Z",
+  "at": "2026-12-21T06:00:19.741Z",
   "step": null,
   "reasons": [
     "rp-86-s-pay-outside"
@@ -66,7 +66,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 502,
+        "observations": 523,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -241,7 +241,7 @@
       },
       "originalAssertion": {
         "sha256": "3fff44a3382ba2d6fb602b8d64066c4de84bda292c92ff5c228ba00492b147c8",
-        "ranAt": "2026-12-10T14:34:28.000Z",
+        "ranAt": "2026-12-21T01:13:32.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -394,7 +394,7 @@
       },
       "originalAssertion": {
         "sha256": "8a144842cab4699304defd0eda0c9919d9ff684db60e38ba025149f25c6bbf36",
-        "ranAt": "2026-12-10T00:27:16.000Z",
+        "ranAt": "2026-12-21T00:07:47.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -446,7 +446,7 @@
       },
       "originalAssertion": {
         "sha256": "fb78f153f9f20923a31cdfebe62fcf1bf0d3ed21499b3e65af5e1ef16a4d9da3",
-        "ranAt": "2026-12-16T12:49:10.903Z",
+        "ranAt": "2026-12-21T03:27:46.000Z",
         "passed": false
       },
       "testEditHold": {
@@ -1220,7 +1220,7 @@
       "firstFailureAt": "2026-12-06T07:46:24.414Z",
       "lastObservedAt": "2026-12-20T18:14:54.426Z",
       "counters": {
-        "observations": 62,
+        "observations": 104,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1325,33 +1325,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-21T00:06:08.608Z",
-  "repo": {
-    "at": "2026-12-20T06:00:23.499Z",
-    "files": 1174,
-    "bytes": 4905752,
-    "code_files": 87,
-    "code_test_files": 36,
-    "code_bytes": 499673,
-    "docs_files": 549,
-    "logs_data_files": 518,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0741,
-    "code_nonmedia_byte_share": 0.1429,
-    "tools": 35,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-19: green · paused profile: 9 commits, repairs only · 9 commits",
-    "flagged": false,
+    "line": "Focus 2026-12-20: red · build + live ship 3%, under 50% · 29 commits",
+    "flagged": true,
     "days": [
-      {
-        "day": "2026-12-13",
-        "verdict": "RED",
-        "commits": 151,
-        "buildShip": 0.2251655629139073
-      },
       {
         "day": "2026-12-14",
         "verdict": "RED",
@@ -1387,20 +1364,43 @@
         "verdict": "GREEN",
         "commits": 9,
         "buildShip": null
+      },
+      {
+        "day": "2026-12-20",
+        "verdict": "RED",
+        "commits": 29,
+        "buildShip": 0.034482758620689655
       }
-    ]
+    ],
+    "cost": "Last 7 days: 34 steps, $0.00 known, 34 with no cost read.",
+    "noop": "No-op steps 24, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-21T06:00:23.932Z",
+    "files": 1230,
+    "bytes": 5046298,
+    "code_files": 93,
+    "code_test_files": 39,
+    "code_bytes": 532555,
+    "docs_files": 571,
+    "logs_data_files": 546,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0756,
+    "code_nonmedia_byte_share": 0.1464,
+    "tools": 38,
+    "problems": []
   },
   "publishable": {
     "tools": [
-      "failure-diff",
+      "csv-schema-check",
       "normalize-tmp-paths",
-      "presence-audit",
+      "path-traversal-check",
       "readme-verification-check",
       "self-test-inventory",
       "selftest-normalizer",
-      "status-json",
-      "temp-path-scan",
-      "workflow-sync-check"
+      "temp-path-scan"
     ],
     "rejectedPlans": 0
   },
@@ -1439,7 +1439,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797811593758
+        "at": 1797831631778
       }
     ]
   },
