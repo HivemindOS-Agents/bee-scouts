@@ -1,12 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-21T00:26:56.111Z",
+  "at": "2026-12-21T06:00:19.741Z",
   "step": null,
   "reasons": [
-    "rp-864-l-herdr5799-data-check"
+    "rp-864-l-herdr5799-data-check",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -192,14 +193,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue or pull request was opened; the agent reported its thinking call failed and made no proposal.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-19T13:28:12.528Z",
+      "lastObservedAt": "2026-12-21T00:30:37.984Z",
       "counters": {
-        "observations": 3653,
-        "failedAttempts": 23,
-        "consecutive": 23,
+        "observations": 3717,
+        "failedAttempts": 24,
+        "consecutive": 24,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -212,13 +213,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T13:28:12.528Z",
+      "lastTryAt": "2026-12-21T00:30:37.984Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-864-s-tell-agents",
@@ -337,7 +338,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1116,
+        "observations": 1149,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -978,7 +979,7 @@
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
       "lastObservedAt": "2026-12-21T00:02:14.931Z",
       "counters": {
-        "observations": 849,
+        "observations": 882,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1301,33 +1302,10 @@
   },
   "computers": [],
   "computersAt": "2026-12-21T00:02:14.141Z",
-  "repo": {
-    "at": "2026-12-20T06:00:23.430Z",
-    "files": 989,
-    "bytes": 3261265,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 408,
-    "logs_data_files": 497,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0779,
-    "code_nonmedia_byte_share": 0.1597,
-    "tools": 27,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-19: red · build + live ship 17%, under 50% · 75 commits · SF-9: 7 commits outside the step folder",
+    "line": "Focus 2026-12-20: green · build + live ship 50% · 118 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-13",
-        "verdict": "RED",
-        "commits": 139,
-        "buildShip": 0.2517985611510791
-      },
       {
         "day": "2026-12-14",
         "verdict": "RED",
@@ -1364,8 +1342,33 @@
         "commits": 75,
         "buildShip": 0.17333333333333334,
         "offFolder": 7
+      },
+      {
+        "day": "2026-12-20",
+        "verdict": "GREEN",
+        "commits": 118,
+        "buildShip": 0.5
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $1.71 known, 55 with no cost read.",
+    "noop": "No-op steps 16, 2473 tokens."
+  },
+  "repo": {
+    "at": "2026-12-21T06:00:22.336Z",
+    "files": 1023,
+    "bytes": 3357136,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 415,
+    "logs_data_files": 524,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0753,
+    "code_nonmedia_byte_share": 0.1551,
+    "tools": 27,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1428,7 +1431,7 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "host-record-gap",
+        "cause_code": "model-output",
         "cause_class": "host-cause"
       },
       {
