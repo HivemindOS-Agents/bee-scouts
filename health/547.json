@@ -1,15 +1,15 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-20T07:57:12.786Z",
+  "at": "2026-12-21T01:10:31.847Z",
   "step": null,
   "reasons": [
     "rp-547-t-final-newline-lint",
     "rp-547-s-tell-agents",
     "rp-547-s-publish-dataset",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -341,16 +341,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "provider",
+      "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-20T00:02:00.144Z",
+      "lastObservedAt": "2026-12-21T00:20:49.008Z",
       "counters": {
-        "observations": 717,
-        "failedAttempts": 13,
-        "consecutive": 13,
+        "observations": 718,
+        "failedAttempts": 14,
+        "consecutive": 14,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -363,13 +363,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T00:02:00.144Z",
+      "lastTryAt": "2026-12-21T00:20:49.008Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-547-l-crlf-lint",
@@ -1323,14 +1323,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The post did not go up; the only attempt was rejected with 409 and the agent reported no service took the post.",
+      "cause": "The post did not go up; the speak request returned 409.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
-      "lastObservedAt": "2026-12-19T23:09:09.986Z",
+      "lastObservedAt": "2026-12-20T23:41:04.287Z",
       "counters": {
-        "observations": 75,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 83,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1343,7 +1343,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-19T23:09:09.986Z",
+      "lastTryAt": "2026-12-20T23:41:04.287Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1362,14 +1362,14 @@
       "firstFailureAt": "2026-12-20T07:55:45.894Z",
       "lastObservedAt": "2026-12-20T07:55:45.894Z",
       "counters": {
-        "observations": 4,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 4
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1422,13 +1422,6 @@
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-19T01:00:57.274Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: search.cyberwarex.com, mpp-agent-data.fmf-x402.workers.dev, api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-wor…",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-19T15:27:05.827Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, horizonpulse.dev, apexfaucet.xyz, x402-seller-pmlm.onrender.com, ai-data-marketplace-1042299154756.…",
       "filter": "hb141:no-fit"
@@ -1464,21 +1457,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-20T00:00:45.340Z",
+    "at": "2026-12-21T00:16:04.542Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 8,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 12 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 13 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 2902,
+    "requests": 24,
+    "elapsedMs": 3747,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-547-D22-tools/line-length-lint/line_length.py"
+      ],
       "contradictions": []
     }
   },
@@ -1516,13 +1511,13 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-20T02:19:12.445Z",
+  "computersAt": "2026-12-20T23:59:24.476Z",
   "rateLimits": {
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "hosts": [
       {
         "host": "github.com",
-        "today": 1,
+        "today": 0,
         "week": 8,
         "rising": false
       },
@@ -1654,7 +1649,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797752276029
+        "at": 1797769575552
       }
     ]
   },
