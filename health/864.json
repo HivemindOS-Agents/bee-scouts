@@ -1,13 +1,12 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-21T21:57:37.197Z",
+  "status": "degraded",
+  "at": "2026-12-21T23:14:12.287Z",
   "step": null,
   "reasons": [
-    "rp-864-s-propose",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -144,14 +143,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue was opened; the trace shows only GET research requests and the final output reports failure.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-21T13:57:32.031Z",
+      "lastObservedAt": "2026-12-21T22:01:09.516Z",
       "counters": {
-        "observations": 3879,
-        "failedAttempts": 25,
-        "consecutive": 25,
+        "observations": 3880,
+        "failedAttempts": 26,
+        "consecutive": 26,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -164,7 +163,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T13:57:32.031Z",
+      "lastTryAt": "2026-12-21T22:01:09.516Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -289,7 +288,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1224,
+        "observations": 1226,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1224,44 +1223,6 @@
       "contradictions": []
     }
   },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
-    }
-  },
   "computers": [],
   "computersAt": "2026-12-21T18:23:38.971Z",
   "repo": {
@@ -1391,8 +1352,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
