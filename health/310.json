@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-21T10:03:59.719Z",
+  "at": "2026-12-21T17:24:47.426Z",
   "step": null,
   "reasons": [
     "11 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1014,7 +1014,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-21T09:46:54.637Z",
       "counters": {
-        "observations": 759,
+        "observations": 794,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1056,18 +1056,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, radarbg.com). x402-bazaar-rank.x402-bazaar-…",
-      "firstFailureAt": "2026-12-20T10:14:24.268Z",
-      "lastObservedAt": "2026-12-20T10:14:24.268Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, swishrjobs.com).",
+      "firstFailureAt": "2026-12-21T17:23:28.494Z",
+      "lastObservedAt": "2026-12-21T17:23:28.494Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1076,8 +1076,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T10:14:24.268Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T10:14:24.268Z",
+      "lastTryAt": "2026-12-21T17:23:28.494Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T17:23:28.494Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1096,6 +1096,13 @@
       "play": "pay-outside",
       "at": "2026-12-20T10:14:24.268Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, radarbg.com). x402-bazaar-rank.x402-bazaar-…",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-21T17:23:28.494Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, swishrjobs.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1161,7 +1168,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-21T09:00:37.945Z",
+  "computersAt": "2026-12-21T15:00:54.125Z",
   "rateLimits": {
     "day": "2026-12-21",
     "hosts": [
