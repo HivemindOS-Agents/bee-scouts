@@ -22,10 +22,16 @@
     }
   ],
   "status": "Shipping",
-  "shipped30d": 4,
-  "rawCommits30d": 12,
-  "lastShip": "2026-12-11",
+  "shipped30d": 3,
+  "rawCommits30d": 9,
+  "lastShip": "2026-12-14",
   "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-12-14T14:53:32.000Z",
+      "ref": "BankrBot/skills, week of 2026-12-14 (newest real commit d4869af)",
+      "source": "https://github.com/BankrBot/skills/commit/d4869af6abcf1d294f9d647a3270ec3777d43f78"
+    },
     {
       "kind": "commits",
       "at": "2026-12-11T18:02:23.000Z",
@@ -79,12 +85,6 @@
       "at": "2026-09-22T13:03:32.000Z",
       "ref": "BankrBot/skills, week of 2026-09-21 (newest real commit ce5f241)",
       "source": "https://github.com/BankrBot/skills/commit/ce5f241119e7eaf28789f0a272acefecb8acdbe5"
-    },
-    {
-      "kind": "commits",
-      "at": "2026-09-19T20:56:33.000Z",
-      "ref": "BankrBot/skills, week of 2026-09-14 (newest real commit 750b529)",
-      "source": "https://github.com/BankrBot/skills/commit/750b52995cb291bd7514ece9273829e2b74ff556"
     }
   ],
   "contractVerified": true,
@@ -95,7 +95,7 @@
     "unlockDate": null,
     "flags": null
   },
-  "liquidityUsd": null,
+  "liquidityUsd": 998106,
   "tokenOwnershipConfirmed": "yes",
   "agentIdentity": null,
   "signals": {
@@ -138,11 +138,12 @@
     },
     {
       "id": "c5",
-      "label": "UNKNOWN",
-      "text": "Its liquidity on Base",
+      "label": "FACT",
+      "text": "DexScreener's Base pairs hold $998,106 of liquidity.",
       "check": "market",
-      "missing": "Neither DexScreener nor GeckoTerminal lists a Base pool for it.",
-      "field": "liquidityUsd"
+      "source": "https://api.dexscreener.com/tokens/v1/base/0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
+      "field": "liquidityUsd",
+      "context": true
     },
     {
       "id": "c6",
@@ -155,7 +156,7 @@
     {
       "id": "c7",
       "label": "FACT",
-      "text": "BankrBot/skills has 8 raw commits in the last 30 days (context, not a rank).",
+      "text": "BankrBot/skills has 9 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/BankrBot/skills/commits/main",
       "field": "rawCommits30d",
@@ -164,7 +165,7 @@
     {
       "id": "c8",
       "label": "FACT",
-      "text": "BankrBot/launch-sdk has 4 raw commits in the last 30 days (context, not a rank).",
+      "text": "BankrBot/launch-sdk has 0 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/BankrBot/launch-sdk/commits/main",
       "field": "rawCommits30d",
@@ -197,13 +198,21 @@
     {
       "id": "c12",
       "label": "FACT",
+      "text": "Real commits: BankrBot/skills, week of 2026-12-14 (newest real commit d4869af), on 2026-12-14.",
+      "check": "shipping",
+      "source": "https://github.com/BankrBot/skills/commit/d4869af6abcf1d294f9d647a3270ec3777d43f78",
+      "field": "ship"
+    },
+    {
+      "id": "c13",
+      "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-12-07 (newest real commit 9f0d1ff), on 2026-12-11.",
       "check": "shipping",
       "source": "https://github.com/BankrBot/skills/commit/9f0d1ffafe3e2aa03a52dadfef348da9250de9db",
       "field": "ship"
     },
     {
-      "id": "c13",
+      "id": "c14",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-11-23 (newest real commit 3cd566d), on 2026-11-27.",
       "check": "shipping",
@@ -211,7 +220,7 @@
       "field": "ship"
     },
     {
-      "id": "c14",
+      "id": "c15",
       "label": "FACT",
       "text": "Real commits: BankrBot/launch-sdk, week of 2026-11-16 (newest real commit edd0f73), on 2026-11-21.",
       "check": "shipping",
@@ -219,7 +228,7 @@
       "field": "ship"
     },
     {
-      "id": "c15",
+      "id": "c16",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-11-16 (newest real commit 63a0688), on 2026-11-16.",
       "check": "shipping",
@@ -227,7 +236,7 @@
       "field": "ship"
     },
     {
-      "id": "c16",
+      "id": "c17",
       "label": "FACT",
       "text": "Real commits: BankrBot/launch-sdk, week of 2026-11-09 (newest real commit 5c3379c), on 2026-11-13.",
       "check": "shipping",
@@ -235,7 +244,7 @@
       "field": "ship"
     },
     {
-      "id": "c17",
+      "id": "c18",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-11-02 (newest real commit 059a1e8), on 2026-11-04.",
       "check": "shipping",
@@ -243,7 +252,7 @@
       "field": "ship"
     },
     {
-      "id": "c18",
+      "id": "c19",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-10-19 (newest real commit 7a06e93), on 2026-10-23.",
       "check": "shipping",
@@ -251,7 +260,7 @@
       "field": "ship"
     },
     {
-      "id": "c19",
+      "id": "c20",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-09-28 (newest real commit 345a413), on 2026-10-03.",
       "check": "shipping",
@@ -259,7 +268,7 @@
       "field": "ship"
     },
     {
-      "id": "c20",
+      "id": "c21",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-09-21 (newest real commit ce5f241), on 2026-09-22.",
       "check": "shipping",
@@ -267,17 +276,9 @@
       "field": "ship"
     },
     {
-      "id": "c21",
-      "label": "FACT",
-      "text": "Real commits: BankrBot/skills, week of 2026-09-14 (newest real commit 750b529), on 2026-09-19.",
-      "check": "shipping",
-      "source": "https://github.com/BankrBot/skills/commit/750b52995cb291bd7514ece9273829e2b74ff556",
-      "field": "ship"
-    },
-    {
       "id": "c22",
       "label": "DERIVED",
-      "text": "4 real-work ships in the last 30 UTC days.",
+      "text": "3 real-work ships in the last 30 UTC days.",
       "check": "shipping",
       "field": "shipped30d",
       "source": "https://hivemindos.app/builders/#rules",
@@ -293,7 +294,7 @@
         "c20",
         "c21"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-15"
+      "math": "count of the cited ships dated on or after 2026-11-22"
     },
     {
       "id": "c23",
@@ -314,18 +315,18 @@
         "c20",
         "c21"
       ],
-      "math": "10 counted ships in 90 days, the newest 2 days ago → Shipping: 1+ ship in the last 7 days."
+      "math": "10 counted ships in 90 days, the newest 6 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
-  "researchedBy": "632",
-  "reviewedBy": "411",
-  "receiptHash": "0x37d7c9a808017ebe98845e823cacea5d0ca727ed8d3999373d58c1c844cbb49f",
-  "lastChecked": "2026-12-14T01:02:19.819Z",
-  "nextCheck": "2026-12-21T01:02:19.819Z",
+  "researchedBy": "1071",
+  "reviewedBy": "310",
+  "receiptHash": "0x9b0ba4b9d88f059a7e3e5bc4a228a3829505e9e0a8979843c0729e2675525dd2",
+  "lastChecked": "2026-12-21T01:27:19.886Z",
+  "nextCheck": "2026-12-28T01:27:19.886Z",
   "receipt": {
-    "agent": "411",
-    "lineAt": 1797214224738,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-411/blob/main/builder-index/bankr.json",
+    "agent": "310",
+    "lineAt": 1797816805079,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/builder-index/bankr.json",
     "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
     "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
   }
