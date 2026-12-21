@@ -1,21 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-21T23:27:03.851Z",
-  "step": {
-    "id": "hl-547-t-2feee24d",
-    "kind": "selfTest",
-    "tool": "final-newline-lint",
-    "play": "build",
-    "action": "Make the check of tools/final-newline-lint/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-21T23:27:03.851Z"
-  },
+  "at": "2026-12-21T23:45:43.132Z",
+  "step": null,
   "reasons": [
     "rp-547-s-tell-agents",
     "rp-547-s-publish-dataset",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1287,7 +1280,7 @@
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
       "lastObservedAt": "2026-12-20T23:41:04.287Z",
       "counters": {
-        "observations": 185,
+        "observations": 186,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1331,13 +1324,13 @@
         "sameCauseRun": 2
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-21T23:27:56.423Z"
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-14T03:21:12.000Z",
+      "lastTryAt": "2026-12-21T23:27:56.423Z",
       "receiver": null,
       "suspended": null,
       "testEditHold": {
@@ -1615,16 +1608,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-17",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/fixed-string-search/",
-        "commit": null,
-        "at": 1797531016870
-      },
-      {
         "day": "2026-12-19",
         "eligible": true,
         "why": null,
@@ -1643,6 +1626,16 @@
         "reason": null,
         "commit": null,
         "at": 1797769575552
+      },
+      {
+        "day": "2026-12-21",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/final-newline-lint/",
+        "commit": null,
+        "at": 1797895656266
       }
     ]
   },
