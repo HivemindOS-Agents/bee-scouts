@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-21T06:13:41.887Z",
-  "step": {
-    "id": "hl-86-t-bb30076a",
-    "kind": "selfTest",
-    "tool": "jsonl-check",
-    "play": "build",
-    "action": "Make the self-test of tools/jsonl-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-21T06:13:39.387Z"
-  },
+  "at": "2026-12-21T06:31:31.137Z",
+  "step": null,
   "reasons": [
     "rp-86-s-pay-outside",
     "rp-86-t-jsonl-check"
@@ -74,7 +67,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-12T17:04:31.260Z",
       "counters": {
-        "observations": 524,
+        "observations": 525,
         "failedAttempts": 14,
         "consecutive": 14,
         "sameCause": 1,
@@ -1228,7 +1221,7 @@
       "firstFailureAt": "2026-12-06T07:46:24.414Z",
       "lastObservedAt": "2026-12-20T18:14:54.426Z",
       "counters": {
-        "observations": 106,
+        "observations": 108,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1279,13 +1272,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-21T06:15:11.432Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T05:41:22.000Z",
+      "lastTryAt": "2026-12-21T06:15:11.432Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1482,11 +1475,11 @@
         "day": "2026-12-21",
         "eligible": true,
         "why": null,
-        "state": "due",
+        "state": "skipped",
         "tool": null,
-        "reason": null,
+        "reason": "its health loop holds this step to tools/jsonl-check/",
         "commit": null,
-        "at": 1797831631778
+        "at": 1797833650506
       }
     ]
   },
