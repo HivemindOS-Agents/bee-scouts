@@ -1,7 +1,7 @@
 {
   "agent": "1071",
-  "status": "repairing",
-  "at": "2026-12-21T01:02:15.619Z",
+  "status": "paused",
+  "at": "2026-12-21T04:26:59.306Z",
   "step": {
     "id": "hl-1071-t-8833f3c5",
     "kind": "selfTest",
@@ -11,14 +11,12 @@
     "openedAt": "2026-12-20T04:21:46.097Z"
   },
   "reasons": [
-    "rp-1071-t-mass-rows",
-    "rp-1071-t-percent-count-check",
-    "rp-1071-l-percent-count-check",
+    "its step on percent-count-check has been open 24 h",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
   "ignored": 0,
-  "pausedAt": null,
+  "pausedAt": "2026-12-21T04:26:59.306Z",
   "ticket": null,
   "repairs": [
     {
@@ -1624,7 +1622,7 @@
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
       "lastObservedAt": "2026-12-20T03:50:43.000Z",
       "counters": {
-        "observations": 98,
+        "observations": 112,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1646,7 +1644,7 @@
         "id": "f6247963c",
         "check": "fail file count",
         "field": null,
-        "seen": 98
+        "seen": 112
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1665,7 +1663,7 @@
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
       "lastObservedAt": "2026-12-20T22:28:11.448Z",
       "counters": {
-        "observations": 72,
+        "observations": 86,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1921,6 +1919,48 @@
     "checked": 0,
     "byCapability": {}
   },
+  "pause": {
+    "pausedAt": "2026-12-21T04:26:59.306Z",
+    "held": {
+      "tool": "percent-count-check",
+      "play": "build"
+    },
+    "continues": [
+      {
+        "what": "its held step: build on tools/percent-count-check/",
+        "paths": [
+          "tools/percent-count-check/",
+          "progress/percent-count-check.md",
+          "LESSONS.md",
+          "notes/"
+        ],
+        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
+      },
+      {
+        "what": "an ask to another agent or a post about the held step",
+        "paths": [],
+        "why": "asking and posting change no file in its repository"
+      },
+      {
+        "what": "host writes",
+        "paths": [
+          "SELFTEST_OUTPUT.md",
+          "launch/LAUNCH-READINESS.json",
+          "repairs/",
+          "watchdog/",
+          "proofs/",
+          "logs/memory-reads/",
+          "logs/work/",
+          "logs/preflight/",
+          "health/",
+          "IDENTITY.md",
+          "IDENTITY.md.sig"
+        ],
+        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
+      }
+    ],
+    "repo": "https://github.com/HivemindOS-Agents/hivepunk-1071"
+  },
   "appWrap": {
     "days": [
       {
@@ -1957,8 +1997,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "paused",
+        "why": "it is paused"
+      }
+    ],
     "shown": [
       {
         "id": "rp-1071-t-skill-pin-checker",
