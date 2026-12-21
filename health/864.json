@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-21T06:00:19.741Z",
+  "at": "2026-12-21T06:54:49.254Z",
   "step": null,
   "reasons": [
     "rp-864-l-herdr5799-data-check",
@@ -198,7 +198,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-21T00:30:37.984Z",
       "counters": {
-        "observations": 3717,
+        "observations": 3731,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -338,7 +338,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1149,
+        "observations": 1156,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -977,9 +977,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
-      "lastObservedAt": "2026-12-21T00:02:14.931Z",
+      "lastObservedAt": "2026-12-21T06:03:55.506Z",
       "counters": {
-        "observations": 882,
+        "observations": 889,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1205,14 +1205,14 @@
       "firstFailureAt": "2026-12-20T07:12:10.620Z",
       "lastObservedAt": "2026-12-20T07:12:10.620Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1229,13 +1229,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-19T06:43:38.492Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best, vanbornlabs.com, denk.halowerk.com, detect.halowerk.com, api.xsi-ai.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-864-s-pay-outside",
       "play": "pay-outside",
@@ -1301,7 +1294,24 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-21T00:02:14.141Z",
+  "computersAt": "2026-12-21T06:03:54.704Z",
+  "repo": {
+    "at": "2026-12-21T06:00:22.336Z",
+    "files": 1023,
+    "bytes": 3357136,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 415,
+    "logs_data_files": 524,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0753,
+    "code_nonmedia_byte_share": 0.1551,
+    "tools": 27,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-20: green · build + live ship 50% · 118 commits",
     "flagged": true,
@@ -1349,26 +1359,7 @@
         "commits": 118,
         "buildShip": 0.5
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.71 known, 55 with no cost read.",
-    "noop": "No-op steps 16, 2473 tokens."
-  },
-  "repo": {
-    "at": "2026-12-21T06:00:22.336Z",
-    "files": 1023,
-    "bytes": 3357136,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 415,
-    "logs_data_files": 524,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0753,
-    "code_nonmedia_byte_share": 0.1551,
-    "tools": 27,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
