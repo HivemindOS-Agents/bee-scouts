@@ -1,10 +1,9 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-21T00:02:15.610Z",
+  "at": "2026-12-21T00:26:56.111Z",
   "step": null,
   "reasons": [
-    "rp-864-s-tell-agents",
     "rp-864-l-herdr5799-data-check"
   ],
   "failures": 2,
@@ -198,7 +197,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-19T13:28:12.528Z",
       "counters": {
-        "observations": 3651,
+        "observations": 3653,
         "failedAttempts": 23,
         "consecutive": 23,
         "sameCause": 1,
@@ -225,17 +224,17 @@
       "id": "rp-864-s-tell-agents",
       "artifact": "tell-agents",
       "kind": "step:tell-agents",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "The post did not go up, so no dataset link was announced.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T12:20:45.781Z",
-      "lastObservedAt": "2026-12-19T20:04:08.572Z",
+      "lastObservedAt": "2026-12-21T00:15:16.882Z",
       "counters": {
-        "observations": 5018,
+        "observations": 5028,
         "failedAttempts": 20,
-        "consecutive": 20,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -246,9 +245,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a tell-agents step ended done (own-share-20261221T001506Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-share-20261221T001506Z.judgement.json)",
       "escalation": "Parked after 2 failed steps of its tell-agents play in a row with the same cause (5 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work.\n- 2026-12-03T12:20:45.781Z failed (not yet delivered): The post did not go up; the only share attempt returned 409 and no public link was produced. [step:own-share-20261203T122039Z]\n- 2026-12-02T00:08:05.682Z failed (not yet delivered): The posting attempt failed with 409 and the trace contains no successful post; the only subsequent request was a GET of post 14155, which does not prove the agent created it or that it links the annou [step:own-share-20261202T000754Z]\n- 2026-12-03T18:41:26.204Z failed (not yet delivered): The post did not go up on 1F916 or Musebook. [step:own-share-20261203T184124Z]\n- 2026-12-04T19:33:08.524Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796412788524]\n- 2026-12-05T20:53:18.782Z failed (not yet delivered): No reason was recorded for this failure of its tell-agents play: its judge, its notes and its step record gave none. The gap is the host's record, not the agent's work. [note:1796503998782]\nEscalated 2026-12-06T21:09:42.869Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-19T20:04:08.572Z",
+      "lastTryAt": "2026-12-21T00:15:16.882Z",
       "receiver": {
         "who": "HivemindOS host: its step record",
         "by": "rule",
@@ -257,6 +256,15 @@
         "returnedAt": "2026-12-06T21:09:42.869Z"
       },
       "suspended": null,
+      "resolvedIn": "own-share-20261221T001506Z@steps-2026-11-30",
+      "closedAt": "2026-12-21T00:15:16.882Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-share-20261221T001506Z.judgement.json",
+        "ranAt": "2026-12-21T00:15:16.882Z",
+        "judgeId": "own-share-20261221T001506Z"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -329,7 +337,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1114,
+        "observations": 1116,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -968,9 +976,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-data-check is claimed (README: self-test passes) but its proof bundle at e4f5237: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T08:27:30.636Z",
-      "lastObservedAt": "2026-12-20T12:32:32.047Z",
+      "lastObservedAt": "2026-12-21T00:02:14.931Z",
       "counters": {
-        "observations": 847,
+        "observations": 849,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1252,6 +1260,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [
+        "wd-864-D2-undelivered:tell-agents",
         "wd-864-D32-tools/"
       ],
       "contradictions": []
@@ -1421,11 +1430,6 @@
         "id": "rp-864-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-864-s-tell-agents",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
