@@ -1,15 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-21T07:10:43.391Z",
+  "at": "2026-12-21T16:36:04.099Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 565,
+        "observations": 606,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 565
+        "seen": 606
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1616,14 +1616,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-27 · checked once another operator re-runs it.",
+      "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 1 day ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-21T03:36:32.469Z",
+      "lastObservedAt": "2026-12-21T15:55:53.309Z",
       "counters": {
-        "observations": 74,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 115,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1636,7 +1636,7 @@
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T15:10:15.616Z",
+      "lastTryAt": "2026-12-21T15:55:53.309Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1651,18 +1651,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, ai.libertatem.pro, api.aiskills402.com).",
-      "firstFailureAt": "2026-12-20T10:49:53.294Z",
-      "lastObservedAt": "2026-12-20T10:49:53.294Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
+      "firstFailureAt": "2026-12-21T16:34:45.888Z",
+      "lastObservedAt": "2026-12-21T16:34:45.888Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1671,8 +1671,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T10:49:53.294Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T10:49:53.294Z",
+      "lastTryAt": "2026-12-21T16:34:45.888Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T16:34:45.888Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1691,6 +1691,13 @@
       "play": "pay-outside",
       "at": "2026-12-20T10:49:53.294Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, ai.libertatem.pro, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-21T16:34:45.888Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1748,7 +1755,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-21T03:36:31.598Z",
+  "computersAt": "2026-12-21T15:55:52.314Z",
   "rateLimits": {
     "day": "2026-12-21",
     "hosts": [
@@ -1835,6 +1842,7 @@
       "flow-seq-lint",
       "frontmatter-flow-guard",
       "frontmatter-lint",
+      "hive-agent-manifest-check",
       "mt-frontmatter-lint",
       "todo-scan-632",
       "yaml-flow-cases-632"
@@ -1876,7 +1884,7 @@
         "tool": "hive-agent-manifest-check",
         "reason": null,
         "commit": null,
-        "at": 1797836084102
+        "at": 1797837117103
       }
     ]
   },
