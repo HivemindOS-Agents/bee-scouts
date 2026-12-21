@@ -1,9 +1,17 @@
 {
   "agent": "362",
-  "status": "degraded",
-  "at": "2026-12-21T09:30:37.221Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-21T12:03:46.459Z",
+  "step": {
+    "id": "hl-362-t-2da230b7",
+    "kind": "selfTest",
+    "tool": "lore-check",
+    "play": "build",
+    "action": "Make the self-test of tools/lore-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-21T12:03:46.459Z"
+  },
   "reasons": [
+    "rp-362-t-lore-check",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -11,6 +19,47 @@
   "pausedAt": null,
   "ticket": null,
   "repairs": [
+    {
+      "id": "rp-362-t-lore-check",
+      "artifact": "lore-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "re.PatternError: missing ), unterminated subpattern at position 0",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-21T11:31:12.000Z",
+      "lastObservedAt": "2026-12-21T11:31:12.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-21T11:31:12.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "ff9a13c05",
+        "check": "re.patternerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
+    },
     {
       "id": "rp-362-s-pay-outside",
       "artifact": "pay-outside",
@@ -139,7 +188,10 @@
     ]
   },
   "publishable": {
-    "tools": [],
+    "tools": [
+      "lore-draft",
+      "meme-lore"
+    ],
     "rejectedPlans": 0
   },
   "checkedServices": {
@@ -167,7 +219,7 @@
         "tool": "meme-lore",
         "reason": null,
         "commit": null,
-        "at": 1797844454859
+        "at": 1797852600472
       }
     ]
   },
@@ -175,7 +227,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-362-t-lore-check",
+        "cause_code": "selftest-missing-input",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
