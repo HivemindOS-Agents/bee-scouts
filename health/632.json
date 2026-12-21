@@ -1,15 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-20T22:19:16.903Z",
+  "at": "2026-12-21T06:35:54.544Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 526,
+        "observations": 563,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 526
+        "seen": 563
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1619,9 +1619,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-20T21:24:58.027Z",
+      "lastObservedAt": "2026-12-21T03:36:32.469Z",
       "counters": {
-        "observations": 35,
+        "observations": 72,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1703,18 +1703,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-20T00:15:47.251Z",
+    "at": "2026-12-21T00:04:00.953Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 8,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 19 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 26,
-    "elapsedMs": 3222,
+    "elapsedMs": 3806,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1755,22 +1755,33 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-20T21:24:57.155Z",
+  "computersAt": "2026-12-21T03:36:31.598Z",
+  "rateLimits": {
+    "day": "2026-12-21",
+    "hosts": [
+      {
+        "host": "huggingface.co",
+        "today": 4,
+        "week": 4,
+        "rising": true
+      }
+    ]
+  },
   "repo": {
-    "at": "2026-12-20T06:00:24.244Z",
-    "files": 3394,
-    "bytes": 17391337,
-    "code_files": 229,
-    "code_test_files": 94,
-    "code_bytes": 1290921,
-    "docs_files": 1779,
-    "logs_data_files": 1317,
+    "at": "2026-12-21T06:00:22.790Z",
+    "files": 3455,
+    "bytes": 17711429,
+    "code_files": 233,
+    "code_test_files": 96,
+    "code_bytes": 1305057,
+    "docs_files": 1804,
+    "logs_data_files": 1349,
     "media_files": 54,
     "media_bytes": 6384208,
     "other_files": 15,
-    "code_file_share": 0.0675,
-    "code_nonmedia_byte_share": 0.1173,
-    "tools": 90,
+    "code_file_share": 0.0674,
+    "code_nonmedia_byte_share": 0.1152,
+    "tools": 92,
     "problems": [
       "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
       "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
@@ -1778,15 +1789,9 @@
     ]
   },
   "focus": {
-    "line": "Focus 2026-12-19: red · build + live ship 17%, under 50% · 84 commits",
+    "line": "Focus 2026-12-20: red · build + live ship 42%, under 50% · 160 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-13",
-        "verdict": "RED",
-        "commits": 150,
-        "buildShip": 0.16666666666666666
-      },
       {
         "day": "2026-12-14",
         "verdict": "RED",
@@ -1822,6 +1827,12 @@
         "verdict": "RED",
         "commits": 84,
         "buildShip": 0.16666666666666666
+      },
+      {
+        "day": "2026-12-20",
+        "verdict": "RED",
+        "commits": 160,
+        "buildShip": 0.41875
       }
     ]
   },
@@ -1846,16 +1857,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-18",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/hardcoded-secret-scan/",
-        "commit": null,
-        "at": 1797630959460
-      },
-      {
         "day": "2026-12-19",
         "eligible": true,
         "why": null,
@@ -1874,6 +1875,16 @@
         "reason": null,
         "commit": null,
         "at": 1797781060381
+      },
+      {
+        "day": "2026-12-21",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1797834838339
       }
     ]
   },
