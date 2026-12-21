@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-21T18:23:39.729Z",
+  "at": "2026-12-21T18:38:40.274Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -149,7 +149,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-21T13:57:32.031Z",
       "counters": {
-        "observations": 3869,
+        "observations": 3875,
         "failedAttempts": 25,
         "consecutive": 25,
         "sameCause": 1,
@@ -289,7 +289,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1218,
+        "observations": 1221,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1158,18 +1158,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.mekler.ai, agent-data-tools.revmesh2074.workers.dev, api.xsi-ai.com, denk.halowerk.com, api.aiskills402.com).",
-      "firstFailureAt": "2026-12-20T07:12:10.620Z",
-      "lastObservedAt": "2026-12-20T07:12:10.620Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best).",
+      "firstFailureAt": "2026-12-21T18:37:25.486Z",
+      "lastObservedAt": "2026-12-21T18:37:25.486Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1178,8 +1178,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T07:12:10.620Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T07:12:10.620Z",
+      "lastTryAt": "2026-12-21T18:37:25.486Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T18:37:25.486Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1191,6 +1191,13 @@
       "play": "pay-outside",
       "at": "2026-12-20T07:12:10.620Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.mekler.ai, agent-data-tools.revmesh2074.workers.dev, api.xsi-ai.com, denk.halowerk.com, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-21T18:37:25.486Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best).",
       "filter": "hb141:no-fit"
     }
   ],
