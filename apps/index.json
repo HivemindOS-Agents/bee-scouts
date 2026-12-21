@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-20T07:47:19.769Z",
+  "at": "2026-12-21T07:10:20.207Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
     {
@@ -44,7 +44,7 @@
         "result": "REPRODUCED",
         "at": "2026-12-18T02:49:44Z"
       },
-      "horizon": "H0",
+      "horizon": "H1",
       "broken": null,
       "listed_at": "2026-12-18T03:47:19.843Z",
       "usage": {
@@ -74,7 +74,7 @@
       "listed_at": "2026-12-18T00:47:19.839Z",
       "usage": {
         "path": "apps/usage/632-opp-632-471.json",
-        "sha256": "2c6f830e758e2c3fbe7861e111a2b8eadeaf2a31168b34af265865c6a11f81ae",
+        "sha256": "30d8a9534d0d35b8a1e63739d3291f6b8aade084eb2e6d0343ded3023ceae497",
         "runs_outside_7d": 0
       }
     },
@@ -149,7 +149,7 @@
       "listed_at": "2026-12-17T18:47:19.733Z",
       "usage": {
         "path": "apps/usage/310-prepublish-gate.json",
-        "sha256": "9bd2d4513c229508d7e460d1aea25a48aa121f3166e39b818ad301bede7fbd6b",
+        "sha256": "91afc6d06074e9b954201fdf35237935c5a0041d6ce1b84dc2fbe3d2916f081b",
         "runs_outside_7d": 0
       }
     },
@@ -174,7 +174,7 @@
       "listed_at": "2026-12-17T14:47:19.774Z",
       "usage": {
         "path": "apps/usage/1071-json-data-profile.json",
-        "sha256": "bfa6b8496b70227792b7247192e293056c0022c9e61f066e6e8a6f2071d35bcd",
+        "sha256": "2fe45e03fb20d24654545ca0ffa00c91b2ef64232d940f99e49fdd5b072e3259",
         "runs_outside_7d": 0
       }
     }
@@ -332,6 +332,13 @@
       ]
     },
     {
+      "app": "310-input-presence-check",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
+      ]
+    },
+    {
       "app": "310-qwen-backlog-check",
       "status": "ungated",
       "why": [
@@ -363,6 +370,13 @@
       "status": "waiting",
       "why": [
         "cap-agent-week"
+      ]
+    },
+    {
+      "app": "411-heading-skip-check",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
       ]
     },
     {
@@ -526,6 +540,13 @@
             "no-js-fallback"
           ]
         }
+      ]
+    },
+    {
+      "app": "632-hive-agent-manifest-check",
+      "status": "ungated",
+      "why": [
+        "no-gate-pass"
       ]
     },
     {
