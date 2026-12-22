@@ -1,12 +1,10 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-22T10:58:54.216Z",
+  "status": "ok",
+  "at": "2026-12-22T11:15:31.704Z",
   "step": null,
-  "reasons": [
-    "rp-86-t-ini-check"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -193,66 +191,6 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-86-t-space-mcp-config-from-ref",
-      "artifact": "space-mcp-config-from-ref",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL 53. validate positive streamable",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T15:18:49.000Z",
-      "lastObservedAt": "2026-12-09T16:21:42.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-09T16:21:09.284Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205)",
-      "escalation": null,
-      "lastTryAt": "2026-12-09T16:21:42.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "2b3dbf87466ab9154b291416761ab0aa7f8b9c60",
-      "fingerprint": {
-        "id": "f825ef3bc",
-        "check": "fail #. validate positive streamable",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-09T16:21:42.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205",
-        "ranAt": "2026-12-09T16:21:42.000Z",
-        "sha": "2b3dbf87466ab9154b291416761ab0aa7f8b9c60"
-      },
-      "originalAssertion": {
-        "sha256": "b646c740bc3e988583cf203f45ccc59aa339db5950afa76a3544dac407b5d94e",
-        "ranAt": "2026-12-09T16:21:42.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-09T16:21:42.000Z",
-        "input": "2b3dbf87466ab9154b291416761ab0aa7f8b9c60",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48347942205",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-86-t-space-ref-batch",
@@ -1282,17 +1220,17 @@
       "id": "rp-86-t-ini-check",
       "artifact": "ini-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
       "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: configparser.DuplicateSectionError (ini_check.py:27); configparser.DuplicateOptionError (ini_check.py:30); configparser.MissingSectionHeaderError (ini_check.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T10:09:10.000Z",
-      "lastObservedAt": "2026-12-22T10:09:10.000Z",
+      "lastObservedAt": "2026-12-22T10:43:17.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1303,16 +1241,35 @@
         "at": "2026-12-22T10:42:42.601Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51037032122)",
       "escalation": null,
-      "lastTryAt": "2026-12-22T10:42:42.601Z",
+      "lastTryAt": "2026-12-22T10:43:17.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "3eafac47528aa4dd3027bd13ecbc48fc21146dc8",
       "fingerprint": {
         "id": "f921a6594",
         "check": "fail",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-22T10:43:17.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51037032122",
+        "ranAt": "2026-12-22T10:43:17.000Z",
+        "sha": "3eafac47528aa4dd3027bd13ecbc48fc21146dc8"
+      },
+      "originalAssertion": {
+        "sha256": "63cc5b5a9b7df262d9c3e0b4f87019f1a36eee06f3782cca3ba868a06045793a",
+        "ranAt": "2026-12-22T10:43:17.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-22T10:43:17.000Z",
+        "input": "3eafac47528aa4dd3027bd13ecbc48fc21146dc8",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51037032122",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -1505,6 +1462,7 @@
     "tools": [
       "csv-schema-check",
       "file-hash-check",
+      "ini-check",
       "json-check",
       "jsonl-check",
       "path-traversal-check",
@@ -1592,11 +1550,6 @@
         "id": "rp-86-t-csv-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-t-ini-check",
-        "cause_code": "selftest-missing-input",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
