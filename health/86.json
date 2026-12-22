@@ -1,15 +1,8 @@
 {
   "agent": "86",
   "status": "repairing",
-  "at": "2026-12-22T01:07:21.007Z",
-  "step": {
-    "id": "hl-86-t-20a7054e",
-    "kind": "selfTest",
-    "tool": "file-hash-check",
-    "play": "build",
-    "action": "Make the self-test of tools/file-hash-check/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-22T01:07:20.746Z"
-  },
+  "at": "2026-12-22T01:24:22.673Z",
+  "step": null,
   "reasons": [
     "rp-86-t-file-hash-check"
   ],
@@ -1253,13 +1246,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-22T01:08:01.478Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T00:35:10.000Z",
+      "lastTryAt": "2026-12-22T01:08:01.478Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1499,11 +1492,11 @@
         "day": "2026-12-22",
         "eligible": true,
         "why": null,
-        "state": "due",
+        "state": "skipped",
         "tool": null,
-        "reason": null,
+        "reason": "its health loop holds this step to tools/file-hash-check/",
         "commit": null,
-        "at": 1797899661176
+        "at": 1797901666839
       }
     ]
   },
