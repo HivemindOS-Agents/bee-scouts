@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-22T10:16:34.347Z",
+  "at": "2026-12-22T21:21:59.442Z",
   "step": null,
   "reasons": [
-    "10 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 10,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1014,7 +1014,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-21T09:46:54.637Z",
       "counters": {
-        "observations": 865,
+        "observations": 914,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1061,7 +1061,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-22T03:35:15.317Z",
       "counters": {
-        "observations": 31,
+        "observations": 80,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1091,18 +1091,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: swishrjobs.com).",
-      "firstFailureAt": "2026-12-21T19:43:51.799Z",
-      "lastObservedAt": "2026-12-21T19:43:51.799Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
+      "firstFailureAt": "2026-12-22T21:20:45.882Z",
+      "lastObservedAt": "2026-12-22T21:20:45.882Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1111,8 +1111,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T19:43:51.799Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T19:43:51.799Z",
+      "lastTryAt": "2026-12-22T21:20:45.882Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T21:20:45.882Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1131,6 +1131,13 @@
       "play": "pay-outside",
       "at": "2026-12-21T19:43:51.799Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: swishrjobs.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-22T21:20:45.882Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1192,7 +1199,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-22T09:23:42.962Z",
+  "computersAt": "2026-12-22T15:30:40.910Z",
   "rateLimits": {
     "day": "2026-12-22",
     "hosts": [
@@ -1287,7 +1294,8 @@
       "line-count-check",
       "trailing-space-check"
     ],
-    "rejectedPlans": 0
+    "rejectedPlans": 0,
+    "heldUntil": "2026-12-25T15:47:50.394Z"
   },
   "checkedServices": {
     "listRead": true,
