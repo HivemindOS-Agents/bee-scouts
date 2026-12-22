@@ -1,10 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-22T03:36:54.977Z",
+  "status": "degraded",
+  "at": "2026-12-22T03:53:58.933Z",
   "step": null,
   "reasons": [
-    "rp-310-s-propose",
     "13 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 13,
@@ -1015,7 +1014,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-21T09:46:54.637Z",
       "counters": {
-        "observations": 836,
+        "observations": 837,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1057,14 +1056,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the trace shows only GET requests and the final output reports the agent did not act.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-22T03:35:15.317Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 3,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1077,7 +1076,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T03:35:15.317Z",
+      "lastTryAt": "2026-12-22T01:16:21.501Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1371,8 +1370,8 @@
       },
       {
         "id": "rp-310-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
