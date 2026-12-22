@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-22T06:00:19.732Z",
+  "at": "2026-12-22T18:18:31.446Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -200,14 +200,14 @@
       "firstFailureAt": "2026-12-21T21:03:30.956Z",
       "lastObservedAt": "2026-12-21T21:03:30.956Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -224,13 +224,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-362-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-20T18:11:37.143Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-362-s-pay-outside",
       "play": "pay-outside",
@@ -293,27 +286,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-22T01:12:48.149Z",
-  "focus": {
-    "line": "Focus 2026-12-21: red · build + live ship 23%, under 50% · 97 commits",
-    "flagged": true,
-    "days": [
-      {
-        "day": "2026-12-20",
-        "verdict": "RED",
-        "commits": 35,
-        "buildShip": 0.14285714285714285
-      },
-      {
-        "day": "2026-12-21",
-        "verdict": "RED",
-        "commits": 97,
-        "buildShip": 0.2268041237113402
-      }
-    ],
-    "cost": "Last 7 days: 29 steps, $1.02 known, 24 with no cost read.",
-    "noop": "No-op steps 10, 0 tokens."
-  },
+  "computersAt": "2026-12-22T13:30:21.689Z",
   "repo": {
     "at": "2026-12-22T06:00:22.153Z",
     "files": 124,
@@ -330,6 +303,24 @@
     "code_nonmedia_byte_share": 0.1526,
     "tools": 6,
     "problems": []
+  },
+  "focus": {
+    "line": "Focus 2026-12-21: red · build + live ship 23%, under 50% · 97 commits",
+    "flagged": true,
+    "days": [
+      {
+        "day": "2026-12-20",
+        "verdict": "RED",
+        "commits": 35,
+        "buildShip": 0.14285714285714285
+      },
+      {
+        "day": "2026-12-21",
+        "verdict": "RED",
+        "commits": 97,
+        "buildShip": 0.2268041237113402
+      }
+    ]
   },
   "publishable": {
     "tools": [
