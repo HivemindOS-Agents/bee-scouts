@@ -1,20 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-21T12:55:37.433Z",
-  "step": {
-    "id": "hl-1071-t-8b98f3de",
-    "kind": "selfTest",
-    "tool": "percent-count-check",
-    "play": "build",
-    "action": "Make the check of tools/percent-count-check/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
-    "openedAt": "2026-12-21T12:55:37.433Z"
-  },
+  "at": "2026-12-22T00:28:29.055Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1669,9 +1662,9 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev, denk.halowerk.com).",
-      "firstFailureAt": "2026-12-20T06:42:24.585Z",
-      "lastObservedAt": "2026-12-20T06:42:24.585Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
+      "firstFailureAt": "2026-12-21T18:36:19.206Z",
+      "lastObservedAt": "2026-12-21T18:36:19.206Z",
       "counters": {
         "observations": 2,
         "failedAttempts": 0,
@@ -1689,8 +1682,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T06:42:24.585Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-22T06:42:24.585Z",
+      "lastTryAt": "2026-12-21T18:36:19.206Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T18:36:19.206Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1700,21 +1693,21 @@
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-19T18:45:16.130Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, sipiteno.com). agensi.opendata.best gave no price that matches its listing. No…",
+      "at": "2026-12-20T06:42:24.585Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev, denk.halowerk.com).",
       "filter": "hb141:no-fit"
     },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-20T06:42:24.585Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev, denk.halowerk.com).",
+      "at": "2026-12-21T18:36:19.206Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
       "filter": "hb141:no-fit"
     }
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-21T00:10:13.375Z",
+    "at": "2026-12-22T00:10:57.295Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 7,
@@ -1724,13 +1717,11 @@
       "detail": "Its repair of oak-release-check has 20 failed attempts, 10 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 26,
-    "elapsedMs": 4122,
+    "requests": 25,
+    "elapsedMs": 4618,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-1071-D22-tools/unique-lines-check/unique_lines.py",
-        "wd-1071-D22-tools/word-count-check/word_count.py",
         "wd-1071-D32-tools/"
       ],
       "contradictions": []
@@ -1789,9 +1780,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-21T10:56:18.165Z",
+  "computersAt": "2026-12-21T23:20:59.851Z",
   "rateLimits": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1891,16 +1882,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-19",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/whitespace-count-rows/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797723033334
-      },
-      {
         "day": "2026-12-20",
         "eligible": true,
         "why": null,
@@ -1919,6 +1900,16 @@
         "reason": null,
         "commit": null,
         "at": 1797839315976
+      },
+      {
+        "day": "2026-12-22",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/percent-count-check/",
+        "commit": null,
+        "at": 1797898304750
       }
     ]
   },
