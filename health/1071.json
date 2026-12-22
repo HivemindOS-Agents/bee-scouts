@@ -1,10 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T00:45:19.717Z",
-  "step": null,
+  "at": "2026-12-22T01:01:27.061Z",
+  "step": {
+    "id": "hl-1071-t-8833f3c5",
+    "kind": "selfTest",
+    "tool": "percent-count-check",
+    "play": "build",
+    "action": "Make the self-test of tools/percent-count-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-22T01:01:27.061Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
+    "failing: percent-count-check x2",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -1569,16 +1577,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL file count: expected 3, got 4",
+      "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
-      "lastObservedAt": "2026-12-20T03:50:43.000Z",
+      "lastObservedAt": "2026-12-22T00:30:08.000Z",
       "counters": {
-        "observations": 112,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 113,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1589,14 +1597,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T04:27:33.544Z",
+      "lastTryAt": "2026-12-22T00:30:08.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f6247963c",
-        "check": "fail file count",
+        "id": "f7662c293",
+        "check": "fail",
         "field": null,
-        "seen": 112
+        "seen": 1
       },
       "originalAssertion": {
         "sha256": "e3f5e355829d523567f3e2e9b7878bd856a7ac3bcec045017b47df4b0debb9b4",
