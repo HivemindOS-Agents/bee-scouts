@@ -1,13 +1,13 @@
 {
   "agent": "667",
   "status": "repairing",
-  "at": "2026-12-21T13:08:51.331Z",
+  "at": "2026-12-22T00:13:33.000Z",
   "step": null,
   "reasons": [
     "rp-667-s-propose",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -106,7 +106,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-21T13:07:17.900Z",
       "counters": {
-        "observations": 1753,
+        "observations": 1900,
         "failedAttempts": 15,
         "consecutive": 8,
         "sameCause": 1,
@@ -326,25 +326,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-21T00:03:03.844Z",
+    "at": "2026-12-22T00:13:23.815Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 10,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 12 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 22,
-    "elapsedMs": 3002,
+    "elapsedMs": 4226,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-667-D32-tools/",
-        "wd-667-D32-tools/opp-667-76/",
-        "wd-667-D32-tools/opp-667-76-checker/",
-        "wd-667-D32-tools/readme-lint/"
+        "wd-667-D22-tools/opp-667-76-checker/checker.py",
+        "wd-667-D32-tools/card/"
       ],
       "contradictions": []
     }
@@ -373,12 +371,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -400,7 +393,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-21T12:50:08.912Z",
+  "computersAt": "2026-12-21T18:59:31.651Z",
   "repo": {
     "at": "2026-12-21T06:00:22.894Z",
     "files": 637,
