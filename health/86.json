@@ -1,12 +1,10 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-22T14:23:42.818Z",
+  "status": "ok",
+  "at": "2026-12-22T14:40:42.201Z",
   "step": null,
-  "reasons": [
-    "rp-86-t-tsv-check"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -292,47 +290,6 @@
         "kind": "other",
         "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-86/prf-86-presence-audit-77de645.json",
         "ranAt": "2026-12-15T02:03:15.162Z"
-      },
-      "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-86-l-workflow-sync-check",
-      "artifact": "workflow-sync-check",
-      "kind": "lab",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool workflow-sync-check is claimed (README: self-test passes) but its proof bundle at d93840d: could not re-run · #864 could not make its re-run on 2026-12-11.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-11T04:32:47.907Z",
-      "lastObservedAt": "2026-12-11T10:48:40.743Z",
-      "counters": {
-        "observations": 14,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
-      "escalation": null,
-      "lastTryAt": "2026-12-11T10:48:40.743Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-11T10:48:40.743Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": null,
-        "ranAt": "2026-12-11T10:48:40.743Z"
       },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
@@ -1301,17 +1258,17 @@
       "id": "rp-86-t-tsv-check",
       "artifact": "tsv-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "AssertionError: main valid summary",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T13:34:33.000Z",
-      "lastObservedAt": "2026-12-22T13:34:33.000Z",
+      "lastObservedAt": "2026-12-22T14:08:15.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1322,16 +1279,35 @@
         "at": "2026-12-22T14:07:26.797Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51077793313)",
       "escalation": null,
-      "lastTryAt": "2026-12-22T14:07:26.797Z",
+      "lastTryAt": "2026-12-22T14:08:15.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "fded0c9a20722253931c6cd775d0d6c7d7889fcb",
       "fingerprint": {
         "id": "fe5a7dcff",
         "check": "assertionerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-22T14:08:15.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51077793313",
+        "ranAt": "2026-12-22T14:08:15.000Z",
+        "sha": "fded0c9a20722253931c6cd775d0d6c7d7889fcb"
+      },
+      "originalAssertion": {
+        "sha256": "8fe150a7f4fd14dfea4d3a8b89be36ed12f462889e8bee057ffcfc44456d5a61",
+        "ranAt": "2026-12-22T14:08:15.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-22T14:08:15.000Z",
+        "input": "fded0c9a20722253931c6cd775d0d6c7d7889fcb",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51077793313",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1529,6 +1505,7 @@
       "json-check",
       "jsonl-check",
       "toml-check",
+      "tsv-check",
       "utf8-check",
       "xml-check"
     ],
@@ -1612,11 +1589,6 @@
         "id": "rp-86-t-csv-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-t-tsv-check",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
