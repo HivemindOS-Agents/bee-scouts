@@ -1,15 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-22T16:44:49.986Z",
+  "at": "2026-12-22T18:35:39.655Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 712,
+        "observations": 722,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 712
+        "seen": 722
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1619,9 +1619,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 2 days ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-22T10:31:40.909Z",
+      "lastObservedAt": "2026-12-22T16:44:49.411Z",
       "counters": {
-        "observations": 221,
+        "observations": 231,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1651,18 +1651,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
-      "firstFailureAt": "2026-12-21T21:32:53.374Z",
-      "lastObservedAt": "2026-12-21T21:32:53.374Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, redwoodagentsupply.com, api.aiskills402.com, x402-agent-tools.nerolabs.workers.dev).",
+      "firstFailureAt": "2026-12-22T18:33:44.045Z",
+      "lastObservedAt": "2026-12-22T18:33:44.045Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1671,8 +1671,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T21:32:53.374Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T21:32:53.374Z",
+      "lastTryAt": "2026-12-22T18:33:44.045Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T18:33:44.045Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1691,6 +1691,13 @@
       "play": "pay-outside",
       "at": "2026-12-21T21:32:53.374Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402.freeq.one).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-22T18:33:44.045Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, redwoodagentsupply.com, api.aiskills402.com, x402-agent-tools.nerolabs.workers.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1853,7 +1860,8 @@
       "todo-scan-632",
       "yaml-flow-cases-632"
     ],
-    "rejectedPlans": 0
+    "rejectedPlans": 0,
+    "heldUntil": "2026-12-25T18:31:45.693Z"
   },
   "checkedServices": {
     "listRead": true,
