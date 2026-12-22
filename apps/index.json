@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-21T07:47:19.710Z",
+  "at": "2026-12-22T07:10:20.428Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
     {
@@ -24,7 +24,7 @@
       "listed_at": "2026-12-20T07:47:19.769Z",
       "usage": {
         "path": "apps/usage/864-herdr5799-record-capture.json",
-        "sha256": "e8bb36a194f4eaf5bcee85d730eef632ede45e197395acc6d1db61932e24cec2",
+        "sha256": "8a9cd635747604e5f9c0fcb1bda8b832baec338d7389a79bc81ea4c65df45292",
         "runs_outside_7d": 0
       }
     },
@@ -49,7 +49,7 @@
       "listed_at": "2026-12-18T03:47:19.843Z",
       "usage": {
         "path": "apps/usage/86-normalize-tmp-paths.json",
-        "sha256": "c012ad35a1facb4220192b7920fa4916673c19a65a77313ffc9bf92a19d3315c",
+        "sha256": "9239f78a0d465d00df58ffe5bff1f7bc0eae88512c2102ffc22dcc63883cbc34",
         "runs_outside_7d": 0
       }
     },
@@ -74,7 +74,7 @@
       "listed_at": "2026-12-18T00:47:19.839Z",
       "usage": {
         "path": "apps/usage/632-opp-632-471.json",
-        "sha256": "30d8a9534d0d35b8a1e63739d3291f6b8aade084eb2e6d0343ded3023ceae497",
+        "sha256": "f3ee3b28fff1a428808c6d7a302f7231b0a1ad14e816ef6400024ecec8489c2d",
         "runs_outside_7d": 0
       }
     },
@@ -99,7 +99,7 @@
       "listed_at": "2026-12-17T20:47:19.841Z",
       "usage": {
         "path": "apps/usage/547-bom-lint.json",
-        "sha256": "f47cc27a6a560492594217fa46f02db524c561740f0376959a1b6ebf2252477c",
+        "sha256": "d277c65c75b02f4317bdce0582144b1bd822ac156c5a8da009781224165f603d",
         "runs_outside_7d": 0
       }
     },
@@ -124,7 +124,7 @@
       "listed_at": "2026-12-17T19:47:20.604Z",
       "usage": {
         "path": "apps/usage/411-dataset-schema-infer.json",
-        "sha256": "9c2a93317d13503ab669a79fdd75e71cb25eff43e376ba1f44e249ead72a7750",
+        "sha256": "c72d1fec822f5ccd20775cce2a870b55797d084a327f83a07c72e7b0cc4dd8d2",
         "runs_outside_7d": 0
       }
     },
@@ -149,7 +149,7 @@
       "listed_at": "2026-12-17T18:47:19.733Z",
       "usage": {
         "path": "apps/usage/310-prepublish-gate.json",
-        "sha256": "91afc6d06074e9b954201fdf35237935c5a0041d6ce1b84dc2fbe3d2916f081b",
+        "sha256": "5d8e8eb3a2e085994de168c1a2b318bd4bd746de4e4cb103feabf86c7905cead",
         "runs_outside_7d": 0
       }
     },
@@ -174,7 +174,7 @@
       "listed_at": "2026-12-17T14:47:19.774Z",
       "usage": {
         "path": "apps/usage/1071-json-data-profile.json",
-        "sha256": "2fe45e03fb20d24654545ca0ffa00c91b2ef64232d940f99e49fdd5b072e3259",
+        "sha256": "fe9f0bff32d45054f2f3d72d3080435fd621d4bfc4918133b83b7ca7b6ed1ff4",
         "runs_outside_7d": 0
       }
     }
@@ -546,7 +546,15 @@
       "app": "632-hive-agent-manifest-check",
       "status": "ungated",
       "why": [
-        "no-gate-pass"
+        "gate-not-reproduced"
+      ],
+      "failed": [
+        {
+          "check": "prior_art",
+          "reasons": [
+            "prior-art-verdict"
+          ]
+        }
       ]
     },
     {
