@@ -1,10 +1,10 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-22T14:40:42.201Z",
+  "at": "2026-12-22T19:45:09.277Z",
   "step": null,
   "reasons": [],
-  "failures": 0,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1078,9 +1078,9 @@
         "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
+      "cause_code": "selftest-offline-list",
       "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_line": "The tool uses something outside the offline list."
     },
     {
       "id": "rp-86-t-csv-check",
@@ -1190,9 +1190,9 @@
         "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "selftest-missing-input",
+      "cause_code": "selftest-offline-list",
       "cause_class": "defect",
-      "cause_line": "A self-test could not find a file or input it needs."
+      "cause_line": "The tool uses something outside the offline list."
     },
     {
       "id": "rp-86-t-env-check",
@@ -1321,18 +1321,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev).",
-      "firstFailureAt": "2026-12-22T00:32:17.637Z",
-      "lastObservedAt": "2026-12-22T00:32:17.637Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
+      "firstFailureAt": "2026-12-22T19:43:49.195Z",
+      "lastObservedAt": "2026-12-22T19:43:49.195Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1341,8 +1341,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T00:32:17.637Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T00:32:17.637Z",
+      "lastTryAt": "2026-12-22T19:43:49.195Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T19:43:49.195Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1361,6 +1361,13 @@
       "play": "pay-outside",
       "at": "2026-12-22T00:32:17.637Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-86-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-22T19:43:49.195Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1430,7 +1437,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-22T12:40:48.455Z",
+  "computersAt": "2026-12-22T18:52:55.343Z",
   "repo": {
     "at": "2026-12-22T06:00:24.102Z",
     "files": 1290,
@@ -1504,6 +1511,7 @@
       "ini-check",
       "json-check",
       "jsonl-check",
+      "slug-check",
       "toml-check",
       "tsv-check",
       "utf8-check",
@@ -1546,7 +1554,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/tsv-check/",
         "commit": null,
-        "at": 1797948435626
+        "at": 1797961439623
       }
     ]
   },
