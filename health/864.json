@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-21T23:49:00.820Z",
+  "at": "2026-12-22T00:06:13.995Z",
   "step": null,
   "reasons": [
     "12 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -148,7 +148,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-21T22:01:09.516Z",
       "counters": {
-        "observations": 3885,
+        "observations": 3888,
         "failedAttempts": 26,
         "consecutive": 26,
         "sameCause": 1,
@@ -288,7 +288,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1231,
+        "observations": 1234,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1202,24 +1202,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-21T00:02:06.464Z",
+    "at": "2026-12-22T00:06:07.125Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 6,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 23 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 26 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3037,
+    "elapsedMs": 3209,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-864-D2-undelivered:tell-agents",
-        "wd-864-D32-tools/"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1247,12 +1244,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
