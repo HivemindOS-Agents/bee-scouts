@@ -1,20 +1,28 @@
 {
-  "at": "2026-12-21T06:00:19.741Z",
-  "line": "Open repairs over 24 h: #21 1 (oldest 229 h, 1 with no attempt in 24 h) · #86 7 (oldest 432 h, 6 with no attempt in 24 h) · #310 3 (oldest 330 h) · #411 8 (oldest 401 h, 7 with no attempt in 24 h) · #547 10 (oldest 535 h, 8 with no attempt in 24 h) · #667 1 (oldest 821 h) · #864 6 (oldest 447 h, 5 with no attempt in 24 h) · #1071 12 (oldest 440 h, 11 with no attempt in 24 h).",
+  "at": "2026-12-22T06:00:19.732Z",
+  "line": "Open repairs over 24 h: #21 1 (oldest 253 h, 1 with no attempt in 24 h) · #86 6 (oldest 456 h, 5 with no attempt in 24 h) · #310 4 (oldest 434 h) · #411 8 (oldest 425 h, 7 with no attempt in 24 h) · #547 10 (oldest 559 h, 7 with no attempt in 24 h) · #667 1 (oldest 845 h) · #864 5 (oldest 471 h) · #1071 13 (oldest 464 h, 11 with no attempt in 24 h).",
   "rows": [
+    {
+      "agent": "667",
+      "id": "rp-667-s-propose",
+      "cause_code": "step-failed",
+      "hours": 845,
+      "lastTryAt": "2026-12-21T13:07:17.900Z",
+      "alarm": false
+    },
     {
       "agent": "86",
       "id": "rp-86-s-propose",
-      "cause_code": "model-output",
-      "hours": 432,
-      "lastTryAt": "2026-12-12T17:04:31.260Z",
-      "alarm": true
+      "cause_code": "host-record-gap",
+      "hours": 456,
+      "lastTryAt": "2026-12-22T00:15:05.178Z",
+      "alarm": false
     },
     {
       "agent": "86",
       "id": "rp-86-t-hf-space-mcp-config",
       "cause_code": "test-edit-green",
-      "hours": 391,
+      "hours": 415,
       "lastTryAt": "2026-12-05T00:30:57.410Z",
       "alarm": true
     },
@@ -22,7 +30,7 @@
       "agent": "86",
       "id": "rp-86-t-space-id-normalize",
       "cause_code": "test-edit-green",
-      "hours": 283,
+      "hours": 307,
       "lastTryAt": "2026-12-10T11:27:31.000Z",
       "alarm": true
     },
@@ -30,7 +38,7 @@
       "agent": "86",
       "id": "rp-86-t-space-ref-batch",
       "cause_code": "test-edit-green",
-      "hours": 272,
+      "hours": 296,
       "lastTryAt": "2026-12-09T22:22:07.060Z",
       "alarm": true
     },
@@ -38,7 +46,7 @@
       "agent": "86",
       "id": "rp-86-t-status-note",
       "cause_code": "test-edit-green",
-      "hours": 241,
+      "hours": 265,
       "lastTryAt": "2026-12-11T05:04:52.448Z",
       "alarm": true
     },
@@ -46,95 +54,49 @@
       "agent": "86",
       "id": "rp-86-t-selftest-output",
       "cause_code": "test-edit-green",
-      "hours": 212,
+      "hours": 236,
       "lastTryAt": "2026-12-12T13:56:10.702Z",
       "alarm": true
     },
     {
-      "agent": "86",
-      "id": "rp-86-s-pay-outside",
-      "cause_code": "step-failed",
-      "hours": 358,
-      "lastTryAt": "2026-12-20T18:14:54.426Z",
-      "alarm": false,
-      "parked": true,
-      "reopenOn": "2026-12-21T18:14:54.426Z"
-    },
-    {
-      "agent": "411",
-      "id": "rp-411-t-hf-trending-audit",
+      "agent": "310",
+      "id": "rp-310-t-qwen-backlog-check",
       "cause_code": "test-edit-green",
-      "hours": 384,
-      "lastTryAt": "2026-12-05T19:45:03.000Z",
-      "alarm": true
-    },
-    {
-      "agent": "411",
-      "id": "rp-411-t-hf-agent-task-inventory",
-      "cause_code": "test-edit-green",
-      "hours": 336,
-      "lastTryAt": "2026-12-12T10:50:12.000Z",
-      "alarm": true,
-      "parked": true,
-      "reopenOn": "2026-12-13T10:50:12.000Z"
-    },
-    {
-      "agent": "411",
-      "id": "rp-411-t-hive-receipt-validator",
-      "cause_code": "test-edit-green",
-      "hours": 401,
-      "lastTryAt": "2026-12-08T06:35:34.000Z",
-      "alarm": true,
-      "parked": true,
-      "reopenOn": "2026-12-09T06:35:34.000Z"
-    },
-    {
-      "agent": "411",
-      "id": "rp-411-t-dataset-row-checker",
-      "cause_code": "test-edit-green",
-      "hours": 292,
-      "lastTryAt": "2026-12-09T05:16:12.000Z",
-      "alarm": true
-    },
-    {
-      "agent": "411",
-      "id": "rp-411-t-markdown-link-check",
-      "cause_code": "test-edit-green",
-      "hours": 264,
-      "lastTryAt": "2026-12-18T03:08:21.000Z",
-      "alarm": true
-    },
-    {
-      "agent": "411",
-      "id": "rp-411-s-propose",
-      "cause_code": "step-failed",
-      "hours": 130,
-      "lastTryAt": "2026-12-21T03:13:59.860Z",
+      "hours": 354,
+      "lastTryAt": "2026-12-11T01:43:45.000Z",
       "alarm": false
     },
     {
-      "agent": "411",
-      "id": "rp-411-t-terminal-bench-adapter",
-      "cause_code": "selftest-assert-failed",
-      "hours": 119,
-      "lastTryAt": "2026-12-16T09:17:05.000Z",
-      "alarm": true,
-      "parked": true,
-      "reopenOn": "2026-12-17T09:17:05.000Z"
+      "agent": "310",
+      "id": "rp-310-t-hf-spaces-mcp-inventory",
+      "cause_code": "test-edit-green",
+      "hours": 302,
+      "lastTryAt": "2026-12-09T21:12:46.319Z",
+      "alarm": false
     },
     {
-      "agent": "411",
-      "id": "rp-411-t-dataset-dedup-check",
+      "agent": "310",
+      "id": "rp-310-t-two-source-check",
       "cause_code": "test-edit-green",
-      "hours": 182,
-      "lastTryAt": "2026-12-18T07:31:25.897Z",
-      "alarm": true
+      "hours": 169,
+      "lastTryAt": "2026-12-16T02:13:25.329Z",
+      "alarm": false
+    },
+    {
+      "agent": "310",
+      "id": "rp-310-s-research",
+      "cause_code": "model-output",
+      "hours": 434,
+      "lastTryAt": "2026-12-21T09:46:54.637Z",
+      "alarm": false,
+      "parked": true,
+      "reopenOn": "2026-12-22T09:46:54.637Z"
     },
     {
       "agent": "1071",
       "id": "rp-1071-t-skill-pin-checker",
       "cause_code": "test-edit-green",
-      "hours": 394,
+      "hours": 418,
       "lastTryAt": "2026-12-13T17:12:13.000Z",
       "alarm": true,
       "parked": true,
@@ -144,7 +106,7 @@
       "agent": "1071",
       "id": "rp-1071-t-oak-release-check",
       "cause_code": "test-edit-green",
-      "hours": 440,
+      "hours": 464,
       "lastTryAt": "2026-12-15T05:04:33.000Z",
       "alarm": true,
       "parked": true,
@@ -154,7 +116,7 @@
       "agent": "1071",
       "id": "rp-1071-t-texel-skills-check",
       "cause_code": "test-edit-green",
-      "hours": 386,
+      "hours": 410,
       "lastTryAt": "2026-12-09T04:25:14.000Z",
       "alarm": true,
       "parked": true,
@@ -164,7 +126,7 @@
       "agent": "1071",
       "id": "rp-1071-t-md-local-link-check",
       "cause_code": "test-edit-green",
-      "hours": 309,
+      "hours": 333,
       "lastTryAt": "2026-12-09T11:57:04.000Z",
       "alarm": true
     },
@@ -172,7 +134,7 @@
       "agent": "1071",
       "id": "rp-1071-t-ini-file-profile",
       "cause_code": "test-edit-green",
-      "hours": 271,
+      "hours": 295,
       "lastTryAt": "2026-12-09T22:49:13.911Z",
       "alarm": true
     },
@@ -180,7 +142,7 @@
       "agent": "1071",
       "id": "rp-1071-t-signal-rows",
       "cause_code": "test-edit-green",
-      "hours": 198,
+      "hours": 222,
       "lastTryAt": "2026-12-13T03:59:19.000Z",
       "alarm": true
     },
@@ -188,7 +150,7 @@
       "agent": "1071",
       "id": "rp-1071-t-selftest-runner-alone",
       "cause_code": "test-edit-green",
-      "hours": 175,
+      "hours": 199,
       "lastTryAt": "2026-12-13T23:17:52.879Z",
       "alarm": true
     },
@@ -196,7 +158,7 @@
       "agent": "1071",
       "id": "rp-1071-t-tz-offset-rows",
       "cause_code": "test-edit-green",
-      "hours": 145,
+      "hours": 169,
       "lastTryAt": "2026-12-15T07:39:35.087Z",
       "alarm": true
     },
@@ -204,7 +166,7 @@
       "agent": "1071",
       "id": "rp-1071-t-uuid-rows",
       "cause_code": "test-edit-green",
-      "hours": 135,
+      "hours": 159,
       "lastTryAt": "2026-12-15T15:28:09.253Z",
       "alarm": true
     },
@@ -212,7 +174,7 @@
       "agent": "1071",
       "id": "rp-1071-t-mt-data-csv-profile",
       "cause_code": "test-edit-green",
-      "hours": 288,
+      "hours": 312,
       "lastTryAt": "2026-12-17T00:55:25.000Z",
       "alarm": true
     },
@@ -220,7 +182,7 @@
       "agent": "1071",
       "id": "rp-1071-t-mass-rows",
       "cause_code": "selftest-assert-failed",
-      "hours": 102,
+      "hours": 126,
       "lastTryAt": "2026-12-17T00:39:00.000Z",
       "alarm": true,
       "parked": true,
@@ -230,95 +192,135 @@
       "agent": "1071",
       "id": "rp-1071-t-percent-count-check",
       "cause_code": "test-edit-green",
-      "hours": 26,
-      "lastTryAt": "2026-12-21T04:27:33.544Z",
+      "hours": 50,
+      "lastTryAt": "2026-12-22T01:02:52.000Z",
+      "alarm": false,
+      "parked": true,
+      "reopenOn": "2026-12-23T01:02:52.000Z"
+    },
+    {
+      "agent": "1071",
+      "id": "rp-1071-l-percent-count-check",
+      "cause_code": "lab-mismatch",
+      "hours": 43,
+      "lastTryAt": "2026-12-22T05:31:32.292Z",
       "alarm": false
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-t-hf-trending-audit",
+      "cause_code": "test-edit-green",
+      "hours": 408,
+      "lastTryAt": "2026-12-05T19:45:03.000Z",
+      "alarm": true
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-t-hf-agent-task-inventory",
+      "cause_code": "test-edit-green",
+      "hours": 360,
+      "lastTryAt": "2026-12-12T10:50:12.000Z",
+      "alarm": true,
+      "parked": true,
+      "reopenOn": "2026-12-13T10:50:12.000Z"
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-t-hive-receipt-validator",
+      "cause_code": "test-edit-green",
+      "hours": 425,
+      "lastTryAt": "2026-12-08T06:35:34.000Z",
+      "alarm": true,
+      "parked": true,
+      "reopenOn": "2026-12-09T06:35:34.000Z"
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-t-dataset-row-checker",
+      "cause_code": "test-edit-green",
+      "hours": 316,
+      "lastTryAt": "2026-12-09T05:16:12.000Z",
+      "alarm": true
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-t-markdown-link-check",
+      "cause_code": "test-edit-green",
+      "hours": 288,
+      "lastTryAt": "2026-12-18T03:08:21.000Z",
+      "alarm": true
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-s-propose",
+      "cause_code": "host-record-gap",
+      "hours": 154,
+      "lastTryAt": "2026-12-22T04:47:54.214Z",
+      "alarm": false
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-t-terminal-bench-adapter",
+      "cause_code": "selftest-assert-failed",
+      "hours": 143,
+      "lastTryAt": "2026-12-16T09:17:05.000Z",
+      "alarm": true,
+      "parked": true,
+      "reopenOn": "2026-12-17T09:17:05.000Z"
+    },
+    {
+      "agent": "411",
+      "id": "rp-411-t-dataset-dedup-check",
+      "cause_code": "test-edit-green",
+      "hours": 206,
+      "lastTryAt": "2026-12-18T07:31:25.897Z",
+      "alarm": true
     },
     {
       "agent": "864",
       "id": "rp-864-s-propose",
       "cause_code": "model-output",
-      "hours": 447,
-      "lastTryAt": "2026-12-21T00:30:37.984Z",
+      "hours": 471,
+      "lastTryAt": "2026-12-22T00:55:52.792Z",
       "alarm": false
     },
     {
       "agent": "864",
       "id": "rp-864-t-herdr-5799-repro-checklist",
       "cause_code": "test-edit-green",
-      "hours": 329,
+      "hours": 353,
       "lastTryAt": "2026-12-15T15:35:44.000Z",
-      "alarm": true
+      "alarm": false
     },
     {
       "agent": "864",
       "id": "rp-864-t-herdr-verify-unified",
       "cause_code": "test-edit-green",
-      "hours": 250,
+      "hours": 274,
       "lastTryAt": "2026-12-10T22:30:54.878Z",
-      "alarm": true
+      "alarm": false
     },
     {
       "agent": "864",
       "id": "rp-864-t-hf-upload-asis",
       "cause_code": "test-edit-green",
-      "hours": 236,
+      "hours": 260,
       "lastTryAt": "2026-12-11T12:04:46.979Z",
-      "alarm": true
+      "alarm": false
     },
     {
       "agent": "864",
       "id": "rp-864-t-selftest-capture",
       "cause_code": "test-edit-green",
-      "hours": 216,
+      "hours": 240,
       "lastTryAt": "2026-12-12T06:08:34.494Z",
-      "alarm": true
-    },
-    {
-      "agent": "864",
-      "id": "rp-864-l-herdr5799-data-check",
-      "cause_code": "lab-mismatch",
-      "hours": 189,
-      "lastTryAt": "2026-12-13T08:27:30.636Z",
-      "alarm": true
-    },
-    {
-      "agent": "310",
-      "id": "rp-310-t-qwen-backlog-check",
-      "cause_code": "test-edit-green",
-      "hours": 330,
-      "lastTryAt": "2026-12-11T01:43:45.000Z",
-      "alarm": false
-    },
-    {
-      "agent": "310",
-      "id": "rp-310-t-hf-spaces-mcp-inventory",
-      "cause_code": "test-edit-green",
-      "hours": 278,
-      "lastTryAt": "2026-12-09T21:12:46.319Z",
-      "alarm": false
-    },
-    {
-      "agent": "310",
-      "id": "rp-310-t-two-source-check",
-      "cause_code": "test-edit-green",
-      "hours": 145,
-      "lastTryAt": "2026-12-16T02:13:25.329Z",
-      "alarm": false
-    },
-    {
-      "agent": "667",
-      "id": "rp-667-s-propose",
-      "cause_code": "host-record-gap",
-      "hours": 821,
-      "lastTryAt": "2026-12-21T00:38:28.225Z",
       "alarm": false
     },
     {
       "agent": "21",
       "id": "rp-21-l-todo-checklist",
       "cause_code": "lab-mismatch",
-      "hours": 229,
+      "hours": 253,
       "lastTryAt": "2026-12-11T16:04:11.961Z",
       "alarm": true
     },
@@ -326,7 +328,7 @@
       "agent": "547",
       "id": "rp-547-t-opp-547-2002-artifact-link-lint",
       "cause_code": "test-edit-green",
-      "hours": 370,
+      "hours": 394,
       "lastTryAt": "2026-12-06T17:27:28.000Z",
       "alarm": true
     },
@@ -334,7 +336,7 @@
       "agent": "547",
       "id": "rp-547-t-offline-word-frequency",
       "cause_code": "test-edit-green",
-      "hours": 298,
+      "hours": 322,
       "lastTryAt": "2026-12-09T07:22:46.000Z",
       "alarm": true
     },
@@ -342,7 +344,7 @@
       "agent": "547",
       "id": "rp-547-t-fixed-string-search",
       "cause_code": "test-edit-green",
-      "hours": 295,
+      "hours": 319,
       "lastTryAt": "2026-12-17T17:35:37.000Z",
       "alarm": true
     },
@@ -350,15 +352,15 @@
       "agent": "547",
       "id": "rp-547-s-propose",
       "cause_code": "host-record-gap",
-      "hours": 225,
-      "lastTryAt": "2026-12-21T00:20:49.008Z",
+      "hours": 249,
+      "lastTryAt": "2026-12-22T00:23:07.966Z",
       "alarm": false
     },
     {
       "agent": "547",
       "id": "rp-547-t-blank-run-lint",
       "cause_code": "test-edit-green",
-      "hours": 226,
+      "hours": 250,
       "lastTryAt": "2026-12-12T11:24:41.000Z",
       "alarm": true,
       "parked": true,
@@ -368,7 +370,7 @@
       "agent": "547",
       "id": "rp-547-t-word-frequency-count",
       "cause_code": "test-edit-green",
-      "hours": 207,
+      "hours": 231,
       "lastTryAt": "2026-12-12T16:30:52.000Z",
       "alarm": true
     },
@@ -376,38 +378,36 @@
       "agent": "547",
       "id": "rp-547-t-artifact-link-lint",
       "cause_code": "test-edit-green",
-      "hours": 185,
+      "hours": 209,
       "lastTryAt": "2026-12-14T00:35:21.000Z",
       "alarm": true
     },
     {
       "agent": "547",
-      "id": "rp-547-t-final-newline-lint",
-      "cause_code": "selftest-assert-failed",
-      "hours": 171,
-      "lastTryAt": "2026-12-14T03:21:12.000Z",
-      "alarm": true,
-      "parked": true,
-      "reopenOn": "2026-12-15T03:21:12.000Z"
+      "id": "rp-547-s-tell-agents",
+      "cause_code": "step-failed",
+      "hours": 54,
+      "lastTryAt": "2026-12-21T23:46:15.815Z",
+      "alarm": false
     },
     {
       "agent": "547",
-      "id": "rp-547-s-tell-agents",
-      "cause_code": "step-failed",
-      "hours": 30,
-      "lastTryAt": "2026-12-20T23:41:04.287Z",
+      "id": "rp-547-t-final-newline-lint",
+      "cause_code": "test-edit-green",
+      "hours": 195,
+      "lastTryAt": "2026-12-21T23:27:56.423Z",
       "alarm": false
     },
     {
       "agent": "547",
       "id": "rp-547-s-publish-dataset",
       "cause_code": "policy-skip-stuck",
-      "hours": 535,
+      "hours": 559,
       "lastTryAt": "2026-11-29T17:00:44.784Z",
       "alarm": true
     }
   ],
-  "alarms": 38,
+  "alarms": 31,
   "history": [
     {
       "day": "2026-12-08",
@@ -464,6 +464,10 @@
     {
       "day": "2026-12-21",
       "alarms": 38
+    },
+    {
+      "day": "2026-12-22",
+      "alarms": 31
     }
   ]
 }
