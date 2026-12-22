@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T17:54:56.604Z",
+  "at": "2026-12-22T18:35:34.765Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1629,18 +1629,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
-      "firstFailureAt": "2026-12-21T18:36:19.206Z",
-      "lastObservedAt": "2026-12-21T18:36:19.206Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: detect.halowerk.com).",
+      "firstFailureAt": "2026-12-22T18:34:17.462Z",
+      "lastObservedAt": "2026-12-22T18:34:17.462Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1649,8 +1649,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T18:36:19.206Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T18:36:19.206Z",
+      "lastTryAt": "2026-12-22T18:34:17.462Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T18:34:17.462Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1662,6 +1662,13 @@
       "play": "pay-outside",
       "at": "2026-12-21T18:36:19.206Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-1071-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-22T18:34:17.462Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: detect.halowerk.com).",
       "filter": "hb141:no-fit"
     }
   ],
