@@ -1,10 +1,19 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-22T11:15:31.704Z",
-  "step": null,
-  "reasons": [],
-  "failures": 0,
+  "status": "repairing",
+  "at": "2026-12-22T12:23:30.176Z",
+  "step": {
+    "id": "hl-86-t-9b93e626",
+    "kind": "selfTest",
+    "tool": "env-check",
+    "play": "build",
+    "action": "Make the self-test of tools/env-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-22T12:23:30.176Z"
+  },
+  "reasons": [
+    "rp-86-t-env-check"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1277,6 +1286,47 @@
       "cause_line": "A self-test could not find a file or input it needs."
     },
     {
+      "id": "rp-86-t-env-check",
+      "artifact": "env-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "ok - main exit 2 for missing file",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-22T11:51:17.000Z",
+      "lastObservedAt": "2026-12-22T11:51:17.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-22T11:51:17.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fe950d29f",
+        "check": "ok - main exit # for missing file",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1507,7 +1557,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/ini-check/",
         "commit": null,
-        "at": 1797936138142
+        "at": 1797940222662
       }
     ]
   },
@@ -1550,6 +1600,11 @@
         "id": "rp-86-t-csv-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-env-check",
+        "cause_code": "selftest-missing-input",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
