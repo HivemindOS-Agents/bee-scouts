@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-21T21:04:48.625Z",
+  "at": "2026-12-22T00:02:42.817Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -181,55 +181,22 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-21T00:06:10.629Z",
+    "at": "2026-12-22T00:02:35.760Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 2,
+    "findingsOpen": 4,
     "top": {
-      "check": "D14",
-      "subject": "LICENSE",
-      "detail": "GitHub names no licence for its repository."
+      "check": "D32",
+      "subject": "planning",
+      "detail": "2 build steps stopped by the zero-output ceiling, newest 2026-12-21T05:48:53.128Z: stopped: no output: $0.259 over 4 model calls on this proposal step with nothing saved (the ceiling is $0.25); it moves on to its next step"
     },
     "notChecked": [],
-    "requests": 11,
-    "elapsedMs": 2677,
+    "requests": 18,
+    "elapsedMs": 3611,
     "intake": {
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [],
