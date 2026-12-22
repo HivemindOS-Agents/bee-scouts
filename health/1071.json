@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T06:00:19.732Z",
+  "at": "2026-12-22T06:56:18.522Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1576,7 +1576,7 @@
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
       "lastObservedAt": "2026-12-22T01:02:52.000Z",
       "counters": {
-        "observations": 133,
+        "observations": 138,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -1598,7 +1598,7 @@
         "id": "f7662c293",
         "check": "fail",
         "field": null,
-        "seen": 21
+        "seen": 26
       },
       "originalAssertion": {
         "sha256": "e3f5e355829d523567f3e2e9b7878bd856a7ac3bcec045017b47df4b0debb9b4",
@@ -1628,7 +1628,7 @@
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
       "lastObservedAt": "2026-12-22T05:31:32.292Z",
       "counters": {
-        "observations": 89,
+        "observations": 94,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1664,14 +1664,14 @@
       "firstFailureAt": "2026-12-21T18:36:19.206Z",
       "lastObservedAt": "2026-12-21T18:36:19.206Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1688,13 +1688,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-20T06:42:24.585Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev, denk.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
@@ -1790,6 +1783,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-22T06:00:22.466Z",
+    "files": 3634,
+    "bytes": 13885870,
+    "code_files": 355,
+    "code_test_files": 165,
+    "code_bytes": 1774252,
+    "docs_files": 1884,
+    "logs_data_files": 1356,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0977,
+    "code_nonmedia_byte_share": 0.1624,
+    "tools": 158,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-21: red · build + live ship 21%, under 50% · 81 commits",
     "flagged": true,
@@ -1837,26 +1847,7 @@
         "commits": 81,
         "buildShip": 0.20987654320987653
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.69 known, 50 with no cost read.",
-    "noop": "No-op steps 32, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-22T06:00:22.466Z",
-    "files": 3634,
-    "bytes": 13885870,
-    "code_files": 355,
-    "code_test_files": 165,
-    "code_bytes": 1774252,
-    "docs_files": 1884,
-    "logs_data_files": 1356,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0977,
-    "code_nonmedia_byte_share": 0.1624,
-    "tools": 158,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
