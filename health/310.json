@@ -1,12 +1,13 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2026-12-21T20:00:54.724Z",
+  "status": "repairing",
+  "at": "2026-12-22T03:36:54.977Z",
   "step": null,
   "reasons": [
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-310-s-propose",
+    "13 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 13,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1014,7 +1015,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-21T09:46:54.637Z",
       "counters": {
-        "observations": 802,
+        "observations": 836,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1048,6 +1049,41 @@
       "cause_code": "model-output",
       "cause_class": "host-cause",
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+    },
+    {
+      "id": "rp-310-s-propose",
+      "artifact": "propose",
+      "kind": "step:propose",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No issue or pull request was opened; the trace shows only GET requests and the final output reports the agent did not act.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-22T03:35:15.317Z",
+      "lastObservedAt": "2026-12-22T03:35:15.317Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-22T03:35:15.317Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-310-s-pay-outside",
@@ -1108,10 +1144,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-21T00:06:45.715Z",
+    "at": "2026-12-22T00:06:21.826Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
@@ -1119,10 +1155,14 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3281,
+    "elapsedMs": 3750,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-310-D22-tools/unique-lines-check/unique_lines_check.py",
+        "wd-310-D32-tools/",
+        "wd-310-D32-planning"
+      ],
       "contradictions": []
     }
   },
@@ -1168,13 +1208,13 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-21T15:00:54.125Z",
+  "computersAt": "2026-12-22T03:15:54.707Z",
   "rateLimits": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 1,
+        "today": 0,
         "week": 13,
         "rising": false
       },
@@ -1328,6 +1368,11 @@
         "id": "rp-310-s-research",
         "cause_code": "model-output",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-s-propose",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
