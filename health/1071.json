@@ -1,12 +1,19 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T14:31:11.651Z",
-  "step": null,
+  "at": "2026-12-22T14:48:29.256Z",
+  "step": {
+    "id": "hl-1071-t-8833f3c5",
+    "kind": "selfTest",
+    "tool": "percent-count-check",
+    "play": "build",
+    "action": "Make the self-test of tools/percent-count-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-22T14:48:29.256Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-l-percent-count-check",
-    "failing: percent-count-check x5",
+    "failing: percent-count-check x6",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -1571,16 +1578,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL cli no-arg exit: expected 2, got 0",
+      "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
-      "lastObservedAt": "2026-12-22T13:41:59.000Z",
+      "lastObservedAt": "2026-12-22T14:15:46.000Z",
       "counters": {
-        "observations": 167,
-        "failedAttempts": 5,
-        "consecutive": 5,
+        "observations": 168,
+        "failedAttempts": 6,
+        "consecutive": 6,
         "sameCause": 1,
-        "acknowledgedFailed": 4,
+        "acknowledgedFailed": 5,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1591,12 +1598,12 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/percent-count-check/. It stays parked until its files change. Latest cause: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more.\n- 2026-12-20T03:50:43.000Z failed (not yet delivered): FAIL file count: expected 3, got 4 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50577606853]\n- 2026-12-22T00:30:08.000Z failed: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50935483999]\n- 2026-12-22T01:02:52.000Z failed: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50940745257]",
-      "lastTryAt": "2026-12-22T13:41:59.000Z",
+      "lastTryAt": "2026-12-22T14:15:46.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
-        "id": "f509bfaa1",
-        "check": "fail cli no-arg exit",
+        "id": "f7662c293",
+        "check": "fail",
         "field": null,
         "seen": 1
       },
@@ -1628,7 +1635,7 @@
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
       "lastObservedAt": "2026-12-22T11:38:19.484Z",
       "counters": {
-        "observations": 126,
+        "observations": 127,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
