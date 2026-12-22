@@ -1,9 +1,18 @@
 {
   "agent": "362",
-  "status": "ok",
-  "at": "2026-12-22T00:37:59.939Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-22T02:05:59.583Z",
+  "step": {
+    "id": "hl-362-t-d53f204f",
+    "kind": "selfTest",
+    "tool": "lore-index",
+    "play": "build",
+    "action": "Make the self-test of tools/lore-index/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-22T02:05:59.583Z"
+  },
+  "reasons": [
+    "rp-362-t-lore-index"
+  ],
   "failures": 2,
   "ignored": 0,
   "pausedAt": null,
@@ -130,6 +139,47 @@
       "cause_line": "A self-test could not find a file or input it needs."
     },
     {
+      "id": "rp-362-t-lore-index",
+      "artifact": "lore-index",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: markdown names coin",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-22T01:33:03.000Z",
+      "lastObservedAt": "2026-12-22T01:33:03.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-22T01:33:03.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f7141d596",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-362-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -233,7 +283,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-21T18:59:28.851Z",
+  "computersAt": "2026-12-22T01:12:48.149Z",
   "repo": {
     "at": "2026-12-21T06:00:23.073Z",
     "files": 48,
@@ -267,6 +317,7 @@
     "tools": [
       "lore-card",
       "lore-draft",
+      "lore-run",
       "meme-lore"
     ],
     "rejectedPlans": 0
@@ -306,7 +357,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797898877913
+        "at": 1797903112640
       }
     ]
   },
@@ -314,7 +365,13 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-362-t-lore-index",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
