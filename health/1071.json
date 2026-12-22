@@ -1,12 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T15:05:14.617Z",
+  "at": "2026-12-22T15:22:28.494Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-l-percent-count-check",
-    "failing: percent-count-check x6",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -1568,17 +1567,17 @@
       "id": "rp-1071-t-percent-count-check",
       "artifact": "percent-count-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
-      "lastObservedAt": "2026-12-22T14:15:46.000Z",
+      "lastObservedAt": "2026-12-22T14:50:09.000Z",
       "counters": {
         "observations": 168,
         "failedAttempts": 6,
-        "consecutive": 6,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 5,
         "recurrences": 0,
@@ -1589,32 +1588,40 @@
         "at": "2026-12-21T04:27:33.544Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51087100754)",
       "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/percent-count-check/. It stays parked until its files change. Latest cause: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more.\n- 2026-12-20T03:50:43.000Z failed (not yet delivered): FAIL file count: expected 3, got 4 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50577606853]\n- 2026-12-22T00:30:08.000Z failed: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50935483999]\n- 2026-12-22T01:02:52.000Z failed: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50940745257]",
-      "lastTryAt": "2026-12-22T14:15:46.000Z",
+      "lastTryAt": "2026-12-22T14:50:09.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "465f970e6ddaf4ce9b60e91ce8bdf65bbfff2613",
       "fingerprint": {
         "id": "f7662c293",
         "check": "fail",
         "field": null,
         "seen": 1
       },
+      "closedAt": "2026-12-22T14:50:09.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51087100754",
+        "ranAt": "2026-12-22T14:50:09.000Z",
+        "sha": "465f970e6ddaf4ce9b60e91ce8bdf65bbfff2613"
+      },
       "originalAssertion": {
         "sha256": "e3f5e355829d523567f3e2e9b7878bd856a7ac3bcec045017b47df4b0debb9b4",
-        "ranAt": "2026-12-21T04:59:51.994Z",
-        "passed": false
+        "ranAt": "2026-12-22T14:50:09.000Z",
+        "passed": true
       },
-      "testEditHold": {
-        "since": "2026-12-21T04:28:29.000Z",
-        "receipts": [],
-        "requeuedAt": "2026-12-21T06:40:18.450Z",
-        "peerAskedAt": null
+      "rejudged": {
+        "at": "2026-12-22T14:50:09.000Z",
+        "input": "465f970e6ddaf4ce9b60e91ce8bdf65bbfff2613",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51087100754",
+        "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-l-percent-count-check",
@@ -1628,7 +1635,7 @@
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
       "lastObservedAt": "2026-12-22T11:38:19.484Z",
       "counters": {
-        "observations": 128,
+        "observations": 129,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1858,6 +1865,7 @@
       "hyphen-count-check",
       "line-count-check",
       "paragraph-count-check",
+      "percent-count-check",
       "period-count-check",
       "run-all-state-model",
       "semicolon-count-check",
@@ -1963,11 +1971,6 @@
         "id": "rp-1071-t-mass-rows",
         "cause_code": "selftest-assert-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-t-percent-count-check",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       },
       {
         "id": "rp-1071-l-percent-count-check",
