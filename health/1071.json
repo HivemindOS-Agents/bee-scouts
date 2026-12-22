@@ -1,15 +1,22 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T06:56:18.522Z",
-  "step": null,
+  "at": "2026-12-22T13:35:54.243Z",
+  "step": {
+    "id": "hl-1071-t-8833f3c5",
+    "kind": "selfTest",
+    "tool": "percent-count-check",
+    "play": "build",
+    "action": "Make the self-test of tools/percent-count-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-22T13:35:54.243Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-l-percent-count-check",
-    "failing: percent-count-check x3",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: percent-count-check x4",
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1014,7 +1021,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: tried, didn't hold · #411 could not re-run it on 2026-12-10.",
+      "cause": "HiveOS Evidence Lab: the tool csv-data-profile is claimed (README: self-test passes) but its proof bundle at 3e01a66: could not re-run · #411 could not make its re-run on 2026-12-10.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-10T17:32:15.958Z",
       "lastObservedAt": "2026-12-13T00:14:46.702Z",
@@ -1107,7 +1114,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: tried, didn't hold · #411 could not re-run it on 2026-12-13.",
+      "cause": "HiveOS Evidence Lab: the tool errno-rows is claimed (README: self-test passes) but its proof bundle at 11d885c: could not re-run · #411 could not make its re-run on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:16:21.261Z",
       "lastObservedAt": "2026-12-15T01:15:55.365Z",
@@ -1568,21 +1575,21 @@
       "id": "rp-1071-t-percent-count-check",
       "artifact": "percent-count-check",
       "kind": "selfTest",
-      "state": "PARKED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
-      "lastObservedAt": "2026-12-22T01:02:52.000Z",
+      "lastObservedAt": "2026-12-22T13:03:27.000Z",
       "counters": {
-        "observations": 138,
-        "failedAttempts": 3,
-        "consecutive": 3,
-        "sameCause": 2,
-        "acknowledgedFailed": 2,
+        "observations": 164,
+        "failedAttempts": 4,
+        "consecutive": 4,
+        "sameCause": 1,
+        "acknowledgedFailed": 3,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 3
       },
       "delivery": {
         "state": "acknowledged",
@@ -1591,14 +1598,14 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (3 in all, 2 after it was delivered) on the self-test of tools/percent-count-check/. It stays parked until its files change. Latest cause: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more.\n- 2026-12-20T03:50:43.000Z failed (not yet delivered): FAIL file count: expected 3, got 4 [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50577606853]\n- 2026-12-22T00:30:08.000Z failed: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50935483999]\n- 2026-12-22T01:02:52.000Z failed: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:10); sys.path (self_test.py:15); subprocess (self_test.py:23); and 3 more. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50940745257]",
-      "lastTryAt": "2026-12-22T01:02:52.000Z",
+      "lastTryAt": "2026-12-22T13:03:27.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f7662c293",
         "check": "fail",
         "field": null,
-        "seen": 26
+        "seen": 52
       },
       "originalAssertion": {
         "sha256": "e3f5e355829d523567f3e2e9b7878bd856a7ac3bcec045017b47df4b0debb9b4",
@@ -1611,7 +1618,7 @@
         "requeuedAt": "2026-12-21T06:40:18.450Z",
         "peerAskedAt": null
       },
-      "reopenOn": "2026-12-23T01:02:52.000Z",
+      "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1626,9 +1633,9 @@
       "cause": "HiveOS Evidence Lab: the tool percent-count-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#667), 1 day ago · fresh until 2026-12-28 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
-      "lastObservedAt": "2026-12-22T05:31:32.292Z",
+      "lastObservedAt": "2026-12-22T11:38:19.484Z",
       "counters": {
-        "observations": 94,
+        "observations": 121,
         "failedAttempts": 2,
         "consecutive": 1,
         "sameCause": 1,
@@ -1771,7 +1778,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-22T05:31:31.508Z",
+  "computersAt": "2026-12-22T11:38:18.652Z",
   "rateLimits": {
     "day": "2026-12-22",
     "hosts": [
