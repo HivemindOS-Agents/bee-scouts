@@ -1,8 +1,15 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-22T06:00:19.732Z",
-  "step": null,
+  "at": "2026-12-22T07:21:08.716Z",
+  "step": {
+    "id": "hl-86-t-873657ed",
+    "kind": "selfTest",
+    "tool": "csv-check",
+    "play": "build",
+    "action": "Make the check of tools/csv-check/ that failed before its test was edited pass on the new code: change the tool, never self_test.py or its fixtures.",
+    "openedAt": "2026-12-22T07:21:08.716Z"
+  },
   "reasons": [],
   "failures": 0,
   "ignored": 0,
@@ -1268,7 +1275,7 @@
       "testEditHold": {
         "since": "2026-12-22T05:08:35.000Z",
         "receipts": [],
-        "requeuedAt": null,
+        "requeuedAt": "2026-12-22T07:21:08.267Z",
         "peerAskedAt": null
       },
       "reopenOn": null,
@@ -1392,7 +1399,24 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-22T00:31:40.186Z",
+  "computersAt": "2026-12-22T06:32:01.744Z",
+  "repo": {
+    "at": "2026-12-22T06:00:24.102Z",
+    "files": 1290,
+    "bytes": 5189519,
+    "code_files": 101,
+    "code_test_files": 43,
+    "code_bytes": 564893,
+    "docs_files": 598,
+    "logs_data_files": 571,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0783,
+    "code_nonmedia_byte_share": 0.1494,
+    "tools": 42,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-21: red · build + live ship 32%, under 50% · 111 commits",
     "flagged": true,
@@ -1439,26 +1463,7 @@
         "commits": 111,
         "buildShip": 0.32432432432432434
       }
-    ],
-    "cost": "Last 7 days: 49 steps, $0.00 known, 49 with no cost read.",
-    "noop": "No-op steps 27, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-22T06:00:24.102Z",
-    "files": 1290,
-    "bytes": 5189519,
-    "code_files": 101,
-    "code_test_files": 43,
-    "code_bytes": 564893,
-    "docs_files": 598,
-    "logs_data_files": 571,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0783,
-    "code_nonmedia_byte_share": 0.1494,
-    "tools": 42,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1468,7 +1473,7 @@
       "jsonl-check",
       "path-traversal-check",
       "readme-verification-check",
-      "self-test-inventory",
+      "toml-check",
       "utf8-check"
     ],
     "rejectedPlans": 0
@@ -1508,7 +1513,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/csv-check/",
         "commit": null,
-        "at": 1797916058792
+        "at": 1797920119162
       }
     ]
   },
