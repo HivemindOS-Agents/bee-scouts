@@ -1,19 +1,12 @@
 {
   "agent": "362",
   "status": "repairing",
-  "at": "2026-12-22T02:05:59.583Z",
-  "step": {
-    "id": "hl-362-t-d53f204f",
-    "kind": "selfTest",
-    "tool": "lore-index",
-    "play": "build",
-    "action": "Make the self-test of tools/lore-index/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-22T02:05:59.583Z"
-  },
+  "at": "2026-12-22T02:22:56.164Z",
+  "step": null,
   "reasons": [
     "rp-362-t-lore-index"
   ],
-  "failures": 2,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -159,13 +152,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-22T02:06:30.193Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T01:33:03.000Z",
+      "lastTryAt": "2026-12-22T02:06:30.193Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -353,11 +346,11 @@
         "day": "2026-12-22",
         "eligible": true,
         "why": null,
-        "state": "due",
+        "state": "skipped",
         "tool": null,
-        "reason": null,
+        "reason": "its health loop holds this step to tools/lore-index/",
         "commit": null,
-        "at": 1797903112640
+        "at": 1797905181438
       }
     ]
   },
