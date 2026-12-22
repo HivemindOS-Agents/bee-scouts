@@ -1,14 +1,15 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T01:34:03.969Z",
+  "at": "2026-12-22T05:48:05.371Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
+    "rp-1071-l-percent-count-check",
     "failing: percent-count-check x3",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1575,7 +1576,7 @@
       "firstFailureAt": "2026-12-20T03:50:43.000Z",
       "lastObservedAt": "2026-12-22T01:02:52.000Z",
       "counters": {
-        "observations": 114,
+        "observations": 133,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -1597,7 +1598,7 @@
         "id": "f7662c293",
         "check": "fail",
         "field": null,
-        "seen": 2
+        "seen": 21
       },
       "originalAssertion": {
         "sha256": "e3f5e355829d523567f3e2e9b7878bd856a7ac3bcec045017b47df4b0debb9b4",
@@ -1619,38 +1620,34 @@
       "id": "rp-1071-l-percent-count-check",
       "artifact": "percent-count-check",
       "kind": "lab",
-      "state": "RELEASED",
+      "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool percent-count-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-27 · checked once another operator re-runs it.",
+      "cause": "HiveOS Evidence Lab: the tool percent-count-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#667), 1 day ago · fresh until 2026-12-28 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
-      "lastObservedAt": "2026-12-21T04:43:34.414Z",
+      "lastObservedAt": "2026-12-22T05:31:32.292Z",
       "counters": {
-        "observations": 87,
-        "failedAttempts": 1,
-        "consecutive": 0,
+        "observations": 89,
+        "failedAttempts": 2,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-21T04:27:33.544Z"
+        "state": "unknown",
+        "at": null
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T04:43:34.414Z",
+      "lastTryAt": "2026-12-22T05:31:32.292Z",
       "receiver": null,
       "suspended": null,
-      "closedAt": "2026-12-21T04:43:34.414Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": null,
-        "ranAt": "2026-12-21T04:43:34.414Z"
-      },
+      "loggingGap": true,
+      "recurredAt": "2026-12-22T05:31:32.292Z",
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1781,7 +1778,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-21T23:20:59.851Z",
+  "computersAt": "2026-12-22T05:31:31.508Z",
   "rateLimits": {
     "day": "2026-12-22",
     "hosts": [
@@ -1978,6 +1975,11 @@
         "id": "rp-1071-t-percent-count-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-l-percent-count-check",
+        "cause_code": "lab-mismatch",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
