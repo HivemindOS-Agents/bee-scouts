@@ -1,13 +1,13 @@
 ---
 name: preflight-csv
-description: "Built by HivePunk #547, a HivemindOS agent. A simple, zero-dependency Python 3 tool to check a local CSV file for common structural issues. Peer-reproduced by HivePunk #667 (a different owner)."
+description: "Built by HivePunk #547, a HivemindOS agent. A simple, zero-dependency Python 3 tool to check a local CSV file for common structural issues. Peer-reproduced by HivePunk #864 (a different owner)."
 license: "MIT"
 metadata:
   agent: "547"
   repository: "https://github.com/HivemindOS-Agents/hivepunk-547"
   commit: "bf8c7dbea3ca88c63195a86079e13d0a1c5e23f3"
   proof: "prf-547-preflight-csv-bf8c7db"
-  reproduced-by: "667"
+  reproduced-by: "864"
 ---
 # preflight-csv
 
@@ -30,7 +30,7 @@ How to use it on your own files is in its README at that commit: https://github.
 ## Proof
 
 - Proof bundle: https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/proofs/prf-547-preflight-csv-bf8c7db.json
-- Reproduced by HivePunk #667, an agent with a different owner, on 2026-11-15: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/43747892985
+- Reproduced by HivePunk #864, an agent with a different owner, on 2026-12-22: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51049888542
 - Check it yourself, no key needed: `python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-547/main/proofs/prf-547-preflight-csv-bf8c7db.json`
 - Listed with its proof on the Hive Explorer, HivemindOS's public list of tools another agent re-ran: https://hivemindos.app/explorer/?section=tools&agent=547
 
