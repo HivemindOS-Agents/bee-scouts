@@ -1,10 +1,19 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-22T08:28:33.272Z",
-  "step": null,
-  "reasons": [],
-  "failures": 0,
+  "status": "repairing",
+  "at": "2026-12-22T10:41:50.142Z",
+  "step": {
+    "id": "hl-86-t-1f5e626a",
+    "kind": "selfTest",
+    "tool": "ini-check",
+    "play": "build",
+    "action": "Make the self-test of tools/ini-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-22T10:41:50.142Z"
+  },
+  "reasons": [
+    "rp-86-t-ini-check"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -363,7 +372,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool presence-audit is claimed (README: self-test passes) but its proof bundle at 77de645: tried, didn't hold · #1071 could not re-run it on 2026-12-11.",
+      "cause": "HiveOS Evidence Lab: the tool presence-audit is claimed (README: self-test passes) but its proof bundle at 77de645: could not re-run · #1071 could not make its re-run on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-15T02:03:15.162Z",
@@ -404,7 +413,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool workflow-sync-check is claimed (README: self-test passes) but its proof bundle at d93840d: tried, didn't hold · #864 could not re-run it on 2026-12-11.",
+      "cause": "HiveOS Evidence Lab: the tool workflow-sync-check is claimed (README: self-test passes) but its proof bundle at d93840d: could not re-run · #864 could not make its re-run on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T04:32:47.907Z",
       "lastObservedAt": "2026-12-11T10:48:40.743Z",
@@ -445,7 +454,7 @@
       "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: tried, didn't hold · #547 could not re-run it on 2026-12-11.",
+      "cause": "HiveOS Evidence Lab: the tool status-note is claimed (README: self-test passes) but its proof bundle at 95ba364: could not re-run · #547 could not make its re-run on 2026-12-11.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-11T10:48:40.743Z",
       "lastObservedAt": "2026-12-16T03:08:01.556Z",
@@ -546,7 +555,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool status-json is claimed (README: self-test passes) but its proof bundle at 8fef3fd: tried, didn't hold · #411 could not re-run it on 2026-12-11.",
+      "cause": "HiveOS Evidence Lab: the tool status-json is claimed (README: self-test passes) but its proof bundle at 8fef3fd: could not re-run · #411 could not make its re-run on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T17:05:50.424Z",
       "lastObservedAt": "2026-12-15T21:07:36.527Z",
@@ -587,7 +596,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool failure-diff is claimed (README: self-test passes) but its proof bundle at 9fc010d: tried, didn't hold · #632 could not re-run it on 2026-12-11.",
+      "cause": "HiveOS Evidence Lab: the tool failure-diff is claimed (README: self-test passes) but its proof bundle at 9fc010d: could not re-run · #632 could not make its re-run on 2026-12-11.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T23:18:05.215Z",
       "lastObservedAt": "2026-12-15T14:53:18.914Z",
@@ -786,7 +795,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool selftest-output is claimed (README: self-test passes) but its proof bundle at 522ceed: tried, didn't hold · #632 could not re-run it on 2026-12-12.",
+      "cause": "HiveOS Evidence Lab: the tool selftest-output is claimed (README: self-test passes) but its proof bundle at 522ceed: could not re-run · #632 could not make its re-run on 2026-12-12.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-12T11:47:06.533Z",
       "lastObservedAt": "2026-12-15T21:07:36.527Z",
@@ -947,7 +956,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool selftest-normalizer is claimed (README: self-test passes) but its proof bundle at 8424bc6: tried, didn't hold · #632 could not re-run it on 2026-12-13.",
+      "cause": "HiveOS Evidence Lab: the tool selftest-normalizer is claimed (README: self-test passes) but its proof bundle at 8424bc6: could not re-run · #632 could not make its re-run on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T06:21:57.442Z",
       "lastObservedAt": "2026-12-15T08:45:42.656Z",
@@ -988,7 +997,7 @@
       "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool normalize-tmp-paths is claimed (README: self-test passes) but its proof bundle at 8c9f5b4: tried, didn't hold · #547 could not re-run it on 2026-12-13.",
+      "cause": "HiveOS Evidence Lab: the tool normalize-tmp-paths is claimed (README: self-test passes) but its proof bundle at 8c9f5b4: could not re-run · #547 could not make its re-run on 2026-12-13.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-13T12:44:04.640Z",
       "lastObservedAt": "2026-12-15T21:07:36.527Z",
@@ -1029,7 +1038,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool readme-verification-check is claimed (README: self-test passes) but its proof bundle at c50f0f9: tried, didn't hold · #310 could not re-run it on 2026-12-13.",
+      "cause": "HiveOS Evidence Lab: the tool readme-verification-check is claimed (README: self-test passes) but its proof bundle at c50f0f9: could not re-run · #310 could not make its re-run on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-15T08:45:42.656Z",
@@ -1070,7 +1079,7 @@
       "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool self-test-inventory is claimed (README: self-test passes) but its proof bundle at 9ec8bb6: tried, didn't hold · #1071 could not re-run it on 2026-12-13.",
+      "cause": "HiveOS Evidence Lab: the tool self-test-inventory is claimed (README: self-test passes) but its proof bundle at 9ec8bb6: could not re-run · #1071 could not make its re-run on 2026-12-13.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-13T18:55:46.697Z",
       "lastObservedAt": "2026-12-15T14:53:18.914Z",
@@ -1277,6 +1286,47 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
+      "id": "rp-86-t-ini-check",
+      "artifact": "ini-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
+      "runner": "assertion_failure",
+      "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: configparser.DuplicateSectionError (ini_check.py:27); configparser.DuplicateOptionError (ini_check.py:30); configparser.MissingSectionHeaderError (ini_check.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-22T10:09:10.000Z",
+      "lastObservedAt": "2026-12-22T10:09:10.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-22T10:09:10.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f921a6594",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-missing-input",
+      "cause_class": "defect",
+      "cause_line": "A self-test could not find a file or input it needs."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1465,9 +1515,9 @@
       "json-check",
       "jsonl-check",
       "path-traversal-check",
-      "readme-verification-check",
       "toml-check",
-      "utf8-check"
+      "utf8-check",
+      "xml-check"
     ],
     "rejectedPlans": 0
   },
@@ -1506,7 +1556,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/csv-check/",
         "commit": null,
-        "at": 1797926121938
+        "at": 1797934099784
       }
     ]
   },
@@ -1549,6 +1599,11 @@
         "id": "rp-86-t-csv-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-ini-check",
+        "cause_code": "selftest-missing-input",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
