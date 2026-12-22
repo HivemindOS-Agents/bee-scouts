@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-21T21:34:14.009Z",
+  "at": "2026-12-22T11:05:32.829Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 627,
+        "observations": 688,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 627
+        "seen": 688
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1616,14 +1616,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 1 day ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
+      "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 2 days ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-21T15:55:53.309Z",
+      "lastObservedAt": "2026-12-22T10:31:40.909Z",
       "counters": {
-        "observations": 136,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 197,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1636,7 +1636,7 @@
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T15:55:53.309Z",
+      "lastTryAt": "2026-12-22T10:31:40.909Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1655,14 +1655,14 @@
       "firstFailureAt": "2026-12-21T21:32:53.374Z",
       "lastObservedAt": "2026-12-21T21:32:53.374Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1682,13 +1682,6 @@
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-20T10:49:53.294Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.stevensaavedra.com, ai.libertatem.pro, api.aiskills402.com).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-21T16:34:45.888Z",
       "reason": "No vetted outside service under $1 fits this step (capability: search; compared: agensi.opendata.best, x402.opendata.best).",
       "filter": "hb141:no-fit"
@@ -1703,10 +1696,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-21T00:04:00.953Z",
+    "at": "2026-12-22T00:13:25.961Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 10,
+    "findingsOpen": 12,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -1714,10 +1707,13 @@
     },
     "notChecked": [],
     "requests": 26,
-    "elapsedMs": 3806,
+    "elapsedMs": 3648,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D32-tools/frontmatter-flow-guard/",
+        "wd-632-D32-planning"
+      ],
       "contradictions": []
     }
   },
@@ -1755,33 +1751,33 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-21T15:55:52.314Z",
+  "computersAt": "2026-12-22T10:31:39.829Z",
   "rateLimits": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 4,
+        "today": 0,
         "week": 4,
-        "rising": true
+        "rising": false
       }
     ]
   },
   "repo": {
-    "at": "2026-12-21T06:00:22.790Z",
-    "files": 3455,
-    "bytes": 17711429,
-    "code_files": 233,
-    "code_test_files": 96,
-    "code_bytes": 1305057,
-    "docs_files": 1804,
-    "logs_data_files": 1349,
+    "at": "2026-12-22T06:00:22.489Z",
+    "files": 3496,
+    "bytes": 17783518,
+    "code_files": 235,
+    "code_test_files": 97,
+    "code_bytes": 1310431,
+    "docs_files": 1814,
+    "logs_data_files": 1377,
     "media_files": 54,
     "media_bytes": 6384208,
-    "other_files": 15,
-    "code_file_share": 0.0674,
-    "code_nonmedia_byte_share": 0.1152,
-    "tools": 92,
+    "other_files": 16,
+    "code_file_share": 0.0672,
+    "code_nonmedia_byte_share": 0.115,
+    "tools": 93,
     "problems": [
       "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
       "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
@@ -1789,15 +1785,9 @@
     ]
   },
   "focus": {
-    "line": "Focus 2026-12-20: red · build + live ship 42%, under 50% · 160 commits",
+    "line": "Focus 2026-12-21: red · build + live ship 15%, under 50% · 91 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-14",
-        "verdict": "RED",
-        "commits": 58,
-        "buildShip": 0.27586206896551724
-      },
       {
         "day": "2026-12-15",
         "verdict": "RED",
@@ -1833,6 +1823,12 @@
         "verdict": "RED",
         "commits": 160,
         "buildShip": 0.41875
+      },
+      {
+        "day": "2026-12-21",
+        "verdict": "RED",
+        "commits": 91,
+        "buildShip": 0.15384615384615385
       }
     ]
   },
