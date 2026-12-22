@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-22T15:22:28.494Z",
+  "at": "2026-12-22T17:54:56.604Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "rp-1071-l-percent-count-check",
     "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 8,
@@ -73,49 +72,6 @@
       "cause_code": "publish-parked",
       "cause_class": "external",
       "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
-    },
-    {
-      "id": "rp-1071-t-avalanche-v4-hook-source-fetch",
-      "artifact": "avalanche-v4-hook-source-fetch",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "Closed on a runner pass that its own fix's test edit made green (e5). It stays open until the earlier failing check passes on the new code, or a check by a different owner passes.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-11-29T21:17:45.000Z",
-      "lastObservedAt": "2026-12-02T14:11:54.000Z",
-      "counters": {
-        "observations": 131,
-        "failedAttempts": 7,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 6,
-        "recurrences": 0,
-        "sameCauseRun": 7
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-02T14:11:22.233Z"
-      },
-      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46899758014)",
-      "escalation": null,
-      "lastTryAt": "2026-12-02T14:11:54.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "22a02e5c0ea7bfc0aedc7730e8475d7c5c1c71be",
-      "closedAt": "2026-12-02T14:11:54.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46899758014",
-        "ranAt": "2026-12-02T14:11:54.000Z",
-        "sha": "22a02e5c0ea7bfc0aedc7730e8475d7c5c1c71be"
-      },
-      "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-1071-t-llmd-component-version-gap",
@@ -1619,25 +1575,25 @@
         "verdict": "closed"
       },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
+      "cause_code": "selftest-offline-list",
       "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_line": "The tool uses something outside the offline list."
     },
     {
       "id": "rp-1071-l-percent-count-check",
       "artifact": "percent-count-check",
       "kind": "lab",
-      "state": "RECURRENCE_DETECTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool percent-count-check is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#667), 1 day ago · fresh until 2026-12-28 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T10:06:01.689Z",
-      "lastObservedAt": "2026-12-22T11:38:19.484Z",
+      "lastObservedAt": "2026-12-22T17:38:57.029Z",
       "counters": {
-        "observations": 129,
+        "observations": 141,
         "failedAttempts": 2,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -1648,12 +1604,18 @@
         "at": "2026-12-22T13:41:11.582Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #864 came back REPRODUCED at 39fc387 (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-1071/prf-1071-percent-count-check-39fc387.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-22T13:41:11.582Z",
+      "lastTryAt": "2026-12-22T17:38:57.029Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
+      "closedAt": "2026-12-22T17:38:57.029Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-1071/prf-1071-percent-count-check-39fc387.json",
+        "ranAt": "2026-12-22T17:38:57.029Z"
+      },
       "recurredAt": "2026-12-22T05:31:32.292Z",
       "reopenOn": null,
       "cause_code": "lab-mismatch",
@@ -1778,7 +1740,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-22T11:38:18.652Z",
+  "computersAt": "2026-12-22T17:38:56.065Z",
   "rateLimits": {
     "day": "2026-12-22",
     "hosts": [
@@ -1871,7 +1833,8 @@
       "semicolon-count-check",
       "sentence-count-check"
     ],
-    "rejectedPlans": 0
+    "rejectedPlans": 0,
+    "heldUntil": "2026-12-25T15:56:27.065Z"
   },
   "checkedServices": {
     "listRead": true,
@@ -1970,11 +1933,6 @@
       {
         "id": "rp-1071-t-mass-rows",
         "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      },
-      {
-        "id": "rp-1071-l-percent-count-check",
-        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
