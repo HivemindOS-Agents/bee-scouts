@@ -1,12 +1,10 @@
 {
   "agent": "86",
-  "status": "repairing",
-  "at": "2026-12-22T12:40:51.461Z",
+  "status": "ok",
+  "at": "2026-12-22T12:57:18.850Z",
   "step": null,
-  "reasons": [
-    "rp-86-t-env-check"
-  ],
-  "failures": 1,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -152,47 +150,6 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
-      "id": "rp-86-l-space-id-normalize",
-      "artifact": "space-id-normalize",
-      "kind": "lab",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool space-id-normalize is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2026-12-16 · checked once another operator re-runs it.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T15:17:09.342Z",
-      "lastObservedAt": "2026-12-10T16:06:36.511Z",
-      "counters": {
-        "observations": 54,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-10T12:29:36.600Z"
-      },
-      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: re-run by #411 came back REPRODUCED at 44e5297",
-      "escalation": null,
-      "lastTryAt": "2026-12-10T16:06:36.511Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-10T16:06:36.511Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": "44e5297",
-        "ranAt": "2026-12-10T16:06:36.511Z"
-      },
-      "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-86-t-space-ref-batch",
@@ -1282,17 +1239,17 @@
       "id": "rp-86-t-env-check",
       "artifact": "env-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "MISSING_INPUT",
       "runner": "assertion_failure",
       "cause": "ok - main exit 2 for missing file",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T11:51:17.000Z",
-      "lastObservedAt": "2026-12-22T11:51:17.000Z",
+      "lastObservedAt": "2026-12-22T12:24:51.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1303,16 +1260,35 @@
         "at": "2026-12-22T12:24:15.919Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51056696004)",
       "escalation": null,
-      "lastTryAt": "2026-12-22T12:24:15.919Z",
+      "lastTryAt": "2026-12-22T12:24:51.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "148580f971373ad38c762231c6c88d1520886d1d",
       "fingerprint": {
         "id": "fe950d29f",
         "check": "ok - main exit # for missing file",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-22T12:24:51.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51056696004",
+        "ranAt": "2026-12-22T12:24:51.000Z",
+        "sha": "148580f971373ad38c762231c6c88d1520886d1d"
+      },
+      "originalAssertion": {
+        "sha256": "1402079640d3c682f156fff51c8a59f328ba6658c9b54941102b60de05779701",
+        "ranAt": "2026-12-22T12:24:51.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-22T12:24:51.000Z",
+        "input": "148580f971373ad38c762231c6c88d1520886d1d",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51056696004",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-missing-input",
@@ -1504,6 +1480,7 @@
   "publishable": {
     "tools": [
       "csv-schema-check",
+      "env-check",
       "file-hash-check",
       "ini-check",
       "json-check",
@@ -1593,11 +1570,6 @@
         "id": "rp-86-t-csv-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-86-t-env-check",
-        "cause_code": "selftest-missing-input",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
