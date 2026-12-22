@@ -1,10 +1,19 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-22T12:57:18.850Z",
-  "step": null,
-  "reasons": [],
-  "failures": 0,
+  "status": "repairing",
+  "at": "2026-12-22T14:06:43.642Z",
+  "step": {
+    "id": "hl-86-t-91627186",
+    "kind": "selfTest",
+    "tool": "tsv-check",
+    "play": "build",
+    "action": "Make the self-test of tools/tsv-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-22T14:06:43.642Z"
+  },
+  "reasons": [
+    "rp-86-t-tsv-check"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1296,6 +1305,47 @@
       "cause_line": "A self-test could not find a file or input it needs."
     },
     {
+      "id": "rp-86-t-tsv-check",
+      "artifact": "tsv-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: main valid summary",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-22T13:34:33.000Z",
+      "lastObservedAt": "2026-12-22T13:34:33.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-22T13:34:33.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fe5a7dcff",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1485,7 +1535,6 @@
       "ini-check",
       "json-check",
       "jsonl-check",
-      "path-traversal-check",
       "toml-check",
       "utf8-check",
       "xml-check"
@@ -1527,7 +1576,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/env-check/",
         "commit": null,
-        "at": 1797942242433
+        "at": 1797946422825
       }
     ]
   },
@@ -1570,6 +1619,11 @@
         "id": "rp-86-t-csv-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-tsv-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
