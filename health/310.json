@@ -1,12 +1,12 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-23T06:00:19.764Z",
+  "at": "2026-12-23T07:07:29.159Z",
   "step": null,
   "reasons": [
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1014,7 +1014,7 @@
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
       "lastObservedAt": "2026-12-21T09:46:54.637Z",
       "counters": {
-        "observations": 954,
+        "observations": 955,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1061,7 +1061,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-23T00:01:39.177Z",
       "counters": {
-        "observations": 121,
+        "observations": 128,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1091,18 +1091,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
-      "firstFailureAt": "2026-12-22T21:20:45.882Z",
-      "lastObservedAt": "2026-12-22T21:20:45.882Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools, api.aiskills402.com, forge.fizzl.eu).",
+      "firstFailureAt": "2026-12-23T07:06:10.274Z",
+      "lastObservedAt": "2026-12-23T07:06:10.274Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1111,8 +1111,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T21:20:45.882Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T21:20:45.882Z",
+      "lastTryAt": "2026-12-23T07:06:10.274Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T07:06:10.274Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1138,6 +1138,13 @@
       "play": "pay-outside",
       "at": "2026-12-22T21:20:45.882Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-310-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-23T07:06:10.274Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools, api.aiskills402.com, forge.fizzl.eu).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1215,6 +1222,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-23T06:00:23.186Z",
+    "files": 1100,
+    "bytes": 3530975,
+    "code_files": 93,
+    "code_test_files": 36,
+    "code_bytes": 623992,
+    "docs_files": 432,
+    "logs_data_files": 568,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0845,
+    "code_nonmedia_byte_share": 0.1767,
+    "tools": 34,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-22: red · build + live ship 36%, under 50% · 115 commits",
     "flagged": true,
@@ -1262,26 +1286,7 @@
         "commits": 115,
         "buildShip": 0.3565217391304348
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.63 known, 50 with no cost read.",
-    "noop": "No-op steps 17, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-23T06:00:23.186Z",
-    "files": 1100,
-    "bytes": 3530975,
-    "code_files": 93,
-    "code_test_files": 36,
-    "code_bytes": 623992,
-    "docs_files": 432,
-    "logs_data_files": 568,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0845,
-    "code_nonmedia_byte_share": 0.1767,
-    "tools": 34,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
