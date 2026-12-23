@@ -1,12 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-23T06:10:49.258Z",
+  "at": "2026-12-23T14:36:48.171Z",
   "step": null,
   "reasons": [
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 0,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1278,7 +1279,7 @@
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
       "lastObservedAt": "2026-12-23T05:19:49.333Z",
       "counters": {
-        "observations": 467,
+        "observations": 543,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1483,7 +1484,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reopenOn": [
+        "a service that fits is checked",
+        "limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -1493,7 +1499,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-23T00:56:52.904Z",
+  "computersAt": "2026-12-23T13:07:51.484Z",
   "rateLimits": {
     "day": "2026-12-23",
     "hosts": [
@@ -1594,7 +1600,8 @@
       "max-line-length-lint",
       "no-tab-lint"
     ],
-    "rejectedPlans": 0
+    "rejectedPlans": 0,
+    "heldUntil": "2026-12-26T13:10:01.982Z"
   },
   "checkedServices": {
     "listRead": true,
