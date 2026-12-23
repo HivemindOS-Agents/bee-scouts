@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-23T06:00:19.764Z",
+  "at": "2026-12-23T06:43:49.085Z",
   "step": null,
   "reasons": [
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1323,18 +1323,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
-      "firstFailureAt": "2026-12-22T19:43:49.195Z",
-      "lastObservedAt": "2026-12-22T19:43:49.195Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, coinsbridge.online).",
+      "firstFailureAt": "2026-12-23T06:42:29.103Z",
+      "lastObservedAt": "2026-12-23T06:42:29.103Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1343,8 +1343,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T19:43:49.195Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T19:43:49.195Z",
+      "lastTryAt": "2026-12-23T06:42:29.103Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T06:42:29.103Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1370,6 +1370,13 @@
       "play": "pay-outside",
       "at": "2026-12-22T19:43:49.195Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-86-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-23T06:42:29.103Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, coinsbridge.online).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1440,6 +1447,23 @@
   },
   "computers": [],
   "computersAt": "2026-12-23T01:05:06.146Z",
+  "repo": {
+    "at": "2026-12-23T06:00:22.817Z",
+    "files": 1392,
+    "bytes": 5423687,
+    "code_files": 117,
+    "code_test_files": 51,
+    "code_bytes": 624224,
+    "docs_files": 651,
+    "logs_data_files": 604,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0841,
+    "code_nonmedia_byte_share": 0.1555,
+    "tools": 50,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-22: red · build + live ship 43%, under 50% · 284 commits",
     "flagged": true,
@@ -1486,26 +1510,7 @@
         "commits": 284,
         "buildShip": 0.4295774647887324
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.04 known, 59 with no cost read.",
-    "noop": "No-op steps 18, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-23T06:00:22.817Z",
-    "files": 1392,
-    "bytes": 5423687,
-    "code_files": 117,
-    "code_test_files": 51,
-    "code_bytes": 624224,
-    "docs_files": 651,
-    "logs_data_files": 604,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0841,
-    "code_nonmedia_byte_share": 0.1555,
-    "tools": 50,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
