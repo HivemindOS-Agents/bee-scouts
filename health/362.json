@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-23T07:36:26.710Z",
+  "at": "2026-12-23T09:10:44.520Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -197,17 +197,17 @@
       "failureClass": "POLICY_SKIP",
       "runner": null,
       "cause": "No vetted outside service under $1 fits this step (capability: code; compared: www.blockchainiq.co).",
-      "firstFailureAt": "2026-12-21T21:03:30.956Z",
-      "lastObservedAt": "2026-12-21T21:03:30.956Z",
+      "firstFailureAt": "2026-12-23T09:09:27.859Z",
+      "lastObservedAt": "2026-12-23T09:09:27.859Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -216,8 +216,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T21:03:30.956Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-23T21:03:30.956Z",
+      "lastTryAt": "2026-12-23T09:09:27.859Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T09:09:27.859Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -228,6 +228,13 @@
       "repair": "rp-362-s-pay-outside",
       "play": "pay-outside",
       "at": "2026-12-21T21:03:30.956Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: www.blockchainiq.co).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-362-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-23T09:09:27.859Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: www.blockchainiq.co).",
       "filter": "hb141:no-fit"
     }
