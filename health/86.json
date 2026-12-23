@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-23T06:43:49.085Z",
+  "at": "2026-12-23T14:38:10.716Z",
   "step": null,
   "reasons": [
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1424,7 +1424,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reopenOn": [
+        "a service that fits is checked",
+        "limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -1446,7 +1451,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-23T01:05:06.146Z",
+  "computersAt": "2026-12-23T13:32:55.799Z",
   "repo": {
     "at": "2026-12-23T06:00:22.817Z",
     "files": 1392,
@@ -1515,10 +1520,10 @@
   "publishable": {
     "tools": [
       "env-check",
-      "file-hash-check",
       "hex-check",
       "ini-check",
       "json-check",
+      "jsonl-check",
       "semver-check",
       "slug-check",
       "toml-check",
