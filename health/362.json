@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-23T09:10:44.520Z",
+  "at": "2026-12-23T14:29:17.263Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -285,7 +285,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reopenOn": [
+        "a service that fits is checked",
+        "limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -307,7 +312,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-23T07:36:23.370Z",
+  "computersAt": "2026-12-23T13:52:54.581Z",
   "repo": {
     "at": "2026-12-23T06:00:22.345Z",
     "files": 138,
