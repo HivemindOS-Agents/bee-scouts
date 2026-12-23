@@ -1,10 +1,9 @@
 {
   "agent": "667",
-  "status": "repairing",
-  "at": "2026-12-23T12:47:42.527Z",
+  "status": "degraded",
+  "at": "2026-12-23T13:04:00.036Z",
   "step": null,
   "reasons": [
-    "rp-667-t-hf-mcp-readiness-checker",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
@@ -106,7 +105,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-23T02:44:20.513Z",
       "counters": {
-        "observations": 2529,
+        "observations": 2533,
         "failedAttempts": 18,
         "consecutive": 11,
         "sameCause": 1,
@@ -310,10 +309,21 @@
         "field": null,
         "seen": 1
       },
+      "originalAssertion": {
+        "sha256": "108456dc1f713121930110a4a69f1404d8afebdccaa2aa77add44cbd04cb4163",
+        "ranAt": "2026-12-23T13:03:59.869Z",
+        "passed": false
+      },
+      "testEditHold": {
+        "since": "2026-12-23T12:32:37.000Z",
+        "receipts": [],
+        "requeuedAt": null,
+        "peerAskedAt": null
+      },
       "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-667-s-pay-outside",
@@ -567,8 +577,8 @@
       },
       {
         "id": "rp-667-t-hf-mcp-readiness-checker",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
