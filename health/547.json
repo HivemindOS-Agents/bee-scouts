@@ -1,13 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-23T14:36:48.171Z",
+  "at": "2026-12-23T18:45:15.579Z",
   "step": null,
   "reasons": [
+    "rp-547-s-propose",
     "rp-547-s-publish-dataset",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -339,16 +340,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "INVALID_FORMAT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue or pull request was opened; the step only made read-only GitHub API requests and reported it could not proceed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-22T00:23:07.966Z",
+      "lastObservedAt": "2026-12-23T18:10:09.665Z",
       "counters": {
-        "observations": 719,
-        "failedAttempts": 15,
-        "consecutive": 15,
+        "observations": 722,
+        "failedAttempts": 16,
+        "consecutive": 16,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -361,7 +362,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T00:23:07.966Z",
+      "lastTryAt": "2026-12-23T18:10:09.665Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1279,7 +1280,7 @@
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
       "lastObservedAt": "2026-12-23T05:19:49.333Z",
       "counters": {
-        "observations": 543,
+        "observations": 581,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1354,14 +1355,14 @@
       "firstFailureAt": "2026-12-22T18:47:04.819Z",
       "lastObservedAt": "2026-12-22T18:47:04.819Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1411,13 +1412,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-21T18:35:41.902Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-pay-outside",
       "play": "pay-outside",
@@ -1600,8 +1594,7 @@
       "max-line-length-lint",
       "no-tab-lint"
     ],
-    "rejectedPlans": 0,
-    "heldUntil": "2026-12-26T13:10:01.982Z"
+    "rejectedPlans": 0
   },
   "checkedServices": {
     "listRead": true,
@@ -1664,8 +1657,8 @@
       },
       {
         "id": "rp-547-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-547-t-blank-run-lint",
