@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "degraded",
-  "at": "2026-12-22T23:56:45.196Z",
+  "at": "2026-12-23T00:13:40.594Z",
   "step": null,
   "reasons": [
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1375,23 +1375,68 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-22T00:14:13.180Z",
+    "at": "2026-12-23T00:13:31.505Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 14 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3401,
+    "elapsedMs": 3340,
     "intake": {
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
     }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
+    }
+  },
+  "funding": {
+    "state": "ok",
+    "label": null,
+    "since": "2026-12-18T09:20:21.772Z",
+    "balance": 1000003,
+    "smallestQuote": null,
+    "heldPlays": [],
+    "skips": 37,
+    "refusals": 1,
+    "resumedAt": "2026-12-20T17:56:16.901Z",
+    "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-22T18:52:55.343Z",
@@ -1511,7 +1556,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/tsv-check/",
         "commit": null,
-        "at": 1797982790334
+        "at": 1797983811137
       }
     ]
   },
