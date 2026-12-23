@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-23T06:00:19.764Z",
+  "at": "2026-12-23T11:20:55.018Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -149,7 +149,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-23T00:38:50.291Z",
       "counters": {
-        "observations": 4269,
+        "observations": 4377,
         "failedAttempts": 28,
         "consecutive": 28,
         "sameCause": 1,
@@ -289,7 +289,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1411,
+        "observations": 1447,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1158,18 +1158,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: media; compared: agensi.opendata.best, x402.opendata.best).",
-      "firstFailureAt": "2026-12-22T18:51:34.544Z",
-      "lastObservedAt": "2026-12-22T18:51:34.544Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, x402.opendata.best).",
+      "firstFailureAt": "2026-12-23T11:19:32.018Z",
+      "lastObservedAt": "2026-12-23T11:19:32.018Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -1178,8 +1178,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T18:51:34.544Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T18:51:34.544Z",
+      "lastTryAt": "2026-12-23T11:19:32.018Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T11:19:32.018Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1198,6 +1198,13 @@
       "play": "pay-outside",
       "at": "2026-12-22T18:51:34.544Z",
       "reason": "No vetted outside service under $1 fits this step (capability: media; compared: agensi.opendata.best, x402.opendata.best).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-864-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-23T11:19:32.018Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, x402.opendata.best).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1255,7 +1262,24 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-23T00:51:54.704Z",
+  "computersAt": "2026-12-23T07:00:06.440Z",
+  "repo": {
+    "at": "2026-12-23T06:00:23.025Z",
+    "files": 1079,
+    "bytes": 3524302,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 417,
+    "logs_data_files": 578,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0714,
+    "code_nonmedia_byte_share": 0.1478,
+    "tools": 27,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-22: red · build + live ship 43%, under 50% · 115 commits",
     "flagged": true,
@@ -1303,26 +1327,7 @@
         "commits": 115,
         "buildShip": 0.4260869565217391
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.96 known, 47 with no cost read.",
-    "noop": "No-op steps 20, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-23T06:00:23.025Z",
-    "files": 1079,
-    "bytes": 3524302,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 417,
-    "logs_data_files": 578,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0714,
-    "code_nonmedia_byte_share": 0.1478,
-    "tools": 27,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
