@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-23T14:33:38.016Z",
+  "at": "2026-12-23T15:11:17.881Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -149,7 +149,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-23T00:38:50.291Z",
       "counters": {
-        "observations": 4434,
+        "observations": 4446,
         "failedAttempts": 28,
         "consecutive": 28,
         "sameCause": 1,
@@ -289,7 +289,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1466,
+        "observations": 1470,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1152,6 +1152,41 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-864-s-publish-dataset",
+      "artifact": "publish-dataset",
+      "kind": "step:publish-dataset",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "No read-back of the upload is shown in the trace, and the final settings request timed out.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-23T15:09:56.465Z",
+      "lastObservedAt": "2026-12-23T15:09:56.465Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-23T15:09:56.465Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
       "id": "rp-864-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1347,8 +1382,7 @@
       "manifest-audit-864",
       "opp-864-133"
     ],
-    "rejectedPlans": 0,
-    "heldUntil": "2026-12-25T18:03:28.801Z"
+    "rejectedPlans": 0
   },
   "checkedServices": {
     "listRead": true,
@@ -1418,6 +1452,11 @@
         "id": "rp-864-t-selftest-capture",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-s-publish-dataset",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
