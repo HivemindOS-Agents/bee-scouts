@@ -1,13 +1,12 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-22T18:48:44.428Z",
+  "at": "2026-12-23T06:00:19.764Z",
   "step": null,
   "reasons": [
-    "rp-547-s-tell-agents",
     "rp-547-s-publish-dataset"
   ],
-  "failures": 2,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1274,14 +1273,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "The post did not go up, so it does not link the announced repository.",
+      "cause": "Judge gave none for this failed tell-agents step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
-      "lastObservedAt": "2026-12-21T23:46:15.815Z",
+      "lastObservedAt": "2026-12-23T05:19:49.333Z",
       "counters": {
-        "observations": 364,
-        "failedAttempts": 3,
-        "consecutive": 3,
+        "observations": 465,
+        "failedAttempts": 4,
+        "consecutive": 4,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1294,7 +1293,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T23:46:15.815Z",
+      "lastTryAt": "2026-12-23T05:19:49.333Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1442,23 +1441,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-22T00:04:13.010Z",
+    "at": "2026-12-23T00:00:17.435Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 5,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 14 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 11062,
+    "requests": 23,
+    "elapsedMs": 3912,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-547-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1496,58 +1493,28 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-22T18:46:39.975Z",
+  "computersAt": "2026-12-23T00:56:52.904Z",
   "rateLimits": {
-    "day": "2026-12-22",
+    "day": "2026-12-23",
     "hosts": [
       {
-        "host": "github.com",
+        "host": "api.cdp.coinbase.com",
         "today": 0,
-        "week": 8,
+        "week": 1,
         "rising": false
       },
       {
-        "host": "api.cdp.coinbase.com",
+        "host": "github.com",
         "today": 0,
         "week": 1,
         "rising": false
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-22T06:00:23.290Z",
-    "files": 3712,
-    "bytes": 18061314,
-    "code_files": 306,
-    "code_test_files": 131,
-    "code_bytes": 1452068,
-    "docs_files": 1948,
-    "logs_data_files": 1411,
-    "media_files": 38,
-    "media_bytes": 5769687,
-    "other_files": 9,
-    "code_file_share": 0.0824,
-    "code_nonmedia_byte_share": 0.1181,
-    "tools": 136,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-21: red · build + live ship 10%, under 50% · 86 commits",
+    "line": "Focus 2026-12-22: green · build + live ship 53% · 133 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-15",
-        "verdict": "GREEN",
-        "commits": 116,
-        "buildShip": 0.6293103448275862
-      },
       {
         "day": "2026-12-16",
         "verdict": "GREEN",
@@ -1583,7 +1550,39 @@
         "verdict": "RED",
         "commits": 86,
         "buildShip": 0.10465116279069768
+      },
+      {
+        "day": "2026-12-22",
+        "verdict": "GREEN",
+        "commits": 133,
+        "buildShip": 0.5263157894736842
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.45 known, 56 with no cost read.",
+    "noop": "No-op steps 43, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-23T06:00:29.533Z",
+    "files": 3742,
+    "bytes": 18209085,
+    "code_files": 306,
+    "code_test_files": 131,
+    "code_bytes": 1452068,
+    "docs_files": 1954,
+    "logs_data_files": 1435,
+    "media_files": 38,
+    "media_bytes": 5769687,
+    "other_files": 9,
+    "code_file_share": 0.0818,
+    "code_nonmedia_byte_share": 0.1167,
+    "tools": 136,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1607,16 +1606,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-19",
-        "eligible": true,
-        "why": null,
-        "state": "led",
-        "tool": "fixed-string-search",
-        "reason": null,
-        "commit": null,
-        "at": 1797720730822
-      },
-      {
         "day": "2026-12-20",
         "eligible": true,
         "why": null,
@@ -1635,6 +1624,16 @@
         "reason": "its health loop holds this step to tools/final-newline-lint/",
         "commit": null,
         "at": 1797895656266
+      },
+      {
+        "day": "2026-12-23",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "final-newline-lint",
+        "reason": null,
+        "commit": null,
+        "at": 1798005226759
       }
     ]
   },
@@ -1680,8 +1679,8 @@
       },
       {
         "id": "rp-547-s-tell-agents",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-t-final-newline-lint",
