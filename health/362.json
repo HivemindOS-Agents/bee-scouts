@@ -1,11 +1,9 @@
 {
   "agent": "362",
-  "status": "needs_funding",
-  "at": "2026-12-23T06:00:19.764Z",
+  "status": "ok",
+  "at": "2026-12-23T07:36:26.710Z",
   "step": null,
-  "reasons": [
-    "no_funds"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -289,26 +287,37 @@
       "state": "offered"
     }
   },
-  "label": "paused: needs funding",
   "funding": {
-    "state": "needs_funding",
-    "label": "paused: needs funding",
+    "state": "ok",
+    "label": null,
     "since": "2026-12-23T00:01:45.101Z",
-    "balance": null,
-    "smallestQuote": 50000,
-    "heldPlays": [
-      "publish-dataset",
-      "propose",
-      "research",
-      "agents"
-    ],
+    "balance": 1004420,
+    "smallestQuote": null,
+    "heldPlays": [],
     "skips": 0,
     "refusals": 1,
-    "resumedAt": null,
+    "resumedAt": "2026-12-23T07:36:22.629Z",
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-22T19:46:37.906Z",
+  "computersAt": "2026-12-23T07:36:23.370Z",
+  "repo": {
+    "at": "2026-12-23T06:00:22.345Z",
+    "files": 138,
+    "bytes": 386661,
+    "code_files": 12,
+    "code_test_files": 6,
+    "code_bytes": 50559,
+    "docs_files": 47,
+    "logs_data_files": 76,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 3,
+    "code_file_share": 0.087,
+    "code_nonmedia_byte_share": 0.1308,
+    "tools": 6,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-22: red · paused profile: 100 commits, 0 Builder Index · 100 commits",
     "flagged": true,
@@ -331,26 +340,7 @@
         "commits": 100,
         "buildShip": null
       }
-    ],
-    "cost": "Last 7 days: 43 steps, $1.08 known, 36 with no cost read.",
-    "noop": "No-op steps 22, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-23T06:00:22.345Z",
-    "files": 138,
-    "bytes": 386661,
-    "code_files": 12,
-    "code_test_files": 6,
-    "code_bytes": 50559,
-    "docs_files": 47,
-    "logs_data_files": 76,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 3,
-    "code_file_share": 0.087,
-    "code_nonmedia_byte_share": 0.1308,
-    "tools": 6,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -403,14 +393,9 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "needs_funding",
-        "why": "paused: needs funding (23 Nov rule)"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [],
-    "needsFunding": true
+    "needsFunding": false
   }
 }
