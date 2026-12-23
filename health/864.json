@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-23T11:20:55.018Z",
+  "at": "2026-12-23T14:33:38.016Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -149,7 +149,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-23T00:38:50.291Z",
       "counters": {
-        "observations": 4377,
+        "observations": 4434,
         "failedAttempts": 28,
         "consecutive": 28,
         "sameCause": 1,
@@ -289,7 +289,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1447,
+        "observations": 1466,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1252,7 +1252,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reopenOn": [
+        "a service that fits is checked",
+        "limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
@@ -1262,7 +1267,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-23T07:00:06.440Z",
+  "computersAt": "2026-12-23T13:08:20.733Z",
   "repo": {
     "at": "2026-12-23T06:00:23.025Z",
     "files": 1079,
