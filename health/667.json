@@ -1,9 +1,17 @@
 {
   "agent": "667",
-  "status": "degraded",
-  "at": "2026-12-23T11:08:24.550Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-23T12:30:24.358Z",
+  "step": {
+    "id": "hl-667-t-51c74135",
+    "kind": "selfTest",
+    "tool": "hf-mcp-readiness-checker",
+    "play": "build",
+    "action": "Make the self-test of tools/hf-mcp-readiness-checker/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-23T12:30:24.358Z"
+  },
   "reasons": [
+    "rp-667-t-hf-mcp-readiness-checker",
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 4,
@@ -105,7 +113,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-23T02:44:20.513Z",
       "counters": {
-        "observations": 2505,
+        "observations": 2525,
         "failedAttempts": 18,
         "consecutive": 11,
         "sameCause": 1,
@@ -272,6 +280,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-667-t-hf-mcp-readiness-checker",
+      "artifact": "hf-mcp-readiness-checker",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL - no probe is UNKNOWN not READY",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-23T11:59:00.000Z",
+      "lastObservedAt": "2026-12-23T11:59:00.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-23T11:59:00.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f5ed06eb7",
+        "check": "fail - no probe is unknown not ready",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-667-s-pay-outside",
@@ -509,7 +558,7 @@
         "tool": "yaml-keys-validator",
         "reason": null,
         "commit": null,
-        "at": 1798023137733
+        "at": 1798027071301
       }
     ]
   },
@@ -522,6 +571,11 @@
         "id": "rp-667-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-667-t-hf-mcp-readiness-checker",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
