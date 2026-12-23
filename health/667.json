@@ -1,12 +1,12 @@
 {
   "agent": "667",
   "status": "degraded",
-  "at": "2026-12-23T00:27:48.589Z",
+  "at": "2026-12-23T06:00:19.764Z",
   "step": null,
   "reasons": [
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -98,16 +98,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "agent",
+      "causeOf": "policy",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-22T13:21:42.047Z",
+      "lastObservedAt": "2026-12-23T02:44:20.513Z",
       "counters": {
-        "observations": 2267,
-        "failedAttempts": 16,
-        "consecutive": 9,
+        "observations": 2392,
+        "failedAttempts": 18,
+        "consecutive": 11,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -120,13 +120,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T13:21:42.047Z",
+      "lastTryAt": "2026-12-23T02:44:20.513Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "policy-block",
+      "cause_class": "policy",
+      "cause_line": "A rule or permission refused the step, and the boundary is recorded."
     },
     {
       "id": "rp-667-s-agents",
@@ -389,34 +389,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-22T19:21:33.033Z",
-  "repo": {
-    "at": "2026-12-22T06:00:22.251Z",
-    "files": 659,
-    "bytes": 2252601,
-    "code_files": 19,
-    "code_test_files": 6,
-    "code_bytes": 72208,
-    "docs_files": 399,
-    "logs_data_files": 233,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 5,
-    "code_file_share": 0.0288,
-    "code_nonmedia_byte_share": 0.0383,
-    "tools": 6,
-    "problems": []
-  },
+  "computersAt": "2026-12-23T01:37:07.258Z",
   "focus": {
-    "line": "Focus 2026-12-21: red · build + live ship 7%, under 50% · 57 commits",
+    "line": "Focus 2026-12-22: red · build + live ship 42%, under 50% · 83 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-15",
-        "verdict": "RED",
-        "commits": 73,
-        "buildShip": null
-      },
       {
         "day": "2026-12-16",
         "verdict": "RED",
@@ -452,8 +429,33 @@
         "verdict": "RED",
         "commits": 57,
         "buildShip": 0.07017543859649122
+      },
+      {
+        "day": "2026-12-22",
+        "verdict": "RED",
+        "commits": 83,
+        "buildShip": 0.42168674698795183
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.25 known, 55 with no cost read.",
+    "noop": "No-op steps 33, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-23T06:00:23.124Z",
+    "files": 677,
+    "bytes": 2336428,
+    "code_files": 19,
+    "code_test_files": 6,
+    "code_bytes": 72208,
+    "docs_files": 401,
+    "logs_data_files": 249,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 5,
+    "code_file_share": 0.0281,
+    "code_nonmedia_byte_share": 0.0366,
+    "tools": 6,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -464,7 +466,8 @@
       "parquet-close-check",
       "yaml-keys-validator"
     ],
-    "rejectedPlans": 0
+    "rejectedPlans": 0,
+    "heldUntil": "2026-12-26T00:30:29.019Z"
   },
   "checkedServices": {
     "listRead": true,
