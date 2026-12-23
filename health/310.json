@@ -1,10 +1,10 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-23T10:18:20.906Z",
+  "at": "2026-12-23T14:40:50.492Z",
   "step": null,
   "reasons": [],
-  "failures": 2,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1068,7 +1068,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-23T00:01:39.177Z",
       "counters": {
-        "observations": 141,
+        "observations": 161,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1202,7 +1202,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reopenOn": [
+        "a service that fits is checked",
+        "limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
