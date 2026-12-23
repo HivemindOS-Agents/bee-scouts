@@ -1,15 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-22T18:35:39.655Z",
+  "at": "2026-12-23T05:03:35.634Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 722,
+        "observations": 763,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 722
+        "seen": 763
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1619,9 +1619,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 2 days ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-22T16:44:49.411Z",
+      "lastObservedAt": "2026-12-22T22:54:07.556Z",
       "counters": {
-        "observations": 231,
+        "observations": 272,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1703,23 +1703,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-22T00:13:25.961Z",
+    "at": "2026-12-23T00:02:15.534Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 12,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 26,
-    "elapsedMs": 3648,
+    "requests": 32,
+    "elapsedMs": 11429,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-632-D32-tools/frontmatter-flow-guard/",
-        "wd-632-D32-planning"
+        "wd-632-D22-tools/json-schema-check/json_schema_check.py",
+        "wd-632-D32-Create-a-new-standalone-repository-folder-tools/agent-tool-manifest-check/-containing:-manifest_check.py-stdlib-only-Python-that-reads-a-JSON-file-and-checks-required-keys-name-version-"
       ],
       "contradictions": []
     }
@@ -1760,7 +1760,7 @@
   "computers": [
     {
       "name": "t40-trial",
-      "status": "running",
+      "status": "stopped",
       "size": "standard-4",
       "region": "hel1",
       "since": "2026-12-22T15:32:23.561Z",
@@ -1768,9 +1768,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-22T16:44:48.452Z",
+  "computersAt": "2026-12-23T05:03:33.959Z",
   "rateLimits": {
-    "day": "2026-12-22",
+    "day": "2026-12-23",
     "hosts": [
       {
         "host": "huggingface.co",
