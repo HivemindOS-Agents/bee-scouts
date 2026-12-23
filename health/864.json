@@ -1,12 +1,13 @@
 {
   "agent": "864",
-  "status": "degraded",
-  "at": "2026-12-22T18:52:52.047Z",
+  "status": "repairing",
+  "at": "2026-12-23T00:40:08.737Z",
   "step": null,
   "reasons": [
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-propose",
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -143,14 +144,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "the thinking call failed.",
+      "cause": "No issue or PR was opened on herdrdev/herdr; the trace shows only GET requests and the output states it did not act.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-22T00:55:52.792Z",
+      "lastObservedAt": "2026-12-23T00:38:50.291Z",
       "counters": {
-        "observations": 4109,
-        "failedAttempts": 27,
-        "consecutive": 27,
+        "observations": 4176,
+        "failedAttempts": 28,
+        "consecutive": 28,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -163,13 +164,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T00:55:52.792Z",
+      "lastTryAt": "2026-12-23T00:38:50.291Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "model-output",
-      "cause_class": "host-cause",
-      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-864-s-tell-agents",
@@ -288,7 +289,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1347,
+        "observations": 1380,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1202,18 +1203,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-22T00:06:07.125Z",
+    "at": "2026-12-23T00:02:50.526Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 4,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 26 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 27 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3209,
+    "elapsedMs": 2919,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1383,8 +1384,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "model-output",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
