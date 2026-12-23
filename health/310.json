@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-23T07:24:31.638Z",
+  "at": "2026-12-23T10:18:20.906Z",
   "step": null,
   "reasons": [],
   "failures": 2,
@@ -1004,17 +1004,17 @@
       "id": "rp-310-s-research",
       "artifact": "research",
       "kind": "step:research",
-      "state": "ESCALATED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Nothing came of it: the thinking call failed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T03:26:59.616Z",
-      "lastObservedAt": "2026-12-21T09:46:54.637Z",
+      "lastObservedAt": "2026-12-23T10:02:15.920Z",
       "counters": {
         "observations": 955,
         "failedAttempts": 5,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 2,
@@ -1025,9 +1025,9 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a research step ended done (research-20810:cd901660-8c49-49be-a27d-a8f49a8f4751:273:1798020044517:35a7f794-d2b5-4f46-80a9-cf769f1a242f); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/work/research-20810-cd901660-8c49-49be-a27d-a8f49a8f4751-273-1798020044517-35a7",
       "escalation": "Escalated 2026-12-21T09:46:54.637Z: episode 3 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: Nothing came of it: the thinking call failed.",
-      "lastTryAt": "2026-12-21T09:46:54.637Z",
+      "lastTryAt": "2026-12-23T10:02:15.920Z",
       "receiver": {
         "who": "HivemindOS host: HB-041, answers cut off or unreadable",
         "by": "rule",
@@ -1036,13 +1036,22 @@
         "returnedAt": "2026-12-21T10:03:59.239Z"
       },
       "suspended": null,
+      "resolvedIn": "research-20810:cd901660-8c49-49be-a27d-a8f49a8f4751:273:1798020044517:35a7f794-d2b5-4f46-80a9-cf769f1a242f@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-21T09:46:54.637Z",
         "input": "steps-2026-11-30",
         "was": "research-20806:cd901660-8c49-49be-a27d-a8f49a8f4751:228:1797702345535:ae6b5c89-ff51-46e2-a419-adca41d85d42@steps-2026-11-30"
       },
+      "closedAt": "2026-12-23T10:02:15.920Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/work/research-20810-cd901660-8c49-49be-a27d-a8f49a8f4751-273-1798020044517-35a7",
+        "ranAt": "2026-12-23T10:02:15.920Z",
+        "judgeId": "research-20810:cd901660-8c49-49be-a27d-a8f49a8f4751:273:1798020044517:35a7f794-d2b5-4f46-80a9-cf769f1a242f"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-21T09:46:54.637Z",
-      "reopenOn": "2026-12-22T09:46:54.637Z",
+      "reopenOn": null,
       "cause_code": "model-output",
       "cause_class": "host-cause",
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
@@ -1059,7 +1068,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-23T00:01:39.177Z",
       "counters": {
-        "observations": 129,
+        "observations": 141,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1163,6 +1172,7 @@
     "intake": {
       "mode": "observe",
       "noRepair": [
+        "wd-310-D2-undelivered:research",
         "wd-310-D32-planning"
       ],
       "contradictions": []
@@ -1202,10 +1212,16 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-23T03:47:27.694Z",
+  "computersAt": "2026-12-23T10:01:30.611Z",
   "rateLimits": {
     "day": "2026-12-23",
     "hosts": [
+      {
+        "host": "discuss.huggingface.co",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      },
       {
         "host": "huggingface.co",
         "today": 0,
@@ -1357,11 +1373,6 @@
       {
         "id": "rp-310-t-two-source-check",
         "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-s-research",
-        "cause_code": "model-output",
         "cause_class": "host-cause"
       },
       {
