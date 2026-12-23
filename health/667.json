@@ -1,12 +1,12 @@
 {
   "agent": "667",
   "status": "degraded",
-  "at": "2026-12-22T13:23:02.380Z",
+  "at": "2026-12-23T00:27:48.589Z",
   "step": null,
   "reasons": [
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -105,7 +105,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-22T13:21:42.047Z",
       "counters": {
-        "observations": 2087,
+        "observations": 2267,
         "failedAttempts": 16,
         "consecutive": 9,
         "sameCause": 1,
@@ -280,18 +280,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, x402.opendata.best, sipiteno.com). x402.opendata.best gave no price that matches its listing. Nothi…",
-      "firstFailureAt": "2026-12-22T00:14:22.354Z",
-      "lastObservedAt": "2026-12-22T00:14:22.354Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, coinsbridge.online, denk.halowerk.com, api.aiskills402.com).",
+      "firstFailureAt": "2026-12-23T00:26:33.547Z",
+      "lastObservedAt": "2026-12-23T00:26:33.547Z",
       "counters": {
-        "observations": 1,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 1
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -300,8 +300,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T00:14:22.354Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T00:14:22.354Z",
+      "lastTryAt": "2026-12-23T00:26:33.547Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T00:26:33.547Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -314,28 +314,32 @@
       "at": "2026-12-22T00:14:22.354Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: ontarioprotocol.com, x402.opendata.best, sipiteno.com). x402.opendata.best gave no price that matches its listing. Nothi…",
       "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-667-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-23T00:26:33.547Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, coinsbridge.online, denk.halowerk.com, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
     }
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-22T00:13:23.815Z",
+    "at": "2026-12-23T00:09:14.701Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 6,
+    "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 16 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 22,
-    "elapsedMs": 4226,
+    "requests": 24,
+    "elapsedMs": 11095,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-667-D22-tools/opp-667-76-checker/checker.py",
-        "wd-667-D32-tools/card/"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -385,7 +389,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-22T13:20:28.226Z",
+  "computersAt": "2026-12-22T19:21:33.033Z",
   "repo": {
     "at": "2026-12-22T06:00:22.251Z",
     "files": 659,
