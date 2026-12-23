@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-23T11:55:18.621Z",
+  "at": "2026-12-23T14:29:12.632Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1635,7 +1635,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-23T11:54:00.387Z",
       "counters": {
-        "observations": 1,
+        "observations": 13,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1762,7 +1762,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reopenOn": [
+        "a service that fits is checked",
+        "limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
