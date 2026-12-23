@@ -1,13 +1,14 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-23T06:50:02.214Z",
+  "at": "2026-12-23T11:55:18.621Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-1071-s-propose",
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1623,6 +1624,41 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-1071-s-propose",
+      "artifact": "propose",
+      "kind": "step:propose",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "the trace contains only GET requests and no POST to open an issue, and the final output reports failure.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-23T11:54:00.387Z",
+      "lastObservedAt": "2026-12-23T11:54:00.387Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-23T11:54:00.387Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-1071-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1755,7 +1791,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-23T05:54:50.909Z",
+  "computersAt": "2026-12-23T11:55:15.981Z",
   "rateLimits": {
     "day": "2026-12-23",
     "hosts": [
@@ -1835,7 +1871,6 @@
   },
   "publishable": {
     "tools": [
-      "blank-line-count-check",
       "colon-count-check",
       "comma-count-check",
       "exclamation-count-check",
@@ -1846,9 +1881,10 @@
       "period-count-check",
       "semicolon-count-check",
       "sentence-count-check",
-      "spark-ace-harness-checklist"
+      "spark-ace-harness-checklist",
+      "whitespace-count-rows"
     ],
-    "rejectedPlans": 0
+    "rejectedPlans": 1
   },
   "checkedServices": {
     "listRead": true,
@@ -1947,6 +1983,11 @@
       {
         "id": "rp-1071-t-mass-rows",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-1071-s-propose",
+        "cause_code": "step-failed",
         "cause_class": "defect"
       }
     ],
