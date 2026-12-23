@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "degraded",
-  "at": "2026-12-23T08:24:03.342Z",
+  "at": "2026-12-23T09:14:00.172Z",
   "step": null,
   "reasons": [
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -105,7 +105,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-23T02:44:20.513Z",
       "counters": {
-        "observations": 2461,
+        "observations": 2477,
         "failedAttempts": 18,
         "consecutive": 11,
         "sameCause": 1,
@@ -280,18 +280,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, coinsbridge.online, denk.halowerk.com, api.aiskills402.com).",
-      "firstFailureAt": "2026-12-23T00:26:33.547Z",
-      "lastObservedAt": "2026-12-23T00:26:33.547Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.c…",
+      "firstFailureAt": "2026-12-23T09:12:33.167Z",
+      "lastObservedAt": "2026-12-23T09:12:33.167Z",
       "counters": {
-        "observations": 2,
+        "observations": 3,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 3
       },
       "delivery": {
         "state": "unknown",
@@ -300,8 +300,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T00:26:33.547Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T00:26:33.547Z",
+      "lastTryAt": "2026-12-23T09:12:33.167Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T09:12:33.167Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -320,6 +320,13 @@
       "play": "pay-outside",
       "at": "2026-12-23T00:26:33.547Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, coinsbridge.online, denk.halowerk.com, api.aiskills402.com).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-667-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-23T09:12:33.167Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.c…",
       "filter": "hb141:no-fit"
     }
   ],
