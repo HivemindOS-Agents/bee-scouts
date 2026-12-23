@@ -1,10 +1,12 @@
 {
   "agent": "310",
-  "status": "ok",
-  "at": "2026-12-23T20:00:11.011Z",
+  "status": "repairing",
+  "at": "2026-12-23T20:53:26.185Z",
   "step": null,
-  "reasons": [],
-  "failures": 0,
+  "reasons": [
+    "rp-310-s-propose"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1063,14 +1065,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue or pull request was opened; the trace shows only GET requests and the output states it did not act.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
-      "lastObservedAt": "2026-12-23T00:01:39.177Z",
+      "lastObservedAt": "2026-12-23T20:52:11.051Z",
       "counters": {
-        "observations": 186,
-        "failedAttempts": 3,
-        "consecutive": 3,
+        "observations": 191,
+        "failedAttempts": 4,
+        "consecutive": 4,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1083,7 +1085,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T00:01:39.177Z",
+      "lastTryAt": "2026-12-23T20:52:11.051Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1367,8 +1369,8 @@
       },
       {
         "id": "rp-310-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
