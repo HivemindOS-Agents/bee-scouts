@@ -1,15 +1,15 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-23T05:03:35.634Z",
+  "at": "2026-12-23T08:06:58.535Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-l-regex-grep-632",
     "failing: regex-grep-632 x4",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -910,7 +910,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 763,
+        "observations": 775,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -938,7 +938,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 763
+        "seen": 775
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1619,9 +1619,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 2 days ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-22T22:54:07.556Z",
+      "lastObservedAt": "2026-12-23T05:03:35.039Z",
       "counters": {
-        "observations": 272,
+        "observations": 284,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1651,18 +1651,18 @@
       "state": "SKIPPED_POLICY",
       "failureClass": "POLICY_SKIP",
       "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, redwoodagentsupply.com, api.aiskills402.com, x402-agent-tools.nerolabs.workers.dev).",
-      "firstFailureAt": "2026-12-22T18:33:44.045Z",
-      "lastObservedAt": "2026-12-22T18:33:44.045Z",
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, x402.freeq.one).",
+      "firstFailureAt": "2026-12-23T08:05:37.318Z",
+      "lastObservedAt": "2026-12-23T08:05:37.318Z",
       "counters": {
-        "observations": 3,
+        "observations": 4,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 4
       },
       "delivery": {
         "state": "unknown",
@@ -1671,8 +1671,8 @@
       "proof": "A later step of this play that ends done.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-22T18:33:44.045Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T18:33:44.045Z",
+      "lastTryAt": "2026-12-23T08:05:37.318Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T08:05:37.318Z",
       "cause_code": "policy-skip",
       "cause_class": "policy",
       "cause_line": "The step was skipped under a recorded policy, with a reason."
@@ -1698,6 +1698,13 @@
       "play": "pay-outside",
       "at": "2026-12-22T18:33:44.045Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, redwoodagentsupply.com, api.aiskills402.com, x402-agent-tools.nerolabs.workers.dev).",
+      "filter": "hb141:no-fit"
+    },
+    {
+      "repair": "rp-632-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-23T08:05:37.318Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, x402.freeq.one).",
       "filter": "hb141:no-fit"
     }
   ],
@@ -1781,19 +1788,19 @@
     ]
   },
   "repo": {
-    "at": "2026-12-22T06:00:22.489Z",
-    "files": 3496,
-    "bytes": 17783518,
+    "at": "2026-12-23T06:00:23.443Z",
+    "files": 3518,
+    "bytes": 17852630,
     "code_files": 235,
     "code_test_files": 97,
     "code_bytes": 1310431,
-    "docs_files": 1814,
-    "logs_data_files": 1377,
+    "docs_files": 1815,
+    "logs_data_files": 1398,
     "media_files": 54,
     "media_bytes": 6384208,
     "other_files": 16,
-    "code_file_share": 0.0672,
-    "code_nonmedia_byte_share": 0.115,
+    "code_file_share": 0.0668,
+    "code_nonmedia_byte_share": 0.1143,
     "tools": 93,
     "problems": [
       "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
@@ -1802,15 +1809,9 @@
     ]
   },
   "focus": {
-    "line": "Focus 2026-12-21: red · build + live ship 15%, under 50% · 91 commits",
+    "line": "Focus 2026-12-22: red · build + live ship 43%, under 50% · 115 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-15",
-        "verdict": "RED",
-        "commits": 407,
-        "buildShip": 0.4520884520884521
-      },
       {
         "day": "2026-12-16",
         "verdict": "RED",
@@ -1846,6 +1847,12 @@
         "verdict": "RED",
         "commits": 91,
         "buildShip": 0.15384615384615385
+      },
+      {
+        "day": "2026-12-22",
+        "verdict": "RED",
+        "commits": 115,
+        "buildShip": 0.4260869565217391
       }
     ]
   },
