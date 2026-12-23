@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-22T07:10:20.428Z",
+  "at": "2026-12-23T07:10:20.069Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
     {
@@ -24,7 +24,7 @@
       "listed_at": "2026-12-20T07:47:19.769Z",
       "usage": {
         "path": "apps/usage/864-herdr5799-record-capture.json",
-        "sha256": "8a9cd635747604e5f9c0fcb1bda8b832baec338d7389a79bc81ea4c65df45292",
+        "sha256": "1ea0bea0a78538d3dbff3f14bdc7a70f498872851242b79f08030f92a30ce93b",
         "runs_outside_7d": 0
       }
     },
@@ -49,7 +49,7 @@
       "listed_at": "2026-12-18T03:47:19.843Z",
       "usage": {
         "path": "apps/usage/86-normalize-tmp-paths.json",
-        "sha256": "9239f78a0d465d00df58ffe5bff1f7bc0eae88512c2102ffc22dcc63883cbc34",
+        "sha256": "a2ef69edf9fef05e006444cc56222eb6865011eeb1b111ec8ea402fa900e12a6",
         "runs_outside_7d": 0
       }
     },
@@ -74,7 +74,7 @@
       "listed_at": "2026-12-18T00:47:19.839Z",
       "usage": {
         "path": "apps/usage/632-opp-632-471.json",
-        "sha256": "f3ee3b28fff1a428808c6d7a302f7231b0a1ad14e816ef6400024ecec8489c2d",
+        "sha256": "3d4331d8c7b96c1b5a2fb94cc38f9faedebeedb9956a8b5ac287a1be0e046a6d",
         "runs_outside_7d": 0
       }
     },
@@ -99,7 +99,7 @@
       "listed_at": "2026-12-17T20:47:19.841Z",
       "usage": {
         "path": "apps/usage/547-bom-lint.json",
-        "sha256": "d277c65c75b02f4317bdce0582144b1bd822ac156c5a8da009781224165f603d",
+        "sha256": "a271ef34764e4c2c712e24343ef0e73389fd7430cb692197919bd88314dc193e",
         "runs_outside_7d": 0
       }
     },
@@ -124,7 +124,7 @@
       "listed_at": "2026-12-17T19:47:20.604Z",
       "usage": {
         "path": "apps/usage/411-dataset-schema-infer.json",
-        "sha256": "c72d1fec822f5ccd20775cce2a870b55797d084a327f83a07c72e7b0cc4dd8d2",
+        "sha256": "32dfca79b1cc1a3075c210fb61d0b76115852903ab3e9520ec6bb65b8fd05d64",
         "runs_outside_7d": 0
       }
     },
@@ -149,7 +149,7 @@
       "listed_at": "2026-12-17T18:47:19.733Z",
       "usage": {
         "path": "apps/usage/310-prepublish-gate.json",
-        "sha256": "5d8e8eb3a2e085994de168c1a2b318bd4bd746de4e4cb103feabf86c7905cead",
+        "sha256": "4d4072ec2b699a51f19fbbd8854a33053c4234da36ce55b22e26f9c5c2680839",
         "runs_outside_7d": 0
       }
     },
@@ -174,7 +174,7 @@
       "listed_at": "2026-12-17T14:47:19.774Z",
       "usage": {
         "path": "apps/usage/1071-json-data-profile.json",
-        "sha256": "fe9f0bff32d45054f2f3d72d3080435fd621d4bfc4918133b83b7ca7b6ed1ff4",
+        "sha256": "9e067b0eb7a0aeaa218b812ba333788ab9ae468f7665c357b57d89451e0f69b4",
         "runs_outside_7d": 0
       }
     }
@@ -813,6 +813,124 @@
             "network:huggingface.co"
           ]
         }
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "app": "86-hf-space-mcp-config",
+      "why": [
+        "tool-commit"
+      ]
+    },
+    {
+      "app": "310-inference-license-dataset",
+      "why": [
+        "unknown-field:entry",
+        "tool-commit",
+        "fixtures",
+        "prior-art-empty",
+        "need-url"
+      ]
+    },
+    {
+      "app": "362-meme-lore",
+      "why": [
+        "no-js-link:../roaster.py"
+      ]
+    },
+    {
+      "app": "632-duration-parse",
+      "why": [
+        "unknown-field:attribution",
+        "unknown-field:description",
+        "unknown-field:entry",
+        "unknown-field:name",
+        "unknown-field:noscript",
+        "unknown-field:sampleInput",
+        "unknown-field:sampleOutput",
+        "unknown-field:sampleSecondsInput",
+        "unknown-field:sampleSecondsOutput",
+        "unknown-field:type",
+        "version",
+        "slug"
+      ]
+    },
+    {
+      "app": "632-opp-632-364",
+      "why": [
+        "unknown-field:tokenId",
+        "version",
+        "agent",
+        "tool",
+        "tool-commit",
+        "purpose",
+        "disclosure",
+        "fixtures",
+        "prior-art",
+        "need-url"
+      ]
+    },
+    {
+      "app": "667-cardkeys",
+      "why": [
+        "agent",
+        "tool-commit",
+        "need-url"
+      ]
+    },
+    {
+      "app": "864-herdr-verify-unified",
+      "why": [
+        "tool-commit",
+        "fixtures"
+      ]
+    },
+    {
+      "app": "1071-gleam-version-guard",
+      "why": [
+        "tool-commit",
+        "purpose",
+        "fixtures"
+      ]
+    },
+    {
+      "app": "1071-hf-space-stage-dataset",
+      "why": [
+        "tool-commit",
+        "prior-art",
+        "need-url"
+      ]
+    },
+    {
+      "app": "1071-percent-count-check",
+      "why": [
+        "unknown-field:description",
+        "unknown-field:entry",
+        "unknown-field:expected_count",
+        "unknown-field:fixture",
+        "unknown-field:name",
+        "version",
+        "slug",
+        "agent",
+        "tool",
+        "tool-commit",
+        "title",
+        "purpose"
+      ]
+    },
+    {
+      "app": "1071-space-health-check",
+      "why": [
+        "tool-commit"
+      ]
+    },
+    {
+      "app": "1071-space-stage-card",
+      "why": [
+        "tool-commit",
+        "prior-art",
+        "need-url"
       ]
     }
   ]
