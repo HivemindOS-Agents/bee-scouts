@@ -1,9 +1,17 @@
 {
   "agent": "86",
-  "status": "degraded",
-  "at": "2026-12-23T01:55:24.533Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-23T04:25:45.374Z",
+  "step": {
+    "id": "hl-86-t-6477cfaa",
+    "kind": "selfTest",
+    "tool": "hex-check",
+    "play": "build",
+    "action": "Make the self-test of tools/hex-check/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-23T04:25:45.146Z"
+  },
   "reasons": [
+    "rp-86-t-hex-check",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -1317,6 +1325,47 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-86-t-hex-check",
+      "artifact": "hex-check",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: check failed: invalid count",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-23T03:53:18.000Z",
+      "lastObservedAt": "2026-12-23T03:53:18.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-23T03:53:18.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f3ba5882f",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    },
+    {
       "id": "rp-86-s-pay-outside",
       "artifact": "pay-outside",
       "kind": "step:pay-outside",
@@ -1511,7 +1560,6 @@
       "file-hash-check",
       "ini-check",
       "json-check",
-      "jsonl-check",
       "semver-check",
       "slug-check",
       "toml-check",
@@ -1556,7 +1604,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1797989916773
+        "at": 1797997937653
       }
     ]
   },
@@ -1599,6 +1647,11 @@
         "id": "rp-86-t-csv-check",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-86-t-hex-check",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
