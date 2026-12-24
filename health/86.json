@@ -1,10 +1,10 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-23T18:44:54.760Z",
+  "at": "2026-12-24T00:32:33.373Z",
   "step": null,
   "reasons": [],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -16,14 +16,14 @@
       "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "the thinking call failed",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-23T00:15:56.071Z",
+      "lastObservedAt": "2026-12-24T00:15:58.810Z",
       "counters": {
-        "observations": 574,
-        "failedAttempts": 16,
-        "consecutive": 16,
+        "observations": 575,
+        "failedAttempts": 17,
+        "consecutive": 17,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -36,14 +36,14 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T00:15:56.071Z",
+      "lastTryAt": "2026-12-24T00:15:58.810Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-86-t-hf-space-mcp-config",
@@ -1325,14 +1325,14 @@
       "firstFailureAt": "2026-12-23T06:42:29.103Z",
       "lastObservedAt": "2026-12-23T06:42:29.103Z",
       "counters": {
-        "observations": 3,
+        "observations": 2,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 3
+        "policySkips": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1352,13 +1352,6 @@
     {
       "repair": "rp-86-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-22T00:32:17.637Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.aiskills402.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-86-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-22T19:43:49.195Z",
       "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
       "filter": "hb141:no-fit"
@@ -1373,18 +1366,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-23T00:13:31.505Z",
+    "at": "2026-12-24T00:14:46.096Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 15 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 16 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3340,
+    "elapsedMs": 3783,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1442,7 +1435,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-23T13:32:55.799Z",
+  "computersAt": "2026-12-23T19:33:51.038Z",
   "repo": {
     "at": "2026-12-23T06:00:22.817Z",
     "files": 1392,
@@ -1570,7 +1563,7 @@
     "shown": [
       {
         "id": "rp-86-s-propose",
-        "cause_code": "host-record-gap",
+        "cause_code": "model-output",
         "cause_class": "host-cause"
       },
       {
