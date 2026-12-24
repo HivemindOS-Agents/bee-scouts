@@ -1,12 +1,12 @@
 {
   "agent": "864",
   "status": "degraded",
-  "at": "2026-12-24T06:00:19.786Z",
+  "at": "2026-12-24T13:09:55.448Z",
   "step": null,
   "reasons": [
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -100,16 +100,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "INVALID_FORMAT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-24T00:48:46.831Z",
+      "lastObservedAt": "2026-12-24T11:46:03.020Z",
       "counters": {
-        "observations": 4689,
-        "failedAttempts": 30,
-        "consecutive": 30,
+        "observations": 4779,
+        "failedAttempts": 31,
+        "consecutive": 31,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -122,7 +122,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T00:48:46.831Z",
+      "lastTryAt": "2026-12-24T11:46:03.020Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -247,7 +247,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1558,
+        "observations": 1599,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1113,17 +1113,17 @@
       "id": "rp-864-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "REGRESSED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "Dataset files were not published or read back; uploads timed out.",
+      "cause": "Upload was not verified by read-back and the settings request timed out.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
-      "lastObservedAt": "2026-12-24T04:13:09.955Z",
+      "lastObservedAt": "2026-12-24T12:58:56.546Z",
       "counters": {
-        "observations": 62,
-        "failedAttempts": 2,
-        "consecutive": 1,
+        "observations": 161,
+        "failedAttempts": 3,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -1134,16 +1134,25 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a publish-dataset step ended done (own-dataset-20261224T125843Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-dataset-20261224T125843Z.judgement.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-24T04:13:09.955Z",
+      "lastTryAt": "2026-12-24T12:58:56.546Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "own-dataset-20261224T125843Z@steps-2026-11-30",
       "regressed": {
         "at": "2026-12-24T04:13:09.955Z",
         "input": "steps-2026-11-30",
         "was": "own-dataset-20261223T211609Z@steps-2026-11-30"
       },
+      "closedAt": "2026-12-24T12:58:56.546Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-dataset-20261224T125843Z.judgement.json",
+        "ranAt": "2026-12-24T12:58:56.546Z",
+        "judgeId": "own-dataset-20261224T125843Z"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "recurredAt": "2026-12-24T04:13:09.955Z",
       "reopenOn": null,
       "cause_code": "service-unavailable",
@@ -1261,7 +1270,24 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-24T01:23:37.912Z",
+  "computersAt": "2026-12-24T07:25:57.028Z",
+  "repo": {
+    "at": "2026-12-24T06:00:22.107Z",
+    "files": 1121,
+    "bytes": 3654523,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 421,
+    "logs_data_files": 616,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0687,
+    "code_nonmedia_byte_share": 0.1425,
+    "tools": 27,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-23: red · build + live ship 16%, under 50% · 101 commits",
     "flagged": true,
@@ -1309,26 +1335,7 @@
         "commits": 101,
         "buildShip": 0.15841584158415842
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $4.88 known, 39 with no cost read.",
-    "noop": "No-op steps 30, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-24T06:00:22.107Z",
-    "files": 1121,
-    "bytes": 3654523,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 421,
-    "logs_data_files": 616,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0687,
-    "code_nonmedia_byte_share": 0.1425,
-    "tools": 27,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1413,11 +1420,6 @@
         "id": "rp-864-t-selftest-capture",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-864-s-publish-dataset",
-        "cause_code": "service-unavailable",
-        "cause_class": "external"
       }
     ],
     "needsFunding": false
