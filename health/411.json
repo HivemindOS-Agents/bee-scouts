@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-23T18:59:31.990Z",
+  "at": "2026-12-24T06:00:19.786Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1225,
+        "observations": 1293,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1051,11 +1051,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-23T17:53:56.387Z",
+      "lastObservedAt": "2026-12-24T00:57:37.180Z",
       "counters": {
-        "observations": 3774,
-        "failedAttempts": 25,
-        "consecutive": 25,
+        "observations": 4930,
+        "failedAttempts": 28,
+        "consecutive": 28,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1068,7 +1068,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T17:53:56.387Z",
+      "lastTryAt": "2026-12-24T00:57:37.180Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1368,10 +1368,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-23T00:03:32.649Z",
+    "at": "2026-12-24T00:01:08.963Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 8,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1379,7 +1379,7 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3953,
+    "elapsedMs": 3792,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1440,9 +1440,9 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-23T16:37:39.320Z",
+  "computersAt": "2026-12-24T04:47:13.441Z",
   "rateLimits": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "hosts": [
       {
         "host": "github.com",
@@ -1464,33 +1464,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-23T06:00:22.540Z",
-    "files": 1259,
-    "bytes": 3949017,
-    "code_files": 108,
-    "code_test_files": 42,
-    "code_bytes": 599087,
-    "docs_files": 519,
-    "logs_data_files": 626,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0858,
-    "code_nonmedia_byte_share": 0.1517,
-    "tools": 42,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-22: green · build + live ship 54% · 115 commits",
+    "line": "Focus 2026-12-23: red · build + live ship 7%, under 50% · 72 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-16",
-        "verdict": "RED",
-        "commits": 202,
-        "buildShip": 0.41089108910891087
-      },
       {
         "day": "2026-12-17",
         "verdict": "RED",
@@ -1527,8 +1504,33 @@
         "verdict": "GREEN",
         "commits": 115,
         "buildShip": 0.5391304347826087
+      },
+      {
+        "day": "2026-12-23",
+        "verdict": "RED",
+        "commits": 72,
+        "buildShip": 0.06944444444444445
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $5.66 known, 35 with no cost read.",
+    "noop": "No-op steps 10, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-24T06:00:22.604Z",
+    "files": 1286,
+    "bytes": 4020442,
+    "code_files": 108,
+    "code_test_files": 42,
+    "code_bytes": 599087,
+    "docs_files": 521,
+    "logs_data_files": 651,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.084,
+    "code_nonmedia_byte_share": 0.149,
+    "tools": 42,
+    "problems": []
   },
   "publishable": {
     "tools": [
