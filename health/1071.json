@@ -1,10 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-24T06:00:19.786Z",
+  "at": "2026-12-24T18:38:33.389Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-mass-rows"
+    "rp-1071-t-mass-rows",
+    "rp-1071-s-propose"
   ],
   "failures": 1,
   "ignored": 0,
@@ -1628,14 +1629,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No GitHub issue was opened; the trace contains only GET requests and the final output reports failure.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
-      "lastObservedAt": "2026-12-24T01:14:56.237Z",
+      "lastObservedAt": "2026-12-24T11:15:48.746Z",
       "counters": {
-        "observations": 88,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 174,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1648,7 +1649,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T01:14:56.237Z",
+      "lastTryAt": "2026-12-24T11:15:48.746Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1667,14 +1668,14 @@
       "firstFailureAt": "2026-12-23T06:48:40.267Z",
       "lastObservedAt": "2026-12-23T06:48:40.267Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1691,13 +1692,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-22T18:34:17.462Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: detect.halowerk.com).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-1071-s-pay-outside",
       "play": "pay-outside",
@@ -1788,7 +1782,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-24T00:08:11.966Z",
+  "computersAt": "2026-12-24T18:38:31.980Z",
   "rateLimits": {
     "day": "2026-12-24",
     "hosts": [
@@ -1799,6 +1793,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-24T06:00:22.400Z",
+    "files": 3722,
+    "bytes": 14155644,
+    "code_files": 359,
+    "code_test_files": 167,
+    "code_bytes": 1778106,
+    "docs_files": 1905,
+    "logs_data_files": 1419,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0965,
+    "code_nonmedia_byte_share": 0.1589,
+    "tools": 160,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-23: red · build + live ship 20%, under 50% · 102 commits",
@@ -1847,26 +1858,7 @@
         "commits": 102,
         "buildShip": 0.19607843137254902
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $3.64 known, 44 with no cost read.",
-    "noop": "No-op steps 28, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-24T06:00:22.400Z",
-    "files": 3722,
-    "bytes": 14155644,
-    "code_files": 359,
-    "code_test_files": 167,
-    "code_bytes": 1778106,
-    "docs_files": 1905,
-    "logs_data_files": 1419,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0965,
-    "code_nonmedia_byte_share": 0.1589,
-    "tools": 160,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -1883,7 +1875,7 @@
       "spark-ace-harness-checklist",
       "whitespace-count-rows"
     ],
-    "rejectedPlans": 1
+    "rejectedPlans": 0
   },
   "checkedServices": {
     "listRead": true,
@@ -1986,8 +1978,8 @@
       },
       {
         "id": "rp-1071-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
