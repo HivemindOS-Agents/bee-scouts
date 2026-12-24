@@ -1,10 +1,12 @@
 {
   "agent": "667",
-  "status": "ok",
-  "at": "2026-12-24T00:46:37.599Z",
+  "status": "degraded",
+  "at": "2026-12-24T01:56:20.591Z",
   "step": null,
-  "reasons": [],
-  "failures": 2,
+  "reasons": [
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+  ],
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -96,16 +98,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "PERMISSION_OR_POLICY_BLOCK",
+      "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "policy",
+      "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-23T02:44:20.513Z",
+      "lastObservedAt": "2026-12-24T00:48:14.323Z",
       "counters": {
-        "observations": 2713,
-        "failedAttempts": 18,
-        "consecutive": 11,
+        "observations": 2734,
+        "failedAttempts": 19,
+        "consecutive": 12,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -118,13 +120,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T02:44:20.513Z",
+      "lastTryAt": "2026-12-24T00:48:14.323Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "policy-block",
-      "cause_class": "policy",
-      "cause_line": "A rule or permission refused the step, and the boundary is recorded."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-667-s-agents",
@@ -322,6 +324,41 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-667-s-publish-dataset",
+      "artifact": "publish-dataset",
+      "kind": "step:publish-dataset",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "The commit returned 200 but the settings request timed out and no read-back of the published upload occurred, and the agent itself reported failure.",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-24T01:54:59.383Z",
+      "lastObservedAt": "2026-12-24T01:54:59.383Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-24T01:54:59.383Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-667-s-pay-outside",
@@ -574,6 +611,11 @@
         "id": "rp-667-t-hf-mcp-readiness-checker",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-667-s-publish-dataset",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
