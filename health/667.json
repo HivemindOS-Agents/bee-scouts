@@ -1,12 +1,12 @@
 {
   "agent": "667",
   "status": "degraded",
-  "at": "2026-12-24T06:00:19.786Z",
+  "at": "2026-12-24T10:51:34.628Z",
   "step": null,
   "reasons": [
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -105,7 +105,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-24T03:03:46.478Z",
       "counters": {
-        "observations": 2809,
+        "observations": 2909,
         "failedAttempts": 20,
         "consecutive": 13,
         "sameCause": 1,
@@ -329,20 +329,20 @@
       "id": "rp-667-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "The commit returned 200 but the settings request timed out and no read-back of the published upload occurred, and the agent itself reported failure.",
+      "cause": "Upload to Hugging Face timed out and the dataset was not published or read back.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-24T01:54:59.383Z",
-      "lastObservedAt": "2026-12-24T04:44:45.840Z",
+      "lastObservedAt": "2026-12-24T10:50:14.463Z",
       "counters": {
-        "observations": 14,
-        "failedAttempts": 1,
-        "consecutive": 0,
+        "observations": 16,
+        "failedAttempts": 2,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -350,20 +350,17 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a publish-dataset step ended done (own-dataset-20261224T044333Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/own-dataset-20261224T044333Z.judgement.json)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T04:44:45.840Z",
+      "lastTryAt": "2026-12-24T10:50:14.463Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "own-dataset-20261224T044333Z@steps-2026-11-30",
-      "closedAt": "2026-12-24T04:44:45.840Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-667/blob/main/work/own-dataset-20261224T044333Z.judgement.json",
-        "ranAt": "2026-12-24T04:44:45.840Z",
-        "judgeId": "own-dataset-20261224T044333Z"
+      "regressed": {
+        "at": "2026-12-24T10:50:14.463Z",
+        "input": "steps-2026-11-30",
+        "was": "own-dataset-20261224T044333Z@steps-2026-11-30"
       },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
+      "recurredAt": "2026-12-24T10:50:14.463Z",
       "reopenOn": null,
       "cause_code": "service-unavailable",
       "cause_class": "external",
@@ -490,7 +487,24 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-24T02:12:18.930Z",
+  "computersAt": "2026-12-24T08:17:54.298Z",
+  "repo": {
+    "at": "2026-12-24T06:00:23.560Z",
+    "files": 721,
+    "bytes": 2445224,
+    "code_files": 21,
+    "code_test_files": 7,
+    "code_bytes": 83848,
+    "docs_files": 419,
+    "logs_data_files": 273,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 5,
+    "code_file_share": 0.0291,
+    "code_nonmedia_byte_share": 0.0403,
+    "tools": 7,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-23: red · build + live ship 15%, under 50% · 86 commits",
     "flagged": true,
@@ -537,26 +551,7 @@
         "commits": 86,
         "buildShip": 0.1511627906976744
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.30 known, 54 with no cost read.",
-    "noop": "No-op steps 27, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-24T06:00:23.560Z",
-    "files": 721,
-    "bytes": 2445224,
-    "code_files": 21,
-    "code_test_files": 7,
-    "code_bytes": 83848,
-    "docs_files": 419,
-    "logs_data_files": 273,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 5,
-    "code_file_share": 0.0291,
-    "code_nonmedia_byte_share": 0.0403,
-    "tools": 7,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -622,6 +617,11 @@
         "id": "rp-667-t-hf-mcp-readiness-checker",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-667-s-publish-dataset",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
