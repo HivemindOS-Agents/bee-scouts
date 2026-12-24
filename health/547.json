@@ -1,15 +1,14 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-24T06:45:39.903Z",
+  "at": "2026-12-24T19:01:27.238Z",
   "step": null,
   "reasons": [
     "rp-547-s-propose",
     "rp-547-s-tell-agents",
-    "rp-547-s-publish-dataset",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-547-s-publish-dataset"
   ],
-  "failures": 4,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -348,7 +347,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-23T18:10:09.665Z",
       "counters": {
-        "observations": 766,
+        "observations": 811,
         "failedAttempts": 16,
         "consecutive": 16,
         "sameCause": 1,
@@ -1281,7 +1280,7 @@
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
       "lastObservedAt": "2026-12-24T01:07:19.610Z",
       "counters": {
-        "observations": 670,
+        "observations": 744,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1299,6 +1298,48 @@
       "lastTryAt": "2026-12-24T01:07:19.610Z",
       "receiver": null,
       "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-547-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service under $1 was used, and the output did not report that none fits while naming the services compared; it only refused the unvetted search.cyberwarex.com.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-20T06:37:58.966Z",
+      "lastObservedAt": "2026-12-20T07:55:45.894Z",
+      "counters": {
+        "observations": 24,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev, quartermaster.surewhynot.app).",
+      "escalation": null,
+      "lastTryAt": "2026-12-20T06:37:58.966Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261220T075538Z",
+      "closedAt": "2026-12-20T07:55:45.894Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261220T075538Z",
+        "ranAt": "2026-12-20T07:55:45.894Z"
+      },
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1346,39 +1387,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-547-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools).",
-      "firstFailureAt": "2026-12-22T18:47:04.819Z",
-      "lastObservedAt": "2026-12-22T18:47:04.819Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-22T18:47:04.819Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-24T18:47:04.819Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
-    },
-    {
       "id": "rp-547-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
@@ -1413,13 +1421,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-547-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-22T18:47:04.819Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-547-s-publish-dataset",
       "play": "publish-dataset",
@@ -1494,7 +1495,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-24T01:24:37.162Z",
+  "computersAt": "2026-12-24T13:44:54.160Z",
   "rateLimits": {
     "day": "2026-12-24",
     "hosts": [
@@ -1632,7 +1633,7 @@
         "tool": "final-newline-lint",
         "reason": null,
         "commit": null,
-        "at": 1798093625819
+        "at": 1798134535280
       }
     ]
   },
