@@ -1,12 +1,13 @@
 {
   "agent": "864",
-  "status": "degraded",
-  "at": "2026-12-24T18:56:35.542Z",
+  "status": "repairing",
+  "at": "2026-12-24T20:48:06.875Z",
   "step": null,
   "reasons": [
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-publish-dataset",
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -107,7 +108,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-24T11:46:03.020Z",
       "counters": {
-        "observations": 4872,
+        "observations": 4908,
         "failedAttempts": 31,
         "consecutive": 31,
         "sameCause": 1,
@@ -247,7 +248,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1630,
+        "observations": 1642,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1113,20 +1114,20 @@
       "id": "rp-864-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "RELEASED",
-      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "state": "ESCALATED",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Upload was not verified by read-back and the settings request timed out.",
-      "causeOf": "provider",
+      "cause": "Upload went to the pre-existing herdr-5799-dataset-check repo instead of a new repo, and was never read back to verify.",
+      "causeOf": "agent",
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
-      "lastObservedAt": "2026-12-24T12:58:56.546Z",
+      "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 161,
-        "failedAttempts": 3,
-        "consecutive": 0,
+        "observations": 163,
+        "failedAttempts": 4,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 1,
+        "recurrences": 2,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -1134,30 +1135,27 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a publish-dataset step ended done (own-dataset-20261224T125843Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-dataset-20261224T125843Z.judgement.json)",
-      "escalation": null,
-      "lastTryAt": "2026-12-24T12:58:56.546Z",
-      "receiver": null,
+      "closedBy": null,
+      "escalation": "Escalated 2026-12-24T20:46:45.665Z: episode 3 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: Upload went to the pre-existing herdr-5799-dataset-check repo instead of a new repo, and was never read back to verify.",
+      "lastTryAt": "2026-12-24T20:46:45.665Z",
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2026-12-24T20:48:06.510Z",
+        "returned": "Escalated with its reason: Upload went to the pre-existing herdr-5799-dataset-check repo instead of a new repo, and was never read back to verify. The next try changes approach: Change the implementation where the test failed, and run the test again. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-24T20:48:06.510Z"
+      },
       "suspended": null,
-      "resolvedIn": "own-dataset-20261224T125843Z@steps-2026-11-30",
       "regressed": {
-        "at": "2026-12-24T04:13:09.955Z",
+        "at": "2026-12-24T20:46:45.665Z",
         "input": "steps-2026-11-30",
-        "was": "own-dataset-20261223T211609Z@steps-2026-11-30"
+        "was": "own-dataset-20261224T125843Z@steps-2026-11-30"
       },
-      "closedAt": "2026-12-24T12:58:56.546Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-dataset-20261224T125843Z.judgement.json",
-        "ranAt": "2026-12-24T12:58:56.546Z",
-        "judgeId": "own-dataset-20261224T125843Z"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-24T04:13:09.955Z",
-      "reopenOn": null,
-      "cause_code": "service-unavailable",
-      "cause_class": "external",
-      "cause_line": "An outside service did not answer; it is tried again later."
+      "recurredAt": "2026-12-24T20:46:45.665Z",
+      "reopenOn": "2026-12-25T20:46:45.665Z",
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-864-s-pay-outside",
@@ -1226,7 +1224,12 @@
   },
   "plays": {
     "publish-dataset": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "parked repair: publish-dataset came back for 3 episodes in 14 days (episodes 3, 1, 2, the latest 2026-12-24T12:58Z), so it is not offered until fewer than 3 fall in 14 days",
+      "since": "2026-12-24T12:58:56.546Z",
+      "reopenOn": [
+        "fewer than 3 episodes in 14 days (2027-01-06T15:09:56.465Z)"
+      ]
     },
     "propose": {
       "state": "offered"
@@ -1263,7 +1266,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-24T13:33:36.679Z",
+  "computersAt": "2026-12-24T19:35:10.970Z",
   "repo": {
     "at": "2026-12-24T06:00:22.107Z",
     "files": 1121,
@@ -1413,6 +1416,11 @@
         "id": "rp-864-t-selftest-capture",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-s-publish-dataset",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
