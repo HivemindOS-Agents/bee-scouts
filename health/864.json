@@ -1,10 +1,12 @@
 {
   "agent": "864",
-  "status": "ok",
-  "at": "2026-12-24T00:48:01.787Z",
+  "status": "degraded",
+  "at": "2026-12-24T04:14:24.349Z",
   "step": null,
-  "reasons": [],
-  "failures": 2,
+  "reasons": [
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+  ],
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -98,16 +100,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-24T00:36:05.979Z",
+      "lastObservedAt": "2026-12-24T00:48:46.831Z",
       "counters": {
-        "observations": 4626,
-        "failedAttempts": 29,
-        "consecutive": 29,
+        "observations": 4671,
+        "failedAttempts": 30,
+        "consecutive": 30,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -120,7 +122,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T00:36:05.979Z",
+      "lastTryAt": "2026-12-24T00:48:46.831Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -245,7 +247,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1530,
+        "observations": 1549,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1111,20 +1113,20 @@
       "id": "rp-864-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "RELEASED",
+      "state": "REGRESSED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "No read-back of the upload is shown in the trace, and the final settings request timed out.",
+      "cause": "Dataset files were not published or read back; uploads timed out.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
-      "lastObservedAt": "2026-12-23T21:16:24.792Z",
+      "lastObservedAt": "2026-12-24T04:13:09.955Z",
       "counters": {
-        "observations": 42,
-        "failedAttempts": 1,
-        "consecutive": 0,
+        "observations": 44,
+        "failedAttempts": 2,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -1132,20 +1134,17 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a publish-dataset step ended done (own-dataset-20261223T211609Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-dataset-20261223T211609Z.judgement.json)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T21:16:24.792Z",
+      "lastTryAt": "2026-12-24T04:13:09.955Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "own-dataset-20261223T211609Z@steps-2026-11-30",
-      "closedAt": "2026-12-23T21:16:24.792Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/own-dataset-20261223T211609Z.judgement.json",
-        "ranAt": "2026-12-23T21:16:24.792Z",
-        "judgeId": "own-dataset-20261223T211609Z"
+      "regressed": {
+        "at": "2026-12-24T04:13:09.955Z",
+        "input": "steps-2026-11-30",
+        "was": "own-dataset-20261223T211609Z@steps-2026-11-30"
       },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
+      "recurredAt": "2026-12-24T04:13:09.955Z",
       "reopenOn": null,
       "cause_code": "service-unavailable",
       "cause_class": "external",
@@ -1262,7 +1261,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-23T19:18:40.739Z",
+  "computersAt": "2026-12-24T01:23:37.912Z",
   "repo": {
     "at": "2026-12-23T06:00:23.025Z",
     "files": 1079,
@@ -1412,6 +1411,11 @@
         "id": "rp-864-t-selftest-capture",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-864-s-publish-dataset",
+        "cause_code": "service-unavailable",
+        "cause_class": "external"
       }
     ],
     "needsFunding": false
