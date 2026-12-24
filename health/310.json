@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-23T20:53:26.185Z",
+  "at": "2026-12-24T06:00:19.786Z",
   "step": null,
   "reasons": [
     "rp-310-s-propose"
@@ -1070,7 +1070,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-23T20:52:11.051Z",
       "counters": {
-        "observations": 191,
+        "observations": 267,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1145,10 +1145,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-23T00:00:56.707Z",
+    "at": "2026-12-24T00:06:02.400Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
@@ -1156,11 +1156,10 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2828,
+    "elapsedMs": 3826,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-310-D2-undelivered:research",
         "wd-310-D32-planning"
       ],
       "contradictions": []
@@ -1205,16 +1204,10 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-23T16:09:14.886Z",
+  "computersAt": "2026-12-24T04:27:52.439Z",
   "rateLimits": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "hosts": [
-      {
-        "host": "discuss.huggingface.co",
-        "today": 1,
-        "week": 1,
-        "rising": false
-      },
       {
         "host": "huggingface.co",
         "today": 0,
@@ -1226,36 +1219,19 @@
         "today": 0,
         "week": 1,
         "rising": false
+      },
+      {
+        "host": "discuss.huggingface.co",
+        "today": 0,
+        "week": 1,
+        "rising": false
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-23T06:00:23.186Z",
-    "files": 1100,
-    "bytes": 3530975,
-    "code_files": 93,
-    "code_test_files": 36,
-    "code_bytes": 623992,
-    "docs_files": 432,
-    "logs_data_files": 568,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0845,
-    "code_nonmedia_byte_share": 0.1767,
-    "tools": 34,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-22: red · build + live ship 36%, under 50% · 115 commits",
+    "line": "Focus 2026-12-23: red · build + live ship 13%, under 50% · 93 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-16",
-        "verdict": "RED",
-        "commits": 127,
-        "buildShip": 0.3543307086614173
-      },
       {
         "day": "2026-12-17",
         "verdict": "RED",
@@ -1292,8 +1268,33 @@
         "verdict": "RED",
         "commits": 115,
         "buildShip": 0.3565217391304348
+      },
+      {
+        "day": "2026-12-23",
+        "verdict": "RED",
+        "commits": 93,
+        "buildShip": 0.12903225806451613
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $2.72 known, 46 with no cost read.",
+    "noop": "No-op steps 31, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-24T06:00:22.309Z",
+    "files": 1133,
+    "bytes": 3654756,
+    "code_files": 93,
+    "code_test_files": 36,
+    "code_bytes": 623992,
+    "docs_files": 437,
+    "logs_data_files": 596,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0821,
+    "code_nonmedia_byte_share": 0.1707,
+    "tools": 34,
+    "problems": []
   },
   "publishable": {
     "tools": [
