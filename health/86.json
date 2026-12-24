@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-24T00:32:33.373Z",
+  "at": "2026-12-24T06:00:19.786Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -16,14 +16,14 @@
       "state": "RECURRENCE_DETECTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "the thinking call failed",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-24T00:15:58.810Z",
+      "lastObservedAt": "2026-12-24T00:33:14.831Z",
       "counters": {
-        "observations": 575,
-        "failedAttempts": 17,
-        "consecutive": 17,
+        "observations": 601,
+        "failedAttempts": 18,
+        "consecutive": 18,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -36,14 +36,14 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T00:15:58.810Z",
+      "lastTryAt": "2026-12-24T00:33:14.831Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
       "reopenOn": null,
-      "cause_code": "model-output",
-      "cause_class": "host-cause",
-      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-86-t-hf-space-mcp-config",
@@ -1435,34 +1435,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-23T19:33:51.038Z",
-  "repo": {
-    "at": "2026-12-23T06:00:22.817Z",
-    "files": 1392,
-    "bytes": 5423687,
-    "code_files": 117,
-    "code_test_files": 51,
-    "code_bytes": 624224,
-    "docs_files": 651,
-    "logs_data_files": 604,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0841,
-    "code_nonmedia_byte_share": 0.1555,
-    "tools": 50,
-    "problems": []
-  },
+  "computersAt": "2026-12-24T01:38:32.141Z",
   "focus": {
-    "line": "Focus 2026-12-22: red · build + live ship 43%, under 50% · 284 commits",
+    "line": "Focus 2026-12-23: red · build + live ship 20%, under 50% · 88 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-16",
-        "verdict": "RED",
-        "commits": 49,
-        "buildShip": 0.3469387755102041
-      },
       {
         "day": "2026-12-17",
         "verdict": "RED",
@@ -1498,8 +1475,33 @@
         "verdict": "RED",
         "commits": 284,
         "buildShip": 0.4295774647887324
+      },
+      {
+        "day": "2026-12-23",
+        "verdict": "RED",
+        "commits": 88,
+        "buildShip": 0.20454545454545456
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.10 known, 57 with no cost read.",
+    "noop": "No-op steps 17, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-24T06:00:22.692Z",
+    "files": 1413,
+    "bytes": 5505754,
+    "code_files": 117,
+    "code_test_files": 51,
+    "code_bytes": 624224,
+    "docs_files": 653,
+    "logs_data_files": 623,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0828,
+    "code_nonmedia_byte_share": 0.1524,
+    "tools": 50,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1563,7 +1565,7 @@
     "shown": [
       {
         "id": "rp-86-s-propose",
-        "cause_code": "model-output",
+        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       },
       {
