@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-24T06:00:19.786Z",
+  "at": "2026-12-24T18:45:53.161Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1293,
+        "observations": 1368,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1051,11 +1051,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-24T00:57:37.180Z",
+      "lastObservedAt": "2026-12-24T13:19:43.281Z",
       "counters": {
-        "observations": 4930,
-        "failedAttempts": 28,
-        "consecutive": 28,
+        "observations": 6179,
+        "failedAttempts": 31,
+        "consecutive": 31,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1068,7 +1068,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T00:57:37.180Z",
+      "lastTryAt": "2026-12-24T13:19:43.281Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1327,14 +1327,14 @@
       "firstFailureAt": "2026-12-23T06:45:08.968Z",
       "lastObservedAt": "2026-12-23T06:45:08.968Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1351,13 +1351,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-22T18:45:04.928Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: search; compared: x402.freeq.one).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -1440,7 +1433,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-24T04:47:13.441Z",
+  "computersAt": "2026-12-24T16:59:03.676Z",
   "rateLimits": {
     "day": "2026-12-24",
     "hosts": [
@@ -1463,6 +1456,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-24T06:00:22.604Z",
+    "files": 1286,
+    "bytes": 4020442,
+    "code_files": 108,
+    "code_test_files": 42,
+    "code_bytes": 599087,
+    "docs_files": 521,
+    "logs_data_files": 651,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.084,
+    "code_nonmedia_byte_share": 0.149,
+    "tools": 42,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-23: red · build + live ship 7%, under 50% · 72 commits",
@@ -1511,26 +1521,7 @@
         "commits": 72,
         "buildShip": 0.06944444444444445
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $5.66 known, 35 with no cost read.",
-    "noop": "No-op steps 10, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-24T06:00:22.604Z",
-    "files": 1286,
-    "bytes": 4020442,
-    "code_files": 108,
-    "code_test_files": 42,
-    "code_bytes": 599087,
-    "docs_files": 521,
-    "logs_data_files": 651,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.084,
-    "code_nonmedia_byte_share": 0.149,
-    "tools": 42,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
