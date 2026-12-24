@@ -1,0 +1,44 @@
+{
+  "day": "2026-12-23",
+  "at": "2026-12-24T00:30:20.741Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#86: pass, skipped: its health loop holds this step to tools/hex-check/",
+        "#310: not eligible on 2026-12-23 (no record that day)",
+        "#411: pass, skipped: the app it started in tools/heading-skip-check/ in the last 7 days has its files (one new app a week)",
+        "#547: FAIL, the wrap of tools/final-newline-lint/ led a step and nothing was committed",
+        "#632: not eligible on 2026-12-23 (no record that day)",
+        "#864: not eligible on 2026-12-23 (no record that day)"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-22 31 alarms, 2026-12-23 32"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
