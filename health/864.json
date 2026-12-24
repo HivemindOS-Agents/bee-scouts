@@ -1,11 +1,9 @@
 {
   "agent": "864",
-  "status": "repairing",
-  "at": "2026-12-23T21:27:25.021Z",
+  "status": "ok",
+  "at": "2026-12-24T00:48:01.787Z",
   "step": null,
-  "reasons": [
-    "rp-864-s-propose"
-  ],
+  "reasons": [],
   "failures": 2,
   "ignored": 0,
   "pausedAt": null,
@@ -102,14 +100,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or PR was opened on herdrdev/herdr; the trace shows only GET requests and the output states it did not act.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-23T00:38:50.291Z",
+      "lastObservedAt": "2026-12-24T00:36:05.979Z",
       "counters": {
-        "observations": 4569,
-        "failedAttempts": 28,
-        "consecutive": 28,
+        "observations": 4626,
+        "failedAttempts": 29,
+        "consecutive": 29,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -122,7 +120,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T00:38:50.291Z",
+      "lastTryAt": "2026-12-24T00:36:05.979Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -247,7 +245,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1511,
+        "observations": 1530,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1205,21 +1203,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-23T00:02:50.526Z",
+    "at": "2026-12-24T00:00:47.025Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 5,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 27 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 28 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2919,
+    "elapsedMs": 2890,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-864-D32-planning"
+      ],
       "contradictions": []
     }
   },
@@ -1390,8 +1390,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
