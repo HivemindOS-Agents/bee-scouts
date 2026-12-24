@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-24T06:00:19.786Z",
+  "at": "2026-12-24T19:53:39.697Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -21,7 +21,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-24T00:33:14.831Z",
       "counters": {
-        "observations": 601,
+        "observations": 653,
         "failedAttempts": 18,
         "consecutive": 18,
         "sameCause": 1,
@@ -1325,14 +1325,14 @@
       "firstFailureAt": "2026-12-23T06:42:29.103Z",
       "lastObservedAt": "2026-12-23T06:42:29.103Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1349,13 +1349,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-86-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-22T19:43:49.195Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: data; compared: horizonpulse.dev).",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-86-s-pay-outside",
       "play": "pay-outside",
@@ -1435,7 +1428,24 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-24T01:38:32.141Z",
+  "computersAt": "2026-12-24T19:53:38.542Z",
+  "repo": {
+    "at": "2026-12-24T06:00:22.692Z",
+    "files": 1413,
+    "bytes": 5505754,
+    "code_files": 117,
+    "code_test_files": 51,
+    "code_bytes": 624224,
+    "docs_files": 653,
+    "logs_data_files": 623,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0828,
+    "code_nonmedia_byte_share": 0.1524,
+    "tools": 50,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-23: red · build + live ship 20%, under 50% · 88 commits",
     "flagged": true,
@@ -1482,26 +1492,7 @@
         "commits": 88,
         "buildShip": 0.20454545454545456
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.10 known, 57 with no cost read.",
-    "noop": "No-op steps 17, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-24T06:00:22.692Z",
-    "files": 1413,
-    "bytes": 5505754,
-    "code_files": 117,
-    "code_test_files": 51,
-    "code_bytes": 624224,
-    "docs_files": 653,
-    "logs_data_files": 623,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0828,
-    "code_nonmedia_byte_share": 0.1524,
-    "tools": 50,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
