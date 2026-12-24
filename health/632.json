@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-23T21:42:43.396Z",
+  "at": "2026-12-24T18:34:20.773Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -909,7 +909,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 826,
+        "observations": 900,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -937,7 +937,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 826
+        "seen": 900
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1618,9 +1618,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 2 days ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-23T17:09:26.205Z",
+      "lastObservedAt": "2026-12-24T17:41:01.304Z",
       "counters": {
-        "observations": 335,
+        "observations": 409,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1654,14 +1654,14 @@
       "firstFailureAt": "2026-12-23T08:05:37.318Z",
       "lastObservedAt": "2026-12-23T08:05:37.318Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1681,13 +1681,6 @@
     {
       "repair": "rp-632-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-22T18:33:44.045Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, redwoodagentsupply.com, api.aiskills402.com, x402-agent-tools.nerolabs.workers.dev).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-23T08:05:37.318Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, x402.freeq.one).",
       "filter": "hb141:no-fit"
@@ -1695,24 +1688,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-23T00:02:15.534Z",
+    "at": "2026-12-24T00:00:36.308Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 10,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 32,
-    "elapsedMs": 11429,
+    "requests": 26,
+    "elapsedMs": 4290,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D22-tools/json-schema-check/json_schema_check.py",
-        "wd-632-D32-Create-a-new-standalone-repository-folder-tools/agent-tool-manifest-check/-containing:-manifest_check.py-stdlib-only-Python-that-reads-a-JSON-file-and-checks-required-keys-name-version-"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1765,9 +1755,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-23T17:09:23.759Z",
+  "computersAt": "2026-12-24T17:40:59.123Z",
   "rateLimits": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1778,19 +1768,19 @@
     ]
   },
   "repo": {
-    "at": "2026-12-23T06:00:23.443Z",
-    "files": 3518,
-    "bytes": 17852630,
+    "at": "2026-12-24T06:00:23.624Z",
+    "files": 3534,
+    "bytes": 17885117,
     "code_files": 235,
     "code_test_files": 97,
     "code_bytes": 1310431,
-    "docs_files": 1815,
-    "logs_data_files": 1398,
+    "docs_files": 1817,
+    "logs_data_files": 1412,
     "media_files": 54,
     "media_bytes": 6384208,
     "other_files": 16,
-    "code_file_share": 0.0668,
-    "code_nonmedia_byte_share": 0.1143,
+    "code_file_share": 0.0665,
+    "code_nonmedia_byte_share": 0.1139,
     "tools": 93,
     "problems": [
       "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
@@ -1799,15 +1789,9 @@
     ]
   },
   "focus": {
-    "line": "Focus 2026-12-22: red · build + live ship 43%, under 50% · 115 commits",
+    "line": "Focus 2026-12-23: red · build + live ship 7%, under 50% · 56 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-16",
-        "verdict": "RED",
-        "commits": 342,
-        "buildShip": 0.3304093567251462
-      },
       {
         "day": "2026-12-17",
         "verdict": "RED",
@@ -1843,6 +1827,12 @@
         "verdict": "RED",
         "commits": 115,
         "buildShip": 0.4260869565217391
+      },
+      {
+        "day": "2026-12-23",
+        "verdict": "RED",
+        "commits": 56,
+        "buildShip": 0.07142857142857142
       }
     ]
   },
