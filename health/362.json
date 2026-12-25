@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-25T09:13:56.012Z",
+  "at": "2026-12-25T12:05:34.382Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -234,10 +234,10 @@
     },
     "pay-outside": {
       "state": "precondition_unmet",
-      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reason": "limit_used: its on-chain daily limit is used for today",
       "reopenOn": [
-        "a service that fits is checked",
-        "limit raised"
+        "next UTC day",
+        "daily limit raised"
       ]
     },
     "routine": {
@@ -260,7 +260,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-25T06:05:18.400Z",
+  "computersAt": "2026-12-25T12:05:33.019Z",
   "repo": {
     "at": "2026-12-25T06:00:22.673Z",
     "files": 181,
