@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "degraded",
-  "at": "2026-12-24T10:51:34.628Z",
+  "at": "2026-12-25T00:30:33.979Z",
   "step": null,
   "reasons": [
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -105,7 +105,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-24T03:03:46.478Z",
       "counters": {
-        "observations": 2909,
+        "observations": 3158,
         "failedAttempts": 20,
         "consecutive": 13,
         "sameCause": 1,
@@ -332,14 +332,14 @@
       "state": "REGRESSED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
-      "cause": "Upload to Hugging Face timed out and the dataset was not published or read back.",
+      "cause": "The upload commit succeeded but there is no read-back in the trace and the settings update timed out, so the published rows were not verified as this step required.",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-24T01:54:59.383Z",
-      "lastObservedAt": "2026-12-24T10:50:14.463Z",
+      "lastObservedAt": "2026-12-25T00:13:17.357Z",
       "counters": {
-        "observations": 16,
-        "failedAttempts": 2,
-        "consecutive": 1,
+        "observations": 134,
+        "failedAttempts": 3,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -352,7 +352,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T10:50:14.463Z",
+      "lastTryAt": "2026-12-25T00:13:17.357Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -377,14 +377,14 @@
       "firstFailureAt": "2026-12-23T09:12:33.167Z",
       "lastObservedAt": "2026-12-23T09:12:33.167Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -404,13 +404,6 @@
     {
       "repair": "rp-667-s-pay-outside",
       "play": "pay-outside",
-      "at": "2026-12-23T00:26:33.547Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent-data-tools.revmesh2074.workers.dev, coinsbridge.online, denk.halowerk.com, api.aiskills402.com).",
-      "filter": "hb141:no-fit"
-    },
-    {
-      "repair": "rp-667-s-pay-outside",
-      "play": "pay-outside",
       "at": "2026-12-23T09:12:33.167Z",
       "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.c…",
       "filter": "hb141:no-fit"
@@ -418,18 +411,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-24T00:12:40.507Z",
+    "at": "2026-12-25T00:09:26.033Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 3,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 18 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 25,
-    "elapsedMs": 11683,
+    "requests": 23,
+    "elapsedMs": 4027,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -487,7 +480,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-24T08:17:54.298Z",
+  "computersAt": "2026-12-24T20:41:12.427Z",
   "repo": {
     "at": "2026-12-24T06:00:23.560Z",
     "files": 721,
