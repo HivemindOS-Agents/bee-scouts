@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-25T06:00:19.791Z",
+  "at": "2026-12-25T07:00:41.159Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows"
@@ -1096,6 +1096,49 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-1071-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-01T20:19:15.440Z",
+      "lastObservedAt": "2026-12-14T08:50:46.200Z",
+      "counters": {
+        "observations": 515,
+        "failedAttempts": 8,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 4,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: search; compared: http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run).",
+      "escalation": null,
+      "lastTryAt": "2026-12-14T05:25:54.127Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261214T085035Z",
+      "closedAt": "2026-12-14T08:50:46.200Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261214T085035Z",
+        "ranAt": "2026-12-14T08:50:46.200Z"
+      },
+      "recurredAt": "2026-12-13T21:25:20.699Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-1071-t-selftest-runner-alone",
       "artifact": "selftest-runner-alone",
       "kind": "selfTest",
@@ -1633,7 +1676,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-25T00:32:49.996Z",
       "counters": {
-        "observations": 263,
+        "observations": 271,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1655,51 +1698,8 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
-    },
-    {
-      "id": "rp-1071-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: hermesmicroservice.theworkpc.com, detect.halowerk.com, buero.halowerk.com, sipiteno.com, text.halowerk.com).",
-      "firstFailureAt": "2026-12-23T06:48:40.267Z",
-      "lastObservedAt": "2026-12-23T06:48:40.267Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-23T06:48:40.267Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T06:48:40.267Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-1071-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-23T06:48:40.267Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: hermesmicroservice.theworkpc.com, detect.halowerk.com, buero.halowerk.com, sipiteno.com, text.halowerk.com).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-25T00:13:21.992Z",
     "version": "watchdog-v1",
@@ -1780,7 +1780,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-25T00:50:06.709Z",
+  "computersAt": "2026-12-25T07:00:38.487Z",
   "rateLimits": {
     "day": "2026-12-25",
     "hosts": [
@@ -1791,6 +1791,23 @@
         "rising": false
       }
     ]
+  },
+  "repo": {
+    "at": "2026-12-25T06:00:22.725Z",
+    "files": 3742,
+    "bytes": 14225008,
+    "code_files": 359,
+    "code_test_files": 167,
+    "code_bytes": 1778106,
+    "docs_files": 1906,
+    "logs_data_files": 1438,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0959,
+    "code_nonmedia_byte_share": 0.1579,
+    "tools": 160,
+    "problems": []
   },
   "focus": {
     "line": "Focus 2026-12-24: red · build + live ship 16%, under 50% · 63 commits",
@@ -1838,26 +1855,7 @@
         "commits": 63,
         "buildShip": 0.15873015873015872
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.44 known, 49 with no cost read.",
-    "noop": "No-op steps 34, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-25T06:00:22.725Z",
-    "files": 3742,
-    "bytes": 14225008,
-    "code_files": 359,
-    "code_test_files": 167,
-    "code_bytes": 1778106,
-    "docs_files": 1906,
-    "logs_data_files": 1438,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0959,
-    "code_nonmedia_byte_share": 0.1579,
-    "tools": 160,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
