@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-25T14:00:12.276Z",
+  "at": "2026-12-25T18:42:26.593Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -951,7 +951,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 963,
+        "observations": 979,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -979,7 +979,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 963
+        "seen": 979
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1662,7 +1662,7 @@
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
       "lastObservedAt": "2026-12-25T12:56:33.536Z",
       "counters": {
-        "observations": 472,
+        "observations": 488,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1731,12 +1731,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
-      "reopenOn": [
-        "a service that fits is checked",
-        "limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -1852,8 +1847,10 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 0,
-    "byCapability": {}
+    "checked": 1,
+    "byCapability": {
+      "search": 1
+    }
   },
   "appWrap": {
     "days": [
