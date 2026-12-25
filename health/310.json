@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-25T06:00:19.791Z",
+  "at": "2026-12-25T07:11:46.551Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -900,6 +900,49 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
+      "id": "rp-310-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service under the cap was used, and the output did not report that none fits with a named comparison of services.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-10T06:42:39.555Z",
+      "lastObservedAt": "2026-12-18T11:27:07.020Z",
+      "counters": {
+        "observations": 88,
+        "failedAttempts": 4,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 2,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: search; compared: horizonpulse.dev).",
+      "escalation": null,
+      "lastTryAt": "2026-12-18T09:08:22.410Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261218T112702Z",
+      "closedAt": "2026-12-18T11:27:07.020Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261218T112702Z",
+        "ranAt": "2026-12-18T11:27:07.020Z"
+      },
+      "recurredAt": "2026-12-18T09:08:22.410Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-310-t-mcp-two-source-check",
       "artifact": "mcp-two-source-check",
       "kind": "selfTest",
@@ -1068,7 +1111,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-25T00:21:28.136Z",
       "counters": {
-        "observations": 436,
+        "observations": 441,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1090,51 +1133,8 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
-    },
-    {
-      "id": "rp-310-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools, api.aiskills402.com, forge.fizzl.eu).",
-      "firstFailureAt": "2026-12-23T07:06:10.274Z",
-      "lastObservedAt": "2026-12-23T07:06:10.274Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-23T07:06:10.274Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T07:06:10.274Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-310-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-23T07:06:10.274Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agent402.tools, api.aiskills402.com, forge.fizzl.eu).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-25T00:03:34.934Z",
     "version": "watchdog-v1",
@@ -1219,6 +1219,23 @@
       }
     ]
   },
+  "repo": {
+    "at": "2026-12-25T06:00:22.647Z",
+    "files": 1151,
+    "bytes": 3727548,
+    "code_files": 93,
+    "code_test_files": 36,
+    "code_bytes": 623992,
+    "docs_files": 439,
+    "logs_data_files": 612,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0808,
+    "code_nonmedia_byte_share": 0.1674,
+    "tools": 34,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-24: red · build + live ship 8%, under 50% · 48 commits",
     "flagged": true,
@@ -1265,26 +1282,7 @@
         "commits": 48,
         "buildShip": 0.08333333333333333
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.01 known, 46 with no cost read.",
-    "noop": "No-op steps 38, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-25T06:00:22.647Z",
-    "files": 1151,
-    "bytes": 3727548,
-    "code_files": 93,
-    "code_test_files": 36,
-    "code_bytes": 623992,
-    "docs_files": 439,
-    "logs_data_files": 612,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0808,
-    "code_nonmedia_byte_share": 0.1674,
-    "tools": 34,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
