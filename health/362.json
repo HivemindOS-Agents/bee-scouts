@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-24T06:00:19.786Z",
+  "at": "2026-12-25T06:00:19.791Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -234,23 +234,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-24T00:00:51.040Z",
+    "at": "2026-12-25T00:00:30.678Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 4,
+    "findingsOpen": 2,
     "top": {
-      "check": "D32",
-      "subject": "planning",
-      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-22T05:58:37.903Z: stopped: no output: $0.294 over 13 model calls on this proposal step with nothing saved (the ceiling is $0.25); it moves on to its next step"
+      "check": "D14",
+      "subject": "LICENSE",
+      "detail": "GitHub names no licence for its repository."
     },
     "notChecked": [],
     "requests": 21,
-    "elapsedMs": 3473,
+    "elapsedMs": 4403,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-362-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -305,9 +303,9 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-24T00:00:59.601Z",
+  "computersAt": "2026-12-25T00:00:39.628Z",
   "focus": {
-    "line": "Focus 2026-12-23: red · build + live ship 7%, under 50% · 29 commits",
+    "line": "Focus 2026-12-24: red · build + live ship 3%, under 50% · 31 commits",
     "flagged": true,
     "days": [
       {
@@ -333,25 +331,31 @@
         "verdict": "RED",
         "commits": 29,
         "buildShip": 0.06896551724137931
+      },
+      {
+        "day": "2026-12-24",
+        "verdict": "RED",
+        "commits": 31,
+        "buildShip": 0.03225806451612903
       }
     ],
-    "cost": "Last 7 days: 60 steps, $1.17 known, 52 with no cost read.",
-    "noop": "No-op steps 35, 0 tokens."
+    "cost": "Last 7 days: 60 steps, $0.56 known, 53 with no cost read.",
+    "noop": "No-op steps 37, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-24T06:00:22.483Z",
-    "files": 165,
-    "bytes": 472502,
+    "at": "2026-12-25T06:00:22.673Z",
+    "files": 181,
+    "bytes": 515858,
     "code_files": 12,
     "code_test_files": 6,
     "code_bytes": 50559,
-    "docs_files": 54,
-    "logs_data_files": 96,
+    "docs_files": 56,
+    "logs_data_files": 110,
     "media_files": 0,
     "media_bytes": 0,
     "other_files": 3,
-    "code_file_share": 0.0727,
-    "code_nonmedia_byte_share": 0.107,
+    "code_file_share": 0.0663,
+    "code_nonmedia_byte_share": 0.098,
     "tools": 6,
     "problems": []
   },
