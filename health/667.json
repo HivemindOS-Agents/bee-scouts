@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "degraded",
-  "at": "2026-12-25T00:30:33.979Z",
+  "at": "2026-12-25T00:47:28.712Z",
   "step": null,
   "reasons": [
     "4 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -97,21 +97,21 @@
       "id": "rp-667-s-propose",
       "artifact": "propose",
       "kind": "step:propose",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-24T03:03:46.478Z",
+      "lastObservedAt": "2026-12-25T00:31:22.523Z",
       "counters": {
-        "observations": 3158,
-        "failedAttempts": 20,
-        "consecutive": 13,
-        "sameCause": 1,
+        "observations": 3162,
+        "failedAttempts": 21,
+        "consecutive": 14,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -119,11 +119,11 @@
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-24T03:03:46.478Z",
+      "escalation": "Parked after 2 failed steps of its propose play in a row with the same cause (21 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No issue or pull request was opened; the trace contains only GET requests and no creation request.\n- 2026-12-23T00:32:27.630Z failed (not yet delivered): No issue was opened: the trace contains only GET requests and no POST to create an issue on huggingface/huggingface_hub, and the final output gives no issue number or URL. [step:scout:a693b742-f702-40e6-ac8d-b3f0aa677821:174:1797985889185:292f0b81-1c03-490c-8471-4816728befc4]\n- 2026-12-23T02:44:20.513Z failed (not yet delivered): No issue was opened on huggingface/huggingface_hub; the agent stopped after reading/searching issues and cited repo policy. [step:own-proposal-20261223T024353Z]\n- 2026-12-24T00:48:14.323Z failed (not yet delivered): No issue or pull request creation request appears in the trace, only GET requests. [step:scout:a693b742-f702-40e6-ac8d-b3f0aa677821:184:1798073142628:292f0b81-1c03-490c-8471-4816728befc4]\n- 2026-12-24T03:03:46.478Z failed (not yet delivered): No issue or pull request was opened; the trace contains only GET requests and no creation request. [step:own-proposal-20261224T030322Z]\n- 2026-12-25T00:31:22.523Z failed (not yet delivered): No issue or pull request was opened; the trace contains only GET requests and no creation request. [step:scout:a693b742-f702-40e6-ac8d-b3f0aa677821:189:1798158622616:292f0b81-1c03-490c-8471-4816728befc4]",
+      "lastTryAt": "2026-12-25T00:31:22.523Z",
       "receiver": null,
       "suspended": null,
-      "reopenOn": null,
+      "reopenOn": "2026-12-26T00:31:22.523Z",
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -337,7 +337,7 @@
       "firstFailureAt": "2026-12-24T01:54:59.383Z",
       "lastObservedAt": "2026-12-25T00:13:17.357Z",
       "counters": {
-        "observations": 134,
+        "observations": 137,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 1,
@@ -434,7 +434,15 @@
       "state": "offered"
     },
     "propose": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: The step came to nothing, and no reason was recorded.",
+      "since": "2026-12-25T00:31:22.523Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-26T00:31:22.523Z)"
+      ]
     },
     "research": {
       "state": "offered"
