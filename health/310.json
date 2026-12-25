@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-25T07:11:46.551Z",
+  "at": "2026-12-25T18:45:58.864Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -1111,7 +1111,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-25T00:21:28.136Z",
       "counters": {
-        "observations": 441,
+        "observations": 482,
         "failedAttempts": 5,
         "consecutive": 5,
         "sameCause": 1,
@@ -1180,12 +1180,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
-      "reopenOn": [
-        "a service that fits is checked",
-        "limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -1195,7 +1190,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-25T05:13:08.531Z",
+  "computersAt": "2026-12-25T17:38:51.502Z",
   "rateLimits": {
     "day": "2026-12-25",
     "hosts": [
@@ -1299,8 +1294,10 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 0,
-    "byCapability": {}
+    "checked": 1,
+    "byCapability": {
+      "search": 1
+    }
   },
   "appWrap": {
     "days": [
