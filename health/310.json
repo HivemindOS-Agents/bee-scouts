@@ -1,11 +1,9 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-24T21:31:28.579Z",
+  "status": "ok",
+  "at": "2026-12-25T00:38:35.511Z",
   "step": null,
-  "reasons": [
-    "rp-310-s-propose"
-  ],
+  "reasons": [],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -1065,14 +1063,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the trace shows only GET requests and the output states it did not act.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
-      "lastObservedAt": "2026-12-23T20:52:11.051Z",
+      "lastObservedAt": "2026-12-25T00:21:28.136Z",
       "counters": {
-        "observations": 395,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 416,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1085,7 +1083,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T20:52:11.051Z",
+      "lastTryAt": "2026-12-25T00:21:28.136Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1138,7 +1136,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-24T00:06:02.400Z",
+    "at": "2026-12-25T00:03:34.934Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 6,
@@ -1149,7 +1147,7 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3826,
+    "elapsedMs": 4989,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1197,9 +1195,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-24T16:43:06.408Z",
+  "computersAt": "2026-12-24T22:56:03.781Z",
   "rateLimits": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1361,8 +1359,8 @@
       },
       {
         "id": "rp-310-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
