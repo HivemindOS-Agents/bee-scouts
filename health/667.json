@@ -1,12 +1,12 @@
 {
   "agent": "667",
-  "status": "degraded",
-  "at": "2026-12-25T00:47:28.712Z",
+  "status": "needs_funding",
+  "at": "2026-12-25T06:00:19.791Z",
   "step": null,
   "reasons": [
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "no_funds"
   ],
-  "failures": 4,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -475,47 +475,29 @@
       "state": "offered"
     }
   },
+  "label": "paused: needs funding",
   "funding": {
-    "state": "ok",
-    "label": null,
-    "since": "2026-12-07T00:06:09.253Z",
-    "balance": 1003833,
-    "smallestQuote": null,
-    "heldPlays": [],
-    "skips": 579,
+    "state": "needs_funding",
+    "label": "paused: needs funding",
+    "since": "2026-12-25T00:47:56.745Z",
+    "balance": null,
+    "smallestQuote": 110000,
+    "heldPlays": [
+      "publish-dataset",
+      "propose",
+      "research"
+    ],
+    "skips": 0,
     "refusals": 1,
-    "resumedAt": "2026-12-18T13:29:44.718Z",
+    "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
   "computersAt": "2026-12-24T20:41:12.427Z",
-  "repo": {
-    "at": "2026-12-24T06:00:23.560Z",
-    "files": 721,
-    "bytes": 2445224,
-    "code_files": 21,
-    "code_test_files": 7,
-    "code_bytes": 83848,
-    "docs_files": 419,
-    "logs_data_files": 273,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 5,
-    "code_file_share": 0.0291,
-    "code_nonmedia_byte_share": 0.0403,
-    "tools": 7,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-23: red · build + live ship 15%, under 50% · 86 commits",
+    "line": "Focus 2026-12-24: red · paused profile: 64 commits, 0 Builder Index · 64 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-17",
-        "verdict": "AMBER",
-        "commits": 6,
-        "buildShip": null
-      },
       {
         "day": "2026-12-18",
         "verdict": "RED",
@@ -551,8 +533,33 @@
         "verdict": "RED",
         "commits": 86,
         "buildShip": 0.1511627906976744
+      },
+      {
+        "day": "2026-12-24",
+        "verdict": "RED",
+        "commits": 64,
+        "buildShip": null
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.28 known, 54 with no cost read.",
+    "noop": "No-op steps 26, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-25T06:00:22.345Z",
+    "files": 740,
+    "bytes": 2495181,
+    "code_files": 21,
+    "code_test_files": 7,
+    "code_bytes": 83848,
+    "docs_files": 423,
+    "logs_data_files": 288,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 5,
+    "code_file_share": 0.0284,
+    "code_nonmedia_byte_share": 0.0394,
+    "tools": 7,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -606,8 +613,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "needs_funding",
+        "why": "paused: needs funding (23 Nov rule)"
+      }
+    ],
     "shown": [
       {
         "id": "rp-667-s-propose",
@@ -625,6 +637,6 @@
         "cause_class": "external"
       }
     ],
-    "needsFunding": false
+    "needsFunding": true
   }
 }
