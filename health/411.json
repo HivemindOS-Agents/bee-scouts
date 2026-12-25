@@ -1,9 +1,10 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-24T18:45:53.161Z",
+  "at": "2026-12-25T06:00:19.791Z",
   "step": null,
   "reasons": [
+    "rp-411-s-propose",
     "rp-411-t-terminal-bench-adapter",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -260,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1368,
+        "observations": 1435,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1048,14 +1049,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue or pull request was opened; the trace contains only GET requests and the final output reports failure to act.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-24T13:19:43.281Z",
+      "lastObservedAt": "2026-12-25T01:30:49.467Z",
       "counters": {
-        "observations": 6179,
-        "failedAttempts": 31,
-        "consecutive": 31,
+        "observations": 7342,
+        "failedAttempts": 34,
+        "consecutive": 34,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1068,7 +1069,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T13:19:43.281Z",
+      "lastTryAt": "2026-12-25T01:30:49.467Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1361,10 +1362,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-24T00:01:08.963Z",
+    "at": "2026-12-25T00:06:06.891Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1372,11 +1373,11 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3792,
+    "elapsedMs": 4124,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D30-proposal-it-did-not-act-on-tcort/markdown-link-check:-its-rules-do-not-welcome-t",
+        "wd-411-D30-proposal-it-did-not-act-on-tcort/markdown-link-check:-its-rules-say-create-new-p",
         "wd-411-D32-planning"
       ],
       "contradictions": []
@@ -1433,9 +1434,9 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-24T16:59:03.676Z",
+  "computersAt": "2026-12-25T05:05:56.355Z",
   "rateLimits": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "hosts": [
       {
         "host": "github.com",
@@ -1457,34 +1458,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-24T06:00:22.604Z",
-    "files": 1286,
-    "bytes": 4020442,
-    "code_files": 108,
-    "code_test_files": 42,
-    "code_bytes": 599087,
-    "docs_files": 521,
-    "logs_data_files": 651,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.084,
-    "code_nonmedia_byte_share": 0.149,
-    "tools": 42,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-23: red · build + live ship 7%, under 50% · 72 commits",
+    "line": "Focus 2026-12-24: red · build + live ship 14%, under 50% · 51 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-17",
-        "verdict": "RED",
-        "commits": 164,
-        "buildShip": 0.3902439024390244,
-        "offFolder": 3
-      },
       {
         "day": "2026-12-18",
         "verdict": "RED",
@@ -1520,8 +1497,33 @@
         "verdict": "RED",
         "commits": 72,
         "buildShip": 0.06944444444444445
+      },
+      {
+        "day": "2026-12-24",
+        "verdict": "RED",
+        "commits": 51,
+        "buildShip": 0.13725490196078433
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $5.73 known, 36 with no cost read.",
+    "noop": "No-op steps 13, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-25T06:00:22.621Z",
+    "files": 1305,
+    "bytes": 4076216,
+    "code_files": 108,
+    "code_test_files": 42,
+    "code_bytes": 599087,
+    "docs_files": 523,
+    "logs_data_files": 668,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0828,
+    "code_nonmedia_byte_share": 0.147,
+    "tools": 42,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1608,8 +1610,8 @@
       },
       {
         "id": "rp-411-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-411-t-terminal-bench-adapter",
