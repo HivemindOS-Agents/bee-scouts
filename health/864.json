@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-24T20:48:06.875Z",
+  "at": "2026-12-25T06:00:19.791Z",
   "step": null,
   "reasons": [
     "rp-864-s-publish-dataset",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -106,11 +106,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-24T11:46:03.020Z",
+      "lastObservedAt": "2026-12-25T02:33:30.833Z",
       "counters": {
-        "observations": 4908,
-        "failedAttempts": 31,
-        "consecutive": 31,
+        "observations": 5060,
+        "failedAttempts": 34,
+        "consecutive": 34,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -123,7 +123,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T11:46:03.020Z",
+      "lastTryAt": "2026-12-25T02:33:30.833Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -248,7 +248,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1642,
+        "observations": 1692,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1122,7 +1122,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 163,
+        "observations": 363,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1202,18 +1202,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-24T00:00:47.025Z",
+    "at": "2026-12-25T00:07:11.398Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 4,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 28 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 31 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2890,
+    "elapsedMs": 3536,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1266,34 +1266,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-24T19:35:10.970Z",
-  "repo": {
-    "at": "2026-12-24T06:00:22.107Z",
-    "files": 1121,
-    "bytes": 3654523,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 421,
-    "logs_data_files": 616,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0687,
-    "code_nonmedia_byte_share": 0.1425,
-    "tools": 27,
-    "problems": []
-  },
+  "computersAt": "2026-12-25T01:43:16.288Z",
   "focus": {
-    "line": "Focus 2026-12-23: red · build + live ship 16%, under 50% · 101 commits",
+    "line": "Focus 2026-12-24: red · build + live ship 6%, under 50% · 70 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-17",
-        "verdict": "GREEN",
-        "commits": 74,
-        "buildShip": 0.5
-      },
       {
         "day": "2026-12-18",
         "verdict": "RED",
@@ -1330,7 +1307,34 @@
         "verdict": "RED",
         "commits": 101,
         "buildShip": 0.15841584158415842
+      },
+      {
+        "day": "2026-12-24",
+        "verdict": "RED",
+        "commits": 70,
+        "buildShip": 0.05714285714285714
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $5.03 known, 38 with no cost read.",
+    "noop": "No-op steps 21, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-25T06:00:22.054Z",
+    "files": 1148,
+    "bytes": 3747011,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 428,
+    "logs_data_files": 636,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0671,
+    "code_nonmedia_byte_share": 0.139,
+    "tools": 27,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
