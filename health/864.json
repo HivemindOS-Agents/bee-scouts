@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-25T11:23:58.755Z",
+  "at": "2026-12-25T18:37:55.349Z",
   "step": null,
   "reasons": [
     "rp-864-s-publish-dataset",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -108,7 +108,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-25T02:33:30.833Z",
       "counters": {
-        "observations": 5144,
+        "observations": 5255,
         "failedAttempts": 34,
         "consecutive": 34,
         "sameCause": 1,
@@ -248,7 +248,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1720,
+        "observations": 1757,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1165,7 +1165,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 475,
+        "observations": 623,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1251,12 +1251,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
-      "reopenOn": [
-        "a service that fits is checked",
-        "limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -1266,7 +1261,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-25T07:53:33.208Z",
+  "computersAt": "2026-12-25T13:56:28.724Z",
   "repo": {
     "at": "2026-12-25T06:00:22.054Z",
     "files": 1148,
@@ -1352,8 +1347,10 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 0,
-    "byCapability": {}
+    "checked": 1,
+    "byCapability": {
+      "search": 1
+    }
   },
   "appWrap": {
     "days": [
