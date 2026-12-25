@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-25T06:00:19.791Z",
+  "at": "2026-12-25T11:23:58.755Z",
   "step": null,
   "reasons": [
     "rp-864-s-publish-dataset",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -108,7 +108,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-25T02:33:30.833Z",
       "counters": {
-        "observations": 5060,
+        "observations": 5144,
         "failedAttempts": 34,
         "consecutive": 34,
         "sameCause": 1,
@@ -248,7 +248,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1692,
+        "observations": 1720,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1111,6 +1111,49 @@
       "cause_line": "A self-test assertion failed."
     },
     {
+      "id": "rp-864-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "refused: the service is not a vetted entry of services/checked.json (search.cyberwarex.com).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-02T13:10:08.120Z",
+      "lastObservedAt": "2026-12-15T09:41:27.631Z",
+      "counters": {
+        "observations": 212,
+        "failedAttempts": 6,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 5,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: data; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com).",
+      "escalation": null,
+      "lastTryAt": "2026-12-15T06:39:06.013Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261215T094118Z",
+      "closedAt": "2026-12-15T09:41:27.631Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261215T094118Z",
+        "ranAt": "2026-12-15T09:41:27.631Z"
+      },
+      "recurredAt": "2026-12-15T06:39:06.013Z",
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-864-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
@@ -1122,7 +1165,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 363,
+        "observations": 475,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1156,51 +1199,8 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
-    },
-    {
-      "id": "rp-864-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, x402.opendata.best).",
-      "firstFailureAt": "2026-12-23T11:19:32.018Z",
-      "lastObservedAt": "2026-12-23T11:19:32.018Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-23T11:19:32.018Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T11:19:32.018Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-864-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-23T11:19:32.018Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev, x402.opendata.best).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-25T00:07:11.398Z",
     "version": "watchdog-v1",
@@ -1266,7 +1266,26 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-25T01:43:16.288Z",
+  "computersAt": "2026-12-25T07:53:33.208Z",
+  "repo": {
+    "at": "2026-12-25T06:00:22.054Z",
+    "files": 1148,
+    "bytes": 3747011,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 428,
+    "logs_data_files": 636,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0671,
+    "code_nonmedia_byte_share": 0.139,
+    "tools": 27,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-24: red · build + live ship 6%, under 50% · 70 commits",
     "flagged": true,
@@ -1314,27 +1333,6 @@
         "commits": 70,
         "buildShip": 0.05714285714285714
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $5.03 known, 38 with no cost read.",
-    "noop": "No-op steps 21, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-25T06:00:22.054Z",
-    "files": 1148,
-    "bytes": 3747011,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 428,
-    "logs_data_files": 636,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0671,
-    "code_nonmedia_byte_share": 0.139,
-    "tools": 27,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
