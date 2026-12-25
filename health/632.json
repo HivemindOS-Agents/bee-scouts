@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-24T18:34:20.773Z",
+  "at": "2026-12-25T08:05:49.040Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -791,6 +791,48 @@
       "cause_line": "Its frozen target's public page is not clean yet."
     },
     {
+      "id": "rp-632-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "It did not use a vetted service under the cap, and it did not report none fits while naming the services it compared; it only refused the unvetted service.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-08T23:00:14.191Z",
+      "lastObservedAt": "2026-12-09T14:47:33.508Z",
+      "counters": {
+        "observations": 85,
+        "failedAttempts": 2,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: code; compared: api.macaroonnetwork.com, denk.halowerk.com, tanod.dev).",
+      "escalation": null,
+      "lastTryAt": "2026-12-09T11:57:56.867Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261209T144718Z",
+      "closedAt": "2026-12-09T14:47:33.508Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261209T144718Z",
+        "ranAt": "2026-12-09T14:47:33.508Z"
+      },
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-632-l-attribution-docs-check",
       "artifact": "attribution-docs-check",
       "kind": "lab",
@@ -909,7 +951,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 900,
+        "observations": 947,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -937,7 +979,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 900
+        "seen": 947
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1618,9 +1660,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 2 days ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-24T17:41:01.304Z",
+      "lastObservedAt": "2026-12-25T06:02:01.998Z",
       "counters": {
-        "observations": 409,
+        "observations": 456,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1642,53 +1684,10 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-632-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, x402.freeq.one).",
-      "firstFailureAt": "2026-12-23T08:05:37.318Z",
-      "lastObservedAt": "2026-12-23T08:05:37.318Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-23T08:05:37.318Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T08:05:37.318Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-632-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-23T08:05:37.318Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.xsi-ai.com, x402.freeq.one).",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
-    "at": "2026-12-24T00:00:36.308Z",
+    "at": "2026-12-25T00:07:02.669Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 8,
@@ -1699,10 +1698,12 @@
     },
     "notChecked": [],
     "requests": 26,
-    "elapsedMs": 4290,
+    "elapsedMs": 3698,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D32-planning"
+      ],
       "contradictions": []
     }
   },
@@ -1755,9 +1756,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-24T17:40:59.123Z",
+  "computersAt": "2026-12-25T06:02:00.950Z",
   "rateLimits": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1768,19 +1769,19 @@
     ]
   },
   "repo": {
-    "at": "2026-12-24T06:00:23.624Z",
-    "files": 3534,
-    "bytes": 17885117,
+    "at": "2026-12-25T06:00:23.525Z",
+    "files": 3543,
+    "bytes": 17903535,
     "code_files": 235,
     "code_test_files": 97,
     "code_bytes": 1310431,
-    "docs_files": 1817,
-    "logs_data_files": 1412,
+    "docs_files": 1819,
+    "logs_data_files": 1419,
     "media_files": 54,
     "media_bytes": 6384208,
     "other_files": 16,
-    "code_file_share": 0.0665,
-    "code_nonmedia_byte_share": 0.1139,
+    "code_file_share": 0.0663,
+    "code_nonmedia_byte_share": 0.1138,
     "tools": 93,
     "problems": [
       "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
@@ -1789,15 +1790,9 @@
     ]
   },
   "focus": {
-    "line": "Focus 2026-12-23: red · build + live ship 7%, under 50% · 56 commits",
+    "line": "Focus 2026-12-24: amber · build + live ship 5%, under 50% · 19 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-17",
-        "verdict": "RED",
-        "commits": 108,
-        "buildShip": 0.3333333333333333
-      },
       {
         "day": "2026-12-18",
         "verdict": "RED",
@@ -1833,6 +1828,12 @@
         "verdict": "RED",
         "commits": 56,
         "buildShip": 0.07142857142857142
+      },
+      {
+        "day": "2026-12-24",
+        "verdict": "AMBER",
+        "commits": 19,
+        "buildShip": 0.05263157894736842
       }
     ]
   },
