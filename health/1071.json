@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-25T07:00:41.159Z",
+  "at": "2026-12-25T18:31:46.320Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows"
   ],
-  "failures": 2,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1676,7 +1676,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-25T00:32:49.996Z",
       "counters": {
-        "observations": 271,
+        "observations": 355,
         "failedAttempts": 4,
         "consecutive": 4,
         "sameCause": 1,
@@ -1746,12 +1746,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
-      "reopenOn": [
-        "a service that fits is checked",
-        "limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -1780,7 +1775,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-25T07:00:38.487Z",
+  "computersAt": "2026-12-25T13:01:51.359Z",
   "rateLimits": {
     "day": "2026-12-25",
     "hosts": [
@@ -1876,8 +1871,10 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 0,
-    "byCapability": {}
+    "checked": 1,
+    "byCapability": {
+      "search": 1
+    }
   },
   "appWrap": {
     "days": [
