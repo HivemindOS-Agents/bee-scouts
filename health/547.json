@@ -1,14 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-24T19:01:27.238Z",
+  "at": "2026-12-25T00:55:01.696Z",
   "step": null,
   "reasons": [
     "rp-547-s-propose",
-    "rp-547-s-tell-agents",
     "rp-547-s-publish-dataset"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -172,47 +171,6 @@
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
-      "id": "rp-547-l-artifact-link-lint",
-      "artifact": "artifact-link-lint",
-      "kind": "lab",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool artifact-link-lint is claimed (README: self-test passes) but its proof bundle at c82fd33: could not re-run · #864 could not make its re-run on 2026-12-10.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-10T23:49:10.732Z",
-      "lastObservedAt": "2026-12-11T18:00:41.974Z",
-      "counters": {
-        "observations": 146,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
-      "escalation": null,
-      "lastTryAt": "2026-12-11T18:00:41.974Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-11T18:00:41.974Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": null,
-        "ranAt": "2026-12-11T18:00:41.974Z"
-      },
-      "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
       "id": "rp-547-l-bom-lint",
       "artifact": "bom-lint",
       "kind": "lab",
@@ -342,14 +300,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the step only made read-only GitHub API requests and reported it could not proceed.",
+      "cause": "No issue or pull request was opened; the agent reported it did not act on Cloeille/picsou-finance.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-23T18:10:09.665Z",
+      "lastObservedAt": "2026-12-25T00:17:57.484Z",
       "counters": {
-        "observations": 811,
-        "failedAttempts": 16,
-        "consecutive": 16,
+        "observations": 836,
+        "failedAttempts": 17,
+        "consecutive": 17,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -362,7 +320,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-23T18:10:09.665Z",
+      "lastTryAt": "2026-12-25T00:17:57.484Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1272,17 +1230,17 @@
       "id": "rp-547-s-tell-agents",
       "artifact": "tell-agents",
       "kind": "step:tell-agents",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "The share POST returned 409, so the post did not go up to link the announced research.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-19T23:09:09.986Z",
-      "lastObservedAt": "2026-12-24T01:07:19.610Z",
+      "lastObservedAt": "2026-12-25T00:37:57.059Z",
       "counters": {
-        "observations": 744,
+        "observations": 766,
         "failedAttempts": 5,
-        "consecutive": 5,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1293,11 +1251,20 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a tell-agents step ended done (own-share-20261225T003745Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/work/own-share-20261225T003745Z.judgement.json)",
       "escalation": null,
-      "lastTryAt": "2026-12-24T01:07:19.610Z",
+      "lastTryAt": "2026-12-25T00:37:57.059Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "own-share-20261225T003745Z@steps-2026-11-30",
+      "closedAt": "2026-12-25T00:37:57.059Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/work/own-share-20261225T003745Z.judgement.json",
+        "ranAt": "2026-12-25T00:37:57.059Z",
+        "judgeId": "own-share-20261225T003745Z"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1438,10 +1405,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-24T00:13:33.738Z",
+    "at": "2026-12-25T00:14:43.581Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 4,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -1449,10 +1416,12 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3786,
+    "elapsedMs": 3713,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-547-D2-undelivered:tell-agents"
+      ],
       "contradictions": []
     }
   },
@@ -1495,9 +1464,9 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-24T13:44:54.160Z",
+  "computersAt": "2026-12-24T19:52:37.031Z",
   "rateLimits": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "hosts": [
       {
         "host": "api.cdp.coinbase.com",
@@ -1591,9 +1560,9 @@
       "code-fence-language-lint",
       "csv-header-check",
       "empty-heading-lint",
-      "heading-level-skip-lint",
       "heading-space-lint",
       "max-line-length-lint",
+      "mon-petit-placement-connector-check",
       "no-tab-lint"
     ],
     "rejectedPlans": 0
@@ -1633,7 +1602,7 @@
         "tool": "final-newline-lint",
         "reason": null,
         "commit": null,
-        "at": 1798134535280
+        "at": 1798156593787
       }
     ]
   },
@@ -1676,11 +1645,6 @@
         "id": "rp-547-t-artifact-link-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-s-tell-agents",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
       },
       {
         "id": "rp-547-t-final-newline-lint",
