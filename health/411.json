@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-25T18:35:55.298Z",
+  "at": "2026-12-25T18:47:10.262Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1509,
+        "observations": 1510,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -790,49 +790,6 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
-      "id": "rp-411-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "It attempted an unvetted service, which was refused and unpaid, and did not use a vetted service or report/save a negative result naming the services compared.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-09T18:40:12.870Z",
-      "lastObservedAt": "2026-12-14T02:37:44.073Z",
-      "counters": {
-        "observations": 229,
-        "failedAttempts": 4,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 3,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: data; compared: denk.halowerk.com, api.aiskills402.com).",
-      "escalation": null,
-      "lastTryAt": "2026-12-13T20:25:24.933Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "skip:step:own-outside-20261214T023740Z",
-      "closedAt": "2026-12-14T02:37:44.073Z",
-      "closedRecord": {
-        "kind": "skip",
-        "ref": "skip:step:own-outside-20261214T023740Z",
-        "ranAt": "2026-12-14T02:37:44.073Z"
-      },
-      "recurredAt": "2026-12-13T20:25:24.933Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-411-t-superqode-workbench-check",
       "artifact": "superqode-workbench-check",
       "kind": "selfTest",
@@ -1096,7 +1053,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-25T07:38:27.051Z",
       "counters": {
-        "observations": 8710,
+        "observations": 8728,
         "failedAttempts": 35,
         "consecutive": 35,
         "sameCause": 1,
@@ -1358,8 +1315,51 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-411-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: markdown.plainapi.workers.dev, web.glyphcall.com, agent-data-tools.revmesh2074.workers.dev, agent.halowerk.com, coinsbri…",
+      "firstFailureAt": "2026-12-25T18:36:32.139Z",
+      "lastObservedAt": "2026-12-25T18:36:32.139Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-25T18:36:32.139Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-27T18:36:32.139Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-411-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-25T18:36:32.139Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: markdown.plainapi.workers.dev, web.glyphcall.com, agent-data-tools.revmesh2074.workers.dev, agent.halowerk.com, coinsbri…",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-25T00:06:06.891Z",
     "version": "watchdog-v1",
