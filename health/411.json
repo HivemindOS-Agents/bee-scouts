@@ -1,14 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-25T06:52:38.958Z",
+  "at": "2026-12-25T18:35:55.298Z",
   "step": null,
   "reasons": [
-    "rp-411-s-propose",
     "rp-411-t-terminal-bench-adapter",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -261,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1440,
+        "observations": 1509,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1092,14 +1091,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the trace contains only GET requests and the final output reports failure to act.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-25T01:30:49.467Z",
+      "lastObservedAt": "2026-12-25T07:38:27.051Z",
       "counters": {
-        "observations": 7432,
-        "failedAttempts": 34,
-        "consecutive": 34,
+        "observations": 8710,
+        "failedAttempts": 35,
+        "consecutive": 35,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1112,7 +1111,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-25T01:30:49.467Z",
+      "lastTryAt": "2026-12-25T07:38:27.051Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1407,12 +1406,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
-      "reopenOn": [
-        "a service that fits is checked",
-        "limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -1434,7 +1428,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-25T05:05:56.355Z",
+  "computersAt": "2026-12-25T17:21:21.144Z",
   "rateLimits": {
     "day": "2026-12-25",
     "hosts": [
@@ -1539,8 +1533,10 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 0,
-    "byCapability": {}
+    "checked": 1,
+    "byCapability": {
+      "search": 1
+    }
   },
   "appWrap": {
     "days": [
@@ -1608,8 +1604,8 @@
       },
       {
         "id": "rp-411-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-411-t-terminal-bench-adapter",
