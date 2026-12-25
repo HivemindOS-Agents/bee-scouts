@@ -1,12 +1,10 @@
 {
   "agent": "667",
-  "status": "needs_funding",
-  "at": "2026-12-25T06:00:19.791Z",
+  "status": "ok",
+  "at": "2026-12-25T11:55:24.267Z",
   "step": null,
-  "reasons": [
-    "no_funds"
-  ],
-  "failures": 2,
+  "reasons": [],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -105,7 +103,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-25T00:31:22.523Z",
       "counters": {
-        "observations": 3162,
+        "observations": 3165,
         "failedAttempts": 21,
         "consecutive": 14,
         "sameCause": 2,
@@ -274,6 +272,48 @@
       "cause_line": "A step of this play failed."
     },
     {
+      "id": "rp-667-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "RELEASED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "No vetted service under the $0.02 cap was used, and the output did not report that none fits while naming the services compared.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-18T13:33:13.798Z",
+      "lastObservedAt": "2026-12-20T00:27:14.356Z",
+      "counters": {
+        "observations": 87,
+        "failedAttempts": 1,
+        "consecutive": 0,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": "policy skip: No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com). agensi.opendata.best gave no price that matches its listin…",
+      "escalation": null,
+      "lastTryAt": "2026-12-18T13:33:13.798Z",
+      "receiver": null,
+      "suspended": null,
+      "resolvedIn": "skip:step:own-outside-20261220T002709Z",
+      "closedAt": "2026-12-20T00:27:14.356Z",
+      "closedRecord": {
+        "kind": "skip",
+        "ref": "skip:step:own-outside-20261220T002709Z",
+        "ranAt": "2026-12-20T00:27:14.356Z"
+      },
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
+    },
+    {
       "id": "rp-667-t-hf-mcp-readiness-checker",
       "artifact": "hf-mcp-readiness-checker",
       "kind": "selfTest",
@@ -337,7 +377,7 @@
       "firstFailureAt": "2026-12-24T01:54:59.383Z",
       "lastObservedAt": "2026-12-25T00:13:17.357Z",
       "counters": {
-        "observations": 137,
+        "observations": 140,
         "failedAttempts": 3,
         "consecutive": 2,
         "sameCause": 1,
@@ -365,51 +405,8 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
-    },
-    {
-      "id": "rp-667-s-pay-outside",
-      "artifact": "pay-outside",
-      "kind": "step:pay-outside",
-      "state": "SKIPPED_POLICY",
-      "failureClass": "POLICY_SKIP",
-      "runner": null,
-      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.c…",
-      "firstFailureAt": "2026-12-23T09:12:33.167Z",
-      "lastObservedAt": "2026-12-23T09:12:33.167Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-23T09:12:33.167Z",
-      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-25T09:12:33.167Z",
-      "cause_code": "policy-skip",
-      "cause_class": "policy",
-      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-667-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-23T09:12:33.167Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: agensi.opendata.best, x402.opendata.best, denk.halowerk.com, agent-data-tools.revmesh2074.workers.dev, api.aiskills402.c…",
-      "filter": "hb141:no-fit"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-25T00:09:26.033Z",
     "version": "watchdog-v1",
@@ -462,10 +459,9 @@
     },
     "pay-outside": {
       "state": "precondition_unmet",
-      "reason": "no_service: no service on the host's checked list (services/checked.json) can be paid within this agent's own limit a call, for any kind of work",
+      "reason": "no_funds: its wallet holds no USDC to push to the payment relay",
       "reopenOn": [
-        "a service that fits is checked",
-        "limit raised"
+        "USDC added to its wallet"
       ]
     },
     "routine": {
@@ -475,25 +471,37 @@
       "state": "offered"
     }
   },
-  "label": "paused: needs funding",
   "funding": {
-    "state": "needs_funding",
-    "label": "paused: needs funding",
+    "state": "ok",
+    "label": null,
     "since": "2026-12-25T00:47:56.745Z",
-    "balance": null,
-    "smallestQuote": 110000,
-    "heldPlays": [
-      "publish-dataset",
-      "propose",
-      "research"
-    ],
+    "balance": 1001433,
+    "smallestQuote": null,
+    "heldPlays": [],
     "skips": 0,
     "refusals": 1,
-    "resumedAt": null,
+    "resumedAt": "2026-12-25T11:55:19.194Z",
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-24T20:41:12.427Z",
+  "computersAt": "2026-12-25T11:55:23.105Z",
+  "repo": {
+    "at": "2026-12-25T06:00:22.345Z",
+    "files": 740,
+    "bytes": 2495181,
+    "code_files": 21,
+    "code_test_files": 7,
+    "code_bytes": 83848,
+    "docs_files": 423,
+    "logs_data_files": 288,
+    "media_files": 3,
+    "media_bytes": 365206,
+    "other_files": 5,
+    "code_file_share": 0.0284,
+    "code_nonmedia_byte_share": 0.0394,
+    "tools": 7,
+    "problems": []
+  },
   "focus": {
     "line": "Focus 2026-12-24: red · paused profile: 64 commits, 0 Builder Index · 64 commits",
     "flagged": true,
@@ -540,26 +548,7 @@
         "commits": 64,
         "buildShip": null
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.28 known, 54 with no cost read.",
-    "noop": "No-op steps 26, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-25T06:00:22.345Z",
-    "files": 740,
-    "bytes": 2495181,
-    "code_files": 21,
-    "code_test_files": 7,
-    "code_bytes": 83848,
-    "docs_files": 423,
-    "logs_data_files": 288,
-    "media_files": 3,
-    "media_bytes": 365206,
-    "other_files": 5,
-    "code_file_share": 0.0284,
-    "code_nonmedia_byte_share": 0.0394,
-    "tools": 7,
-    "problems": []
+    ]
   },
   "publishable": {
     "tools": [
@@ -613,13 +602,8 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "needs_funding",
-        "why": "paused: needs funding (23 Nov rule)"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-667-s-propose",
@@ -637,6 +621,6 @@
         "cause_class": "external"
       }
     ],
-    "needsFunding": true
+    "needsFunding": false
   }
 }
