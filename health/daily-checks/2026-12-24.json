@@ -1,0 +1,41 @@
+{
+  "day": "2026-12-24",
+  "at": "2026-12-25T00:30:20.186Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "not_evaluable",
+      "exit": 2,
+      "lines": [
+        "not_evaluable: 0 agents were eligible on 2026-12-24",
+        "#310: not eligible on 2026-12-24 (no record that day)",
+        "#864: not eligible on 2026-12-24 (no record that day)"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-23 32 alarms, 2026-12-24 36"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
