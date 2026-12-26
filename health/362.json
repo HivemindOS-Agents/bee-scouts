@@ -1,7 +1,7 @@
 {
   "agent": "362",
   "status": "degraded",
-  "at": "2026-12-26T07:38:19.353Z",
+  "at": "2026-12-26T09:04:30.967Z",
   "step": null,
   "reasons": [
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -190,8 +190,51 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-362-s-pay-outside",
+      "artifact": "pay-outside",
+      "kind": "step:pay-outside",
+      "state": "SKIPPED_POLICY",
+      "failureClass": "POLICY_SKIP",
+      "runner": null,
+      "cause": "No vetted outside service under $1 fits this step (capability: code; compared: api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev).",
+      "firstFailureAt": "2026-12-26T08:48:09.506Z",
+      "lastObservedAt": "2026-12-26T08:48:09.506Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 0,
+        "consecutive": 0,
+        "sameCause": 0,
+        "sameCauseRun": 0,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "policySkips": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of this play that ends done.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-26T08:48:09.506Z",
+      "hb062": "no vetted service under the cap fits: a held play and a policy skip, never a failure, shown until 2026-12-28T08:48:09.506Z",
+      "cause_code": "policy-skip",
+      "cause_class": "policy",
+      "cause_line": "The step was skipped under a recorded policy, with a reason."
     }
   ],
+  "policySkips": [
+    {
+      "repair": "rp-362-s-pay-outside",
+      "play": "pay-outside",
+      "at": "2026-12-26T08:48:09.506Z",
+      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: api.agentsearchhq.com, x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev).",
+      "filter": "hb141:no-fit"
+    }
+  ],
+  "notices": [],
   "watchdog": {
     "at": "2026-12-26T00:00:39.232Z",
     "version": "watchdog-v1",
@@ -235,7 +278,12 @@
       ]
     },
     "pay-outside": {
-      "state": "offered"
+      "state": "precondition_unmet",
+      "reason": "limit_used: its on-chain daily limit is used for today",
+      "reopenOn": [
+        "next UTC day",
+        "daily limit raised"
+      ]
     },
     "routine": {
       "state": "offered"
