@@ -1,9 +1,11 @@
 {
   "agent": "667",
-  "status": "ok",
-  "at": "2026-12-26T00:39:49.381Z",
+  "status": "needs_funding",
+  "at": "2026-12-26T01:47:36.127Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "no_funds"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -96,20 +98,20 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "ESCALATED",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
-      "lastObservedAt": "2026-12-25T00:31:22.523Z",
+      "lastObservedAt": "2026-12-26T00:40:56.329Z",
       "counters": {
-        "observations": 3324,
-        "failedAttempts": 21,
-        "consecutive": 14,
-        "sameCause": 2,
+        "observations": 3340,
+        "failedAttempts": 22,
+        "consecutive": 15,
+        "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "unknown",
@@ -118,7 +120,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Parked after 2 failed steps of its propose play in a row with the same cause (21 in all). The play is not offered for 24 hours unless the host's check, the venue or the allow-list changes. Latest cause: No issue or pull request was opened; the trace contains only GET requests and no creation request.\n- 2026-12-23T00:32:27.630Z failed (not yet delivered): No issue was opened: the trace contains only GET requests and no POST to create an issue on huggingface/huggingface_hub, and the final output gives no issue number or URL. [step:scout:a693b742-f702-40e6-ac8d-b3f0aa677821:174:1797985889185:292f0b81-1c03-490c-8471-4816728befc4]\n- 2026-12-23T02:44:20.513Z failed (not yet delivered): No issue was opened on huggingface/huggingface_hub; the agent stopped after reading/searching issues and cited repo policy. [step:own-proposal-20261223T024353Z]\n- 2026-12-24T00:48:14.323Z failed (not yet delivered): No issue or pull request creation request appears in the trace, only GET requests. [step:scout:a693b742-f702-40e6-ac8d-b3f0aa677821:184:1798073142628:292f0b81-1c03-490c-8471-4816728befc4]\n- 2026-12-24T03:03:46.478Z failed (not yet delivered): No issue or pull request was opened; the trace contains only GET requests and no creation request. [step:own-proposal-20261224T030322Z]\n- 2026-12-25T00:31:22.523Z failed (not yet delivered): No issue or pull request was opened; the trace contains only GET requests and no creation request. [step:scout:a693b742-f702-40e6-ac8d-b3f0aa677821:189:1798158622616:292f0b81-1c03-490c-8471-4816728befc4]\nEscalated 2026-12-26T00:39:49.033Z: parked 24 h with no new input.",
-      "lastTryAt": "2026-12-25T00:31:22.523Z",
+      "lastTryAt": "2026-12-26T00:40:56.329Z",
       "receiver": {
         "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
@@ -127,7 +129,7 @@
         "returnedAt": "2026-12-26T00:39:49.033Z"
       },
       "suspended": null,
-      "reopenOn": "2026-12-26T00:31:22.523Z",
+      "reopenOn": "2026-12-27T00:40:56.329Z",
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
@@ -478,12 +480,13 @@
       "state": "offered"
     }
   },
+  "label": "needs funding",
   "funding": {
-    "state": "ok",
-    "label": null,
-    "since": "2026-12-25T00:47:56.745Z",
-    "balance": 1001433,
-    "smallestQuote": null,
+    "state": "needs_funding",
+    "label": "needs funding",
+    "since": "2026-12-26T01:45:59.564Z",
+    "balance": 22726,
+    "smallestQuote": 50000,
     "heldPlays": [],
     "skips": 0,
     "refusals": 1,
@@ -611,8 +614,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "needs_funding",
+        "why": "paused: needs funding (23 Nov rule)"
+      }
+    ],
     "shown": [
       {
         "id": "rp-667-s-propose",
@@ -625,6 +633,6 @@
         "cause_class": "host-cause"
       }
     ],
-    "needsFunding": false
+    "needsFunding": true
   }
 }
