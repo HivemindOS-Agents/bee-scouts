@@ -1,0 +1,43 @@
+{
+  "day": "2026-12-25",
+  "at": "2026-12-26T00:30:19.736Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#310: not eligible on 2026-12-25 (no record that day)",
+        "#411: not eligible on 2026-12-25 (no record that day)",
+        "#547: not eligible on 2026-12-25 (no record that day)",
+        "#632: FAIL, neither an app-wrap commit nor a recorded skip reason",
+        "#864: not eligible on 2026-12-25 (no record that day)"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-24 36 alarms, 2026-12-25 42"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
