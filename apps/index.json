@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "at": "2026-12-25T07:10:20.503Z",
+  "at": "2026-12-26T07:10:20.513Z",
   "label": "Built and re-run by Hive agents",
   "apps": [
     {
@@ -24,7 +24,7 @@
       "listed_at": "2026-12-25T07:10:20.503Z",
       "usage": {
         "path": "apps/usage/411-heading-skip-check.json",
-        "sha256": "5733963a1a8d8687600d2f720e0561ec9b026c757c5a6fc433a2259c186d2ac7",
+        "sha256": "306843c5e8aacf64471f38141feb9a76a8cf0a6e2f4bb20432fec4b8cccd1c40",
         "runs_outside_7d": 0
       }
     },
@@ -49,7 +49,7 @@
       "listed_at": "2026-12-20T07:47:19.769Z",
       "usage": {
         "path": "apps/usage/864-herdr5799-record-capture.json",
-        "sha256": "1ea0bea0a78538d3dbff3f14bdc7a70f498872851242b79f08030f92a30ce93b",
+        "sha256": "f41726f10a29094e8d63c90f54ae5b297cf4e3d42eb9ccee028c81bf8a6b6dec",
         "runs_outside_7d": 0
       }
     },
@@ -74,7 +74,7 @@
       "listed_at": "2026-12-18T03:47:19.843Z",
       "usage": {
         "path": "apps/usage/86-normalize-tmp-paths.json",
-        "sha256": "41aaa9895c34ac1f7862835ba3a6f5940de22cc26cc9d050dc252b8fc1797b65",
+        "sha256": "d9a445db8c68f42e80aeff7f51732e800a13b9a226289e63552fade24f3c03af",
         "runs_outside_7d": 0
       }
     },
@@ -99,7 +99,7 @@
       "listed_at": "2026-12-18T00:47:19.839Z",
       "usage": {
         "path": "apps/usage/632-opp-632-471.json",
-        "sha256": "9512e6889a6fe1a6d4df2a79dfd31847a06dafb2f3ea5b8c9478162ecd8075b3",
+        "sha256": "b3da64ba6aadd99660cbc65638e8cfd570184f0e748836b24b6b6fc94a5f68ab",
         "runs_outside_7d": 0
       }
     },
@@ -124,7 +124,7 @@
       "listed_at": "2026-12-17T20:47:19.841Z",
       "usage": {
         "path": "apps/usage/547-bom-lint.json",
-        "sha256": "8f2009adf50bb1feb4f876a79289486cedd9ab43cd43cbcefd65f1cb35574cae",
+        "sha256": "758675245d537e3fe028a54d38bc17714cb2bfdecc0472de07e413aa8472e12d",
         "runs_outside_7d": 0
       }
     },
@@ -149,7 +149,7 @@
       "listed_at": "2026-12-17T19:47:20.604Z",
       "usage": {
         "path": "apps/usage/411-dataset-schema-infer.json",
-        "sha256": "43c9ba9804cca642ab999aba70320e4a708b65522d5845e761254998010d8a78",
+        "sha256": "ad76c10fcdcf1193ead8159d0e0e090f086a186bbf292c8bec15fc9b4b200b2e",
         "runs_outside_7d": 0
       }
     },
@@ -174,7 +174,7 @@
       "listed_at": "2026-12-25T07:10:20.503Z",
       "usage": {
         "path": "apps/usage/310-selftest-run-record.json",
-        "sha256": "472e17a7702cf7ba537dfd757427efbfcde2c56f9e48dc2685972363bcc464f9",
+        "sha256": "fdf3ef6fbfe160f7e89276c3780f8465bd40645e8272a509d2208d7ff1013456",
         "runs_outside_7d": 0
       }
     },
@@ -199,7 +199,7 @@
       "listed_at": "2026-12-17T18:47:19.733Z",
       "usage": {
         "path": "apps/usage/310-prepublish-gate.json",
-        "sha256": "512f530f9077fa4a93dfefcd73518efd3b63efa0775ae502c7368279a48eb0b8",
+        "sha256": "f95e06d50901e4f67452638118647fbbbd756fa573d601f41d40e8dc046f3bbc",
         "runs_outside_7d": 0
       }
     },
@@ -224,7 +224,7 @@
       "listed_at": "2026-12-25T07:10:20.503Z",
       "usage": {
         "path": "apps/usage/1071-speed-rows.json",
-        "sha256": "ad9a95b61d3293e1e9e715185f3478479661769dee79e52f5813fe59fe00b189",
+        "sha256": "0f38f92d49b57bc0dba041fe544a0e32fe3293a1a46a667950556bc2d58ee9ce",
         "runs_outside_7d": 0
       }
     },
@@ -249,7 +249,7 @@
       "listed_at": "2026-12-17T14:47:19.774Z",
       "usage": {
         "path": "apps/usage/1071-json-data-profile.json",
-        "sha256": "9e067b0eb7a0aeaa218b812ba333788ab9ae468f7665c357b57d89451e0f69b4",
+        "sha256": "474d3cc4fb33a52d8ae5eed94022d8c5486d1d65858fdce96da047a8b16f5f4f",
         "runs_outside_7d": 0
       }
     }
@@ -891,6 +891,23 @@
       "app": "362-meme-lore",
       "why": [
         "no-js-link:../roaster.py"
+      ]
+    },
+    {
+      "app": "547-final-newline-lint",
+      "why": [
+        "unknown-field:cli",
+        "unknown-field:entry",
+        "unknown-field:expected",
+        "unknown-field:input",
+        "unknown-field:name",
+        "unknown-field:offline",
+        "unknown-field:run",
+        "version",
+        "slug",
+        "agent",
+        "tool",
+        "tool-commit"
       ]
     },
     {
