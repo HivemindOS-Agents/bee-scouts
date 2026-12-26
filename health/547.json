@@ -1,13 +1,12 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-25T18:36:40.359Z",
+  "at": "2026-12-26T02:00:55.013Z",
   "step": null,
   "reasons": [
-    "rp-547-s-propose",
     "rp-547-s-publish-dataset"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -300,14 +299,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "No issue or pull request was opened; the agent reported it did not act on Cloeille/picsou-finance.",
+      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-25T00:17:57.484Z",
+      "lastObservedAt": "2026-12-26T00:15:06.093Z",
       "counters": {
-        "observations": 966,
-        "failedAttempts": 17,
-        "consecutive": 17,
+        "observations": 1025,
+        "failedAttempts": 18,
+        "consecutive": 18,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -320,7 +319,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-25T00:17:57.484Z",
+      "lastTryAt": "2026-12-26T00:15:06.093Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1405,22 +1404,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-25T00:14:43.581Z",
+    "at": "2026-12-26T00:14:07.576Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 6,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 16 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 17 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3713,
+    "elapsedMs": 3439,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-547-D2-undelivered:tell-agents"
+        "wd-547-D32-Build-in-own-repo:-tools/mon-petit-placement-connector-check/-small-script-checking-sample-public-Mon-Petit-Placement-pages-assurance-vie-PER-partner-contracts-for-connector-fields-saving-",
+        "wd-547-D32-Build-tiny-tool-tools/mon-petit-placement-connector-check/:-one-Python-module-no-os/network-imports-checking-embedded/sample-.txt-pages-for-assurance-vie-PER-partner-contract-fields-writing"
       ],
       "contradictions": []
     }
@@ -1459,16 +1459,10 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-25T14:25:41.355Z",
+  "computersAt": "2026-12-25T20:36:40.483Z",
   "rateLimits": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "hosts": [
-      {
-        "host": "api.cdp.coinbase.com",
-        "today": 0,
-        "week": 1,
-        "rising": false
-      },
       {
         "host": "github.com",
         "today": 0,
@@ -1572,16 +1566,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-21",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/final-newline-lint/",
-        "commit": null,
-        "at": 1797895656266
-      },
-      {
         "day": "2026-12-23",
         "eligible": true,
         "why": null,
@@ -1600,6 +1584,16 @@
         "reason": null,
         "commit": null,
         "at": 1798156593787
+      },
+      {
+        "day": "2026-12-26",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "final-newline-lint",
+        "reason": null,
+        "commit": null,
+        "at": 1798249422904
       }
     ]
   },
@@ -1625,8 +1619,8 @@
       },
       {
         "id": "rp-547-s-propose",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       },
       {
         "id": "rp-547-t-blank-run-lint",
