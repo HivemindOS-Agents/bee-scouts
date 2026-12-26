@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "ok",
-  "at": "2026-12-25T11:55:59.822Z",
+  "at": "2026-12-26T06:00:19.852Z",
   "step": null,
   "reasons": [],
   "failures": 0,
@@ -19,11 +19,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
-      "lastObservedAt": "2026-12-24T00:33:14.831Z",
+      "lastObservedAt": "2026-12-26T00:01:47.059Z",
       "counters": {
-        "observations": 670,
-        "failedAttempts": 18,
-        "consecutive": 18,
+        "observations": 740,
+        "failedAttempts": 19,
+        "consecutive": 19,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -36,7 +36,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-24T00:33:14.831Z",
+      "lastTryAt": "2026-12-26T00:01:47.059Z",
       "receiver": null,
       "suspended": null,
       "loggingGap": true,
@@ -1365,10 +1365,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-25T00:15:09.303Z",
+    "at": "2026-12-26T00:00:58.106Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 3,
+    "findingsOpen": 2,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -1376,7 +1376,7 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3685,
+    "elapsedMs": 3284,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1433,34 +1433,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-25T11:55:58.555Z",
-  "repo": {
-    "at": "2026-12-25T06:00:22.995Z",
-    "files": 1418,
-    "bytes": 5510838,
-    "code_files": 117,
-    "code_test_files": 51,
-    "code_bytes": 624224,
-    "docs_files": 653,
-    "logs_data_files": 628,
-    "media_files": 14,
-    "media_bytes": 1409600,
-    "other_files": 6,
-    "code_file_share": 0.0825,
-    "code_nonmedia_byte_share": 0.1522,
-    "tools": 50,
-    "problems": []
-  },
+  "computersAt": "2026-12-26T00:01:06.646Z",
   "focus": {
-    "line": "Focus 2026-12-24: red · paused profile: 32 commits, 0 Builder Index · 32 commits",
+    "line": "Focus 2026-12-25: amber · build + live ship 0%, under 50% · 11 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-18",
-        "verdict": "AMBER",
-        "commits": 19,
-        "buildShip": null
-      },
       {
         "day": "2026-12-19",
         "verdict": "GREEN",
@@ -1496,8 +1473,33 @@
         "verdict": "RED",
         "commits": 32,
         "buildShip": null
+      },
+      {
+        "day": "2026-12-25",
+        "verdict": "AMBER",
+        "commits": 11,
+        "buildShip": 0
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $0.13 known, 56 with no cost read.",
+    "noop": "No-op steps 20, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-26T06:00:22.379Z",
+    "files": 1436,
+    "bytes": 5583091,
+    "code_files": 117,
+    "code_test_files": 51,
+    "code_bytes": 624224,
+    "docs_files": 660,
+    "logs_data_files": 639,
+    "media_files": 14,
+    "media_bytes": 1409600,
+    "other_files": 6,
+    "code_file_share": 0.0815,
+    "code_nonmedia_byte_share": 0.1496,
+    "tools": 50,
+    "problems": []
   },
   "publishable": {
     "tools": [
@@ -1517,8 +1519,10 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 0,
-    "byCapability": {}
+    "checked": 1,
+    "byCapability": {
+      "search": 1
+    }
   },
   "appWrap": {
     "days": [
