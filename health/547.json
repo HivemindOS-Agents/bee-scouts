@@ -1,13 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-26T06:00:19.852Z",
+  "at": "2026-12-26T09:23:13.808Z",
   "step": null,
   "reasons": [
     "rp-547-s-publish-dataset",
-    "failing: final-newline-lint x2"
+    "failing: final-newline-lint x3"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -305,7 +305,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-26T00:15:06.093Z",
       "counters": {
-        "observations": 1053,
+        "observations": 1081,
         "failedAttempts": 18,
         "consecutive": 18,
         "sameCause": 1,
@@ -1316,21 +1316,21 @@
       "id": "rp-547-t-final-newline-lint",
       "artifact": "final-newline-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "state": "PARKED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
-      "lastObservedAt": "2026-12-26T02:03:56.000Z",
+      "lastObservedAt": "2026-12-26T08:51:17.000Z",
       "counters": {
-        "observations": 605,
-        "failedAttempts": 3,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 2,
+        "observations": 618,
+        "failedAttempts": 4,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 3,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1338,15 +1338,20 @@
       },
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-26T02:03:56.000Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 3 after it was delivered) on the self-test of tools/final-newline-lint/. It stays parked until its files change. Latest cause: FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed.\n- 2026-12-14T02:26:12.000Z failed (not yet delivered): FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49198342084]\n- 2026-12-14T03:21:12.000Z failed: FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49204672611]\n- 2026-12-26T02:03:56.000Z failed: FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51881284927]\n- 2026-12-26T08:51:17.000Z failed: FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51924185478]",
+      "lastTryAt": "2026-12-26T08:51:17.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 13
+        "seen": 26
+      },
+      "originalAssertion": {
+        "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
+        "ranAt": "2026-12-26T09:23:13.512Z",
+        "passed": false
       },
       "testEditHold": {
         "since": "2026-12-21T10:55:16.000Z",
@@ -1354,7 +1359,7 @@
         "requeuedAt": "2026-12-21T23:27:03.675Z",
         "peerAskedAt": null
       },
-      "reopenOn": null,
+      "reopenOn": "2026-12-27T08:51:17.000Z",
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
@@ -1466,7 +1471,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-26T02:51:38.971Z",
+  "computersAt": "2026-12-26T09:05:38.428Z",
   "rateLimits": {
     "day": "2026-12-26",
     "hosts": [
@@ -1476,6 +1481,30 @@
         "week": 1,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-26T06:00:26.065Z",
+    "files": 3807,
+    "bytes": 18363411,
+    "code_files": 308,
+    "code_test_files": 132,
+    "code_bytes": 1457720,
+    "docs_files": 1971,
+    "logs_data_files": 1481,
+    "media_files": 38,
+    "media_bytes": 5769687,
+    "other_files": 9,
+    "code_file_share": 0.0809,
+    "code_nonmedia_byte_share": 0.1157,
+    "tools": 137,
+    "problems": [
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1524,32 +1553,6 @@
         "commits": 34,
         "buildShip": 0.14705882352941177
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.38 known, 30 with no cost read.",
-    "noop": "No-op steps 16, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-26T06:00:26.065Z",
-    "files": 3807,
-    "bytes": 18363411,
-    "code_files": 308,
-    "code_test_files": 132,
-    "code_bytes": 1457720,
-    "docs_files": 1971,
-    "logs_data_files": 1481,
-    "media_files": 38,
-    "media_bytes": 5769687,
-    "other_files": 9,
-    "code_file_share": 0.0809,
-    "code_nonmedia_byte_share": 0.1157,
-    "tools": 137,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1602,7 +1605,7 @@
         "tool": "final-newline-lint",
         "reason": null,
         "commit": null,
-        "at": 1798250586521
+        "at": 1798274919308
       }
     ]
   },
