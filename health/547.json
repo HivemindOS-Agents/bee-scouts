@@ -1,12 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-26T02:16:59.157Z",
+  "at": "2026-12-26T02:34:52.882Z",
   "step": null,
   "reasons": [
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "failing: final-newline-lint x2"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -304,7 +305,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-26T00:15:06.093Z",
       "counters": {
-        "observations": 1027,
+        "observations": 1029,
         "failedAttempts": 18,
         "consecutive": 18,
         "sameCause": 1,
@@ -1315,21 +1316,21 @@
       "id": "rp-547-t-final-newline-lint",
       "artifact": "final-newline-lint",
       "kind": "selfTest",
-      "state": "OPEN",
-      "failureClass": "REPEATED_UNCHANGED_FAILURE",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "Its runner passed only on a check this same change edited (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50784879664); the base check failed on it.",
+      "cause": "FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
-      "lastObservedAt": "2026-12-21T10:55:16.000Z",
+      "lastObservedAt": "2026-12-26T02:03:56.000Z",
       "counters": {
-        "observations": 592,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 2,
-        "acknowledgedFailed": 1,
+        "observations": 593,
+        "failedAttempts": 3,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 2,
         "recurrences": 0,
-        "sameCauseRun": 2
+        "sameCauseRun": 1
       },
       "delivery": {
         "state": "acknowledged",
@@ -1338,9 +1339,15 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-21T23:27:56.423Z",
+      "lastTryAt": "2026-12-26T02:03:56.000Z",
       "receiver": null,
       "suspended": null,
+      "fingerprint": {
+        "id": "f9af0c220",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
       "testEditHold": {
         "since": "2026-12-21T10:55:16.000Z",
         "receipts": [],
