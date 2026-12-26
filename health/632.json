@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-25T20:00:34.999Z",
+  "at": "2026-12-26T00:01:30.883Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -951,7 +951,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 986,
+        "observations": 999,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -979,7 +979,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 986
+        "seen": 999
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1662,7 +1662,7 @@
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
       "lastObservedAt": "2026-12-25T19:02:22.896Z",
       "counters": {
-        "observations": 495,
+        "observations": 508,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1687,7 +1687,7 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-25T00:07:02.669Z",
+    "at": "2026-12-26T00:01:17.380Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 8,
@@ -1698,13 +1698,44 @@
     },
     "notChecked": [],
     "requests": 26,
-    "elapsedMs": 3698,
+    "elapsedMs": 3483,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [
@@ -1720,7 +1751,7 @@
   ],
   "computersAt": "2026-12-25T19:02:22.021Z",
   "rateLimits": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "hosts": [
       {
         "host": "huggingface.co",
