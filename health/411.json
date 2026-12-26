@@ -1,13 +1,12 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-25T18:47:10.262Z",
+  "at": "2026-12-26T02:13:13.592Z",
   "step": null,
   "reasons": [
-    "rp-411-t-terminal-bench-adapter",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-t-terminal-bench-adapter"
   ],
-  "failures": 3,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +259,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1510,
+        "observations": 1553,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1051,11 +1050,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-25T07:38:27.051Z",
+      "lastObservedAt": "2026-12-26T00:11:58.790Z",
       "counters": {
-        "observations": 8728,
-        "failedAttempts": 35,
-        "consecutive": 35,
+        "observations": 9497,
+        "failedAttempts": 36,
+        "consecutive": 36,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1068,7 +1067,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-25T07:38:27.051Z",
+      "lastTryAt": "2026-12-26T00:11:58.790Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1361,10 +1360,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-25T00:06:06.891Z",
+    "at": "2026-12-26T00:09:07.057Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 8,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1372,11 +1371,10 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 4124,
+    "elapsedMs": 3931,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D30-proposal-it-did-not-act-on-tcort/markdown-link-check:-its-rules-say-create-new-p",
         "wd-411-D32-planning"
       ],
       "contradictions": []
@@ -1428,9 +1426,9 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-25T17:21:21.144Z",
+  "computersAt": "2026-12-25T23:26:16.212Z",
   "rateLimits": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "hosts": [
       {
         "host": "github.com",
@@ -1541,16 +1539,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-20",
-        "eligible": true,
-        "why": null,
-        "state": "due",
-        "tool": null,
-        "reason": null,
-        "commit": null,
-        "at": 1797765693362
-      },
-      {
         "day": "2026-12-21",
         "eligible": true,
         "why": null,
@@ -1569,6 +1557,16 @@
         "reason": "the app it started in tools/heading-skip-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1797985621854
+      },
+      {
+        "day": "2026-12-26",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/heading-skip-check/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1798250532023
       }
     ]
   },
