@@ -1,9 +1,10 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-25T18:37:55.349Z",
+  "at": "2026-12-26T06:00:19.852Z",
   "step": null,
   "reasons": [
+    "rp-864-s-propose",
     "rp-864-s-publish-dataset",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -103,14 +104,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "No issue or pull request was opened; the trace shows only GET requests and the final output states the step failed and did not act.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
-      "lastObservedAt": "2026-12-25T02:33:30.833Z",
+      "lastObservedAt": "2026-12-26T02:29:28.260Z",
       "counters": {
-        "observations": 5255,
-        "failedAttempts": 34,
-        "consecutive": 34,
+        "observations": 5456,
+        "failedAttempts": 37,
+        "consecutive": 37,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -123,7 +124,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-25T02:33:30.833Z",
+      "lastTryAt": "2026-12-26T02:29:28.260Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -248,7 +249,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1757,
+        "observations": 1817,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1165,7 +1166,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 623,
+        "observations": 863,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1202,18 +1203,18 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-25T00:07:11.398Z",
+    "at": "2026-12-26T00:07:30.561Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 6,
+    "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 31 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 34 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3536,
+    "elapsedMs": 2885,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1261,36 +1262,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-25T13:56:28.724Z",
-  "repo": {
-    "at": "2026-12-25T06:00:22.054Z",
-    "files": 1148,
-    "bytes": 3747011,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 428,
-    "logs_data_files": 636,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0671,
-    "code_nonmedia_byte_share": 0.139,
-    "tools": 27,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
+  "computersAt": "2026-12-26T02:05:21.791Z",
   "focus": {
-    "line": "Focus 2026-12-24: red · build + live ship 6%, under 50% · 70 commits",
+    "line": "Focus 2026-12-25: red · build + live ship 3%, under 50% · 37 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-18",
-        "verdict": "RED",
-        "commits": 41,
-        "buildShip": 0.04878048780487805
-      },
       {
         "day": "2026-12-19",
         "verdict": "RED",
@@ -1327,7 +1303,34 @@
         "verdict": "RED",
         "commits": 70,
         "buildShip": 0.05714285714285714
+      },
+      {
+        "day": "2026-12-25",
+        "verdict": "RED",
+        "commits": 37,
+        "buildShip": 0.02702702702702703
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $5.13 known, 40 with no cost read.",
+    "noop": "No-op steps 20, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-26T06:00:22.083Z",
+    "files": 1161,
+    "bytes": 3776830,
+    "code_files": 77,
+    "code_test_files": 27,
+    "code_bytes": 520755,
+    "docs_files": 433,
+    "logs_data_files": 644,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0663,
+    "code_nonmedia_byte_share": 0.1379,
+    "tools": 27,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1393,8 +1396,8 @@
     "shown": [
       {
         "id": "rp-864-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       },
       {
         "id": "rp-864-t-herdr-5799-repro-checklist",
