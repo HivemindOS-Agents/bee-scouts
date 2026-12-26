@@ -1,10 +1,10 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-26T00:00:46.777Z",
+  "at": "2026-12-26T06:00:19.852Z",
   "step": null,
   "reasons": [],
-  "failures": 0,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -255,26 +255,20 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-25T18:05:51.282Z",
-  "repo": {
-    "at": "2026-12-25T06:00:22.673Z",
-    "files": 181,
-    "bytes": 515858,
-    "code_files": 12,
-    "code_test_files": 6,
-    "code_bytes": 50559,
-    "docs_files": 56,
-    "logs_data_files": 110,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 3,
-    "code_file_share": 0.0663,
-    "code_nonmedia_byte_share": 0.098,
-    "tools": 6,
-    "problems": []
+  "computersAt": "2026-12-26T00:19:04.331Z",
+  "rateLimits": {
+    "day": "2026-12-26",
+    "hosts": [
+      {
+        "host": "huggingface.co",
+        "today": 1,
+        "week": 1,
+        "rising": false
+      }
+    ]
   },
   "focus": {
-    "line": "Focus 2026-12-24: red · build + live ship 3%, under 50% · 31 commits",
+    "line": "Focus 2026-12-25: amber · build + live ship 0%, under 50% · 17 commits",
     "flagged": true,
     "days": [
       {
@@ -306,7 +300,34 @@
         "verdict": "RED",
         "commits": 31,
         "buildShip": 0.03225806451612903
+      },
+      {
+        "day": "2026-12-25",
+        "verdict": "AMBER",
+        "commits": 17,
+        "buildShip": 0
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.52 known, 54 with no cost read.",
+    "noop": "No-op steps 36, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-26T06:00:22.369Z",
+    "files": 199,
+    "bytes": 563820,
+    "code_files": 12,
+    "code_test_files": 6,
+    "code_bytes": 50559,
+    "docs_files": 64,
+    "logs_data_files": 120,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 3,
+    "code_file_share": 0.0603,
+    "code_nonmedia_byte_share": 0.0897,
+    "tools": 6,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
