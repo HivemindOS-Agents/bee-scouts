@@ -1,12 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-26T02:13:13.592Z",
+  "at": "2026-12-26T06:00:19.852Z",
   "step": null,
   "reasons": [
-    "rp-411-t-terminal-bench-adapter"
+    "rp-411-t-terminal-bench-adapter",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -259,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1553,
+        "observations": 1573,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1052,7 +1053,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-26T00:11:58.790Z",
       "counters": {
-        "observations": 9497,
+        "observations": 9821,
         "failedAttempts": 36,
         "consecutive": 36,
         "sameCause": 1,
@@ -1426,7 +1427,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-25T23:26:16.212Z",
+  "computersAt": "2026-12-26T05:29:20.968Z",
   "rateLimits": {
     "day": "2026-12-26",
     "hosts": [
@@ -1450,33 +1451,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-25T06:00:22.621Z",
-    "files": 1305,
-    "bytes": 4076216,
-    "code_files": 108,
-    "code_test_files": 42,
-    "code_bytes": 599087,
-    "docs_files": 523,
-    "logs_data_files": 668,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0828,
-    "code_nonmedia_byte_share": 0.147,
-    "tools": 42,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-24: red · build + live ship 14%, under 50% · 51 commits",
+    "line": "Focus 2026-12-25: red · build + live ship 3%, under 50% · 30 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-18",
-        "verdict": "RED",
-        "commits": 77,
-        "buildShip": 0.15584415584415584
-      },
       {
         "day": "2026-12-19",
         "verdict": "RED",
@@ -1512,7 +1490,34 @@
         "verdict": "RED",
         "commits": 51,
         "buildShip": 0.13725490196078433
+      },
+      {
+        "day": "2026-12-25",
+        "verdict": "RED",
+        "commits": 30,
+        "buildShip": 0.03333333333333333
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $5.84 known, 33 with no cost read.",
+    "noop": "No-op steps 12, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-26T06:00:22.584Z",
+    "files": 1316,
+    "bytes": 4108724,
+    "code_files": 108,
+    "code_test_files": 42,
+    "code_bytes": 599087,
+    "docs_files": 527,
+    "logs_data_files": 675,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0821,
+    "code_nonmedia_byte_share": 0.1458,
+    "tools": 42,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
