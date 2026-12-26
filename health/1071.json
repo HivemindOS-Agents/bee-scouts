@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-25T18:31:46.320Z",
+  "at": "2026-12-26T06:00:19.852Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1674,11 +1674,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
-      "lastObservedAt": "2026-12-25T00:32:49.996Z",
+      "lastObservedAt": "2026-12-26T00:12:46.027Z",
       "counters": {
-        "observations": 355,
-        "failedAttempts": 4,
-        "consecutive": 4,
+        "observations": 450,
+        "failedAttempts": 5,
+        "consecutive": 5,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1691,7 +1691,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-25T00:32:49.996Z",
+      "lastTryAt": "2026-12-26T00:12:46.027Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1701,10 +1701,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-25T00:13:21.992Z",
+    "at": "2026-12-26T00:11:48.228Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 4,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
@@ -1712,13 +1712,10 @@
     },
     "notChecked": [],
     "requests": 25,
-    "elapsedMs": 4325,
+    "elapsedMs": 3312,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-1071-D22-tools/openfox-harness-entry/self_test.py",
-        "wd-1071-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1775,9 +1772,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-25T13:01:51.359Z",
+  "computersAt": "2026-12-26T01:19:44.061Z",
   "rateLimits": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1787,33 +1784,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-25T06:00:22.725Z",
-    "files": 3742,
-    "bytes": 14225008,
-    "code_files": 359,
-    "code_test_files": 167,
-    "code_bytes": 1778106,
-    "docs_files": 1906,
-    "logs_data_files": 1438,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0959,
-    "code_nonmedia_byte_share": 0.1579,
-    "tools": 160,
-    "problems": []
-  },
   "focus": {
-    "line": "Focus 2026-12-24: red · build + live ship 16%, under 50% · 63 commits",
+    "line": "Focus 2026-12-25: red · build + live ship 0%, under 50% · 29 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-18",
-        "verdict": "RED",
-        "commits": 68,
-        "buildShip": 0.23529411764705882
-      },
       {
         "day": "2026-12-19",
         "verdict": "RED",
@@ -1849,8 +1823,33 @@
         "verdict": "RED",
         "commits": 63,
         "buildShip": 0.15873015873015872
+      },
+      {
+        "day": "2026-12-25",
+        "verdict": "RED",
+        "commits": 29,
+        "buildShip": 0
       }
-    ]
+    ],
+    "cost": "Last 7 days: 60 steps, $1.48 known, 47 with no cost read.",
+    "noop": "No-op steps 34, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-26T06:00:22.704Z",
+    "files": 3752,
+    "bytes": 14238832,
+    "code_files": 359,
+    "code_test_files": 167,
+    "code_bytes": 1778106,
+    "docs_files": 1907,
+    "logs_data_files": 1447,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0957,
+    "code_nonmedia_byte_share": 0.1577,
+    "tools": 160,
+    "problems": []
   },
   "publishable": {
     "tools": [
