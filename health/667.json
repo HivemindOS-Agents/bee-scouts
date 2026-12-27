@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "needs_funding",
-  "at": "2026-12-26T06:00:19.852Z",
+  "at": "2026-12-27T06:00:19.744Z",
   "step": null,
   "reasons": [
     "no_funds"
@@ -105,7 +105,7 @@
       "firstFailureAt": "2026-11-17T00:07:13.747Z",
       "lastObservedAt": "2026-12-26T00:40:56.329Z",
       "counters": {
-        "observations": 3390,
+        "observations": 3416,
         "failedAttempts": 22,
         "consecutive": 15,
         "sameCause": 1,
@@ -425,18 +425,18 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-26T00:06:44.494Z",
+    "at": "2026-12-27T00:00:32.999Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 4,
+    "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 21 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 22 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 22,
-    "elapsedMs": 3133,
+    "requests": 23,
+    "elapsedMs": 3791,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -480,31 +480,30 @@
       "state": "offered"
     }
   },
-  "label": "needs funding",
+  "label": "paused: needs funding",
   "funding": {
     "state": "needs_funding",
-    "label": "needs funding",
-    "since": "2026-12-26T01:45:59.564Z",
-    "balance": 7738,
+    "label": "paused: needs funding",
+    "since": "2026-12-27T00:02:05.218Z",
+    "balance": 5558,
     "smallestQuote": 50000,
-    "heldPlays": [],
+    "heldPlays": [
+      "publish-dataset",
+      "propose",
+      "research",
+      "agents"
+    ],
     "skips": 0,
     "refusals": 1,
-    "resumedAt": "2026-12-25T11:55:19.194Z",
+    "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-26T00:06:50.577Z",
+  "computersAt": "2026-12-27T00:00:44.666Z",
   "focus": {
-    "line": "Focus 2026-12-25: red · build + live ship 0%, under 50% · 54 commits",
+    "line": "Focus 2026-12-26: red · paused profile: 26 commits, 0 Builder Index · 26 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-19",
-        "verdict": "AMBER",
-        "commits": 13,
-        "buildShip": 0
-      },
       {
         "day": "2026-12-20",
         "verdict": "RED",
@@ -540,25 +539,31 @@
         "verdict": "RED",
         "commits": 54,
         "buildShip": 0
+      },
+      {
+        "day": "2026-12-26",
+        "verdict": "RED",
+        "commits": 26,
+        "buildShip": null
       }
     ],
-    "cost": "Last 7 days: 60 steps, $0.25 known, 54 with no cost read.",
-    "noop": "No-op steps 24, 0 tokens."
+    "cost": "Last 7 days: 60 steps, $0.22 known, 54 with no cost read.",
+    "noop": "No-op steps 26, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-26T06:00:22.510Z",
-    "files": 778,
-    "bytes": 2610420,
+    "at": "2026-12-27T06:00:22.286Z",
+    "files": 784,
+    "bytes": 2620144,
     "code_files": 21,
     "code_test_files": 7,
     "code_bytes": 83848,
     "docs_files": 436,
-    "logs_data_files": 313,
+    "logs_data_files": 319,
     "media_files": 3,
     "media_bytes": 365206,
     "other_files": 5,
-    "code_file_share": 0.027,
-    "code_nonmedia_byte_share": 0.0373,
+    "code_file_share": 0.0268,
+    "code_nonmedia_byte_share": 0.0372,
     "tools": 7,
     "problems": []
   },
