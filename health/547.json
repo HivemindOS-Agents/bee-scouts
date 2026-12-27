@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "paused",
-  "at": "2026-12-27T21:49:30.016Z",
+  "at": "2026-12-27T22:25:14.776Z",
   "step": {
     "id": "hl-547-t-66089918",
     "kind": "selfTest",
@@ -11,7 +11,7 @@
     "openedAt": "2026-12-26T21:34:09.082Z"
   },
   "reasons": [
-    "its step on final-newline-lint has been open 24 h",
+    "its step on final-newline-lint has been open 25 h",
     "failing: final-newline-lint x4"
   ],
   "failures": 4,
@@ -312,7 +312,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-27T00:05:27.851Z",
       "counters": {
-        "observations": 1362,
+        "observations": 1366,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -1331,7 +1331,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-26T21:00:29.000Z",
       "counters": {
-        "observations": 757,
+        "observations": 759,
         "failedAttempts": 5,
         "consecutive": 3,
         "sameCause": 1,
@@ -1353,7 +1353,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 165
+        "seen": 167
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1475,7 +1475,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-27T15:50:35.049Z",
+  "computersAt": "2026-12-27T22:07:02.166Z",
   "repo": {
     "at": "2026-12-27T06:00:23.741Z",
     "files": 3821,
@@ -1615,16 +1615,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-23",
-        "eligible": true,
-        "why": null,
-        "state": "led",
-        "tool": "final-newline-lint",
-        "reason": null,
-        "commit": null,
-        "at": 1798005226759
-      },
-      {
         "day": "2026-12-24",
         "eligible": true,
         "why": null,
@@ -1643,6 +1633,16 @@
         "reason": null,
         "commit": null,
         "at": 1798274919308
+      },
+      {
+        "day": "2026-12-27",
+        "eligible": false,
+        "why": "paused",
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/final-newline-lint/",
+        "commit": null,
+        "at": 1798409259901
       }
     ]
   },
