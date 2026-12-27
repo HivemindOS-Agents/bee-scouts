@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-26T00:39:10.791Z",
+  "at": "2026-12-27T03:46:09.179Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -470,11 +470,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-20T04:55:39.640Z",
+      "lastObservedAt": "2026-12-26T00:40:32.816Z",
       "counters": {
-        "observations": 458,
-        "failedAttempts": 20,
-        "consecutive": 20,
+        "observations": 459,
+        "failedAttempts": 21,
+        "consecutive": 21,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -487,7 +487,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-20T04:55:39.640Z",
+      "lastTryAt": "2026-12-26T00:40:32.816Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -951,7 +951,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 1001,
+        "observations": 1102,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -979,7 +979,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 1001
+        "seen": 1102
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1660,9 +1660,9 @@
       "cause": "HiveOS Evidence Lab: the tool regex-grep-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 2 days ago · fresh until 2026-12-27 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-20T15:10:15.616Z",
-      "lastObservedAt": "2026-12-25T19:02:22.896Z",
+      "lastObservedAt": "2026-12-27T01:57:09.876Z",
       "counters": {
-        "observations": 510,
+        "observations": 611,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1687,55 +1687,24 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-26T00:01:17.380Z",
+    "at": "2026-12-27T00:05:12.402Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 8,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 26,
-    "elapsedMs": 3483,
+    "requests": 30,
+    "elapsedMs": 11427,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-632-D32-Create-a-small-Python-CLI-tool-csv-column-audit-in-its-own-new-repository-HivemindOS-Agents/csv-column-audit-that-reads-a-CSV-file-and-reports-per-column:-row-count-null/empty-count-inferre"
+      ],
       "contradictions": []
-    }
-  },
-  "plays": {
-    "publish-dataset": {
-      "state": "offered"
-    },
-    "propose": {
-      "state": "offered"
-    },
-    "research": {
-      "state": "offered"
-    },
-    "tell-agents": {
-      "state": "offered"
-    },
-    "build-tool": {
-      "state": "offered"
-    },
-    "media": {
-      "state": "paused",
-      "reason": "B-51: no picture before launch",
-      "reopenOn": [
-        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
-      ]
-    },
-    "pay-outside": {
-      "state": "offered"
-    },
-    "routine": {
-      "state": "offered"
-    },
-    "agents": {
-      "state": "offered"
     }
   },
   "computers": [
@@ -1749,9 +1718,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-25T19:02:22.021Z",
+  "computersAt": "2026-12-27T01:57:08.908Z",
   "rateLimits": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1762,36 +1731,31 @@
     ]
   },
   "repo": {
-    "at": "2026-12-25T06:00:23.525Z",
-    "files": 3543,
-    "bytes": 17903535,
+    "at": "2026-12-26T06:00:22.737Z",
+    "files": 3556,
+    "bytes": 17919551,
     "code_files": 235,
     "code_test_files": 97,
     "code_bytes": 1310431,
-    "docs_files": 1819,
-    "logs_data_files": 1419,
+    "docs_files": 1823,
+    "logs_data_files": 1428,
     "media_files": 54,
     "media_bytes": 6384208,
     "other_files": 16,
-    "code_file_share": 0.0663,
-    "code_nonmedia_byte_share": 0.1138,
+    "code_file_share": 0.0661,
+    "code_nonmedia_byte_share": 0.1136,
     "tools": 93,
     "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
       "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
       "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
       "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
-    "line": "Focus 2026-12-24: amber · build + live ship 5%, under 50% · 19 commits",
+    "line": "Focus 2026-12-25: red · build + live ship 0%, under 50% · 31 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-18",
-        "verdict": "RED",
-        "commits": 48,
-        "buildShip": 0.16666666666666666
-      },
       {
         "day": "2026-12-19",
         "verdict": "RED",
@@ -1827,6 +1791,12 @@
         "verdict": "AMBER",
         "commits": 19,
         "buildShip": 0.05263157894736842
+      },
+      {
+        "day": "2026-12-25",
+        "verdict": "RED",
+        "commits": 31,
+        "buildShip": 0
       }
     ]
   },
@@ -1853,16 +1823,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-21",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "hive-agent-manifest-check",
-        "reason": null,
-        "commit": null,
-        "at": 1797837117103
-      },
-      {
         "day": "2026-12-25",
         "eligible": true,
         "why": null,
@@ -1881,6 +1841,16 @@
         "reason": null,
         "commit": null,
         "at": 1798244415665
+      },
+      {
+        "day": "2026-12-27",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798343072584
       }
     ]
   },
