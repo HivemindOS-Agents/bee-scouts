@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-26T06:00:19.852Z",
+  "at": "2026-12-27T06:00:19.744Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 4,
+  "failures": 10,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1573,
+        "observations": 1715,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1048,14 +1048,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "the thinking call failed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-26T00:11:58.790Z",
+      "lastObservedAt": "2026-12-27T00:17:13.652Z",
       "counters": {
-        "observations": 9821,
-        "failedAttempts": 36,
-        "consecutive": 36,
+        "observations": 11793,
+        "failedAttempts": 37,
+        "consecutive": 37,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1068,13 +1068,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-26T00:11:58.790Z",
+      "lastTryAt": "2026-12-27T00:17:13.652Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-411-s-research",
@@ -1361,10 +1361,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-26T00:09:07.057Z",
+    "at": "2026-12-27T00:02:55.144Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1372,10 +1372,11 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3931,
+    "elapsedMs": 3715,
     "intake": {
       "mode": "observe",
       "noRepair": [
+        "wd-411-D30-proposal-it-did-not-act-on-tcort/markdown-link-check:-it-could-not-tell-from-its",
         "wd-411-D32-planning"
       ],
       "contradictions": []
@@ -1427,40 +1428,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-26T05:29:20.968Z",
-  "rateLimits": {
-    "day": "2026-12-26",
-    "hosts": [
-      {
-        "host": "github.com",
-        "today": 0,
-        "week": 2,
-        "rising": false
-      },
-      {
-        "host": "www.markdowntools.com",
-        "today": 0,
-        "week": 2,
-        "rising": false
-      },
-      {
-        "host": "blog.markdowntools.com",
-        "today": 0,
-        "week": 1,
-        "rising": false
-      }
-    ]
-  },
+  "computersAt": "2026-12-27T05:43:51.040Z",
   "focus": {
-    "line": "Focus 2026-12-25: red · build + live ship 3%, under 50% · 30 commits",
+    "line": "Focus 2026-12-26: red · build + live ship 8%, under 50% · 38 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-19",
-        "verdict": "RED",
-        "commits": 95,
-        "buildShip": 0.29473684210526313
-      },
       {
         "day": "2026-12-20",
         "verdict": "GREEN",
@@ -1496,25 +1468,31 @@
         "verdict": "RED",
         "commits": 30,
         "buildShip": 0.03333333333333333
+      },
+      {
+        "day": "2026-12-26",
+        "verdict": "RED",
+        "commits": 38,
+        "buildShip": 0.07894736842105263
       }
     ],
-    "cost": "Last 7 days: 60 steps, $5.84 known, 33 with no cost read.",
-    "noop": "No-op steps 12, 0 tokens."
+    "cost": "Last 7 days: 60 steps, $7.34 known, 24 with no cost read.",
+    "noop": "No-op steps 10, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-26T06:00:22.584Z",
-    "files": 1316,
-    "bytes": 4108724,
+    "at": "2026-12-27T06:00:22.677Z",
+    "files": 1327,
+    "bytes": 4133763,
     "code_files": 108,
     "code_test_files": 42,
     "code_bytes": 599087,
-    "docs_files": 527,
-    "logs_data_files": 675,
+    "docs_files": 531,
+    "logs_data_files": 682,
     "media_files": 0,
     "media_bytes": 0,
     "other_files": 6,
-    "code_file_share": 0.0821,
-    "code_nonmedia_byte_share": 0.1458,
+    "code_file_share": 0.0814,
+    "code_nonmedia_byte_share": 0.1449,
     "tools": 42,
     "problems": [
       "missions/ is a top-level folder outside the allow list and is not marked"
@@ -1571,7 +1549,7 @@
         "tool": null,
         "reason": "the app it started in tools/heading-skip-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
-        "at": 1798250532023
+        "at": 1798302162252
       }
     ]
   },
@@ -1607,7 +1585,7 @@
       },
       {
         "id": "rp-411-s-propose",
-        "cause_code": "host-record-gap",
+        "cause_code": "model-output",
         "cause_class": "host-cause"
       },
       {
