@@ -1,13 +1,12 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-27T01:10:33.781Z",
+  "at": "2026-12-27T06:00:19.744Z",
   "step": null,
   "reasons": [
-    "rp-864-s-publish-dataset",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-864-s-publish-dataset"
   ],
-  "failures": 4,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -108,7 +107,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-27T00:21:44.698Z",
       "counters": {
-        "observations": 5868,
+        "observations": 5993,
         "failedAttempts": 38,
         "consecutive": 38,
         "sameCause": 1,
@@ -248,7 +247,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 1919,
+        "observations": 1944,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1165,7 +1164,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 1271,
+        "observations": 1371,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1261,37 +1260,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-26T20:31:10.458Z",
-  "repo": {
-    "at": "2026-12-26T06:00:22.083Z",
-    "files": 1161,
-    "bytes": 3776830,
-    "code_files": 77,
-    "code_test_files": 27,
-    "code_bytes": 520755,
-    "docs_files": 433,
-    "logs_data_files": 644,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0663,
-    "code_nonmedia_byte_share": 0.1379,
-    "tools": 27,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
+  "computersAt": "2026-12-27T02:35:05.888Z",
   "focus": {
-    "line": "Focus 2026-12-25: red · build + live ship 3%, under 50% · 37 commits",
+    "line": "Focus 2026-12-26: red · build + live ship 9%, under 50% · 35 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-19",
-        "verdict": "RED",
-        "commits": 75,
-        "buildShip": 0.17333333333333334,
-        "offFolder": 7
-      },
       {
         "day": "2026-12-20",
         "verdict": "GREEN",
@@ -1327,12 +1300,40 @@
         "verdict": "RED",
         "commits": 37,
         "buildShip": 0.02702702702702703
+      },
+      {
+        "day": "2026-12-26",
+        "verdict": "RED",
+        "commits": 35,
+        "buildShip": 0.08571428571428572
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $6.39 known, 37 with no cost read.",
+    "noop": "No-op steps 15, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-27T06:00:22.208Z",
+    "files": 1179,
+    "bytes": 3823211,
+    "code_files": 79,
+    "code_test_files": 28,
+    "code_bytes": 527884,
+    "docs_files": 440,
+    "logs_data_files": 653,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.067,
+    "code_nonmedia_byte_share": 0.1381,
+    "tools": 28,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
     "tools": [
       "harness-config-draft",
+      "harness-intake-validator",
       "herdr-5799-dataset-check",
       "herdr5799-data-check",
       "herdr5799-dataset-validate",
