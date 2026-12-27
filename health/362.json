@@ -1,12 +1,10 @@
 {
   "agent": "362",
-  "status": "degraded",
-  "at": "2026-12-26T09:04:30.967Z",
+  "status": "ok",
+  "at": "2026-12-27T00:12:57.813Z",
   "step": null,
-  "reasons": [
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
-  ],
-  "failures": 3,
+  "reasons": [],
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -236,18 +234,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-26T00:00:39.232Z",
+    "at": "2026-12-27T00:12:42.458Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 2,
+    "findingsOpen": 3,
     "top": {
-      "check": "D14",
-      "subject": "LICENSE",
-      "detail": "GitHub names no licence for its repository."
+      "check": "D32",
+      "subject": "planning",
+      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-26T08:48:09.506Z: stopped: no output: $0.318 over 9 model calls on this outside step with nothing saved (the ceiling is $0.25); it moves on to its next step"
     },
     "notChecked": [],
-    "requests": 21,
-    "elapsedMs": 2821,
+    "requests": 29,
+    "elapsedMs": 10825,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -278,12 +276,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
@@ -305,13 +298,13 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-26T06:24:29.003Z",
+  "computersAt": "2026-12-26T18:31:58.607Z",
   "rateLimits": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 1,
+        "today": 0,
         "week": 1,
         "rising": false
       }
