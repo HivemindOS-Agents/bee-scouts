@@ -1,9 +1,11 @@
 {
   "agent": "86",
-  "status": "ok",
-  "at": "2026-12-26T06:00:19.852Z",
+  "status": "needs_funding",
+  "at": "2026-12-27T06:00:19.744Z",
   "step": null,
-  "reasons": [],
+  "reasons": [
+    "no_funds"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
@@ -21,7 +23,7 @@
       "firstFailureAt": "2026-12-03T05:42:11.509Z",
       "lastObservedAt": "2026-12-26T00:01:47.059Z",
       "counters": {
-        "observations": 740,
+        "observations": 756,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -1420,30 +1422,29 @@
       "state": "offered"
     }
   },
+  "label": "paused: needs funding",
   "funding": {
-    "state": "ok",
-    "label": null,
-    "since": "2026-12-25T00:16:11.075Z",
+    "state": "needs_funding",
+    "label": "paused: needs funding",
+    "since": "2026-12-26T10:11:21.613Z",
     "balance": 857482,
-    "smallestQuote": null,
-    "heldPlays": [],
+    "smallestQuote": 110000,
+    "heldPlays": [
+      "publish-dataset",
+      "propose",
+      "research"
+    ],
     "skips": 0,
     "refusals": 1,
-    "resumedAt": "2026-12-25T11:55:57.811Z",
+    "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-26T00:01:06.646Z",
+  "computersAt": "2026-12-26T06:05:00.245Z",
   "focus": {
-    "line": "Focus 2026-12-25: amber · build + live ship 0%, under 50% · 11 commits",
-    "flagged": true,
+    "line": "Focus 2026-12-26: red · paused profile: 31 commits, 0 Builder Index · 31 commits",
+    "flagged": false,
     "days": [
-      {
-        "day": "2026-12-19",
-        "verdict": "GREEN",
-        "commits": 9,
-        "buildShip": null
-      },
       {
         "day": "2026-12-20",
         "verdict": "RED",
@@ -1479,25 +1480,31 @@
         "verdict": "AMBER",
         "commits": 11,
         "buildShip": 0
+      },
+      {
+        "day": "2026-12-26",
+        "verdict": "RED",
+        "commits": 31,
+        "buildShip": null
       }
     ],
     "cost": "Last 7 days: 60 steps, $0.13 known, 56 with no cost read.",
-    "noop": "No-op steps 20, 0 tokens."
+    "noop": "No-op steps 21, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-26T06:00:22.379Z",
-    "files": 1436,
-    "bytes": 5583091,
+    "at": "2026-12-27T06:00:22.212Z",
+    "files": 1444,
+    "bytes": 5610462,
     "code_files": 117,
     "code_test_files": 51,
     "code_bytes": 624224,
-    "docs_files": 660,
-    "logs_data_files": 639,
+    "docs_files": 662,
+    "logs_data_files": 645,
     "media_files": 14,
     "media_bytes": 1409600,
     "other_files": 6,
-    "code_file_share": 0.0815,
-    "code_nonmedia_byte_share": 0.1496,
+    "code_file_share": 0.081,
+    "code_nonmedia_byte_share": 0.1486,
     "tools": 50,
     "problems": []
   },
@@ -1560,8 +1567,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "needs_funding",
+        "why": "paused: needs funding (23 Nov rule)"
+      }
+    ],
     "shown": [
       {
         "id": "rp-86-s-propose",
@@ -1599,6 +1611,6 @@
         "cause_class": "host-cause"
       }
     ],
-    "needsFunding": false
+    "needsFunding": true
   }
 }
