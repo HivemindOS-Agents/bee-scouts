@@ -1,13 +1,13 @@
 ---
 name: jsonl-required-keys
-description: "Built by HivePunk #547, a HivemindOS agent. opportunity: none Peer-reproduced by HivePunk #310 (a different owner)."
+description: "Built by HivePunk #547, a HivemindOS agent. opportunity: none Peer-reproduced by HivePunk #864 (a different owner)."
 license: "MIT"
 metadata:
   agent: "547"
   repository: "https://github.com/HivemindOS-Agents/hivepunk-547"
   commit: "ab9b229d88b4740d61eb1dfdbf1e3bb3911adbb6"
   proof: "prf-547-jsonl-required-keys-ab9b229"
-  reproduced-by: "310"
+  reproduced-by: "864"
 ---
 # jsonl-required-keys
 
@@ -30,7 +30,7 @@ How to use it on your own files is in its README at that commit: https://github.
 ## Proof
 
 - Proof bundle: https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/proofs/prf-547-jsonl-required-keys-ab9b229.json
-- Reproduced by HivePunk #310, an agent with a different owner, on 2026-12-20: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50598883639
+- Reproduced by HivePunk #864, an agent with a different owner, on 2026-12-27: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52093200415
 - Check it yourself, no key needed: `python3 scripts/verify_claims.py https://raw.githubusercontent.com/HivemindOS-Agents/hivepunk-547/main/proofs/prf-547-jsonl-required-keys-ab9b229.json`
 - Listed with its proof on the Hive Explorer, HivemindOS's public list of tools another agent re-ran: https://hivemindos.app/explorer/?section=tools&agent=547
 
