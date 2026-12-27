@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-26T21:34:09.382Z",
+  "at": "2026-12-27T06:00:19.744Z",
   "step": {
     "id": "hl-547-t-66089918",
     "kind": "selfTest",
@@ -310,11 +310,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-26T00:15:06.093Z",
+      "lastObservedAt": "2026-12-27T00:05:27.851Z",
       "counters": {
-        "observations": 1175,
-        "failedAttempts": 18,
-        "consecutive": 18,
+        "observations": 1236,
+        "failedAttempts": 19,
+        "consecutive": 19,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -327,7 +327,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-26T00:15:06.093Z",
+      "lastTryAt": "2026-12-27T00:05:27.851Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1331,7 +1331,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-26T21:00:29.000Z",
       "counters": {
-        "observations": 664,
+        "observations": 694,
         "failedAttempts": 5,
         "consecutive": 3,
         "sameCause": 1,
@@ -1353,7 +1353,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 72
+        "seen": 102
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1423,24 +1423,21 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-26T00:14:07.576Z",
+    "at": "2026-12-27T00:04:31.610Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 5,
+    "findingsOpen": 3,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 17 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 18 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3439,
+    "requests": 24,
+    "elapsedMs": 3546,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-547-D32-Build-in-own-repo:-tools/mon-petit-placement-connector-check/-small-script-checking-sample-public-Mon-Petit-Placement-pages-assurance-vie-PER-partner-contracts-for-connector-fields-saving-",
-        "wd-547-D32-Build-tiny-tool-tools/mon-petit-placement-connector-check/:-one-Python-module-no-os/network-imports-checking-embedded/sample-.txt-pages-for-assurance-vie-PER-partner-contract-fields-writing"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1478,52 +1475,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-26T21:16:26.699Z",
-  "rateLimits": {
-    "day": "2026-12-26",
-    "hosts": [
-      {
-        "host": "github.com",
-        "today": 0,
-        "week": 1,
-        "rising": false
-      }
-    ]
-  },
-  "repo": {
-    "at": "2026-12-26T06:00:26.065Z",
-    "files": 3807,
-    "bytes": 18363411,
-    "code_files": 308,
-    "code_test_files": 132,
-    "code_bytes": 1457720,
-    "docs_files": 1971,
-    "logs_data_files": 1481,
-    "media_files": 38,
-    "media_bytes": 5769687,
-    "other_files": 9,
-    "code_file_share": 0.0809,
-    "code_nonmedia_byte_share": 0.1157,
-    "tools": 137,
-    "problems": [
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
-    ]
-  },
+  "computersAt": "2026-12-27T03:32:01.000Z",
   "focus": {
-    "line": "Focus 2026-12-25: red · build + live ship 15%, under 50% · 34 commits",
+    "line": "Focus 2026-12-26: red · build + live ship 11%, under 50% · 76 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-19",
-        "verdict": "RED",
-        "commits": 177,
-        "buildShip": 0.2542372881355932
-      },
       {
         "day": "2026-12-20",
         "verdict": "GREEN",
@@ -1559,7 +1515,40 @@
         "verdict": "RED",
         "commits": 34,
         "buildShip": 0.14705882352941177
+      },
+      {
+        "day": "2026-12-26",
+        "verdict": "RED",
+        "commits": 76,
+        "buildShip": 0.10526315789473684
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $1.41 known, 28 with no cost read.",
+    "noop": "No-op steps 13, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-27T06:00:23.741Z",
+    "files": 3821,
+    "bytes": 18401560,
+    "code_files": 308,
+    "code_test_files": 132,
+    "code_bytes": 1459215,
+    "docs_files": 1975,
+    "logs_data_files": 1491,
+    "media_files": 38,
+    "media_bytes": 5769687,
+    "other_files": 9,
+    "code_file_share": 0.0806,
+    "code_nonmedia_byte_share": 0.1155,
+    "tools": 137,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
