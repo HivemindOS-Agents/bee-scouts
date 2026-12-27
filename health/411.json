@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-27T06:48:44.931Z",
+  "at": "2026-12-27T18:38:35.916Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1720,
+        "observations": 1786,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1053,7 +1053,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-27T00:17:13.652Z",
       "counters": {
-        "observations": 11853,
+        "observations": 12595,
         "failedAttempts": 37,
         "consecutive": 37,
         "sameCause": 1,
@@ -1327,14 +1327,14 @@
       "firstFailureAt": "2026-12-27T06:37:40.761Z",
       "lastObservedAt": "2026-12-27T06:37:40.761Z",
       "counters": {
-        "observations": 2,
+        "observations": 1,
         "failedAttempts": 0,
         "consecutive": 0,
         "sameCause": 0,
         "sameCauseRun": 0,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "policySkips": 2
+        "policySkips": 1
       },
       "delivery": {
         "state": "unknown",
@@ -1351,13 +1351,6 @@
     }
   ],
   "policySkips": [
-    {
-      "repair": "rp-411-s-pay-outside",
-      "play": "pay-outside",
-      "at": "2026-12-25T18:36:32.139Z",
-      "reason": "No vetted outside service under $1 fits this step (capability: code; compared: markdown.plainapi.workers.dev, web.glyphcall.com, agent-data-tools.revmesh2074.workers.dev, agent.halowerk.com, coinsbri…",
-      "filter": "hb141:no-fit"
-    },
     {
       "repair": "rp-411-s-pay-outside",
       "play": "pay-outside",
@@ -1435,7 +1428,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-27T05:43:51.040Z",
+  "computersAt": "2026-12-27T17:55:44.103Z",
   "repo": {
     "at": "2026-12-27T06:00:22.677Z",
     "files": 1327,
@@ -1519,8 +1512,9 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 1,
+    "checked": 2,
     "byCapability": {
+      "other": 1,
       "search": 1
     }
   },
