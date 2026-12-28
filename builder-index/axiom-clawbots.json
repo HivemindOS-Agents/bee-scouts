@@ -22,7 +22,7 @@
   ],
   "status": "Dormant",
   "shipped30d": 0,
-  "rawCommits30d": 45,
+  "rawCommits30d": 178,
   "lastShip": null,
   "ships": [],
   "contractVerified": true,
@@ -42,15 +42,15 @@
   "signals": {
     "skillFiles": 0,
     "selfTests": 0,
-    "x402": "yes"
+    "x402": "unknown"
   },
   "claims": [
     {
       "id": "c1",
-      "label": "FACT",
-      "text": "0xf3ce5ddaab6c133f9875a4a46c55cf0b58111b07 ($AXIOM) is a contract on Base (chain 8453).",
+      "label": "UNKNOWN",
+      "text": "Whether 0xf3ce5ddaab6c133f9875a4a46c55cf0b58111b07 is a contract on Base",
       "check": "chain",
-      "source": "https://mainnet.base.org#eth_getCode:0xf3ce5ddaab6c133f9875a4a46c55cf0b58111b07",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
@@ -104,15 +104,6 @@
     {
       "id": "c8",
       "label": "FACT",
-      "text": "0xAxiom/axiom-toolpass has 15 raw commits in the last 30 days (context, not a rank).",
-      "check": "shipping",
-      "source": "https://github.com/0xAxiom/axiom-toolpass/commits/main",
-      "field": "rawCommits30d",
-      "context": true
-    },
-    {
-      "id": "c9",
-      "label": "FACT",
       "text": "0xAxiom/opensea-tools has 30 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/0xAxiom/opensea-tools/commits/main",
@@ -120,11 +111,20 @@
       "context": true
     },
     {
+      "id": "c9",
+      "label": "FACT",
+      "text": "0xAxiom/normies-tools has 148 raw commits in the last 30 days (context, not a rank).",
+      "check": "shipping",
+      "source": "https://github.com/0xAxiom/normies-tools/commits/main",
+      "field": "rawCommits30d",
+      "context": true
+    },
+    {
       "id": "c10",
       "label": "FACT",
-      "text": "0xAxiom/axiom-toolpass publishes no skill as skills/<slug>/SKILL.md.",
+      "text": "0xAxiom/opensea-tools publishes no skill as skills/<slug>/SKILL.md.",
       "check": "identity",
-      "source": "https://github.com/0xAxiom/axiom-toolpass/tree/main",
+      "source": "https://github.com/0xAxiom/opensea-tools/tree/main",
       "field": "skillFiles"
     },
     {
@@ -132,15 +132,15 @@
       "label": "FACT",
       "text": "No folder of its keeps a SELFTEST_OUTPUT.md.",
       "check": "identity",
-      "source": "https://github.com/0xAxiom/axiom-toolpass/tree/main",
+      "source": "https://github.com/0xAxiom/opensea-tools/tree/main",
       "field": "selfTests"
     },
     {
       "id": "c12",
-      "label": "FACT",
-      "text": "A path in 0xAxiom/axiom-toolpass names x402.",
+      "label": "UNKNOWN",
+      "text": "Whether it takes x402 payments",
       "check": "identity",
-      "source": "https://github.com/0xAxiom/axiom-toolpass/tree/main",
+      "missing": "No path in its repository names x402, and a dependency it uses would not show as one.",
       "field": "x402"
     },
     {
@@ -153,7 +153,7 @@
       "inputs": [
         "none"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-22"
+      "math": "count of the cited ships dated on or after 2026-11-29"
     },
     {
       "id": "c14",
@@ -168,16 +168,16 @@
       "math": "no counted ship in the last 90 days with a readable builder source → Dormant: a builder source was readable and shows no ship in 90 days."
     }
   ],
-  "researchedBy": "864",
-  "reviewedBy": "1071",
-  "receiptHash": "0xe7a9c3e616b6b9d3225f77caa2e9acbd6bf26c7fd2f4dfb48fbeb189daf71e0f",
-  "lastChecked": "2026-12-21T00:07:20.432Z",
-  "nextCheck": "2026-12-28T00:07:20.432Z",
+  "researchedBy": "632",
+  "reviewedBy": "864",
+  "receiptHash": "0x28337a9384fc0e9bd49dac21b6bc8cc69514273da4c61615da80b5e3a0dbc5a1",
+  "lastChecked": "2026-12-28T00:12:19.956Z",
+  "nextCheck": "2027-01-04T00:12:19.956Z",
   "receipt": {
-    "agent": "1071",
-    "lineAt": 1797812004391,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/builder-index/axiom-clawbots.json",
-    "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
-    "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
+    "agent": "864",
+    "lineAt": 1798417165807,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/builder-index/axiom-clawbots.json",
+    "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
+    "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
   }
 }
