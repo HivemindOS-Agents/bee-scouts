@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "degraded",
-  "at": "2026-12-27T23:46:39.590Z",
+  "at": "2026-12-28T03:02:16.166Z",
   "step": null,
   "reasons": [
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1113,7 +1113,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-26T00:29:25.059Z",
       "counters": {
-        "observations": 604,
+        "observations": 619,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1138,10 +1138,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-27T16:57:32.159Z",
+    "at": "2026-12-28T00:04:42.120Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
@@ -1149,7 +1149,7 @@
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 3446,
+    "elapsedMs": 3230,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1194,16 +1194,10 @@
   "computers": [],
   "computersAt": "2026-12-27T23:10:13.506Z",
   "rateLimits": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "hosts": [
       {
         "host": "discuss.huggingface.co",
-        "today": 0,
-        "week": 1,
-        "rising": false
-      },
-      {
-        "host": "huggingface.co",
         "today": 0,
         "week": 1,
         "rising": false
@@ -1301,16 +1295,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-21",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "input-presence-check",
-        "reason": null,
-        "commit": null,
-        "at": 1797844864885
-      },
-      {
         "day": "2026-12-26",
         "eligible": true,
         "why": null,
@@ -1329,6 +1313,16 @@
         "reason": "the app it started in tools/input-presence-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1798406791708
+      },
+      {
+        "day": "2026-12-28",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "backlog-publish-gate",
+        "reason": null,
+        "commit": null,
+        "at": 1798425891352
       }
     ]
   },
