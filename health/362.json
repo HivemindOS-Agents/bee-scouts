@@ -1,10 +1,10 @@
 {
   "agent": "362",
   "status": "ok",
-  "at": "2026-12-28T00:06:40.380Z",
+  "at": "2026-12-28T06:00:19.781Z",
   "step": null,
   "reasons": [],
-  "failures": 0,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -248,7 +248,9 @@
     "elapsedMs": 10841,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-362-D32-planning"
+      ],
       "contradictions": []
     }
   },
@@ -298,7 +300,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-27T18:40:26.428Z",
+  "computersAt": "2026-12-28T00:46:16.638Z",
   "rateLimits": {
     "day": "2026-12-28",
     "hosts": [
@@ -310,35 +312,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-27T06:00:22.475Z",
-    "files": 209,
-    "bytes": 596789,
-    "code_files": 12,
-    "code_test_files": 6,
-    "code_bytes": 50559,
-    "docs_files": 67,
-    "logs_data_files": 127,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 3,
-    "code_file_share": 0.0574,
-    "code_nonmedia_byte_share": 0.0847,
-    "tools": 6,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-26: red · build + live ship 3%, under 50% · 32 commits",
+    "line": "Focus 2026-12-27: green · build + live ship 65% · 48 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-20",
-        "verdict": "RED",
-        "commits": 35,
-        "buildShip": 0.14285714285714285
-      },
       {
         "day": "2026-12-21",
         "verdict": "RED",
@@ -374,7 +351,34 @@
         "verdict": "RED",
         "commits": 32,
         "buildShip": 0.03125
+      },
+      {
+        "day": "2026-12-27",
+        "verdict": "GREEN",
+        "commits": 48,
+        "buildShip": 0.6458333333333334
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.84 known, 53 with no cost read.",
+    "noop": "No-op steps 40, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-28T06:00:21.669Z",
+    "files": 217,
+    "bytes": 616396,
+    "code_files": 12,
+    "code_test_files": 6,
+    "code_bytes": 50559,
+    "docs_files": 69,
+    "logs_data_files": 133,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 3,
+    "code_file_share": 0.0553,
+    "code_nonmedia_byte_share": 0.082,
+    "tools": 6,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
