@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-28T06:00:19.781Z",
+  "at": "2026-12-28T09:08:08.645Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -909,7 +909,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 1200,
+        "observations": 1203,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -937,7 +937,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 1200
+        "seen": 1203
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1704,6 +1704,15 @@
   },
   "computers": [
     {
+      "name": "t40-trial-2",
+      "status": "running",
+      "size": "standard-4",
+      "region": "hel1",
+      "since": "2026-12-28T06:12:39.634Z",
+      "errorSince": null,
+      "reason": null
+    },
+    {
       "name": "t40-trial",
       "status": "stopped",
       "size": "standard-4",
@@ -1713,7 +1722,29 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-28T02:40:17.752Z",
+  "computersAt": "2026-12-28T09:08:07.575Z",
+  "repo": {
+    "at": "2026-12-28T06:00:23.071Z",
+    "files": 3585,
+    "bytes": 17987394,
+    "code_files": 235,
+    "code_test_files": 97,
+    "code_bytes": 1310431,
+    "docs_files": 1831,
+    "logs_data_files": 1449,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 16,
+    "code_file_share": 0.0656,
+    "code_nonmedia_byte_share": 0.1129,
+    "tools": 93,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-27: green · build + live ship 53% · 66 commits · run-mix: 6 paid runs changed only bookkeeping",
     "flagged": true,
@@ -1760,30 +1791,6 @@
         "commits": 66,
         "buildShip": 0.5303030303030303
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.84 known, 10 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-28T06:00:23.071Z",
-    "files": 3585,
-    "bytes": 17987394,
-    "code_files": 235,
-    "code_test_files": 97,
-    "code_bytes": 1310431,
-    "docs_files": 1831,
-    "logs_data_files": 1449,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 16,
-    "code_file_share": 0.0656,
-    "code_nonmedia_byte_share": 0.1129,
-    "tools": 93,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked",
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
