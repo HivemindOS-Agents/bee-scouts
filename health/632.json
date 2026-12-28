@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-27T14:34:54.995Z",
+  "at": "2026-12-28T01:13:27.900Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -428,11 +428,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-26T00:40:32.816Z",
+      "lastObservedAt": "2026-12-28T00:02:56.003Z",
       "counters": {
-        "observations": 459,
-        "failedAttempts": 21,
-        "consecutive": 21,
+        "observations": 460,
+        "failedAttempts": 22,
+        "consecutive": 22,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -445,7 +445,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-26T00:40:32.816Z",
+      "lastTryAt": "2026-12-28T00:02:56.003Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -909,7 +909,7 @@
       "firstFailureAt": "2026-12-09T05:55:44.000Z",
       "lastObservedAt": "2026-12-16T14:15:37.000Z",
       "counters": {
-        "observations": 1145,
+        "observations": 1184,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 2,
@@ -937,7 +937,7 @@
         "id": "fff9d2a8c",
         "check": "fail t_found",
         "field": null,
-        "seen": 1145
+        "seen": 1184
       },
       "originalAssertion": {
         "sha256": "582c8b3ca55bbb17d2554bbc72234ff6c7d0af1fb8d55829f9b0ec60a536d9e3",
@@ -1651,23 +1651,21 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-27T00:05:12.402Z",
+    "at": "2026-12-28T00:01:18.754Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 21 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 30,
-    "elapsedMs": 11427,
+    "requests": 26,
+    "elapsedMs": 3852,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-632-D32-Create-a-small-Python-CLI-tool-csv-column-audit-in-its-own-new-repository-HivemindOS-Agents/csv-column-audit-that-reads-a-CSV-file-and-reports-per-column:-row-count-null/empty-count-inferre"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1715,18 +1713,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-27T14:17:47.741Z",
-  "rateLimits": {
-    "day": "2026-12-27",
-    "hosts": [
-      {
-        "host": "huggingface.co",
-        "today": 0,
-        "week": 4,
-        "rising": false
-      }
-    ]
-  },
+  "computersAt": "2026-12-27T20:30:23.806Z",
   "repo": {
     "at": "2026-12-27T06:00:22.709Z",
     "files": 3568,
@@ -1812,23 +1799,14 @@
   },
   "checkedServices": {
     "listRead": true,
-    "checked": 1,
+    "checked": 2,
     "byCapability": {
+      "other": 1,
       "search": 1
     }
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-25",
-        "eligible": true,
-        "why": null,
-        "state": "due",
-        "tool": null,
-        "reason": null,
-        "commit": null,
-        "at": 1798228738556
-      },
       {
         "day": "2026-12-26",
         "eligible": true,
@@ -1847,7 +1825,17 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798343176068
+        "at": 1798396994548
+      },
+      {
+        "day": "2026-12-28",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "the app it started in tools/hive-agent-manifest-check/ in the last 7 days has its files (one new app a week)",
+        "commit": null,
+        "at": 1798419366179
       }
     ]
   },
