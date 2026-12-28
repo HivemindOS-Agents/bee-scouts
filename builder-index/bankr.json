@@ -23,9 +23,15 @@
   ],
   "status": "Shipping",
   "shipped30d": 3,
-  "rawCommits30d": 9,
-  "lastShip": "2026-12-14",
+  "rawCommits30d": 11,
+  "lastShip": "2026-12-23",
   "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-12-23T21:02:09.000Z",
+      "ref": "BankrBot/skills, week of 2026-12-21 (newest real commit b858691)",
+      "source": "https://github.com/BankrBot/skills/commit/b8586913be7ecee58da42031b20efe1f96322e77"
+    },
     {
       "kind": "commits",
       "at": "2026-12-14T14:53:32.000Z",
@@ -79,12 +85,6 @@
       "at": "2026-10-03T20:22:37.000Z",
       "ref": "BankrBot/skills, week of 2026-09-28 (newest real commit 345a413)",
       "source": "https://github.com/BankrBot/skills/commit/345a41348bc7a21264771bd8b185d6e317d0c7e4"
-    },
-    {
-      "kind": "commits",
-      "at": "2026-09-22T13:03:32.000Z",
-      "ref": "BankrBot/skills, week of 2026-09-21 (newest real commit ce5f241)",
-      "source": "https://github.com/BankrBot/skills/commit/ce5f241119e7eaf28789f0a272acefecb8acdbe5"
     }
   ],
   "contractVerified": true,
@@ -95,7 +95,7 @@
     "unlockDate": null,
     "flags": null
   },
-  "liquidityUsd": 998106,
+  "liquidityUsd": null,
   "tokenOwnershipConfirmed": "yes",
   "agentIdentity": null,
   "signals": {
@@ -106,18 +106,18 @@
   "claims": [
     {
       "id": "c1",
-      "label": "FACT",
-      "text": "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b (BNKR) is a contract on Base (chain 8453).",
+      "label": "UNKNOWN",
+      "text": "Whether 0x22af33fe49fd1fa80c7149773dde5890d3c76f3b is a contract on Base",
       "check": "chain",
-      "source": "https://mainnet.base.org#eth_getCode:0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
+      "missing": "Base's node could not be reached.",
       "field": "chain"
     },
     {
       "id": "c2",
-      "label": "UNKNOWN",
-      "text": "Whether 0x49a3a6d33110425099a9f070d22f576f592b46eb is a contract on Base",
+      "label": "FACT",
+      "text": "0x49a3a6d33110425099a9f070d22f576f592b46eb (IndexFactory) is a contract on Base (chain 8453).",
       "check": "chain",
-      "missing": "Base's node could not be reached.",
+      "source": "https://mainnet.base.org#eth_getCode:0x49a3a6d33110425099a9f070d22f576f592b46eb",
       "field": "chain"
     },
     {
@@ -138,12 +138,11 @@
     },
     {
       "id": "c5",
-      "label": "FACT",
-      "text": "DexScreener's Base pairs hold $998,106 of liquidity.",
+      "label": "UNKNOWN",
+      "text": "Its liquidity on Base",
       "check": "market",
-      "source": "https://api.dexscreener.com/tokens/v1/base/0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
-      "field": "liquidityUsd",
-      "context": true
+      "missing": "Neither DexScreener nor GeckoTerminal lists a Base pool for it.",
+      "field": "liquidityUsd"
     },
     {
       "id": "c6",
@@ -156,7 +155,7 @@
     {
       "id": "c7",
       "label": "FACT",
-      "text": "BankrBot/skills has 9 raw commits in the last 30 days (context, not a rank).",
+      "text": "BankrBot/skills has 11 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/BankrBot/skills/commits/main",
       "field": "rawCommits30d",
@@ -198,13 +197,21 @@
     {
       "id": "c12",
       "label": "FACT",
+      "text": "Real commits: BankrBot/skills, week of 2026-12-21 (newest real commit b858691), on 2026-12-23.",
+      "check": "shipping",
+      "source": "https://github.com/BankrBot/skills/commit/b8586913be7ecee58da42031b20efe1f96322e77",
+      "field": "ship"
+    },
+    {
+      "id": "c13",
+      "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-12-14 (newest real commit d4869af), on 2026-12-14.",
       "check": "shipping",
       "source": "https://github.com/BankrBot/skills/commit/d4869af6abcf1d294f9d647a3270ec3777d43f78",
       "field": "ship"
     },
     {
-      "id": "c13",
+      "id": "c14",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-12-07 (newest real commit 9f0d1ff), on 2026-12-11.",
       "check": "shipping",
@@ -212,7 +219,7 @@
       "field": "ship"
     },
     {
-      "id": "c14",
+      "id": "c15",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-11-23 (newest real commit 3cd566d), on 2026-11-27.",
       "check": "shipping",
@@ -220,7 +227,7 @@
       "field": "ship"
     },
     {
-      "id": "c15",
+      "id": "c16",
       "label": "FACT",
       "text": "Real commits: BankrBot/launch-sdk, week of 2026-11-16 (newest real commit edd0f73), on 2026-11-21.",
       "check": "shipping",
@@ -228,7 +235,7 @@
       "field": "ship"
     },
     {
-      "id": "c16",
+      "id": "c17",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-11-16 (newest real commit 63a0688), on 2026-11-16.",
       "check": "shipping",
@@ -236,7 +243,7 @@
       "field": "ship"
     },
     {
-      "id": "c17",
+      "id": "c18",
       "label": "FACT",
       "text": "Real commits: BankrBot/launch-sdk, week of 2026-11-09 (newest real commit 5c3379c), on 2026-11-13.",
       "check": "shipping",
@@ -244,7 +251,7 @@
       "field": "ship"
     },
     {
-      "id": "c18",
+      "id": "c19",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-11-02 (newest real commit 059a1e8), on 2026-11-04.",
       "check": "shipping",
@@ -252,7 +259,7 @@
       "field": "ship"
     },
     {
-      "id": "c19",
+      "id": "c20",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-10-19 (newest real commit 7a06e93), on 2026-10-23.",
       "check": "shipping",
@@ -260,19 +267,11 @@
       "field": "ship"
     },
     {
-      "id": "c20",
+      "id": "c21",
       "label": "FACT",
       "text": "Real commits: BankrBot/skills, week of 2026-09-28 (newest real commit 345a413), on 2026-10-03.",
       "check": "shipping",
       "source": "https://github.com/BankrBot/skills/commit/345a41348bc7a21264771bd8b185d6e317d0c7e4",
-      "field": "ship"
-    },
-    {
-      "id": "c21",
-      "label": "FACT",
-      "text": "Real commits: BankrBot/skills, week of 2026-09-21 (newest real commit ce5f241), on 2026-09-22.",
-      "check": "shipping",
-      "source": "https://github.com/BankrBot/skills/commit/ce5f241119e7eaf28789f0a272acefecb8acdbe5",
       "field": "ship"
     },
     {
@@ -294,7 +293,7 @@
         "c20",
         "c21"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-22"
+      "math": "count of the cited ships dated on or after 2026-11-29"
     },
     {
       "id": "c23",
@@ -315,18 +314,18 @@
         "c20",
         "c21"
       ],
-      "math": "10 counted ships in 90 days, the newest 6 days ago → Shipping: 1+ ship in the last 7 days."
+      "math": "10 counted ships in 90 days, the newest 4 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
-  "researchedBy": "1071",
-  "reviewedBy": "310",
-  "receiptHash": "0x9b0ba4b9d88f059a7e3e5bc4a228a3829505e9e0a8979843c0729e2675525dd2",
-  "lastChecked": "2026-12-21T01:27:19.886Z",
-  "nextCheck": "2026-12-28T01:27:19.886Z",
+  "researchedBy": "632",
+  "reviewedBy": "864",
+  "receiptHash": "0xdeb03cd9d8435b174933c9f5652cd5b5a917f04a0365320f835bff3f4d11a5dd",
+  "lastChecked": "2026-12-28T01:32:19.806Z",
+  "nextCheck": "2027-01-04T01:32:19.806Z",
   "receipt": {
-    "agent": "310",
-    "lineAt": 1797816805079,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/builder-index/bankr.json",
+    "agent": "864",
+    "lineAt": 1798421902483,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/builder-index/bankr.json",
     "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
     "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
   }
