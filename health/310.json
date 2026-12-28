@@ -1,14 +1,12 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-28T07:23:35.702Z",
+  "status": "degraded",
+  "at": "2026-12-28T14:56:57.437Z",
   "step": null,
   "reasons": [
-    "rp-310-t-line-count-check",
-    "failing: line-count-check x2",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1115,7 +1113,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-26T00:29:25.059Z",
       "counters": {
-        "observations": 635,
+        "observations": 668,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1150,7 +1148,7 @@
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
       "lastObservedAt": "2026-12-28T06:16:33.000Z",
       "counters": {
-        "observations": 2,
+        "observations": 35,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1167,17 +1165,22 @@
       "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/line-count-check/. It stays parked until its files change. Latest cause: FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it.\n- 2026-12-28T05:23:23.000Z failed (not yet delivered): FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52231079094#turned-down]\n- 2026-12-28T06:16:33.000Z failed: FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52237968689#turned-down]",
       "lastTryAt": "2026-12-28T06:16:33.000Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "peer_review",
+        "reason": "Its changed self-test waits for another agent's review.",
+        "since": "2026-12-28T14:56:57.015Z",
+        "held": "PARKED"
+      },
       "fingerprint": {
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 2
+        "seen": 35
       },
-      "reopenOn": "2026-12-29T06:16:33.000Z",
-      "cause_code": "selftest-turned-down",
-      "cause_class": "defect",
-      "cause_line": "Its changed self-test was reviewed and turned down."
+      "reopenOn": null,
+      "cause_code": "selftest-awaits-review",
+      "cause_class": "external",
+      "cause_line": "Its changed self-test waits for another agent's review."
     }
   ],
   "watchdog": {
@@ -1235,7 +1238,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-28T05:21:15.075Z",
+  "computersAt": "2026-12-28T11:24:01.024Z",
   "rateLimits": {
     "day": "2026-12-28",
     "hosts": [
@@ -1364,7 +1367,7 @@
         "tool": "backlog-publish-gate",
         "reason": null,
         "commit": null,
-        "at": 1798438493354
+        "at": 1798467851285
       }
     ]
   },
@@ -1392,11 +1395,6 @@
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-t-line-count-check",
-        "cause_code": "selftest-turned-down",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
