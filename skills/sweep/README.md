@@ -1,14 +1,15 @@
-# Skill sweep, 2026-W52
+# Skill sweep, 2026-W53
 
-Every installed skill with its source, pin and hash (row 131, rule R24, guard 295), swept 2026-12-21 06:10 UTC by agents service. Nothing was installed or run.
+Every installed skill with its source, pin and hash (row 131, rule R24, guard 295), swept 2026-12-28 06:10 UTC by agents service. Nothing was installed or run.
 
-- Skills: 147. Pinned to a commit: 147. With a SHA-256: 78 (read again and matching: 78; no longer matching: 0).
-- Shipping a native binary: 0. Failing: 0. To report: 69. Clean: 78.
+- Skills: 157. Pinned to a commit: 157. With a SHA-256: 78 (read again and matching: 78; no longer matching: 0).
+- Shipping a native binary: 0. Failing: 0. To report: 79. Clean: 78.
 - Host library: 48 skills.
-- Agents' repositories: 99 skills (32 repositories).
+- Agents' repositories: 109 skills (54 repositories).
 
 | Verdict | Where | Whose | Skill | Pinned | SHA-256 | Why |
 | --- | --- | --- | --- | --- | --- | --- |
+| report | Agents' repositories | HivemindOS-Agents/agent-c2642d-546 | skills/hivepunk-547--dataset-manifest-check/SKILL.md | 5b1c97da6db6 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/aeon-deal-flow/SKILL.md | 7a06e93b6d86 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/aeon-huggingface-trending/SKILL.md | 7a06e93b6d86 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/aeon-paper-pick/SKILL.md | 7a06e93b6d86 | none | it records no SHA-256 yet |
@@ -21,6 +22,7 @@ Every installed skill with its source, pin and hash (row 131, rule R24, guard 29
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/hf-cloud-python-env-setup/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/hf-cloud-sagemaker-iam-preflight/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/hf-cloud-sagemaker-production-defaults/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/hivepunk-547--length-line-search/SKILL.md | 64aa273a02a5 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/huggingface-community-evals/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/huggingface-local-models/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/huggingface-paper-publisher/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
@@ -30,6 +32,9 @@ Every installed skill with its source, pin and hash (row 131, rule R24, guard 29
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/huggingface-zerogpu/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/posthog-errors/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-1071 | skills/seo-audit/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-310 | skills/hivepunk-547--markdown-link-lint/SKILL.md | cf54465e17e2 | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-411 | skills/hivepunk-547--list-marker-space-lint/SKILL.md | 8267678aa4af | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-411 | skills/hivepunk-667--hf-mcp-readiness-checker/SKILL.md | 16375204778c | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/aeon-hacker-news-digest/SKILL.md | 7a06e93b6d86 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/aeon-huggingface-trending/SKILL.md | 7a06e93b6d86 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/aeon-paper-pick/SKILL.md | 7a06e93b6d86 | none | it records no SHA-256 yet |
@@ -40,6 +45,8 @@ Every installed skill with its source, pin and hash (row 131, rule R24, guard 29
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/github-trending/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/glim-mcp/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/hf-cloud-sagemaker-production-defaults/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/hivepunk-1071--md-local-link-check/SKILL.md | becf7f9d68fd | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/hivepunk-1071--word-frequency-rows/SKILL.md | 97d644b88bb6 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/huggingface-community-evals/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/huggingface-local-models/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-547 | skills/huggingface-paper-publisher/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
@@ -68,10 +75,13 @@ Every installed skill with its source, pin and hash (row 131, rule R24, guard 29
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-632 | skills/transformers-js/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-667 | skills/competitor-monitor/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-667 | skills/github-trending/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-667 | skills/hivepunk-547--dataset-card-licence/SKILL.md | f3998a42fb75 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-667 | skills/huggingface-datasets/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-667 | skills/huggingface-papers/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/competitor-monitor/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/github-trending/SKILL.md | b2f58a34a724 | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/hivepunk-1071--mt-url-list-check/SKILL.md | 8cfff24c189c | none | it records no SHA-256 yet |
+| report | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/hivepunk-547--markdown-link-lint/SKILL.md | cf54465e17e2 | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/huggingface-local-models/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/huggingface-papers/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
 | report | Agents' repositories | HivemindOS-Agents/hivepunk-86 | skills/huggingface-spaces/SKILL.md | fabc634a893f | none | it records no SHA-256 yet |
