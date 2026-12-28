@@ -21,10 +21,22 @@
     }
   ],
   "status": "Shipping",
-  "shipped30d": 4,
-  "rawCommits30d": 212,
-  "lastShip": "2026-12-18",
+  "shipped30d": 6,
+  "rawCommits30d": 208,
+  "lastShip": "2026-12-27",
   "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-12-27T09:18:47.000Z",
+      "ref": "x402-foundation/x402, week of 2026-12-21 (newest real commit ea17e75)",
+      "source": "https://github.com/x402-foundation/x402/commit/ea17e7561b269fe590ab5f2e0aa3c72274655219"
+    },
+    {
+      "kind": "commits",
+      "at": "2026-12-22T20:32:45.000Z",
+      "ref": "x402-foundation/community-tools, week of 2026-12-21 (newest real commit a11ed20)",
+      "source": "https://github.com/x402-foundation/community-tools/commit/a11ed2049ecc0c997782ca5388423a6ff897684f"
+    },
     {
       "kind": "commits",
       "at": "2026-12-18T18:20:40.000Z",
@@ -90,12 +102,6 @@
       "at": "2026-10-02T20:04:55.000Z",
       "ref": "x402-foundation/x402, week of 2026-09-28 (newest real commit 751590a)",
       "source": "https://github.com/x402-foundation/x402/commit/751590a25e7ecc22ee044b37fd55c2b66cc14fd6"
-    },
-    {
-      "kind": "commits",
-      "at": "2026-09-27T12:11:18.000Z",
-      "ref": "x402-foundation/x402, week of 2026-09-21 (newest real commit 02e80f3)",
-      "source": "https://github.com/x402-foundation/x402/commit/02e80f38e015ac0dc522a4285f41bf93d90b102f"
     }
   ],
   "contractVerified": true,
@@ -117,10 +123,10 @@
   "claims": [
     {
       "id": "c1",
-      "label": "UNKNOWN",
-      "text": "Whether 0x402085c248eea27d92e8b30b2c58ed07f9e20001 is a contract on Base",
+      "label": "FACT",
+      "text": "0x402085c248eea27d92e8b30b2c58ed07f9e20001 (x402ExactPermit2Proxy) is a contract on Base (chain 8453).",
       "check": "chain",
-      "missing": "Base's node could not be reached.",
+      "source": "https://mainnet.base.org#eth_getCode:0x402085c248eea27d92e8b30b2c58ed07f9e20001",
       "field": "chain"
     },
     {
@@ -150,7 +156,7 @@
     {
       "id": "c5",
       "label": "FACT",
-      "text": "x402-foundation/x402 has 210 raw commits in the last 30 days (context, not a rank).",
+      "text": "x402-foundation/x402 has 204 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/x402-foundation/x402/commits/main",
       "field": "rawCommits30d",
@@ -159,9 +165,9 @@
     {
       "id": "c6",
       "label": "FACT",
-      "text": "x402-foundation/awesome-x402-tools has 1 raw commits in the last 30 days (context, not a rank).",
+      "text": "x402-foundation/community-tools has 3 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
-      "source": "https://github.com/x402-foundation/awesome-x402-tools/commits/main",
+      "source": "https://github.com/x402-foundation/community-tools/commits/main",
       "field": "rawCommits30d",
       "context": true
     },
@@ -185,13 +191,29 @@
     {
       "id": "c9",
       "label": "FACT",
+      "text": "Real commits: x402-foundation/x402, week of 2026-12-21 (newest real commit ea17e75), on 2026-12-27.",
+      "check": "shipping",
+      "source": "https://github.com/x402-foundation/x402/commit/ea17e7561b269fe590ab5f2e0aa3c72274655219",
+      "field": "ship"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "Real commits: x402-foundation/community-tools, week of 2026-12-21 (newest real commit a11ed20), on 2026-12-22.",
+      "check": "shipping",
+      "source": "https://github.com/x402-foundation/community-tools/commit/a11ed2049ecc0c997782ca5388423a6ff897684f",
+      "field": "ship"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-12-14 (newest real commit 6025422), on 2026-12-18.",
       "check": "shipping",
       "source": "https://github.com/x402-foundation/x402/commit/60254227619f7a4e9d4462db1d40e31f23f813fa",
       "field": "ship"
     },
     {
-      "id": "c10",
+      "id": "c12",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-12-07 (newest real commit 5a74911), on 2026-12-12.",
       "check": "shipping",
@@ -199,7 +221,7 @@
       "field": "ship"
     },
     {
-      "id": "c11",
+      "id": "c13",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-11-30 (newest real commit 7ff516f), on 2026-12-06.",
       "check": "shipping",
@@ -207,7 +229,7 @@
       "field": "ship"
     },
     {
-      "id": "c12",
+      "id": "c14",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-11-23 (newest real commit 4ca731b), on 2026-11-29.",
       "check": "shipping",
@@ -215,7 +237,7 @@
       "field": "ship"
     },
     {
-      "id": "c13",
+      "id": "c15",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-11-09 (newest real commit 85ba7be), on 2026-11-13.",
       "check": "shipping",
@@ -223,7 +245,7 @@
       "field": "ship"
     },
     {
-      "id": "c14",
+      "id": "c16",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-11-02 (newest real commit 88b66dd), on 2026-11-08.",
       "check": "shipping",
@@ -231,7 +253,7 @@
       "field": "ship"
     },
     {
-      "id": "c15",
+      "id": "c17",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-10-26 (newest real commit f3cb4bb), on 2026-11-01.",
       "check": "shipping",
@@ -239,7 +261,7 @@
       "field": "ship"
     },
     {
-      "id": "c16",
+      "id": "c18",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-10-19 (newest real commit 8c2b431), on 2026-10-24.",
       "check": "shipping",
@@ -247,7 +269,7 @@
       "field": "ship"
     },
     {
-      "id": "c17",
+      "id": "c19",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-10-12 (newest real commit e95b066), on 2026-10-13.",
       "check": "shipping",
@@ -255,7 +277,7 @@
       "field": "ship"
     },
     {
-      "id": "c18",
+      "id": "c20",
       "label": "FACT",
       "text": "Real commits: x402-foundation/x402, week of 2026-10-05 (newest real commit 7f2b2f1), on 2026-10-07.",
       "check": "shipping",
@@ -263,25 +285,9 @@
       "field": "ship"
     },
     {
-      "id": "c19",
-      "label": "FACT",
-      "text": "Real commits: x402-foundation/x402, week of 2026-09-28 (newest real commit 751590a), on 2026-10-02.",
-      "check": "shipping",
-      "source": "https://github.com/x402-foundation/x402/commit/751590a25e7ecc22ee044b37fd55c2b66cc14fd6",
-      "field": "ship"
-    },
-    {
-      "id": "c20",
-      "label": "FACT",
-      "text": "Real commits: x402-foundation/x402, week of 2026-09-21 (newest real commit 02e80f3), on 2026-09-27.",
-      "check": "shipping",
-      "source": "https://github.com/x402-foundation/x402/commit/02e80f38e015ac0dc522a4285f41bf93d90b102f",
-      "field": "ship"
-    },
-    {
       "id": "c21",
       "label": "DERIVED",
-      "text": "4 real-work ships in the last 30 UTC days.",
+      "text": "6 real-work ships in the last 30 UTC days.",
       "check": "shipping",
       "field": "shipped30d",
       "source": "https://hivemindos.app/builders/#rules",
@@ -299,7 +305,7 @@
         "c19",
         "c20"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-22"
+      "math": "count of the cited ships dated on or after 2026-11-29"
     },
     {
       "id": "c22",
@@ -322,19 +328,19 @@
         "c19",
         "c20"
       ],
-      "math": "12 counted ships in 90 days, the newest 2 days ago → Shipping: 1+ ship in the last 7 days."
+      "math": "13 counted ships in 90 days, the newest 0 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
-  "researchedBy": "547",
-  "reviewedBy": "310",
-  "receiptHash": "0x17ee8895856ec19c357a6f64b2943ddbe3d8d4edbdb456856ee039a6445af72d",
-  "lastChecked": "2026-12-21T00:42:19.768Z",
-  "nextCheck": "2026-12-28T00:42:19.768Z",
+  "researchedBy": "864",
+  "reviewedBy": "1071",
+  "receiptHash": "0xda9a797fdf3e2b877cf0e91bbadcc7ae9ee111562779d12e4a17ed29897f7f0d",
+  "lastChecked": "2026-12-28T00:47:19.866Z",
+  "nextCheck": "2027-01-04T00:47:19.866Z",
   "receipt": {
-    "agent": "310",
-    "lineAt": 1797816091849,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-310/blob/main/builder-index/x402.json",
-    "researcherOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08",
-    "reviewerOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10"
+    "agent": "1071",
+    "lineAt": 1798419503441,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/builder-index/x402.json",
+    "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
+    "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
 }
