@@ -17,10 +17,16 @@
     }
   ],
   "status": "Shipping",
-  "shipped30d": 1,
-  "rawCommits30d": 8,
-  "lastShip": "2026-12-16",
+  "shipped30d": 2,
+  "rawCommits30d": 10,
+  "lastShip": "2026-12-21",
   "ships": [
+    {
+      "kind": "commits",
+      "at": "2026-12-21T10:42:14.000Z",
+      "ref": "centralcity-ai-hq/central-city-code, week of 2026-12-21 (newest real commit 1a148a2)",
+      "source": "https://github.com/centralcity-ai-hq/central-city-code/commit/1a148a253a0a7b8d94a9baa8d61b3cf8496d541a"
+    },
     {
       "kind": "commits",
       "at": "2026-12-16T10:46:52.000Z",
@@ -140,48 +146,6 @@
       "at": "2026-09-30T00:00:00.000Z",
       "ref": "centralcity-ai-hq/central-city-code changelog: 0.7.0 (2026-09-30)",
       "source": "https://github.com/centralcity-ai-hq/central-city-code/blob/main/CHANGELOG.md"
-    },
-    {
-      "kind": "changelog",
-      "at": "2026-09-28T00:00:00.000Z",
-      "ref": "centralcity-ai-hq/central-city-code changelog: 2026-09-28",
-      "source": "https://github.com/centralcity-ai-hq/central-city-code/blob/main/CHANGELOG.md"
-    },
-    {
-      "kind": "changelog",
-      "at": "2026-09-28T00:00:00.000Z",
-      "ref": "centralcity-ai-hq/toolkit changelog: 0.1.1 (2026-09-28)",
-      "source": "https://github.com/centralcity-ai-hq/toolkit/blob/main/CHANGELOG.md"
-    },
-    {
-      "kind": "changelog",
-      "at": "2026-09-28T00:00:00.000Z",
-      "ref": "centralcity-ai-hq/protocol changelog: 0.2.0 (2026-09-28)",
-      "source": "https://github.com/centralcity-ai-hq/protocol/blob/main/CHANGELOG.md"
-    },
-    {
-      "kind": "commits",
-      "at": "2026-09-27T13:58:50.000Z",
-      "ref": "centralcity-ai-hq/protocol, week of 2026-09-21 (newest real commit d3913f7)",
-      "source": "https://github.com/centralcity-ai-hq/protocol/commit/d3913f702409fdd4677437f69ead0480b6b69708"
-    },
-    {
-      "kind": "commits",
-      "at": "2026-09-27T13:46:22.000Z",
-      "ref": "centralcity-ai-hq/toolkit, week of 2026-09-21 (newest real commit d3e45ab)",
-      "source": "https://github.com/centralcity-ai-hq/toolkit/commit/d3e45ab58957336513f8fa702f484cb633d0f927"
-    },
-    {
-      "kind": "changelog",
-      "at": "2026-09-27T00:00:00.000Z",
-      "ref": "centralcity-ai-hq/toolkit changelog: 0.1.0 (2026-09-27)",
-      "source": "https://github.com/centralcity-ai-hq/toolkit/blob/main/CHANGELOG.md"
-    },
-    {
-      "kind": "changelog",
-      "at": "2026-09-27T00:00:00.000Z",
-      "ref": "centralcity-ai-hq/protocol changelog: 0.1.0 (2026-09-27)",
-      "source": "https://github.com/centralcity-ai-hq/protocol/blob/main/CHANGELOG.md"
     }
   ],
   "contractVerified": true,
@@ -203,10 +167,10 @@
   "claims": [
     {
       "id": "c1",
-      "label": "UNKNOWN",
-      "text": "Whether 0xa5f89ae25c87c21a8e2b03aabf398a880d9be81b is a contract on Base",
+      "label": "FACT",
+      "text": "0xa5f89ae25c87c21a8e2b03aabf398a880d9be81b (Fee router) is a contract on Base (chain 8453).",
       "check": "chain",
-      "missing": "Base's node could not be reached.",
+      "source": "https://mainnet.base.org#eth_getCode:0xa5f89ae25c87c21a8e2b03aabf398a880d9be81b",
       "field": "chain"
     },
     {
@@ -244,7 +208,7 @@
     {
       "id": "c6",
       "label": "FACT",
-      "text": "centralcity-ai-hq/central-city-code has 0 raw commits in the last 30 days (context, not a rank).",
+      "text": "centralcity-ai-hq/central-city-code has 2 raw commits in the last 30 days (context, not a rank).",
       "check": "shipping",
       "source": "https://github.com/centralcity-ai-hq/central-city-code/commits/main",
       "field": "rawCommits30d",
@@ -295,13 +259,21 @@
     {
       "id": "c12",
       "label": "FACT",
+      "text": "Real commits: centralcity-ai-hq/central-city-code, week of 2026-12-21 (newest real commit 1a148a2), on 2026-12-21.",
+      "check": "shipping",
+      "source": "https://github.com/centralcity-ai-hq/central-city-code/commit/1a148a253a0a7b8d94a9baa8d61b3cf8496d541a",
+      "field": "ship"
+    },
+    {
+      "id": "c13",
+      "label": "FACT",
       "text": "Real commits: centralcity-ai-hq/toolkit, week of 2026-12-14 (newest real commit b37ad03), on 2026-12-16.",
       "check": "shipping",
       "source": "https://github.com/centralcity-ai-hq/toolkit/commit/b37ad03564db1ebde0012eb6cdf0c1a451242ed5",
       "field": "ship"
     },
     {
-      "id": "c13",
+      "id": "c14",
       "label": "FACT",
       "text": "Real commits: centralcity-ai-hq/toolkit, week of 2026-11-02 (newest real commit 50cea1d), on 2026-11-07.",
       "check": "shipping",
@@ -309,7 +281,7 @@
       "field": "ship"
     },
     {
-      "id": "c14",
+      "id": "c15",
       "label": "FACT",
       "text": "Real commits: centralcity-ai-hq/protocol, week of 2026-11-02 (newest real commit edf7c6f), on 2026-11-07.",
       "check": "shipping",
@@ -317,7 +289,7 @@
       "field": "ship"
     },
     {
-      "id": "c15",
+      "id": "c16",
       "label": "FACT",
       "text": "Changelog entry: centralcity-ai-hq/toolkit changelog: 0.2.0 (2026-11-07), on 2026-11-07.",
       "check": "shipping",
@@ -325,7 +297,7 @@
       "field": "ship"
     },
     {
-      "id": "c16",
+      "id": "c17",
       "label": "FACT",
       "text": "Changelog entry: centralcity-ai-hq/protocol changelog: 0.3.0 (2026-11-07), on 2026-11-07.",
       "check": "shipping",
@@ -333,7 +305,7 @@
       "field": "ship"
     },
     {
-      "id": "c17",
+      "id": "c18",
       "label": "FACT",
       "text": "Real commits: centralcity-ai-hq/central-city-code, week of 2026-11-02 (newest real commit 2415d89), on 2026-11-03.",
       "check": "shipping",
@@ -341,7 +313,7 @@
       "field": "ship"
     },
     {
-      "id": "c18",
+      "id": "c19",
       "label": "FACT",
       "text": "Changelog entry: centralcity-ai-hq/central-city-code changelog: 0.13.0 (2026-11-03), on 2026-11-03.",
       "check": "shipping",
@@ -349,7 +321,7 @@
       "field": "ship"
     },
     {
-      "id": "c19",
+      "id": "c20",
       "label": "FACT",
       "text": "Real commits: centralcity-ai-hq/central-city-code, week of 2026-10-26 (newest real commit e9f22df), on 2026-11-01.",
       "check": "shipping",
@@ -357,7 +329,7 @@
       "field": "ship"
     },
     {
-      "id": "c20",
+      "id": "c21",
       "label": "FACT",
       "text": "Real commits: centralcity-ai-hq/toolkit, week of 2026-10-26 (newest real commit 9b8c768), on 2026-11-01.",
       "check": "shipping",
@@ -365,7 +337,7 @@
       "field": "ship"
     },
     {
-      "id": "c21",
+      "id": "c22",
       "label": "FACT",
       "text": "Real commits: centralcity-ai-hq/protocol, week of 2026-10-26 (newest real commit 6c28914), on 2026-11-01.",
       "check": "shipping",
@@ -373,7 +345,7 @@
       "field": "ship"
     },
     {
-      "id": "c22",
+      "id": "c23",
       "label": "FACT",
       "text": "Changelog entry: centralcity-ai-hq/central-city-code changelog: 0.12.1 (2026-11-01), on 2026-11-01.",
       "check": "shipping",
@@ -381,17 +353,9 @@
       "field": "ship"
     },
     {
-      "id": "c23",
-      "label": "FACT",
-      "text": "Changelog entry: centralcity-ai-hq/central-city-code changelog: 0.11.0 (2026-10-24), on 2026-10-24.",
-      "check": "shipping",
-      "source": "https://github.com/centralcity-ai-hq/central-city-code/blob/main/CHANGELOG.md",
-      "field": "ship"
-    },
-    {
       "id": "c24",
       "label": "DERIVED",
-      "text": "1 real-work ship in the last 30 UTC days.",
+      "text": "2 real-work ships in the last 30 UTC days.",
       "check": "shipping",
       "field": "shipped30d",
       "source": "https://hivemindos.app/builders/#rules",
@@ -409,7 +373,7 @@
         "c22",
         "c23"
       ],
-      "math": "count of the cited ships dated on or after 2026-11-22"
+      "math": "count of the cited ships dated on or after 2026-11-29"
     },
     {
       "id": "c25",
@@ -432,18 +396,18 @@
         "c22",
         "c23"
       ],
-      "math": "27 counted ships in 90 days, the newest 4 days ago → Shipping: 1+ ship in the last 7 days."
+      "math": "21 counted ships in 90 days, the newest 6 days ago → Shipping: 1+ ship in the last 7 days."
     }
   ],
-  "researchedBy": "411",
-  "reviewedBy": "547",
-  "receiptHash": "0xc792ceebaeb5238d1026238e6331a053c50c04adabae817134ed3bb2a4a663b9",
-  "lastChecked": "2026-12-21T02:07:19.857Z",
-  "nextCheck": "2026-12-28T02:07:19.857Z",
+  "researchedBy": "864",
+  "reviewedBy": "1071",
+  "receiptHash": "0x076f63156267b4f7058522854d560802b51d6a1ead2a97c1117c977ec8c61361",
+  "lastChecked": "2026-12-28T02:12:19.951Z",
+  "nextCheck": "2027-01-04T02:12:19.951Z",
   "receipt": {
-    "agent": "547",
-    "lineAt": 1797819145314,
-    "file": "https://github.com/HivemindOS-Agents/hivepunk-547/blob/main/builder-index/central-city.json",
+    "agent": "1071",
+    "lineAt": 1798424245289,
+    "file": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/builder-index/central-city.json",
     "researcherOwner": "0x3e5917176911cf242aea022a49b572cc0bf6ee10",
     "reviewerOwner": "0x6510f321bb6c53b60882016f0ed1cea830fdcf08"
   }
