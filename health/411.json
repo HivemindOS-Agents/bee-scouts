@@ -1,13 +1,12 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-27T20:17:37.144Z",
+  "at": "2026-12-28T06:00:19.781Z",
   "step": null,
   "reasons": [
-    "rp-411-t-terminal-bench-adapter",
-    "4 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-t-terminal-bench-adapter"
   ],
-  "failures": 4,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +259,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1796,
+        "observations": 1849,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1048,14 +1047,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "the thinking call failed.",
+      "cause": "No issue or pull request was opened; the step reported the thinking call failed and no proposal was made.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-27T00:17:13.652Z",
+      "lastObservedAt": "2026-12-28T00:04:40.176Z",
       "counters": {
-        "observations": 12705,
-        "failedAttempts": 37,
-        "consecutive": 37,
+        "observations": 13285,
+        "failedAttempts": 38,
+        "consecutive": 38,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1068,7 +1067,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-27T00:17:13.652Z",
+      "lastTryAt": "2026-12-28T00:04:40.176Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1278,7 +1277,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-27T20:06:27.179Z",
       "counters": {
-        "observations": 31,
+        "observations": 84,
         "failedAttempts": 6,
         "consecutive": 1,
         "sameCause": 1,
@@ -1358,7 +1357,7 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-27T00:02:55.144Z",
+    "at": "2026-12-28T00:03:54.301Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 9,
@@ -1369,12 +1368,12 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3715,
+    "elapsedMs": 3976,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D30-proposal-it-did-not-act-on-tcort/markdown-link-check:-it-could-not-tell-from-its",
-        "wd-411-D32-planning"
+        "wd-411-D32-planning",
+        "wd-411-D32-tools/"
       ],
       "contradictions": []
     }
@@ -1433,36 +1432,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-27T17:55:44.103Z",
-  "repo": {
-    "at": "2026-12-27T06:00:22.677Z",
-    "files": 1327,
-    "bytes": 4133763,
-    "code_files": 108,
-    "code_test_files": 42,
-    "code_bytes": 599087,
-    "docs_files": 531,
-    "logs_data_files": 682,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0814,
-    "code_nonmedia_byte_share": 0.1449,
-    "tools": 42,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
+  "computersAt": "2026-12-28T00:04:01.401Z",
   "focus": {
-    "line": "Focus 2026-12-26: red · build + live ship 8%, under 50% · 38 commits",
+    "line": "Focus 2026-12-27: green · build + live ship 65% · 86 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-20",
-        "verdict": "GREEN",
-        "commits": 205,
-        "buildShip": 0.6731707317073171
-      },
       {
         "day": "2026-12-21",
         "verdict": "RED",
@@ -1498,7 +1472,34 @@
         "verdict": "RED",
         "commits": 38,
         "buildShip": 0.07894736842105263
+      },
+      {
+        "day": "2026-12-27",
+        "verdict": "GREEN",
+        "commits": 86,
+        "buildShip": 0.6511627906976745
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $7.37 known, 21 with no cost read.",
+    "noop": "No-op steps 8, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-28T06:00:22.127Z",
+    "files": 1335,
+    "bytes": 4149619,
+    "code_files": 108,
+    "code_test_files": 42,
+    "code_bytes": 599087,
+    "docs_files": 533,
+    "logs_data_files": 688,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0809,
+    "code_nonmedia_byte_share": 0.1444,
+    "tools": 42,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
