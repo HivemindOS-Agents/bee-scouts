@@ -1,9 +1,11 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2026-12-28T06:49:01.421Z",
+  "status": "repairing",
+  "at": "2026-12-28T07:23:35.702Z",
   "step": null,
   "reasons": [
+    "rp-310-t-line-count-check",
+    "failing: line-count-check x2",
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 3,
@@ -1113,7 +1115,7 @@
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
       "lastObservedAt": "2026-12-26T00:29:25.059Z",
       "counters": {
-        "observations": 633,
+        "observations": 635,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1141,20 +1143,20 @@
       "artifact": "line-count-check",
       "kind": "selfTest",
       "state": "PARKED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": "assertion_failure",
       "cause": "FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
-      "lastObservedAt": "2026-12-28T05:23:23.000Z",
+      "lastObservedAt": "2026-12-28T06:16:33.000Z",
       "counters": {
-        "observations": 1,
-        "failedAttempts": 1,
-        "consecutive": 1,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "observations": 2,
+        "failedAttempts": 2,
+        "consecutive": 2,
+        "sameCause": 2,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "acknowledged",
@@ -1162,25 +1164,20 @@
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-12-28T06:15:10.823Z",
+      "escalation": "Parked after 2 failed attempts in a row with the same cause (2 in all, 1 after it was delivered) on the self-test of tools/line-count-check/. It stays parked until its files change. Latest cause: FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it.\n- 2026-12-28T05:23:23.000Z failed (not yet delivered): FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52231079094#turned-down]\n- 2026-12-28T06:16:33.000Z failed: FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52237968689#turned-down]",
+      "lastTryAt": "2026-12-28T06:16:33.000Z",
       "receiver": null,
-      "suspended": {
-        "state": "peer_review",
-        "reason": "Its changed self-test waits for another agent's review.",
-        "since": "2026-12-28T06:49:00.919Z",
-        "held": "REPAIR_ATTEMPTED"
-      },
+      "suspended": null,
       "fingerprint": {
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 1
+        "seen": 2
       },
-      "reopenOn": null,
-      "cause_code": "selftest-awaits-review",
-      "cause_class": "external",
-      "cause_line": "Its changed self-test waits for another agent's review."
+      "reopenOn": "2026-12-29T06:16:33.000Z",
+      "cause_code": "selftest-turned-down",
+      "cause_class": "defect",
+      "cause_line": "Its changed self-test was reviewed and turned down."
     }
   ],
   "watchdog": {
@@ -1395,6 +1392,11 @@
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-t-line-count-check",
+        "cause_code": "selftest-turned-down",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
