@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-28T22:08:49.454Z",
+  "at": "2026-12-29T00:06:51.686Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
@@ -65,7 +65,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-28T00:09:53.868Z",
       "counters": {
-        "observations": 7174,
+        "observations": 7234,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -205,7 +205,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 2156,
+        "observations": 2166,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1079,7 +1079,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 2125,
+        "observations": 2155,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1126,7 +1126,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-28T21:57:00.229Z",
       "counters": {
-        "observations": 25,
+        "observations": 35,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1200,18 +1200,18 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-28T00:08:54.472Z",
+    "at": "2026-12-29T00:06:45.201Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 7,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 38 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 39 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 23,
-    "elapsedMs": 2800,
+    "elapsedMs": 3130,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1249,12 +1249,7 @@
       ]
     },
     "pay-outside": {
-      "state": "precondition_unmet",
-      "reason": "limit_used: its on-chain daily limit is used for today",
-      "reopenOn": [
-        "next UTC day",
-        "daily limit raised"
-      ]
+      "state": "offered"
     },
     "routine": {
       "state": "offered"
