@@ -1,12 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-29T11:11:02.689Z",
+  "at": "2026-12-29T15:17:04.848Z",
   "step": null,
   "reasons": [
-    "rp-1071-t-mass-rows"
+    "rp-1071-t-mass-rows",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1676,7 +1677,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-27T00:12:00.278Z",
       "counters": {
-        "observations": 930,
+        "observations": 945,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1774,7 +1775,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-29T08:43:07.065Z",
+  "computersAt": "2026-12-29T14:43:40.661Z",
   "repo": {
     "at": "2026-12-29T06:00:23.076Z",
     "files": 3790,
@@ -1843,7 +1844,8 @@
     ]
   },
   "publishable": {
-    "tools": [
+    "tools": [],
+    "passed": [
       "colon-count-check",
       "comma-count-check",
       "exclamation-count-check",
@@ -1856,6 +1858,70 @@
       "semicolon-count-check",
       "sentence-count-check",
       "spark-ace-harness-checklist"
+    ],
+    "held": [
+      {
+        "tool": "markdown-heading-count",
+        "reason": "no rows"
+      },
+      {
+        "tool": "spark-ace-harness-checklist",
+        "reason": "no rows"
+      },
+      {
+        "tool": "openfox-harness-entry-retry",
+        "reason": "no rows"
+      },
+      {
+        "tool": "percent-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "exclamation-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "hyphen-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "period-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "colon-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "semicolon-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "comma-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "paragraph-count-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "sentence-count-check",
+        "reason": "no rows"
+      }
+    ],
+    "noRows": [
+      "markdown-heading-count",
+      "spark-ace-harness-checklist",
+      "openfox-harness-entry-retry",
+      "percent-count-check",
+      "exclamation-count-check",
+      "hyphen-count-check",
+      "period-count-check",
+      "colon-count-check",
+      "semicolon-count-check",
+      "comma-count-check",
+      "paragraph-count-check",
+      "sentence-count-check"
     ],
     "rejectedPlans": 0
   },
