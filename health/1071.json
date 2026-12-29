@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-28T06:00:19.781Z",
+  "at": "2026-12-29T06:00:20.340Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows"
   ],
-  "failures": 1,
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1676,7 +1676,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-27T00:12:00.278Z",
       "counters": {
-        "observations": 818,
+        "observations": 910,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1701,10 +1701,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-28T00:14:45.089Z",
+    "at": "2026-12-29T00:09:09.445Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
@@ -1712,11 +1712,11 @@
     },
     "notChecked": [],
     "requests": 25,
-    "elapsedMs": 3761,
+    "elapsedMs": 4012,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-1071-D32-planning"
+        "wd-1071-D22-tools/markdown-heading-count/markdown_heading_count.py"
       ],
       "contradictions": []
     }
@@ -1774,17 +1774,11 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-28T01:59:12.346Z",
+  "computersAt": "2026-12-29T02:39:46.254Z",
   "focus": {
-    "line": "Focus 2026-12-27: green · build + live ship 68% · 93 commits · run-mix: 1 paid run changed only bookkeeping",
+    "line": "Focus 2026-12-28: red · build + live ship 3%, under 50% · 37 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-21",
-        "verdict": "RED",
-        "commits": 81,
-        "buildShip": 0.20987654320987653
-      },
       {
         "day": "2026-12-22",
         "verdict": "RED",
@@ -1820,27 +1814,35 @@
         "verdict": "GREEN",
         "commits": 93,
         "buildShip": 0.6774193548387096
+      },
+      {
+        "day": "2026-12-28",
+        "verdict": "RED",
+        "commits": 37,
+        "buildShip": 0.02702702702702703
       }
     ],
     "cost": "Last 7 days: 60 steps, $1.87 known, 35 with no cost read.",
     "noop": "No-op steps 26, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-28T06:00:22.617Z",
-    "files": 3780,
-    "bytes": 14329522,
+    "at": "2026-12-29T06:00:23.076Z",
+    "files": 3790,
+    "bytes": 14350809,
     "code_files": 359,
     "code_test_files": 167,
     "code_bytes": 1778106,
-    "docs_files": 1914,
-    "logs_data_files": 1468,
+    "docs_files": 1916,
+    "logs_data_files": 1476,
     "media_files": 25,
     "media_bytes": 2963847,
     "other_files": 14,
-    "code_file_share": 0.095,
-    "code_nonmedia_byte_share": 0.1564,
+    "code_file_share": 0.0947,
+    "code_nonmedia_byte_share": 0.1562,
     "tools": 160,
-    "problems": []
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
   },
   "publishable": {
     "tools": [
