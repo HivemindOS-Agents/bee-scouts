@@ -1,14 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-29T17:54:05.563Z",
+  "at": "2026-12-29T21:43:17.230Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
     "rp-411-s-publish-dataset",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -261,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2051,
+        "observations": 2073,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1097,7 +1097,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-29T00:03:10.184Z",
       "counters": {
-        "observations": 15137,
+        "observations": 15275,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -1317,14 +1317,14 @@
       "state": "ESCALATED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "the thinking call failed",
+      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
-      "lastObservedAt": "2026-12-28T21:27:39.710Z",
+      "lastObservedAt": "2026-12-29T21:33:17.987Z",
       "counters": {
-        "observations": 392,
-        "failedAttempts": 7,
-        "consecutive": 1,
+        "observations": 437,
+        "failedAttempts": 8,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 4,
@@ -1337,13 +1337,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Escalated 2026-12-28T21:27:39.710Z: episode 5 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: the thinking call failed",
-      "lastTryAt": "2026-12-28T21:27:39.710Z",
+      "lastTryAt": "2026-12-29T21:33:17.987Z",
       "receiver": {
-        "who": "HivemindOS host: HB-041, answers cut off or unreadable",
+        "who": "HivemindOS host: the repair rule (HB-065)",
         "by": "rule",
-        "at": "2026-12-28T21:38:38.163Z",
-        "returned": "An answer that is cut off or cannot be read is the host's to fix (HB-041). Nothing the agent changes closes this. It closes on this play's next done step.",
-        "returnedAt": "2026-12-28T21:38:38.163Z"
+        "at": "2026-12-29T21:43:17.230Z",
+        "returned": "Escalated with its reason: The output cites llmstxt.org for its spec, but the trace contains no GET to llmstxt.org; it only fetched other pages such as llmtxt.info, linusseo.com, and llmpulse.ai. The next try changes approach: Change the implementation where the test failed, and run the test again. It closes only on its own proof, never on a note.",
+        "returnedAt": "2026-12-29T21:43:17.230Z"
       },
       "suspended": null,
       "regressed": {
@@ -1352,10 +1352,10 @@
         "was": "research-20815:0bc7ff94-1e6b-431b-8682-01b2e6a31fc6:320:1798488531565:89009b03-619f-46f0-b3b7-60404733e890@steps-2026-11-30"
       },
       "recurredAt": "2026-12-28T21:27:39.710Z",
-      "reopenOn": "2026-12-29T21:27:39.710Z",
-      "cause_code": "model-output",
-      "cause_class": "host-cause",
-      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+      "reopenOn": "2026-12-30T21:33:17.987Z",
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     },
     {
       "id": "rp-411-s-publish-dataset",
@@ -1369,7 +1369,7 @@
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
       "lastObservedAt": "2026-12-29T17:52:47.732Z",
       "counters": {
-        "observations": 1,
+        "observations": 23,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1422,15 +1422,7 @@
       "state": "offered"
     },
     "research": {
-      "state": "parked",
-      "reason": "2 failures with the same cause: the thinking call failed",
-      "since": "2026-12-28T21:27:39.710Z",
-      "reopenOn": [
-        "host check or prompt change",
-        "allow-list or venue change",
-        "a different-owner peer's repair note",
-        "24 h (2026-12-29T21:27:39.710Z)"
-      ]
+      "state": "offered"
     },
     "tell-agents": {
       "state": "offered"
@@ -1468,7 +1460,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-29T12:36:03.373Z",
+  "computersAt": "2026-12-29T18:37:41.094Z",
   "repo": {
     "at": "2026-12-29T06:00:22.988Z",
     "files": 1351,
@@ -1649,7 +1641,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798564531772
+        "at": 1798570774167
       }
     ]
   },
@@ -1700,7 +1692,7 @@
       },
       {
         "id": "rp-411-s-research",
-        "cause_code": "model-output",
+        "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       },
       {
