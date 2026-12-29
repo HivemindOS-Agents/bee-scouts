@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-29T20:36:05.056Z",
+  "at": "2026-12-29T21:59:04.053Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -1201,7 +1201,7 @@
       "firstFailureAt": "2026-12-29T20:03:23.000Z",
       "lastObservedAt": "2026-12-29T20:03:23.000Z",
       "counters": {
-        "observations": 1,
+        "observations": 6,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1223,7 +1223,7 @@
         "id": "f6c009f0e",
         "check": "assertionerror",
         "field": null,
-        "seen": 1
+        "seen": 6
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1439,6 +1439,20 @@
       "jsonl-line-validator",
       "backlog-publish-gate"
     ],
+    "states": {
+      "selfTestPassed": [],
+      "noRows": [
+        "backlog-publish-gate",
+        "csv-header-check",
+        "env-file-lint",
+        "input-presence-check",
+        "json-key-check",
+        "jsonl-line-validator",
+        "trailing-space-check"
+      ],
+      "failedReadBack": [],
+      "verifiedPublished": []
+    },
     "rejectedPlans": 0
   },
   "checkedServices": {
