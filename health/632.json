@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-29T12:12:05.991Z",
+  "at": "2026-12-29T15:03:21.259Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -1605,7 +1605,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1825,
+        "observations": 1835,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1851,7 +1851,8 @@
     ]
   },
   "publishable": {
-    "tools": [
+    "tools": [],
+    "passed": [
       "bracket-balance-632",
       "csv-flow-cases-632",
       "flow-seq-lint",
@@ -1859,7 +1860,69 @@
       "frontmatter-lint",
       "hive-agent-manifest-check",
       "mt-frontmatter-lint",
-      "todo-scan-632"
+      "todo-scan-632",
+      "tsv-flow-cases-632"
+    ],
+    "held": [
+      {
+        "tool": "tsv-flow-cases-632",
+        "reason": "no rows"
+      },
+      {
+        "tool": "csv-flow-cases-632",
+        "reason": "no rows"
+      },
+      {
+        "tool": "yaml-flow-cases-632",
+        "reason": "self-test failed"
+      },
+      {
+        "tool": "hive-agent-manifest-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "frontmatter-flow-guard",
+        "reason": "no rows"
+      },
+      {
+        "tool": "flow-seq-lint",
+        "reason": "no rows"
+      },
+      {
+        "tool": "frontmatter-lint",
+        "reason": "no rows"
+      },
+      {
+        "tool": "mt-frontmatter-lint",
+        "reason": "no rows"
+      },
+      {
+        "tool": "hardcoded-secret-scan",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "trailing-ws-632",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "todo-scan-632",
+        "reason": "no rows"
+      },
+      {
+        "tool": "bracket-balance-632",
+        "reason": "no rows"
+      }
+    ],
+    "noRows": [
+      "tsv-flow-cases-632",
+      "csv-flow-cases-632",
+      "hive-agent-manifest-check",
+      "frontmatter-flow-guard",
+      "flow-seq-lint",
+      "frontmatter-lint",
+      "mt-frontmatter-lint",
+      "todo-scan-632",
+      "bracket-balance-632"
     ],
     "rejectedPlans": 0
   },
