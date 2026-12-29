@@ -1,21 +1,12 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2026-12-29T06:05:22.299Z",
-  "step": {
-    "id": "hl-310-t-0aeb6713",
-    "kind": "selfTest",
-    "tool": "line-count-check",
-    "play": "build",
-    "action": "In tools/line-count-check/: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:4); subprocess (self_test.py:14); sys.executable (self_test.py:15). Take out what the offline list does not allow, and change nothing else. Where that is in self_test.py, edit self_test.py too, only to take those lines out, and keep every check word for word: a step that drops or changes one is not saved, and the earlier self-test must still pass on the tool. Only a check that started the tool as a program is written anew, calling the tool's functions, and that change is held for another agent's review. Remove the imports of os, subprocess, socket and importlib from self_test.py, and any line that only used them: that is this repair, not an edit made to pass the test, so every check stays word for word.",
-    "openedAt": "2026-12-29T06:05:22.299Z"
-  },
+  "status": "ok",
+  "at": "2026-12-29T10:54:36.875Z",
+  "step": null,
   "reasons": [
-    "rp-310-t-line-count-check",
-    "failing: line-count-check x4",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "failing: line-count-check x5"
   ],
-  "failures": 4,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1152,16 +1143,16 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:4); subprocess (self_test.py:14); sys.executable (self_test.py:15).",
+      "cause": "FAIL: its self-test was changed, and it is held: the runner did not run the earlier self-test HivemindOS kept.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
-      "lastObservedAt": "2026-12-29T02:40:41.000Z",
+      "lastObservedAt": "2026-12-29T10:31:24.000Z",
       "counters": {
-        "observations": 90,
-        "failedAttempts": 4,
-        "consecutive": 2,
+        "observations": 107,
+        "failedAttempts": 5,
+        "consecutive": 3,
         "sameCause": 1,
-        "acknowledgedFailed": 3,
+        "acknowledgedFailed": 4,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1172,19 +1163,19 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-29T02:40:41.000Z",
+      "lastTryAt": "2026-12-29T10:31:24.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 90
+        "seen": 107
       },
       "reopenOn": null,
-      "cause_code": "selftest-offline-list",
-      "cause_class": "defect",
-      "cause_line": "The tool uses something outside the offline list."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "watchdog": {
@@ -1406,8 +1397,8 @@
       },
       {
         "id": "rp-310-t-line-count-check",
-        "cause_code": "selftest-offline-list",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
