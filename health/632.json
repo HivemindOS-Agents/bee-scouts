@@ -1,15 +1,14 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-29T06:00:20.340Z",
+  "at": "2026-12-29T11:02:06.722Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-s-build-tool",
-    "rp-632-t-yaml-flow-cases-632",
-    "failing: yaml-flow-cases-632 x2"
+    "failing: yaml-flow-cases-632 x3"
   ],
-  "failures": 2,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1607,7 +1606,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1803,
+        "observations": 1821,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1656,14 +1655,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: sys.path (self_test.py:10).",
+      "cause": "FAIL: its self-test was changed, and it is held: the runner did not run the earlier self-test HivemindOS kept.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
-      "lastObservedAt": "2026-12-29T01:08:27.000Z",
+      "lastObservedAt": "2026-12-29T10:31:07.000Z",
       "counters": {
-        "observations": 16,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 34,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1676,19 +1675,19 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-29T01:08:27.000Z",
+      "lastTryAt": "2026-12-29T10:31:07.000Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 16
+        "seen": 34
       },
       "reopenOn": null,
-      "cause_code": "selftest-offline-list",
-      "cause_class": "defect",
-      "cause_line": "The tool uses something outside the offline list."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "watchdog": {
@@ -1765,7 +1764,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-29T03:24:56.764Z",
+  "computersAt": "2026-12-29T09:38:20.334Z",
   "rateLimits": {
     "day": "2026-12-29",
     "hosts": [
@@ -1775,6 +1774,28 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-29T06:00:23.343Z",
+    "files": 3618,
+    "bytes": 18082112,
+    "code_files": 237,
+    "code_test_files": 98,
+    "code_bytes": 1314366,
+    "docs_files": 1845,
+    "logs_data_files": 1466,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 16,
+    "code_file_share": 0.0655,
+    "code_nonmedia_byte_share": 0.1124,
+    "tools": 94,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1823,30 +1844,6 @@
         "commits": 62,
         "buildShip": 0.08064516129032258
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.65 known, 16 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-29T06:00:23.343Z",
-    "files": 3618,
-    "bytes": 18082112,
-    "code_files": 237,
-    "code_test_files": 98,
-    "code_bytes": 1314366,
-    "docs_files": 1845,
-    "logs_data_files": 1466,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 16,
-    "code_file_share": 0.0655,
-    "code_nonmedia_byte_share": 0.1124,
-    "tools": 94,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked",
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1981,8 +1978,8 @@
       },
       {
         "id": "rp-632-t-yaml-flow-cases-632",
-        "cause_code": "selftest-offline-list",
-        "cause_class": "defect"
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
