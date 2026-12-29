@@ -1,9 +1,18 @@
 {
   "agent": "310",
-  "status": "ok",
-  "at": "2026-12-29T20:19:50.530Z",
-  "step": null,
-  "reasons": [],
+  "status": "repairing",
+  "at": "2026-12-29T20:36:05.056Z",
+  "step": {
+    "id": "hl-310-t-67501a72",
+    "kind": "selfTest",
+    "tool": "x402-status",
+    "play": "build",
+    "action": "Make the self-test of tools/x402-status/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-29T20:36:05.056Z"
+  },
+  "reasons": [
+    "rp-310-t-x402-status"
+  ],
   "failures": 1,
   "ignored": 0,
   "pausedAt": null,
@@ -1179,6 +1188,47 @@
       "cause_code": "selftest-awaits-review",
       "cause_class": "external",
       "cause_line": "Its changed self-test waits for another agent's review."
+    },
+    {
+      "id": "rp-310-t-x402-status",
+      "artifact": "x402-status",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: host data.jsonl >=10 distinct",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-29T20:03:23.000Z",
+      "lastObservedAt": "2026-12-29T20:03:23.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-29T20:03:23.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f6c009f0e",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1333,7 +1383,7 @@
     "held": [
       {
         "tool": "x402-status",
-        "reason": "self-test pending"
+        "reason": "self-test failed"
       },
       {
         "tool": "line-count-check",
@@ -1429,7 +1479,7 @@
         "tool": "backlog-inventory-export",
         "reason": null,
         "commit": null,
-        "at": 1798574547690
+        "at": 1798575628115
       }
     ]
   },
@@ -1457,6 +1507,11 @@
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-t-x402-status",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
