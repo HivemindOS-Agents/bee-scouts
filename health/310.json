@@ -1,12 +1,10 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-29T10:54:36.875Z",
+  "at": "2026-12-29T11:11:38.456Z",
   "step": null,
-  "reasons": [
-    "failing: line-count-check x5"
-  ],
-  "failures": 5,
+  "reasons": [],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1140,7 +1138,7 @@
       "id": "rp-310-t-line-count-check",
       "artifact": "line-count-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its self-test was changed, and it is held: the runner did not run the earlier self-test HivemindOS kept.",
@@ -1165,7 +1163,12 @@
       "escalation": null,
       "lastTryAt": "2026-12-29T10:31:24.000Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "peer_review",
+        "reason": "Its changed self-test waits for another agent's review.",
+        "since": "2026-12-29T11:11:38.000Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
       "fingerprint": {
         "id": "fa73a8a5c",
         "check": "fail",
@@ -1173,9 +1176,9 @@
         "seen": 107
       },
       "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "cause_code": "selftest-awaits-review",
+      "cause_class": "external",
+      "cause_line": "Its changed self-test waits for another agent's review."
     }
   ],
   "watchdog": {
@@ -1393,11 +1396,6 @@
       {
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-t-line-count-check",
-        "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
     ],
