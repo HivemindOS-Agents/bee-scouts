@@ -1,0 +1,42 @@
+{
+  "day": "2026-12-28",
+  "at": "2026-12-29T00:30:19.751Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "not_evaluable",
+      "exit": 2,
+      "lines": [
+        "not_evaluable: 0 agents were eligible on 2026-12-28",
+        "#411: not eligible on 2026-12-28 (no record that day)",
+        "#547: not eligible on 2026-12-28 (paused)",
+        "#864: not eligible on 2026-12-28 (no record that day)"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-27 44 alarms, 2026-12-28 55"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#547: pass, paused since 2026-12-28T00:00:00.000Z; 1 commits since, all on the written list"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
