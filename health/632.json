@@ -1,11 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-29T01:24:37.284Z",
+  "at": "2026-12-29T01:43:25.728Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-s-build-tool"
+    "rp-632-s-build-tool",
+    "rp-632-t-yaml-flow-cases-632",
+    "failing: yaml-flow-cases-632 x2"
   ],
   "failures": 2,
   "ignored": 0,
@@ -1605,7 +1607,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1787,
+        "observations": 1788,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1646,6 +1648,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-632-t-yaml-flow-cases-632",
+      "artifact": "yaml-flow-cases-632",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: sys.path (self_test.py:10).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-28T11:52:29.000Z",
+      "lastObservedAt": "2026-12-29T01:08:27.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-29T01:08:27.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "ff6b79425",
+        "check": "fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-offline-list",
+      "cause_class": "defect",
+      "cause_line": "The tool uses something outside the offline list."
     }
   ],
   "watchdog": {
@@ -1932,6 +1975,11 @@
       {
         "id": "rp-632-s-build-tool",
         "cause_code": "step-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-yaml-flow-cases-632",
+        "cause_code": "selftest-offline-list",
         "cause_class": "defect"
       }
     ],
