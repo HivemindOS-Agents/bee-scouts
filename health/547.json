@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-29T18:03:19.950Z",
+  "at": "2026-12-29T18:21:56.457Z",
   "step": null,
   "reasons": [
     "rp-547-s-publish-dataset",
@@ -305,7 +305,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-27T00:05:27.851Z",
       "counters": {
-        "observations": 1489,
+        "observations": 1490,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -1554,7 +1554,7 @@
     "passed": [
       "bullet-style-lint",
       "code-fence-language-lint",
-      "empty-heading-lint",
+      "env-duplicate-key-lint",
       "heading-space-lint",
       "max-line-length-lint",
       "mon-petit-placement-connector-check",
@@ -1562,8 +1562,12 @@
     ],
     "held": [
       {
-        "tool": "env-duplicate-key-lint",
+        "tool": "csv-header-duplicate-lint",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "env-duplicate-key-lint",
+        "reason": "no rows"
       },
       {
         "tool": "final-newline-lint",
@@ -1604,20 +1608,16 @@
       {
         "tool": "blank-run-lint",
         "reason": "repair or review open"
-      },
-      {
-        "tool": "empty-heading-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "env-duplicate-key-lint",
       "mon-petit-placement-connector-check",
       "code-fence-language-lint",
       "heading-space-lint",
       "bullet-style-lint",
       "no-tab-lint",
-      "max-line-length-lint",
-      "empty-heading-lint"
+      "max-line-length-lint"
     ],
     "rejectedPlans": 0
   },
@@ -1659,7 +1659,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798566332681
+        "at": 1798567457854
       }
     ]
   },
