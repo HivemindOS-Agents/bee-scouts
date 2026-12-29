@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "paused",
-  "at": "2026-12-28T22:32:37.276Z",
+  "at": "2026-12-29T01:48:36.842Z",
   "step": {
     "id": "hl-547-t-66089918",
     "kind": "selfTest",
@@ -11,11 +11,11 @@
     "openedAt": "2026-12-26T21:34:09.082Z"
   },
   "reasons": [
-    "its step on final-newline-lint has been open 49 h",
+    "its step on final-newline-lint has been open 52 h",
     "failing: final-newline-lint x4",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "10 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 10,
   "ignored": 1,
   "pausedAt": "2026-12-27T21:49:30.016Z",
   "ticket": null,
@@ -313,7 +313,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-27T00:05:27.851Z",
       "counters": {
-        "observations": 1464,
+        "observations": 1477,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -1332,7 +1332,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-26T21:00:29.000Z",
       "counters": {
-        "observations": 854,
+        "observations": 867,
         "failedAttempts": 5,
         "consecutive": 3,
         "sameCause": 1,
@@ -1354,7 +1354,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 262
+        "seen": 275
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1424,21 +1424,23 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-28T00:11:52.021Z",
+    "at": "2026-12-29T00:00:15.624Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
     "findingsOpen": 4,
     "top": {
-      "check": "D2",
-      "subject": "propose",
-      "detail": "Its repair of propose has 19 failed attempts, 0 of them after it was delivered."
+      "check": "D23",
+      "subject": "its steps",
+      "detail": "7 steps in the last 48 hours handed the rest of the work to the owner, 7 with no host play in the hour after. The newest: \"Left for the owner: place the real deliverables\"."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3829,
+    "elapsedMs": 3986,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-547-D23-owner"
+      ],
       "contradictions": []
     }
   },
@@ -1476,7 +1478,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-28T16:39:02.890Z",
+  "computersAt": "2026-12-28T22:49:58.313Z",
   "repo": {
     "at": "2026-12-28T06:00:24.385Z",
     "files": 3829,
@@ -1616,16 +1618,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-26",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "final-newline-lint",
-        "reason": null,
-        "commit": null,
-        "at": 1798274919308
-      },
-      {
         "day": "2026-12-27",
         "eligible": false,
         "why": "paused",
@@ -1644,6 +1636,16 @@
         "reason": "its health loop holds this step to tools/final-newline-lint/",
         "commit": null,
         "at": 1798496096182
+      },
+      {
+        "day": "2026-12-29",
+        "eligible": false,
+        "why": "paused",
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798507874583
       }
     ]
   },
