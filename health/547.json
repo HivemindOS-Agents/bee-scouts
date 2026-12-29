@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-29T18:21:56.457Z",
+  "at": "2026-12-29T18:39:47.044Z",
   "step": null,
   "reasons": [
     "rp-547-s-publish-dataset",
@@ -305,7 +305,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-27T00:05:27.851Z",
       "counters": {
-        "observations": 1490,
+        "observations": 1491,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -1554,6 +1554,7 @@
     "passed": [
       "bullet-style-lint",
       "code-fence-language-lint",
+      "csv-header-duplicate-lint",
       "env-duplicate-key-lint",
       "heading-space-lint",
       "max-line-length-lint",
@@ -1563,7 +1564,7 @@
     "held": [
       {
         "tool": "csv-header-duplicate-lint",
-        "reason": "self-test pending"
+        "reason": "no rows"
       },
       {
         "tool": "env-duplicate-key-lint",
@@ -1611,6 +1612,7 @@
       }
     ],
     "noRows": [
+      "csv-header-duplicate-lint",
       "env-duplicate-key-lint",
       "mon-petit-placement-connector-check",
       "code-fence-language-lint",
