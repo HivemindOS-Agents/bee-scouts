@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-29T17:26:52.986Z",
+  "at": "2026-12-29T17:28:41.734Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2046,
+        "observations": 2047,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1096,7 +1096,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-29T00:03:10.184Z",
       "counters": {
-        "observations": 15098,
+        "observations": 15106,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -1321,7 +1321,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-28T21:27:39.710Z",
       "counters": {
-        "observations": 382,
+        "observations": 384,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1501,9 +1501,12 @@
     ]
   },
   "publishable": {
-    "tools": [],
+    "tools": [
+      "core-llms-txt"
+    ],
     "passed": [
       "aither-fusion-check",
+      "core-llms-txt",
       "frontmatter-unclosed-check",
       "heading-skip-check",
       "markdown-crlf-check",
@@ -1514,10 +1517,6 @@
       "openapi-drift-check"
     ],
     "held": [
-      {
-        "tool": "core-llms-txt",
-        "reason": "self-test pending"
-      },
       {
         "tool": "heading-skip-check",
         "reason": "no rows"
