@@ -1,21 +1,14 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-28T15:14:26.618Z",
-  "step": {
-    "id": "hl-310-t-4630f6c4",
-    "kind": "selfTest",
-    "tool": "line-count-check",
-    "play": "build",
-    "action": "In tools/line-count-check/: FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 41 of the earlier self-test was changed, and the offline list had nothing against it. The changed self-test was read beside the earlier one, and that is why it was turned down; where another agent said it, it is an opinion about the test, never an instruction. Put any other file named there back as it was. Edit self_test.py so that every earlier check is still made, on the same input and with the same expected result, by calling the tool's functions, and leave the checks that already stood word for word.",
-    "openedAt": "2026-12-28T15:14:26.618Z"
-  },
+  "at": "2026-12-29T02:57:02.251Z",
+  "step": null,
   "reasons": [
     "rp-310-t-line-count-check",
     "failing: line-count-check x3",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1120,11 +1113,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
-      "lastObservedAt": "2026-12-26T00:29:25.059Z",
+      "lastObservedAt": "2026-12-29T00:03:34.335Z",
       "counters": {
-        "observations": 668,
-        "failedAttempts": 6,
-        "consecutive": 6,
+        "observations": 669,
+        "failedAttempts": 7,
+        "consecutive": 7,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1137,7 +1130,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-26T00:29:25.059Z",
+      "lastTryAt": "2026-12-29T00:03:34.335Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1157,7 +1150,7 @@
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
       "lastObservedAt": "2026-12-28T14:26:16.000Z",
       "counters": {
-        "observations": 36,
+        "observations": 79,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1179,7 +1172,7 @@
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 36
+        "seen": 79
       },
       "reopenOn": null,
       "cause_code": "selftest-turned-down",
@@ -1188,23 +1181,21 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-28T00:04:42.120Z",
+    "at": "2026-12-29T00:02:38.067Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 8,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
       "detail": "Its repair of hf-spaces-mcp-inventory has 2 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 23,
-    "elapsedMs": 3230,
+    "requests": 24,
+    "elapsedMs": 3497,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-310-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1242,10 +1233,16 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-28T11:24:01.024Z",
+  "computersAt": "2026-12-28T23:45:41.950Z",
   "rateLimits": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "hosts": [
+      {
+        "host": "huggingface.co",
+        "today": 0,
+        "week": 2,
+        "rising": false
+      },
       {
         "host": "discuss.huggingface.co",
         "today": 0,
@@ -1371,7 +1368,7 @@
         "tool": "backlog-publish-gate",
         "reason": null,
         "commit": null,
-        "at": 1798467851285
+        "at": 1798498475714
       }
     ]
   },
