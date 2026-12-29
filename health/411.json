@@ -1,13 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-29T17:28:41.734Z",
+  "at": "2026-12-29T17:54:05.563Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-s-publish-dataset",
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2047,
+        "observations": 2051,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1096,7 +1097,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-29T00:03:10.184Z",
       "counters": {
-        "observations": 15106,
+        "observations": 15137,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -1321,7 +1322,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-28T21:27:39.710Z",
       "counters": {
-        "observations": 384,
+        "observations": 392,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1355,6 +1356,41 @@
       "cause_code": "model-output",
       "cause_class": "host-cause",
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+    },
+    {
+      "id": "rp-411-s-publish-dataset",
+      "artifact": "publish-dataset",
+      "kind": "step:publish-dataset",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "MISSING_INPUT",
+      "runner": null,
+      "cause": "The dataset was not published or read back; the dataset-card lint failed because the card linked to a missing file 'url'.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-29T17:52:47.732Z",
+      "lastObservedAt": "2026-12-29T17:52:47.732Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-29T17:52:47.732Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -1666,6 +1702,11 @@
         "id": "rp-411-s-research",
         "cause_code": "model-output",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-s-publish-dataset",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
