@@ -1,13 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-29T15:03:27.145Z",
+  "at": "2026-12-29T17:26:52.986Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2032,
+        "observations": 2046,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1096,7 +1096,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-29T00:03:10.184Z",
       "counters": {
-        "observations": 14986,
+        "observations": 15098,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -1321,7 +1321,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-28T21:27:39.710Z",
       "counters": {
-        "observations": 354,
+        "observations": 382,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1515,6 +1515,10 @@
     ],
     "held": [
       {
+        "tool": "core-llms-txt",
+        "reason": "self-test pending"
+      },
+      {
         "tool": "heading-skip-check",
         "reason": "no rows"
       },
@@ -1557,10 +1561,6 @@
       {
         "tool": "openapi-drift-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "hf-trending-audit",
-        "reason": "repair or review open"
       }
     ],
     "noRows": [
@@ -1587,16 +1587,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-21",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "heading-skip-check",
-        "reason": null,
-        "commit": null,
-        "at": 1797811698942
-      },
-      {
         "day": "2026-12-23",
         "eligible": true,
         "why": null,
@@ -1615,6 +1605,16 @@
         "reason": "the app it started in tools/heading-skip-check/ in the last 7 days has its files (one new app a week)",
         "commit": null,
         "at": 1798302162252
+      },
+      {
+        "day": "2026-12-29",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798564531772
       }
     ]
   },
