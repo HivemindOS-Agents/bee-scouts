@@ -1,14 +1,13 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-29T11:02:06.722Z",
+  "at": "2026-12-29T11:19:30.263Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-s-build-tool",
-    "failing: yaml-flow-cases-632 x3"
+    "rp-632-s-build-tool"
   ],
-  "failures": 3,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1606,7 +1605,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1821,
+        "observations": 1822,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1652,7 +1651,7 @@
       "id": "rp-632-t-yaml-flow-cases-632",
       "artifact": "yaml-flow-cases-632",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its self-test was changed, and it is held: the runner did not run the earlier self-test HivemindOS kept.",
@@ -1677,7 +1676,12 @@
       "escalation": null,
       "lastTryAt": "2026-12-29T10:31:07.000Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "peer_review",
+        "reason": "Its changed self-test waits for another agent's review.",
+        "since": "2026-12-29T11:19:29.982Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
       "fingerprint": {
         "id": "ff6b79425",
         "check": "fail",
@@ -1685,9 +1689,9 @@
         "seen": 34
       },
       "reopenOn": null,
-      "cause_code": "test-edit-green",
-      "cause_class": "host-cause",
-      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+      "cause_code": "selftest-awaits-review",
+      "cause_class": "external",
+      "cause_line": "Its changed self-test waits for another agent's review."
     }
   ],
   "watchdog": {
@@ -1975,11 +1979,6 @@
         "id": "rp-632-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
-      },
-      {
-        "id": "rp-632-t-yaml-flow-cases-632",
-        "cause_code": "test-edit-green",
-        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
