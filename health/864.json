@@ -1,13 +1,13 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-29T06:00:20.340Z",
+  "at": "2026-12-29T07:19:18.597Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
     "rp-864-s-publish-dataset"
   ],
-  "failures": 1,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -65,7 +65,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-28T00:09:53.868Z",
       "counters": {
-        "observations": 7414,
+        "observations": 7456,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -205,7 +205,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 2196,
+        "observations": 2203,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1079,7 +1079,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 2245,
+        "observations": 2266,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1118,48 +1118,45 @@
       "id": "rp-864-s-research",
       "artifact": "research",
       "kind": "step:research",
-      "state": "RELEASED",
+      "state": "ESCALATED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "Nothing came of it: the thinking call failed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
-      "lastObservedAt": "2026-12-29T04:05:10.544Z",
+      "lastObservedAt": "2026-12-29T07:07:23.196Z",
       "counters": {
-        "observations": 56,
-        "failedAttempts": 4,
-        "consecutive": 0,
+        "observations": 58,
+        "failedAttempts": 5,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
+        "recurrences": 2,
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a research step ended done (research-20816:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:441:1798517012918:3e194138-4a6b-41e0-8b3a-a4919ada8727); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/research-20816-bc87fdf1-6bd9-404a-9351-7eaf9bf4155e-441-1798517012918-3e19",
-      "escalation": null,
-      "lastTryAt": "2026-12-29T04:05:10.544Z",
-      "receiver": null,
+      "closedBy": null,
+      "escalation": "Escalated 2026-12-29T07:07:23.196Z: its repaired cause came back (episode 3), so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: Nothing came of it: the thinking call failed.",
+      "lastTryAt": "2026-12-29T07:07:23.196Z",
+      "receiver": {
+        "who": "HivemindOS host: HB-041, answers cut off or unreadable",
+        "by": "rule",
+        "at": "2026-12-29T07:19:18.318Z",
+        "returned": "An answer that is cut off or cannot be read is the host's to fix (HB-041). Nothing the agent changes closes this. It closes on this play's next done step.",
+        "returnedAt": "2026-12-29T07:19:18.318Z"
+      },
       "suspended": null,
-      "resolvedIn": "research-20816:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:441:1798517012918:3e194138-4a6b-41e0-8b3a-a4919ada8727@steps-2026-11-30",
       "regressed": {
-        "at": "2026-12-28T21:57:00.229Z",
+        "at": "2026-12-29T07:07:23.196Z",
         "input": "steps-2026-11-30",
-        "was": "research-20789:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:30:1796207219597:1d78cec0-a1a8-4b00-bbcb-c4cd71534d87@steps-2026-11-30"
+        "was": "research-20816:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:441:1798517012918:3e194138-4a6b-41e0-8b3a-a4919ada8727@steps-2026-11-30"
       },
-      "closedAt": "2026-12-29T04:05:10.544Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-864/blob/main/work/research-20816-bc87fdf1-6bd9-404a-9351-7eaf9bf4155e-441-1798517012918-3e19",
-        "ranAt": "2026-12-29T04:05:10.544Z",
-        "judgeId": "research-20816:bc87fdf1-6bd9-404a-9351-7eaf9bf4155e:441:1798517012918:3e194138-4a6b-41e0-8b3a-a4919ada8727"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-28T21:57:00.229Z",
-      "reopenOn": null,
+      "recurredAt": "2026-12-29T07:07:23.196Z",
+      "reopenOn": "2026-12-30T07:07:23.196Z",
       "cause_code": "model-output",
       "cause_class": "host-cause",
       "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
@@ -1242,7 +1239,15 @@
       "state": "offered"
     },
     "research": {
-      "state": "offered"
+      "state": "parked",
+      "reason": "2 failures with the same cause: Nothing came of it: the thinking call failed.",
+      "since": "2026-12-29T07:07:23.196Z",
+      "reopenOn": [
+        "host check or prompt change",
+        "allow-list or venue change",
+        "a different-owner peer's repair note",
+        "24 h (2026-12-30T07:07:23.196Z)"
+      ]
     },
     "tell-agents": {
       "state": "offered"
@@ -1269,6 +1274,25 @@
   },
   "computers": [],
   "computersAt": "2026-12-29T03:17:15.156Z",
+  "repo": {
+    "at": "2026-12-29T06:00:22.884Z",
+    "files": 1226,
+    "bytes": 4001119,
+    "code_files": 79,
+    "code_test_files": 28,
+    "code_bytes": 527884,
+    "docs_files": 449,
+    "logs_data_files": 691,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0644,
+    "code_nonmedia_byte_share": 0.1319,
+    "tools": 28,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-28: red · build + live ship 4%, under 50% · 56 commits",
     "flagged": true,
@@ -1315,27 +1339,6 @@
         "commits": 56,
         "buildShip": 0.03571428571428571
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $6.38 known, 37 with no cost read.",
-    "noop": "No-op steps 11, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-29T06:00:22.884Z",
-    "files": 1226,
-    "bytes": 4001119,
-    "code_files": 79,
-    "code_test_files": 28,
-    "code_bytes": 527884,
-    "docs_files": 449,
-    "logs_data_files": 691,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0644,
-    "code_nonmedia_byte_share": 0.1319,
-    "tools": 28,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1429,6 +1432,11 @@
         "id": "rp-864-s-publish-dataset",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-864-s-research",
+        "cause_code": "model-output",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
