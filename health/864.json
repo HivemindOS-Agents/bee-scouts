@@ -1,13 +1,14 @@
 {
   "agent": "864",
   "status": "repairing",
-  "at": "2026-12-29T07:19:18.597Z",
+  "at": "2026-12-29T15:02:01.660Z",
   "step": null,
   "reasons": [
     "rp-864-s-propose",
-    "rp-864-s-publish-dataset"
+    "rp-864-s-publish-dataset",
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 2,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -65,7 +66,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-28T00:09:53.868Z",
       "counters": {
-        "observations": 7456,
+        "observations": 7702,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -205,7 +206,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 2203,
+        "observations": 2244,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1079,7 +1080,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 2266,
+        "observations": 2389,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1126,7 +1127,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-29T07:07:23.196Z",
       "counters": {
-        "observations": 58,
+        "observations": 140,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1273,7 +1274,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-29T03:17:15.156Z",
+  "computersAt": "2026-12-29T09:22:30.564Z",
   "repo": {
     "at": "2026-12-29T06:00:22.884Z",
     "files": 1226,
@@ -1342,7 +1343,8 @@
     ]
   },
   "publishable": {
-    "tools": [
+    "tools": [],
+    "passed": [
       "harness-config-draft",
       "harness-intake-validator",
       "herdr-5799-dataset-check",
@@ -1353,6 +1355,67 @@
       "json-sidecar-check",
       "manifest-audit-864",
       "opp-864-133"
+    ],
+    "held": [
+      {
+        "tool": "harness-intake-validator",
+        "reason": "no rows"
+      },
+      {
+        "tool": "herdr5799-dataset-validate",
+        "reason": "no rows"
+      },
+      {
+        "tool": "herdr5799-record-capture",
+        "reason": "no rows"
+      },
+      {
+        "tool": "manifest-audit-864",
+        "reason": "no rows"
+      },
+      {
+        "tool": "herdr5799-publish-bundle",
+        "reason": "no rows"
+      },
+      {
+        "tool": "opp-864-133",
+        "reason": "no rows"
+      },
+      {
+        "tool": "herdr-5799-repro-checklist",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "herdr-5799-dataset-check",
+        "reason": "unverified rows"
+      },
+      {
+        "tool": "harness-config-draft",
+        "reason": "no rows"
+      },
+      {
+        "tool": "json-sidecar-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "herdr5799-data-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "selftest-capture",
+        "reason": "repair or review open"
+      }
+    ],
+    "noRows": [
+      "harness-intake-validator",
+      "herdr5799-dataset-validate",
+      "herdr5799-record-capture",
+      "manifest-audit-864",
+      "herdr5799-publish-bundle",
+      "opp-864-133",
+      "harness-config-draft",
+      "json-sidecar-check",
+      "herdr5799-data-check"
     ],
     "rejectedPlans": 0
   },
