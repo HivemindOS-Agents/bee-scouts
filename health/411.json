@@ -1,12 +1,13 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-29T06:45:23.397Z",
+  "at": "2026-12-29T15:03:27.145Z",
   "step": null,
   "reasons": [
-    "rp-411-t-terminal-bench-adapter"
+    "rp-411-t-terminal-bench-adapter",
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 1,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -259,7 +260,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 1992,
+        "observations": 2032,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1095,7 +1096,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-29T00:03:10.184Z",
       "counters": {
-        "observations": 14666,
+        "observations": 14986,
         "failedAttempts": 39,
         "consecutive": 39,
         "sameCause": 1,
@@ -1320,7 +1321,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-28T21:27:39.710Z",
       "counters": {
-        "observations": 274,
+        "observations": 354,
         "failedAttempts": 7,
         "consecutive": 1,
         "sameCause": 1,
@@ -1431,7 +1432,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-29T06:34:35.918Z",
+  "computersAt": "2026-12-29T12:36:03.373Z",
   "repo": {
     "at": "2026-12-29T06:00:22.988Z",
     "files": 1351,
@@ -1500,7 +1501,8 @@
     ]
   },
   "publishable": {
-    "tools": [
+    "tools": [],
+    "passed": [
       "aither-fusion-check",
       "frontmatter-unclosed-check",
       "heading-skip-check",
@@ -1508,6 +1510,67 @@
       "markdown-duplicate-heading-check",
       "markdown-tab-indent-check",
       "markdown-trailing-newline-check",
+      "md-inline-links",
+      "openapi-drift-check"
+    ],
+    "held": [
+      {
+        "tool": "heading-skip-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "markdown-tab-indent-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "markdown-crlf-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "markdown-trailing-newline-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "markdown-duplicate-heading-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "frontmatter-unclosed-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "dataset-dedup-check",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "markdown-link-check",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "aither-fusion-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "md-inline-links",
+        "reason": "no rows"
+      },
+      {
+        "tool": "openapi-drift-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "hf-trending-audit",
+        "reason": "repair or review open"
+      }
+    ],
+    "noRows": [
+      "heading-skip-check",
+      "markdown-tab-indent-check",
+      "markdown-crlf-check",
+      "markdown-trailing-newline-check",
+      "markdown-duplicate-heading-check",
+      "frontmatter-unclosed-check",
+      "aither-fusion-check",
       "md-inline-links",
       "openapi-drift-check"
     ],
