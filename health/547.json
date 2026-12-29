@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-29T22:07:52.197Z",
+  "at": "2026-12-29T22:25:32.474Z",
   "step": null,
   "reasons": [
     "rp-547-s-publish-dataset"
@@ -304,7 +304,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-27T00:05:27.851Z",
       "counters": {
-        "observations": 1504,
+        "observations": 1505,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -1562,6 +1562,10 @@
     ],
     "held": [
       {
+        "tool": "empty-line-run-lint",
+        "reason": "self-test pending"
+      },
+      {
         "tool": "csv-header-duplicate-lint",
         "reason": "no rows"
       },
@@ -1604,10 +1608,6 @@
       {
         "tool": "max-line-length-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "blank-run-lint",
-        "reason": "repair or review open"
       }
     ],
     "noRows": [
@@ -1675,7 +1675,7 @@
         "tool": "csv-header-duplicate-lint",
         "reason": null,
         "commit": null,
-        "at": 1798570841434
+        "at": 1798582102225
       }
     ]
   },
