@@ -1,12 +1,12 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-29T06:00:20.340Z",
+  "at": "2026-12-29T10:54:01.173Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows"
   ],
-  "failures": 0,
+  "failures": 2,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1676,7 +1676,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-27T00:12:00.278Z",
       "counters": {
-        "observations": 910,
+        "observations": 929,
         "failedAttempts": 6,
         "consecutive": 6,
         "sameCause": 1,
@@ -1774,7 +1774,26 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-29T02:39:46.254Z",
+  "computersAt": "2026-12-29T08:43:07.065Z",
+  "repo": {
+    "at": "2026-12-29T06:00:23.076Z",
+    "files": 3790,
+    "bytes": 14350809,
+    "code_files": 359,
+    "code_test_files": 167,
+    "code_bytes": 1778106,
+    "docs_files": 1916,
+    "logs_data_files": 1476,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0947,
+    "code_nonmedia_byte_share": 0.1562,
+    "tools": 160,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-28: red · build + live ship 3%, under 50% · 37 commits",
     "flagged": true,
@@ -1821,27 +1840,6 @@
         "commits": 37,
         "buildShip": 0.02702702702702703
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.87 known, 35 with no cost read.",
-    "noop": "No-op steps 26, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-29T06:00:23.076Z",
-    "files": 3790,
-    "bytes": 14350809,
-    "code_files": 359,
-    "code_test_files": 167,
-    "code_bytes": 1778106,
-    "docs_files": 1916,
-    "logs_data_files": 1476,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0947,
-    "code_nonmedia_byte_share": 0.1562,
-    "tools": 160,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1856,8 +1854,7 @@
       "period-count-check",
       "semicolon-count-check",
       "sentence-count-check",
-      "spark-ace-harness-checklist",
-      "whitespace-count-rows"
+      "spark-ace-harness-checklist"
     ],
     "rejectedPlans": 0
   },
@@ -1871,16 +1868,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-22",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "percent-count-check",
-        "reason": null,
-        "commit": null,
-        "at": 1797950943452
-      },
       {
         "day": "2026-12-23",
         "eligible": true,
@@ -1900,6 +1887,16 @@
         "reason": null,
         "commit": null,
         "at": 1798367267471
+      },
+      {
+        "day": "2026-12-29",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798540662605
       }
     ]
   },
