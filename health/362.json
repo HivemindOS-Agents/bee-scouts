@@ -1,10 +1,12 @@
 {
   "agent": "362",
-  "status": "ok",
-  "at": "2026-12-28T08:56:01.968Z",
+  "status": "needs_funding",
+  "at": "2026-12-29T06:00:20.340Z",
   "step": null,
-  "reasons": [],
-  "failures": 2,
+  "reasons": [
+    "no_funds"
+  ],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -191,23 +193,21 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-28T00:06:26.264Z",
+    "at": "2026-12-29T00:02:48.965Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 3,
+    "findingsOpen": 2,
     "top": {
-      "check": "D32",
-      "subject": "planning",
-      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-26T08:48:09.506Z: stopped: no output: $0.318 over 9 model calls on this outside step with nothing saved (the ceiling is $0.25); it moves on to its next step"
+      "check": "D14",
+      "subject": "LICENSE",
+      "detail": "GitHub names no licence for its repository."
     },
     "notChecked": [],
-    "requests": 31,
-    "elapsedMs": 10841,
+    "requests": 21,
+    "elapsedMs": 2856,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-362-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -244,22 +244,27 @@
       "state": "offered"
     }
   },
+  "label": "paused: needs funding",
   "funding": {
-    "state": "ok",
-    "label": null,
-    "since": "2026-12-24T00:02:50.983Z",
+    "state": "needs_funding",
+    "label": "paused: needs funding",
+    "since": "2026-12-29T02:07:13.955Z",
     "balance": 1013130,
-    "smallestQuote": null,
-    "heldPlays": [],
+    "smallestQuote": 110000,
+    "heldPlays": [
+      "publish-dataset",
+      "propose",
+      "research"
+    ],
     "skips": 0,
     "refusals": 1,
-    "resumedAt": "2026-12-24T00:04:15.121Z",
+    "resumedAt": null,
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-28T06:51:35.284Z",
+  "computersAt": "2026-12-29T01:11:55.164Z",
   "rateLimits": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -269,35 +274,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-28T06:00:21.669Z",
-    "files": 217,
-    "bytes": 616396,
-    "code_files": 12,
-    "code_test_files": 6,
-    "code_bytes": 50559,
-    "docs_files": 69,
-    "logs_data_files": 133,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 3,
-    "code_file_share": 0.0553,
-    "code_nonmedia_byte_share": 0.082,
-    "tools": 6,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-27: green · build + live ship 65% · 48 commits",
-    "flagged": true,
+    "line": "Focus 2026-12-28: red · paused profile: 31 commits, 0 Builder Index · 31 commits · run-mix: 1 paid run changed only bookkeeping",
+    "flagged": false,
     "days": [
-      {
-        "day": "2026-12-21",
-        "verdict": "RED",
-        "commits": 97,
-        "buildShip": 0.2268041237113402
-      },
       {
         "day": "2026-12-22",
         "verdict": "RED",
@@ -333,7 +313,34 @@
         "verdict": "GREEN",
         "commits": 48,
         "buildShip": 0.6458333333333334
+      },
+      {
+        "day": "2026-12-28",
+        "verdict": "RED",
+        "commits": 31,
+        "buildShip": null
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.62 known, 52 with no cost read.",
+    "noop": "No-op steps 38, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-29T06:00:22.272Z",
+    "files": 227,
+    "bytes": 655302,
+    "code_files": 12,
+    "code_test_files": 6,
+    "code_bytes": 50559,
+    "docs_files": 71,
+    "logs_data_files": 141,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 3,
+    "code_file_share": 0.0529,
+    "code_nonmedia_byte_share": 0.0772,
+    "tools": 6,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -390,9 +397,14 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "needs_funding",
+        "why": "paused: needs funding (23 Nov rule)"
+      }
+    ],
     "shown": [],
-    "needsFunding": false
+    "needsFunding": true
   }
 }
