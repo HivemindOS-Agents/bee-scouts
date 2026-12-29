@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "ok",
-  "at": "2026-12-29T11:30:49.511Z",
+  "at": "2026-12-29T15:10:40.020Z",
   "step": null,
   "reasons": [],
   "failures": 1,
@@ -1234,7 +1234,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-29T05:48:08.534Z",
+  "computersAt": "2026-12-29T12:04:03.522Z",
   "rateLimits": {
     "day": "2026-12-29",
     "hosts": [
@@ -1320,7 +1320,8 @@
     ]
   },
   "publishable": {
-    "tools": [
+    "tools": [],
+    "passed": [
       "backlog-publish-gate",
       "csv-header-check",
       "env-file-lint",
@@ -1328,6 +1329,65 @@
       "json-key-check",
       "jsonl-line-validator",
       "trailing-space-check"
+    ],
+    "held": [
+      {
+        "tool": "line-count-check",
+        "reason": "self-test failed"
+      },
+      {
+        "tool": "input-presence-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "trailing-space-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "json-key-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "env-file-lint",
+        "reason": "no rows"
+      },
+      {
+        "tool": "csv-header-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "jsonl-line-validator",
+        "reason": "no rows"
+      },
+      {
+        "tool": "mcp-two-source-check",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "hf-spaces-mcp-inventory",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "backlog-publish-gate",
+        "reason": "no rows"
+      },
+      {
+        "tool": "two-source-check",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "backlog-inventory-export",
+        "reason": "repair or review open"
+      }
+    ],
+    "noRows": [
+      "input-presence-check",
+      "trailing-space-check",
+      "json-key-check",
+      "env-file-lint",
+      "csv-header-check",
+      "jsonl-line-validator",
+      "backlog-publish-gate"
     ],
     "rejectedPlans": 0
   },
