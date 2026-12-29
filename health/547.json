@@ -1,13 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-29T17:26:53.171Z",
+  "at": "2026-12-29T18:03:19.950Z",
   "step": null,
   "reasons": [
     "rp-547-s-publish-dataset",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "4 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -305,7 +305,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-27T00:05:27.851Z",
       "counters": {
-        "observations": 1487,
+        "observations": 1489,
         "failedAttempts": 19,
         "consecutive": 19,
         "sameCause": 1,
@@ -1554,7 +1554,6 @@
     "passed": [
       "bullet-style-lint",
       "code-fence-language-lint",
-      "csv-header-check",
       "empty-heading-lint",
       "heading-space-lint",
       "max-line-length-lint",
@@ -1562,6 +1561,10 @@
       "no-tab-lint"
     ],
     "held": [
+      {
+        "tool": "env-duplicate-key-lint",
+        "reason": "self-test pending"
+      },
       {
         "tool": "final-newline-lint",
         "reason": "self-test failed"
@@ -1605,10 +1608,6 @@
       {
         "tool": "empty-heading-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "csv-header-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1618,8 +1617,7 @@
       "bullet-style-lint",
       "no-tab-lint",
       "max-line-length-lint",
-      "empty-heading-lint",
-      "csv-header-check"
+      "empty-heading-lint"
     ],
     "rejectedPlans": 0
   },
@@ -1655,13 +1653,13 @@
       },
       {
         "day": "2026-12-29",
-        "eligible": false,
-        "why": "paused",
+        "eligible": true,
+        "why": null,
         "state": "due",
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798518109481
+        "at": 1798566332681
       }
     ]
   },
