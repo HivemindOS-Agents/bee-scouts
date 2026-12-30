@@ -1,10 +1,9 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2026-12-30T02:14:08.193Z",
+  "status": "ok",
+  "at": "2026-12-30T02:30:01.844Z",
   "step": null,
   "reasons": [
-    "rp-547-s-publish-dataset",
     "failing: final-newline-lint x7"
   ],
   "failures": 7,
@@ -305,7 +304,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-30T00:30:10.906Z",
       "counters": {
-        "observations": 1519,
+        "observations": 1520,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -1324,7 +1323,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 880,
+        "observations": 881,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1346,7 +1345,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 288
+        "seen": 289
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1363,58 +1362,8 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
-      "id": "rp-547-s-publish-dataset",
-      "artifact": "publish-dataset",
-      "kind": "step:publish-dataset",
-      "state": "STUCK_AFTER_SKIPS",
-      "failureClass": "POLICY_SKIP_STUCK",
-      "runner": null,
-      "cause": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "firstFailureAt": "2026-11-28T22:36:25.496Z",
-      "lastObservedAt": "2026-11-29T17:00:44.784Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "sameCauseRun": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "policySkips": 2
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of this play that ends done.",
-      "closedBy": null,
-      "escalation": null,
-      "lastTryAt": "2026-11-29T17:00:44.784Z",
-      "hb062": "blocks: no step of this play ended done within 48 h of the first skip",
-      "cause_code": "policy-skip-stuck",
-      "cause_class": "defect",
-      "cause_line": "Policy skips went on for 48 hours with no step of the play ending done."
     }
   ],
-  "policySkips": [
-    {
-      "repair": "rp-547-s-publish-dataset",
-      "play": "publish-dataset",
-      "at": "2026-11-28T22:36:25.496Z",
-      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "filter": "hb043:topic"
-    },
-    {
-      "repair": "rp-547-s-publish-dataset",
-      "play": "publish-dataset",
-      "at": "2026-11-29T17:00:44.784Z",
-      "reason": "it was about HivemindOS's own issues or self-tests, not something people outside need",
-      "filter": "hb043:topic"
-    }
-  ],
-  "notices": [],
   "watchdog": {
     "at": "2026-12-30T00:10:04.724Z",
     "version": "watchdog-v1",
@@ -1616,9 +1565,7 @@
       "no-tab-lint"
     ],
     "states": {
-      "selfTestPassed": [
-        "opp-547-1351"
-      ],
+      "selfTestPassed": [],
       "noRows": [
         "bullet-style-lint",
         "code-fence-language-lint",
@@ -1630,7 +1577,9 @@
         "no-tab-lint"
       ],
       "failedReadBack": [],
-      "verifiedPublished": []
+      "verifiedPublished": [
+        "opp-547-1351"
+      ]
     },
     "rejectedPlans": 0
   },
@@ -1720,11 +1669,6 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-s-publish-dataset",
-        "cause_code": "policy-skip-stuck",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
