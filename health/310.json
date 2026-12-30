@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-30T04:10:56.026Z",
+  "at": "2026-12-30T06:00:19.792Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -1202,7 +1202,7 @@
       "firstFailureAt": "2026-12-29T20:03:23.000Z",
       "lastObservedAt": "2026-12-29T20:03:23.000Z",
       "counters": {
-        "observations": 30,
+        "observations": 36,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1224,7 +1224,7 @@
         "id": "f6c009f0e",
         "check": "assertionerror",
         "field": null,
-        "seen": 30
+        "seen": 36
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1243,7 +1243,7 @@
       "firstFailureAt": "2026-12-30T00:33:35.608Z",
       "lastObservedAt": "2026-12-30T00:33:35.608Z",
       "counters": {
-        "observations": 15,
+        "observations": 21,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1335,35 +1335,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-29T06:00:24.119Z",
-    "files": 1210,
-    "bytes": 3894861,
-    "code_files": 93,
-    "code_test_files": 36,
-    "code_bytes": 623992,
-    "docs_files": 466,
-    "logs_data_files": 644,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0769,
-    "code_nonmedia_byte_share": 0.1602,
-    "tools": 34,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-28: red · build + live ship 6%, under 50% · 82 commits",
+    "line": "Focus 2026-12-29: red · build + live ship 32%, under 50% · 94 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-22",
-        "verdict": "RED",
-        "commits": 115,
-        "buildShip": 0.3565217391304348
-      },
       {
         "day": "2026-12-23",
         "verdict": "RED",
@@ -1399,7 +1374,34 @@
         "verdict": "RED",
         "commits": 82,
         "buildShip": 0.06097560975609756
+      },
+      {
+        "day": "2026-12-29",
+        "verdict": "RED",
+        "commits": 94,
+        "buildShip": 0.3191489361702128
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $2.80 known, 43 with no cost read.",
+    "noop": "No-op steps 17, 16665 tokens."
+  },
+  "repo": {
+    "at": "2026-12-30T06:00:24.099Z",
+    "files": 1238,
+    "bytes": 3952677,
+    "code_files": 95,
+    "code_test_files": 37,
+    "code_bytes": 629061,
+    "docs_files": 478,
+    "logs_data_files": 658,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0767,
+    "code_nonmedia_byte_share": 0.1591,
+    "tools": 35,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
