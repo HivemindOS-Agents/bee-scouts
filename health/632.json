@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-30T06:00:19.792Z",
+  "at": "2026-12-30T12:20:13.795Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -1606,7 +1606,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1889,
+        "observations": 1912,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1660,7 +1660,7 @@
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
       "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 53,
+        "observations": 76,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1682,7 +1682,7 @@
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 53
+        "seen": 76
       },
       "reopenOn": null,
       "cause_code": "test-edit-green",
@@ -1764,7 +1764,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-30T04:22:33.702Z",
+  "computersAt": "2026-12-30T10:36:50.483Z",
   "rateLimits": {
     "day": "2026-12-30",
     "hosts": [
@@ -1774,6 +1774,28 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-30T06:00:22.912Z",
+    "files": 3641,
+    "bytes": 18118934,
+    "code_files": 239,
+    "code_test_files": 99,
+    "code_bytes": 1317721,
+    "docs_files": 1855,
+    "logs_data_files": 1477,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 16,
+    "code_file_share": 0.0656,
+    "code_nonmedia_byte_share": 0.1123,
+    "tools": 95,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1822,36 +1844,11 @@
         "commits": 86,
         "buildShip": 0.45348837209302323
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.53 known, 20 with no cost read.",
-    "noop": "No-op steps 5, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-30T06:00:22.912Z",
-    "files": 3641,
-    "bytes": 18118934,
-    "code_files": 239,
-    "code_test_files": 99,
-    "code_bytes": 1317721,
-    "docs_files": 1855,
-    "logs_data_files": 1477,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 16,
-    "code_file_share": 0.0656,
-    "code_nonmedia_byte_share": 0.1123,
-    "tools": 95,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked",
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
     "tools": [],
     "passed": [
-      "bracket-balance-632",
       "csv-flow-cases-632",
       "flow-seq-lint",
       "frontmatter-flow-guard",
@@ -1862,6 +1859,10 @@
       "tsv-flow-cases-632"
     ],
     "held": [
+      {
+        "tool": "jsonl-flow-cases-632",
+        "reason": "self-test pending"
+      },
       {
         "tool": "tsv-flow-cases-632",
         "reason": "no rows"
@@ -1905,10 +1906,6 @@
       {
         "tool": "todo-scan-632",
         "reason": "no rows"
-      },
-      {
-        "tool": "bracket-balance-632",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1919,13 +1916,11 @@
       "flow-seq-lint",
       "frontmatter-lint",
       "mt-frontmatter-lint",
-      "todo-scan-632",
-      "bracket-balance-632"
+      "todo-scan-632"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
-        "bracket-balance-632",
         "csv-flow-cases-632",
         "flow-seq-lint",
         "frontmatter-flow-guard",
@@ -1951,16 +1946,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-27",
-        "eligible": true,
-        "why": null,
-        "state": "due",
-        "tool": null,
-        "reason": null,
-        "commit": null,
-        "at": 1798396994548
-      },
-      {
         "day": "2026-12-28",
         "eligible": true,
         "why": null,
@@ -1979,6 +1964,16 @@
         "reason": null,
         "commit": null,
         "at": 1798556657578
+      },
+      {
+        "day": "2026-12-30",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798632187555
       }
     ]
   },
