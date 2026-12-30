@@ -1,13 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-30T06:00:19.792Z",
+  "at": "2026-12-30T06:21:26.100Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
-    "11 of its steps failed in the last 24 hours (LESSONS.md)"
+    "rp-411-s-publish-dataset",
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 11,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -260,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2121,
+        "observations": 2124,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1096,7 +1097,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-30T00:07:15.838Z",
       "counters": {
-        "observations": 15488,
+        "observations": 15499,
         "failedAttempts": 40,
         "consecutive": 40,
         "sameCause": 1,
@@ -1321,7 +1322,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-29T21:33:17.987Z",
       "counters": {
-        "observations": 533,
+        "observations": 539,
         "failedAttempts": 8,
         "consecutive": 2,
         "sameCause": 1,
@@ -1360,20 +1361,20 @@
       "id": "rp-411-s-publish-dataset",
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
+      "state": "REGRESSED",
+      "failureClass": "MISSING_INPUT",
       "runner": null,
-      "cause": "Dataset was not published; the upload failed dataset-card lint and nothing was uploaded.",
+      "cause": "Dataset card lint failed over a link to missing file 'url', so nothing was uploaded, published, or read back.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
-      "lastObservedAt": "2026-12-30T05:15:57.943Z",
+      "lastObservedAt": "2026-12-30T06:20:08.351Z",
       "counters": {
-        "observations": 101,
-        "failedAttempts": 2,
-        "consecutive": 0,
+        "observations": 103,
+        "failedAttempts": 3,
+        "consecutive": 1,
         "sameCause": 1,
         "acknowledgedFailed": 0,
-        "recurrences": 0,
+        "recurrences": 1,
         "sameCauseRun": 1
       },
       "delivery": {
@@ -1381,20 +1382,17 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a publish-dataset step ended done (own-dataset-20261230T051452Z); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-411/blob/main/work/own-dataset-20261230T051452Z.judgement.json)",
+      "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-30T05:15:57.943Z",
+      "lastTryAt": "2026-12-30T06:20:08.351Z",
       "receiver": null,
       "suspended": null,
-      "resolvedIn": "own-dataset-20261230T051452Z@steps-2026-11-30",
-      "closedAt": "2026-12-30T05:15:57.943Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/hivepunk-411/blob/main/work/own-dataset-20261230T051452Z.judgement.json",
-        "ranAt": "2026-12-30T05:15:57.943Z",
-        "judgeId": "own-dataset-20261230T051452Z"
+      "regressed": {
+        "at": "2026-12-30T06:20:08.351Z",
+        "input": "steps-2026-11-30",
+        "was": "own-dataset-20261230T051452Z@steps-2026-11-30"
       },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
+      "recurredAt": "2026-12-30T06:20:08.351Z",
       "reopenOn": null,
       "cause_code": "step-failed",
       "cause_class": "defect",
@@ -1469,6 +1467,25 @@
   },
   "computers": [],
   "computersAt": "2026-12-30T00:39:54.542Z",
+  "repo": {
+    "at": "2026-12-30T06:00:22.636Z",
+    "files": 1404,
+    "bytes": 4322693,
+    "code_files": 112,
+    "code_test_files": 44,
+    "code_bytes": 620454,
+    "docs_files": 562,
+    "logs_data_files": 724,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0798,
+    "code_nonmedia_byte_share": 0.1435,
+    "tools": 44,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-29: red · build + live ship 46%, under 50% · 114 commits · run-mix: 1 paid run changed only bookkeeping",
     "flagged": true,
@@ -1515,27 +1532,6 @@
         "commits": 114,
         "buildShip": 0.45614035087719296
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $5.51 known, 23 with no cost read.",
-    "noop": "No-op steps 4, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-30T06:00:22.636Z",
-    "files": 1404,
-    "bytes": 4322693,
-    "code_files": 112,
-    "code_test_files": 44,
-    "code_bytes": 620454,
-    "docs_files": 562,
-    "logs_data_files": 724,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0798,
-    "code_nonmedia_byte_share": 0.1435,
-    "tools": 44,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1719,6 +1715,11 @@
         "id": "rp-411-s-research",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-411-s-publish-dataset",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
