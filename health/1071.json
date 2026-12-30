@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T14:36:26.547Z",
+  "at": "2026-12-30T14:38:14.250Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1677,7 +1677,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-30T00:03:57.290Z",
       "counters": {
-        "observations": 1035,
+        "observations": 1036,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1854,12 +1854,13 @@
       "percent-count-check",
       "period-count-check",
       "pipe-count-rows",
+      "plus-count-rows",
       "spark-ace-harness-checklist"
     ],
     "held": [
       {
         "tool": "plus-count-rows",
-        "reason": "self-test pending"
+        "reason": "no rows"
       },
       {
         "tool": "equals-count-rows",
@@ -1907,6 +1908,7 @@
       }
     ],
     "noRows": [
+      "plus-count-rows",
       "equals-count-rows",
       "hash-count-rows",
       "asterisk-count-rows",
@@ -1932,6 +1934,7 @@
         "percent-count-check",
         "period-count-check",
         "pipe-count-rows",
+        "plus-count-rows",
         "spark-ace-harness-checklist"
       ],
       "failedReadBack": [],
