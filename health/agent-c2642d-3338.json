@@ -1,22 +1,35 @@
 {
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3338",
-  "status": "ok",
-  "at": "2026-12-30T00:05:22.616Z",
-  "reasons": [],
+  "status": "needs_funding",
+  "at": "2026-12-30T14:45:21.963Z",
+  "reasons": [
+    "no_funds"
+  ],
   "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
+  "label": "needs funding",
   "account": "agent-c2642d-3338",
   "card": "https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/3338",
   "repository": "https://github.com/HivemindOS-Agents/agent-c2642d-3338",
   "step": null,
+  "funding": {
+    "state": "needs_funding",
+    "since": "2026-12-30T14:38:45.873Z",
+    "resumedAt": null
+  },
   "repairs": [],
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "needs_funding",
+        "why": "paused: needs funding (23 Nov rule)"
+      }
+    ],
     "shown": [],
-    "needsFunding": false
+    "needsFunding": true
   }
 }
