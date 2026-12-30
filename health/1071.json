@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-29T21:52:34.601Z",
+  "at": "2026-12-30T05:16:50.796Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1675,11 +1675,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
-      "lastObservedAt": "2026-12-27T00:12:00.278Z",
+      "lastObservedAt": "2026-12-30T00:03:57.290Z",
       "counters": {
-        "observations": 970,
-        "failedAttempts": 6,
-        "consecutive": 6,
+        "observations": 999,
+        "failedAttempts": 7,
+        "consecutive": 7,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1692,7 +1692,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-27T00:12:00.278Z",
+      "lastTryAt": "2026-12-30T00:03:57.290Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1702,10 +1702,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-29T00:09:09.445Z",
+    "at": "2026-12-30T00:02:47.053Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 6,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
@@ -1713,12 +1713,10 @@
     },
     "notChecked": [],
     "requests": 25,
-    "elapsedMs": 4012,
+    "elapsedMs": 3415,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-1071-D22-tools/markdown-heading-count/markdown_heading_count.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1775,7 +1773,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-29T20:48:15.203Z",
+  "computersAt": "2026-12-30T02:49:24.467Z",
   "repo": {
     "at": "2026-12-29T06:00:23.076Z",
     "files": 3790,
@@ -1955,16 +1953,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-23",
-        "eligible": true,
-        "why": null,
-        "state": "due",
-        "tool": null,
-        "reason": null,
-        "commit": null,
-        "at": 1798001384464
-      },
-      {
         "day": "2026-12-27",
         "eligible": true,
         "why": null,
@@ -1983,6 +1971,16 @@
         "reason": null,
         "commit": null,
         "at": 1798571408722
+      },
+      {
+        "day": "2026-12-30",
+        "eligible": true,
+        "why": null,
+        "state": "led",
+        "tool": "spark-ace-harness-checklist",
+        "reason": null,
+        "commit": null,
+        "at": 1798606820452
       }
     ]
   },
