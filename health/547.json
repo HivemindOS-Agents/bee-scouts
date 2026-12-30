@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-30T01:21:07.529Z",
+  "at": "2026-12-30T01:55:58.742Z",
   "step": null,
   "reasons": [
     "rp-547-s-publish-dataset",
@@ -305,7 +305,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-30T00:30:10.906Z",
       "counters": {
-        "observations": 1516,
+        "observations": 1518,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -1324,7 +1324,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 877,
+        "observations": 879,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1346,7 +1346,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 285
+        "seen": 287
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1553,11 +1553,14 @@
       "empty-line-run-lint",
       "env-duplicate-key-lint",
       "heading-space-lint",
-      "max-line-length-lint",
       "mon-petit-placement-connector-check",
       "no-tab-lint"
     ],
     "held": [
+      {
+        "tool": "opp-547-1351",
+        "reason": "self-test pending"
+      },
       {
         "tool": "empty-line-run-lint",
         "reason": "no rows"
@@ -1601,10 +1604,6 @@
       {
         "tool": "word-frequency-count",
         "reason": "repair or review open"
-      },
-      {
-        "tool": "max-line-length-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1615,8 +1614,7 @@
       "code-fence-language-lint",
       "heading-space-lint",
       "bullet-style-lint",
-      "no-tab-lint",
-      "max-line-length-lint"
+      "no-tab-lint"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1627,7 +1625,6 @@
         "empty-line-run-lint",
         "env-duplicate-key-lint",
         "heading-space-lint",
-        "max-line-length-lint",
         "mon-petit-placement-connector-check",
         "no-tab-lint"
       ],
@@ -1647,16 +1644,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-27",
-        "eligible": false,
-        "why": "paused",
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/final-newline-lint/",
-        "commit": null,
-        "at": 1798409259901
-      },
-      {
         "day": "2026-12-28",
         "eligible": false,
         "why": "paused",
@@ -1675,6 +1662,16 @@
         "reason": null,
         "commit": null,
         "at": 1798582102225
+      },
+      {
+        "day": "2026-12-30",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798594704925
       }
     ]
   },
