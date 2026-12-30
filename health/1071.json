@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T20:07:06.949Z",
+  "at": "2026-12-30T20:26:50.057Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 6,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1705,6 +1705,41 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-1071-s-research",
+      "artifact": "research",
+      "kind": "step:research",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
+      "runner": null,
+      "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
+      "causeOf": "provider",
+      "firstFailureAt": "2026-12-30T20:25:24.413Z",
+      "lastObservedAt": "2026-12-30T20:25:24.413Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-30T20:25:24.413Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     }
   ],
   "watchdog": {
@@ -1780,6 +1815,17 @@
     }
   ],
   "computersAt": "2026-12-30T14:58:01.866Z",
+  "rateLimits": {
+    "day": "2026-12-30",
+    "hosts": [
+      {
+        "host": "huggingface.co",
+        "today": 6,
+        "week": 6,
+        "rising": true
+      }
+    ]
+  },
   "repo": {
     "at": "2026-12-30T06:00:22.610Z",
     "files": 3825,
@@ -2052,6 +2098,11 @@
       },
       {
         "id": "rp-1071-s-propose",
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-s-research",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
