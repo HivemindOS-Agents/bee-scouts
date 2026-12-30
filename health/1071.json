@@ -1,10 +1,18 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T18:57:17.782Z",
-  "step": null,
+  "at": "2026-12-30T19:14:11.215Z",
+  "step": {
+    "id": "hl-1071-t-e0fefafd",
+    "kind": "selfTest",
+    "tool": "percent-count-rows",
+    "play": "build",
+    "action": "Make the self-test of tools/percent-count-rows/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-30T19:14:11.215Z"
+  },
   "reasons": [
     "rp-1071-t-mass-rows",
+    "rp-1071-t-percent-count-rows",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -1699,6 +1707,47 @@
       "cause_code": "step-failed",
       "cause_class": "defect",
       "cause_line": "A step of this play failed."
+    },
+    {
+      "id": "rp-1071-t-percent-count-rows",
+      "artifact": "percent-count-rows",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "test_inline_string_samples (__main__.PercentCountRowsTest.test_inline_string_samples) ... FAIL",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-30T18:41:51.000Z",
+      "lastObservedAt": "2026-12-30T18:41:51.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-30T18:41:51.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fc2e81d78",
+        "check": "test_inline_string_samples (__main__.percentcountrowstest.test_inline_string_sam",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1853,13 +1902,16 @@
       "markdown-heading-count",
       "pipe-count-rows",
       "plus-count-rows",
-      "semicolon-count-rows",
-      "spark-ace-harness-checklist"
+      "semicolon-count-rows"
     ],
     "held": [
       {
-        "tool": "percent-count-rows",
+        "tool": "at-count-rows",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "percent-count-rows",
+        "reason": "self-test failed"
       },
       {
         "tool": "ampersand-count-rows",
@@ -1900,10 +1952,6 @@
       {
         "tool": "markdown-heading-count",
         "reason": "no rows"
-      },
-      {
-        "tool": "spark-ace-harness-checklist",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1916,8 +1964,7 @@
       "hash-count-rows",
       "asterisk-count-rows",
       "pipe-count-rows",
-      "markdown-heading-count",
-      "spark-ace-harness-checklist"
+      "markdown-heading-count"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1931,8 +1978,7 @@
         "markdown-heading-count",
         "pipe-count-rows",
         "plus-count-rows",
-        "semicolon-count-rows",
-        "spark-ace-harness-checklist"
+        "semicolon-count-rows"
       ],
       "failedReadBack": [],
       "verifiedPublished": []
@@ -1977,7 +2023,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798656064492
+        "at": 1798657071619
       }
     ]
   },
@@ -2045,6 +2091,11 @@
         "id": "rp-1071-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-t-percent-count-rows",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
