@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "paused",
-  "at": "2026-12-30T00:34:20.465Z",
+  "at": "2026-12-30T06:00:19.792Z",
   "step": {
     "id": "hl-864-t-3ac2b3c0",
     "kind": "selfTest",
@@ -72,7 +72,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-30T00:06:34.139Z",
       "counters": {
-        "observations": 7978,
+        "observations": 8146,
         "failedAttempts": 40,
         "consecutive": 40,
         "sameCause": 1,
@@ -212,7 +212,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 2295,
+        "observations": 2323,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1129,7 +1129,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 2542,
+        "observations": 2626,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1176,7 +1176,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-29T07:07:23.196Z",
       "counters": {
-        "observations": 242,
+        "observations": 298,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1223,7 +1223,7 @@
       "firstFailureAt": "2026-12-29T17:16:01.000Z",
       "lastObservedAt": "2026-12-29T17:16:01.000Z",
       "counters": {
-        "observations": 35,
+        "observations": 63,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1245,7 +1245,7 @@
         "id": "f95c70b3a",
         "check": "fail",
         "field": null,
-        "seen": 35
+        "seen": 63
       },
       "reopenOn": null,
       "cause_code": "selftest-turned-down",
@@ -1262,9 +1262,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-dataset-validate is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), 2 days ago · fresh until 2027-01-03 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-29T21:21:05.853Z",
-      "lastObservedAt": "2026-12-29T21:21:05.853Z",
+      "lastObservedAt": "2026-12-30T03:28:40.138Z",
       "counters": {
-        "observations": 18,
+        "observations": 46,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1356,36 +1356,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-29T21:32:54.304Z",
-  "repo": {
-    "at": "2026-12-29T06:00:22.884Z",
-    "files": 1226,
-    "bytes": 4001119,
-    "code_files": 79,
-    "code_test_files": 28,
-    "code_bytes": 527884,
-    "docs_files": 449,
-    "logs_data_files": 691,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0644,
-    "code_nonmedia_byte_share": 0.1319,
-    "tools": 28,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
+  "computersAt": "2026-12-30T03:40:15.519Z",
   "focus": {
-    "line": "Focus 2026-12-28: red · build + live ship 4%, under 50% · 56 commits",
+    "line": "Focus 2026-12-29: red · build + live ship 37%, under 50% · 93 commits · SF-9: 1 commits outside the step folder",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-22",
-        "verdict": "RED",
-        "commits": 115,
-        "buildShip": 0.4260869565217391
-      },
       {
         "day": "2026-12-23",
         "verdict": "RED",
@@ -1421,7 +1396,35 @@
         "verdict": "RED",
         "commits": 56,
         "buildShip": 0.03571428571428571
+      },
+      {
+        "day": "2026-12-29",
+        "verdict": "RED",
+        "commits": 93,
+        "buildShip": 0.3655913978494624,
+        "offFolder": 1
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $6.55 known, 36 with no cost read.",
+    "noop": "No-op steps 11, 2971 tokens."
+  },
+  "repo": {
+    "at": "2026-12-30T06:00:22.457Z",
+    "files": 1241,
+    "bytes": 4023855,
+    "code_files": 79,
+    "code_test_files": 28,
+    "code_bytes": 527849,
+    "docs_files": 456,
+    "logs_data_files": 699,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0637,
+    "code_nonmedia_byte_share": 0.1312,
+    "tools": 28,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
