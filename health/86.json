@@ -1,7 +1,7 @@
 {
   "agent": "86",
   "status": "needs_funding",
-  "at": "2026-12-29T06:00:20.340Z",
+  "at": "2026-12-30T06:00:19.792Z",
   "step": null,
   "reasons": [
     "no_funds"
@@ -1427,7 +1427,7 @@
     "state": "needs_funding",
     "label": "paused: needs funding",
     "since": "2026-12-26T10:11:21.613Z",
-    "balance": 857482,
+    "balance": 6754,
     "smallestQuote": 110000,
     "heldPlays": [
       "publish-dataset",
@@ -1442,15 +1442,9 @@
   "computers": [],
   "computersAt": "2026-12-26T06:05:00.245Z",
   "focus": {
-    "line": "Focus 2026-12-28: green · paused profile: 1 commits, repairs only · 1 commit",
+    "line": "Focus 2026-12-29: green · paused profile: 5 commits, repairs only · 5 commits",
     "flagged": false,
     "days": [
-      {
-        "day": "2026-12-22",
-        "verdict": "RED",
-        "commits": 284,
-        "buildShip": 0.4295774647887324
-      },
       {
         "day": "2026-12-23",
         "verdict": "RED",
@@ -1486,30 +1480,37 @@
         "verdict": "GREEN",
         "commits": 1,
         "buildShip": null
+      },
+      {
+        "day": "2026-12-29",
+        "verdict": "GREEN",
+        "commits": 5,
+        "buildShip": null
       }
     ],
-    "cost": "Last 7 days: 50 steps, $0.13 known, 46 with no cost read.",
-    "noop": "No-op steps 20, 0 tokens."
+    "cost": "Last 7 days: 29 steps, $0.09 known, 26 with no cost read.",
+    "noop": "No-op steps 19, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-29T06:00:22.510Z",
-    "files": 1444,
-    "bytes": 5610562,
+    "at": "2026-12-30T06:00:22.365Z",
+    "files": 1447,
+    "bytes": 5611628,
     "code_files": 117,
     "code_test_files": 51,
     "code_bytes": 624224,
     "docs_files": 662,
-    "logs_data_files": 645,
+    "logs_data_files": 648,
     "media_files": 14,
     "media_bytes": 1409600,
     "other_files": 6,
-    "code_file_share": 0.081,
+    "code_file_share": 0.0809,
     "code_nonmedia_byte_share": 0.1486,
     "tools": 50,
     "problems": []
   },
   "publishable": {
-    "tools": [
+    "tools": [],
+    "passed": [
       "env-check",
       "hex-check",
       "ini-check",
@@ -1522,6 +1523,87 @@
       "utf8-check",
       "xml-check"
     ],
+    "held": [
+      {
+        "tool": "hex-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "semver-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "slug-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "tsv-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "env-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "ini-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "xml-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "csv-check",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "toml-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "json-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "utf8-check",
+        "reason": "no rows"
+      },
+      {
+        "tool": "jsonl-check",
+        "reason": "no rows"
+      }
+    ],
+    "noRows": [
+      "hex-check",
+      "semver-check",
+      "slug-check",
+      "tsv-check",
+      "env-check",
+      "ini-check",
+      "xml-check",
+      "toml-check",
+      "json-check",
+      "utf8-check",
+      "jsonl-check"
+    ],
+    "states": {
+      "selfTestPassed": [],
+      "noRows": [
+        "env-check",
+        "hex-check",
+        "ini-check",
+        "json-check",
+        "jsonl-check",
+        "semver-check",
+        "slug-check",
+        "toml-check",
+        "tsv-check",
+        "utf8-check",
+        "xml-check"
+      ],
+      "failedReadBack": [],
+      "verifiedPublished": []
+    },
     "rejectedPlans": 0
   },
   "checkedServices": {
