@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T06:00:19.792Z",
+  "at": "2026-12-30T07:26:38.938Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1677,7 +1677,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-30T00:03:57.290Z",
       "counters": {
-        "observations": 1001,
+        "observations": 1007,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1774,6 +1774,25 @@
     }
   ],
   "computersAt": "2026-12-30T02:49:24.467Z",
+  "repo": {
+    "at": "2026-12-30T06:00:22.610Z",
+    "files": 3825,
+    "bytes": 14425645,
+    "code_files": 361,
+    "code_test_files": 168,
+    "code_bytes": 1782263,
+    "docs_files": 1934,
+    "logs_data_files": 1491,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0944,
+    "code_nonmedia_byte_share": 0.1555,
+    "tools": 161,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-29: red · build + live ship 43%, under 50% · 96 commits",
     "flagged": true,
@@ -1820,27 +1839,6 @@
         "commits": 96,
         "buildShip": 0.4270833333333333
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.73 known, 36 with no cost read.",
-    "noop": "No-op steps 20, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-30T06:00:22.610Z",
-    "files": 3825,
-    "bytes": 14425645,
-    "code_files": 361,
-    "code_test_files": 168,
-    "code_bytes": 1782263,
-    "docs_files": 1934,
-    "logs_data_files": 1491,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0944,
-    "code_nonmedia_byte_share": 0.1555,
-    "tools": 161,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1856,10 +1854,13 @@
       "percent-count-check",
       "period-count-check",
       "semicolon-count-check",
-      "sentence-count-check",
       "spark-ace-harness-checklist"
     ],
     "held": [
+      {
+        "tool": "pipe-count-rows",
+        "reason": "self-test pending"
+      },
       {
         "tool": "markdown-heading-count",
         "reason": "no rows"
@@ -1903,10 +1904,6 @@
       {
         "tool": "paragraph-count-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "sentence-count-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1920,8 +1917,7 @@
       "colon-count-check",
       "semicolon-count-check",
       "comma-count-check",
-      "paragraph-count-check",
-      "sentence-count-check"
+      "paragraph-count-check"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1936,7 +1932,6 @@
         "percent-count-check",
         "period-count-check",
         "semicolon-count-check",
-        "sentence-count-check",
         "spark-ace-harness-checklist"
       ],
       "failedReadBack": [],
@@ -1982,7 +1977,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798606820452
+        "at": 1798614606085
       }
     ]
   },
