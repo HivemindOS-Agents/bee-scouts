@@ -1,7 +1,7 @@
 {
   "agent": "667",
   "status": "needs_funding",
-  "at": "2026-12-29T06:00:20.340Z",
+  "at": "2026-12-30T06:00:19.792Z",
   "step": null,
   "reasons": [
     "no_funds"
@@ -501,15 +501,9 @@
   "computers": [],
   "computersAt": "2026-12-27T00:00:44.666Z",
   "focus": {
-    "line": "Focus 2026-12-28: green · paused profile: 1 commits, repairs only · 1 commit",
+    "line": "Focus 2026-12-29: green · paused profile: 1 commits, repairs only · 1 commit",
     "flagged": false,
     "days": [
-      {
-        "day": "2026-12-22",
-        "verdict": "RED",
-        "commits": 83,
-        "buildShip": 0.42168674698795183
-      },
       {
         "day": "2026-12-23",
         "verdict": "RED",
@@ -545,13 +539,19 @@
         "verdict": "GREEN",
         "commits": 1,
         "buildShip": null
+      },
+      {
+        "day": "2026-12-29",
+        "verdict": "GREEN",
+        "commits": 1,
+        "buildShip": null
       }
     ],
-    "cost": "Last 7 days: 60 steps, $0.22 known, 54 with no cost read.",
-    "noop": "No-op steps 26, 0 tokens."
+    "cost": "Last 7 days: 57 steps, $0.22 known, 51 with no cost read.",
+    "noop": "No-op steps 24, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-29T06:00:22.514Z",
+    "at": "2026-12-30T06:00:22.135Z",
     "files": 785,
     "bytes": 2620565,
     "code_files": 21,
@@ -568,7 +568,8 @@
     "problems": []
   },
   "publishable": {
-    "tools": [
+    "tools": [],
+    "passed": [
       "card",
       "cardkeys",
       "kyber-poseidon-troy",
@@ -576,6 +577,55 @@
       "parquet-close-check",
       "yaml-keys-validator"
     ],
+    "held": [
+      {
+        "tool": "hf-mcp-readiness-checker",
+        "reason": "repair or review open"
+      },
+      {
+        "tool": "yaml-keys-validator",
+        "reason": "no rows"
+      },
+      {
+        "tool": "card",
+        "reason": "no rows"
+      },
+      {
+        "tool": "cardkeys",
+        "reason": "unverified rows"
+      },
+      {
+        "tool": "kyber-poseidon-troy",
+        "reason": "no rows"
+      },
+      {
+        "tool": "lifecycle-hooks-2057",
+        "reason": "no rows"
+      },
+      {
+        "tool": "parquet-close-check",
+        "reason": "no rows"
+      }
+    ],
+    "noRows": [
+      "yaml-keys-validator",
+      "card",
+      "kyber-poseidon-troy",
+      "lifecycle-hooks-2057",
+      "parquet-close-check"
+    ],
+    "states": {
+      "selfTestPassed": [],
+      "noRows": [
+        "card",
+        "kyber-poseidon-troy",
+        "lifecycle-hooks-2057",
+        "parquet-close-check",
+        "yaml-keys-validator"
+      ],
+      "failedReadBack": [],
+      "verifiedPublished": []
+    },
     "rejectedPlans": 0
   },
   "checkedServices": {
