@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T11:17:40.583Z",
+  "at": "2026-12-30T11:34:54.741Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1677,7 +1677,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-30T00:03:57.290Z",
       "counters": {
-        "observations": 1023,
+        "observations": 1024,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1844,8 +1844,8 @@
   "publishable": {
     "tools": [],
     "passed": [
+      "asterisk-count-rows",
       "colon-count-check",
-      "comma-count-check",
       "exclamation-count-check",
       "hyphen-count-check",
       "markdown-heading-count",
@@ -1858,8 +1858,12 @@
     ],
     "held": [
       {
-        "tool": "asterisk-count-rows",
+        "tool": "hash-count-rows",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "asterisk-count-rows",
+        "reason": "no rows"
       },
       {
         "tool": "pipe-count-rows",
@@ -1900,13 +1904,10 @@
       {
         "tool": "semicolon-count-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "comma-count-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "asterisk-count-rows",
       "pipe-count-rows",
       "markdown-heading-count",
       "spark-ace-harness-checklist",
@@ -1916,14 +1917,13 @@
       "hyphen-count-check",
       "period-count-check",
       "colon-count-check",
-      "semicolon-count-check",
-      "comma-count-check"
+      "semicolon-count-check"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
+        "asterisk-count-rows",
         "colon-count-check",
-        "comma-count-check",
         "exclamation-count-check",
         "hyphen-count-check",
         "markdown-heading-count",
@@ -1977,7 +1977,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798628485350
+        "at": 1798629509761
       }
     ]
   },
