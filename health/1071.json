@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T11:51:52.000Z",
+  "at": "2026-12-30T12:57:20.367Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "9 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 9,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1677,7 +1677,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-30T00:03:57.290Z",
       "counters": {
-        "observations": 1025,
+        "observations": 1029,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1854,10 +1854,13 @@
       "percent-count-check",
       "period-count-check",
       "pipe-count-rows",
-      "semicolon-count-check",
       "spark-ace-harness-checklist"
     ],
     "held": [
+      {
+        "tool": "equals-count-rows",
+        "reason": "self-test pending"
+      },
       {
         "tool": "hash-count-rows",
         "reason": "no rows"
@@ -1901,10 +1904,6 @@
       {
         "tool": "colon-count-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "semicolon-count-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1918,8 +1917,7 @@
       "exclamation-count-check",
       "hyphen-count-check",
       "period-count-check",
-      "colon-count-check",
-      "semicolon-count-check"
+      "colon-count-check"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1934,7 +1932,6 @@
         "percent-count-check",
         "period-count-check",
         "pipe-count-rows",
-        "semicolon-count-check",
         "spark-ace-harness-checklist"
       ],
       "failedReadBack": [],
@@ -1980,7 +1977,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798630536484
+        "at": 1798634463185
       }
     ]
   },
