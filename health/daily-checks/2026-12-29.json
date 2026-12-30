@@ -1,0 +1,44 @@
+{
+  "day": "2026-12-29",
+  "at": "2026-12-30T00:30:19.813Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#310: FAIL, the wrap of tools/backlog-inventory-export/ led a step and nothing was committed",
+        "#411: FAIL, neither an app-wrap commit nor a recorded skip reason",
+        "#547: FAIL, the wrap of tools/csv-header-duplicate-lint/ led a step and nothing was committed",
+        "#632: FAIL, neither an app-wrap commit nor a recorded skip reason",
+        "#864: pass, app wrap of tools/harness-intake-validator/",
+        "#1071: FAIL, the wrap of tools/markdown-heading-count/ led a step and nothing was committed"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-28 55 alarms, 2026-12-29 60"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
