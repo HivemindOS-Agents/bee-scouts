@@ -1,14 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-30T06:21:26.100Z",
+  "at": "2026-12-30T15:14:03.819Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
     "rp-411-s-publish-dataset",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "9 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 9,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -261,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2124,
+        "observations": 2176,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1097,7 +1097,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-30T00:07:15.838Z",
       "counters": {
-        "observations": 15499,
+        "observations": 15655,
         "failedAttempts": 40,
         "consecutive": 40,
         "sameCause": 1,
@@ -1322,7 +1322,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-29T21:33:17.987Z",
       "counters": {
-        "observations": 539,
+        "observations": 643,
         "failedAttempts": 8,
         "consecutive": 2,
         "sameCause": 1,
@@ -1369,7 +1369,7 @@
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
       "lastObservedAt": "2026-12-30T06:20:08.351Z",
       "counters": {
-        "observations": 103,
+        "observations": 259,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1466,7 +1466,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-30T00:39:54.542Z",
+  "computersAt": "2026-12-30T12:46:03.657Z",
   "repo": {
     "at": "2026-12-30T06:00:22.636Z",
     "files": 1404,
@@ -1548,10 +1548,13 @@
       "markdown-duplicate-heading-check",
       "markdown-tab-indent-check",
       "markdown-trailing-newline-check",
-      "md-inline-links",
       "opp-411-151"
     ],
     "held": [
+      {
+        "tool": "csv-row-length-check",
+        "reason": "self-test pending"
+      },
       {
         "tool": "heading-skip-check",
         "reason": "no rows"
@@ -1587,10 +1590,6 @@
       {
         "tool": "aither-fusion-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "md-inline-links",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1600,8 +1599,7 @@
       "markdown-trailing-newline-check",
       "markdown-duplicate-heading-check",
       "frontmatter-unclosed-check",
-      "aither-fusion-check",
-      "md-inline-links"
+      "aither-fusion-check"
     ],
     "states": {
       "selfTestPassed": [
@@ -1614,8 +1612,7 @@
         "markdown-crlf-check",
         "markdown-duplicate-heading-check",
         "markdown-tab-indent-check",
-        "markdown-trailing-newline-check",
-        "md-inline-links"
+        "markdown-trailing-newline-check"
       ],
       "failedReadBack": [],
       "verifiedPublished": [
@@ -1662,7 +1659,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798606876021
+        "at": 1798642970688
       }
     ]
   },
