@@ -1,7 +1,7 @@
 {
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
   "status": "degraded",
-  "at": "2026-12-30T11:05:05.249Z",
+  "at": "2026-12-30T11:52:59.526Z",
   "reasons": [
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
@@ -15,7 +15,6 @@
   "publishable": {
     "tools": [],
     "passed": [
-      "agent-framework-comparison-dataset",
       "framework-contributor-audit",
       "framework-documentation-audit",
       "framework-language-audit",
@@ -29,6 +28,10 @@
       "framework-testing-audit"
     ],
     "held": [
+      {
+        "tool": "framework-version-audit",
+        "reason": "self-test pending"
+      },
       {
         "tool": "framework-stars-audit",
         "reason": "no rows"
@@ -72,10 +75,6 @@
       {
         "tool": "framework-successor-graph",
         "reason": "no rows"
-      },
-      {
-        "tool": "agent-framework-comparison-dataset",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -89,13 +88,11 @@
       "framework-license-audit",
       "framework-status-diff",
       "framework-note-indexer",
-      "framework-successor-graph",
-      "agent-framework-comparison-dataset"
+      "framework-successor-graph"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
-        "agent-framework-comparison-dataset",
         "framework-contributor-audit",
         "framework-documentation-audit",
         "framework-language-audit",
