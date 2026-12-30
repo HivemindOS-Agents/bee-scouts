@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-30T02:30:01.844Z",
+  "at": "2026-12-30T06:00:19.792Z",
   "step": null,
   "reasons": [
     "failing: final-newline-lint x7"
@@ -304,7 +304,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-30T00:30:10.906Z",
       "counters": {
-        "observations": 1520,
+        "observations": 1531,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -1323,7 +1323,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 881,
+        "observations": 895,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1345,7 +1345,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 289
+        "seen": 303
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1419,42 +1419,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-29T23:35:36.970Z",
-  "repo": {
-    "at": "2026-12-29T06:00:25.086Z",
-    "files": 3833,
-    "bytes": 18436682,
-    "code_files": 308,
-    "code_test_files": 132,
-    "code_bytes": 1459215,
-    "docs_files": 1977,
-    "logs_data_files": 1501,
-    "media_files": 38,
-    "media_bytes": 5769687,
-    "other_files": 9,
-    "code_file_share": 0.0804,
-    "code_nonmedia_byte_share": 0.1152,
-    "tools": 137,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked",
-      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
-      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
-      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
-      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
-      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
-      "tools/run-line-check/ has no self_test.py and no recorded waiver"
-    ]
-  },
+  "computersAt": "2026-12-30T05:41:50.601Z",
   "focus": {
-    "line": "Focus 2026-12-28: red · build + live ship 16%, under 50% · 25 commits · run-mix: 2 paid runs changed only bookkeeping",
+    "line": "Focus 2026-12-29: red · build + live ship 49%, under 50% · 93 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-22",
-        "verdict": "GREEN",
-        "commits": 133,
-        "buildShip": 0.5263157894736842
-      },
       {
         "day": "2026-12-23",
         "verdict": "RED",
@@ -1490,7 +1459,40 @@
         "verdict": "RED",
         "commits": 25,
         "buildShip": 0.16
+      },
+      {
+        "day": "2026-12-29",
+        "verdict": "RED",
+        "commits": 93,
+        "buildShip": 0.4946236559139785
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $0.80 known, 30 with no cost read.",
+    "noop": "No-op steps 7, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-30T06:00:23.974Z",
+    "files": 3898,
+    "bytes": 18588841,
+    "code_files": 316,
+    "code_test_files": 136,
+    "code_bytes": 1482320,
+    "docs_files": 2009,
+    "logs_data_files": 1526,
+    "media_files": 38,
+    "media_bytes": 5769687,
+    "other_files": 9,
+    "code_file_share": 0.0811,
+    "code_nonmedia_byte_share": 0.1156,
+    "tools": 141,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
+      "tools/agent-memory-lint-fixtures-csv/ has no self_test.py and no recorded waiver",
+      "tools/agent-memory-lint-verifier-pack/ has no self_test.py and no recorded waiver",
+      "tools/bee-scouts-issue-self-test-requirements/ has no self_test.py and no recorded waiver",
+      "tools/hf-dataset-card-lint-fixtures-index/ has no self_test.py and no recorded waiver",
+      "tools/publish-agent-memory-lint-fixtures-index-v2/ has no self_test.py and no recorded waiver",
+      "tools/run-line-check/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1621,7 +1623,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798594704925
+        "at": 1798598840440
       }
     ]
   },
