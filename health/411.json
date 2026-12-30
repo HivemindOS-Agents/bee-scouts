@@ -1,14 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-29T23:55:27.892Z",
+  "at": "2026-12-30T05:00:35.997Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
     "rp-411-s-publish-dataset",
-    "12 of its steps failed in the last 24 hours (LESSONS.md)"
+    "11 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 12,
+  "failures": 11,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -261,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2086,
+        "observations": 2115,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1095,11 +1095,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-29T00:03:10.184Z",
+      "lastObservedAt": "2026-12-30T00:07:15.838Z",
       "counters": {
-        "observations": 15346,
-        "failedAttempts": 39,
-        "consecutive": 39,
+        "observations": 15464,
+        "failedAttempts": 40,
+        "consecutive": 40,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1112,7 +1112,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-29T00:03:10.184Z",
+      "lastTryAt": "2026-12-30T00:07:15.838Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1322,7 +1322,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-29T21:33:17.987Z",
       "counters": {
-        "observations": 463,
+        "observations": 521,
         "failedAttempts": 8,
         "consecutive": 2,
         "sameCause": 1,
@@ -1369,7 +1369,7 @@
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
       "lastObservedAt": "2026-12-29T23:54:10.361Z",
       "counters": {
-        "observations": 37,
+        "observations": 95,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1394,10 +1394,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-29T00:02:02.890Z",
+    "at": "2026-12-30T00:06:15.732Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 10,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1405,7 +1405,7 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3856,
+    "elapsedMs": 3954,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1460,7 +1460,7 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-29T18:37:41.094Z",
+  "computersAt": "2026-12-30T00:39:54.542Z",
   "repo": {
     "at": "2026-12-29T06:00:22.988Z",
     "files": 1351,
@@ -1541,10 +1541,13 @@
       "markdown-duplicate-heading-check",
       "markdown-tab-indent-check",
       "markdown-trailing-newline-check",
-      "md-inline-links",
-      "openapi-drift-check"
+      "md-inline-links"
     ],
     "held": [
+      {
+        "tool": "opp-411-151",
+        "reason": "self-test pending"
+      },
       {
         "tool": "heading-skip-check",
         "reason": "no rows"
@@ -1584,10 +1587,6 @@
       {
         "tool": "md-inline-links",
         "reason": "no rows"
-      },
-      {
-        "tool": "openapi-drift-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1598,8 +1597,7 @@
       "markdown-duplicate-heading-check",
       "frontmatter-unclosed-check",
       "aither-fusion-check",
-      "md-inline-links",
-      "openapi-drift-check"
+      "md-inline-links"
     ],
     "states": {
       "selfTestPassed": [
@@ -1613,8 +1611,7 @@
         "markdown-duplicate-heading-check",
         "markdown-tab-indent-check",
         "markdown-trailing-newline-check",
-        "md-inline-links",
-        "openapi-drift-check"
+        "md-inline-links"
       ],
       "failedReadBack": [],
       "verifiedPublished": []
@@ -1632,16 +1629,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-23",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/heading-skip-check/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1797985621854
-      },
       {
         "day": "2026-12-26",
         "eligible": true,
@@ -1661,6 +1648,16 @@
         "reason": null,
         "commit": null,
         "at": 1798584505742
+      },
+      {
+        "day": "2026-12-30",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798606153827
       }
     ]
   },
