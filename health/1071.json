@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T13:14:21.336Z",
+  "at": "2026-12-30T14:36:26.547Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "7 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1677,7 +1677,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2026-12-30T00:03:57.290Z",
       "counters": {
-        "observations": 1030,
+        "observations": 1035,
         "failedAttempts": 7,
         "consecutive": 7,
         "sameCause": 1,
@@ -1845,7 +1845,6 @@
     "tools": [],
     "passed": [
       "asterisk-count-rows",
-      "colon-count-check",
       "equals-count-rows",
       "exclamation-count-check",
       "hash-count-rows",
@@ -1858,6 +1857,10 @@
       "spark-ace-harness-checklist"
     ],
     "held": [
+      {
+        "tool": "plus-count-rows",
+        "reason": "self-test pending"
+      },
       {
         "tool": "equals-count-rows",
         "reason": "no rows"
@@ -1901,10 +1904,6 @@
       {
         "tool": "period-count-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "colon-count-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1918,14 +1917,12 @@
       "percent-count-check",
       "exclamation-count-check",
       "hyphen-count-check",
-      "period-count-check",
-      "colon-count-check"
+      "period-count-check"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
         "asterisk-count-rows",
-        "colon-count-check",
         "equals-count-rows",
         "exclamation-count-check",
         "hash-count-rows",
@@ -1980,7 +1977,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798635478621
+        "at": 1798640417538
       }
     ]
   },
