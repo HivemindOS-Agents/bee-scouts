@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T20:26:50.057Z",
+  "at": "2026-12-30T21:48:44.150Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1718,7 +1718,7 @@
       "firstFailureAt": "2026-12-30T20:25:24.413Z",
       "lastObservedAt": "2026-12-30T20:25:24.413Z",
       "counters": {
-        "observations": 1,
+        "observations": 6,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1814,7 +1814,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-30T14:58:01.866Z",
+  "computersAt": "2026-12-30T20:58:58.120Z",
   "rateLimits": {
     "day": "2026-12-30",
     "hosts": [
@@ -1897,7 +1897,6 @@
     "tools": [],
     "passed": [
       "ampersand-count-rows",
-      "asterisk-count-rows",
       "at-count-rows",
       "caret-count-rows",
       "comma-count-rows",
@@ -1910,6 +1909,10 @@
       "semicolon-count-rows"
     ],
     "held": [
+      {
+        "tool": "slash-count-rows",
+        "reason": "self-test pending"
+      },
       {
         "tool": "exclamation-count-rows",
         "reason": "no rows"
@@ -1953,10 +1956,6 @@
       {
         "tool": "hash-count-rows",
         "reason": "no rows"
-      },
-      {
-        "tool": "asterisk-count-rows",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1970,14 +1969,12 @@
       "comma-count-rows",
       "plus-count-rows",
       "equals-count-rows",
-      "hash-count-rows",
-      "asterisk-count-rows"
+      "hash-count-rows"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
         "ampersand-count-rows",
-        "asterisk-count-rows",
         "at-count-rows",
         "caret-count-rows",
         "comma-count-rows",
@@ -2032,7 +2029,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798660132687
+        "at": 1798666339840
       }
     ]
   },
