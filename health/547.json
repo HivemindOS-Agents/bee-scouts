@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-30T01:55:58.742Z",
+  "at": "2026-12-30T02:14:08.193Z",
   "step": null,
   "reasons": [
     "rp-547-s-publish-dataset",
@@ -305,7 +305,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2026-12-30T00:30:10.906Z",
       "counters": {
-        "observations": 1518,
+        "observations": 1519,
         "failedAttempts": 20,
         "consecutive": 20,
         "sameCause": 1,
@@ -1324,7 +1324,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 879,
+        "observations": 880,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1346,7 +1346,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 287
+        "seen": 288
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1545,7 +1545,9 @@
     ]
   },
   "publishable": {
-    "tools": [],
+    "tools": [
+      "opp-547-1351"
+    ],
     "passed": [
       "bullet-style-lint",
       "code-fence-language-lint",
@@ -1554,13 +1556,10 @@
       "env-duplicate-key-lint",
       "heading-space-lint",
       "mon-petit-placement-connector-check",
-      "no-tab-lint"
+      "no-tab-lint",
+      "opp-547-1351"
     ],
     "held": [
-      {
-        "tool": "opp-547-1351",
-        "reason": "self-test pending"
-      },
       {
         "tool": "empty-line-run-lint",
         "reason": "no rows"
@@ -1617,7 +1616,9 @@
       "no-tab-lint"
     ],
     "states": {
-      "selfTestPassed": [],
+      "selfTestPassed": [
+        "opp-547-1351"
+      ],
       "noRows": [
         "bullet-style-lint",
         "code-fence-language-lint",
