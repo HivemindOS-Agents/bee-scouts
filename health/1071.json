@@ -1,15 +1,8 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T19:14:11.215Z",
-  "step": {
-    "id": "hl-1071-t-e0fefafd",
-    "kind": "selfTest",
-    "tool": "percent-count-rows",
-    "play": "build",
-    "action": "Make the self-test of tools/percent-count-rows/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-30T19:14:11.215Z"
-  },
+  "at": "2026-12-30T19:30:58.281Z",
+  "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
     "rp-1071-t-percent-count-rows",
@@ -1729,13 +1722,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-30T19:15:09.086Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-30T18:41:51.000Z",
+      "lastTryAt": "2026-12-30T19:15:09.086Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1895,6 +1888,7 @@
     "passed": [
       "ampersand-count-rows",
       "asterisk-count-rows",
+      "at-count-rows",
       "caret-count-rows",
       "comma-count-rows",
       "equals-count-rows",
@@ -1906,12 +1900,12 @@
     ],
     "held": [
       {
-        "tool": "at-count-rows",
+        "tool": "percent-count-rows",
         "reason": "self-test pending"
       },
       {
-        "tool": "percent-count-rows",
-        "reason": "self-test failed"
+        "tool": "at-count-rows",
+        "reason": "no rows"
       },
       {
         "tool": "ampersand-count-rows",
@@ -1955,6 +1949,7 @@
       }
     ],
     "noRows": [
+      "at-count-rows",
       "ampersand-count-rows",
       "semicolon-count-rows",
       "caret-count-rows",
@@ -1971,6 +1966,7 @@
       "noRows": [
         "ampersand-count-rows",
         "asterisk-count-rows",
+        "at-count-rows",
         "caret-count-rows",
         "comma-count-rows",
         "equals-count-rows",
@@ -2023,7 +2019,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798657071619
+        "at": 1798658093954
       }
     ]
   },
