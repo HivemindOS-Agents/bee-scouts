@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-30T15:14:03.819Z",
+  "at": "2026-12-30T15:26:08.206Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
@@ -261,7 +261,7 @@
       "firstFailureAt": "2026-12-10T05:07:35.000Z",
       "lastObservedAt": "2026-12-18T03:08:21.000Z",
       "counters": {
-        "observations": 2176,
+        "observations": 2177,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1097,7 +1097,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-30T00:07:15.838Z",
       "counters": {
-        "observations": 15655,
+        "observations": 15658,
         "failedAttempts": 40,
         "consecutive": 40,
         "sameCause": 1,
@@ -1322,7 +1322,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-29T21:33:17.987Z",
       "counters": {
-        "observations": 643,
+        "observations": 645,
         "failedAttempts": 8,
         "consecutive": 2,
         "sameCause": 1,
@@ -1369,7 +1369,7 @@
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
       "lastObservedAt": "2026-12-30T06:20:08.351Z",
       "counters": {
-        "observations": 259,
+        "observations": 262,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1540,8 +1540,8 @@
       "opp-411-151"
     ],
     "passed": [
-      "aither-fusion-check",
       "core-llms-txt",
+      "csv-row-length-check",
       "frontmatter-unclosed-check",
       "heading-skip-check",
       "markdown-crlf-check",
@@ -1552,8 +1552,12 @@
     ],
     "held": [
       {
-        "tool": "csv-row-length-check",
+        "tool": "jsonl-field-presence-check",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "csv-row-length-check",
+        "reason": "no rows"
       },
       {
         "tool": "heading-skip-check",
@@ -1586,27 +1590,23 @@
       {
         "tool": "markdown-link-check",
         "reason": "repair or review open"
-      },
-      {
-        "tool": "aither-fusion-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "csv-row-length-check",
       "heading-skip-check",
       "markdown-tab-indent-check",
       "markdown-crlf-check",
       "markdown-trailing-newline-check",
       "markdown-duplicate-heading-check",
-      "frontmatter-unclosed-check",
-      "aither-fusion-check"
+      "frontmatter-unclosed-check"
     ],
     "states": {
       "selfTestPassed": [
         "core-llms-txt"
       ],
       "noRows": [
-        "aither-fusion-check",
+        "csv-row-length-check",
         "frontmatter-unclosed-check",
         "heading-skip-check",
         "markdown-crlf-check",
@@ -1659,7 +1659,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798642970688
+        "at": 1798643691534
       }
     ]
   },
