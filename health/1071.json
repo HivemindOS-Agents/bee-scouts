@@ -1,11 +1,10 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T19:30:58.281Z",
+  "at": "2026-12-30T19:48:07.628Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "rp-1071-t-percent-count-rows",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -73,60 +72,6 @@
       "cause_code": "publish-parked",
       "cause_class": "external",
       "cause_line": "The same publish ask failed three times with one reason, so that ask is parked."
-    },
-    {
-      "id": "rp-1071-t-llmd-component-version-gap",
-      "artifact": "llmd-component-version-gap",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: scan_file dedup + file field",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-01T12:31:14.000Z",
-      "lastObservedAt": "2026-12-02T22:35:53.000Z",
-      "counters": {
-        "observations": 53,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 1,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-02T15:01:16.237Z"
-      },
-      "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46986518715)",
-      "escalation": null,
-      "lastTryAt": "2026-12-02T22:35:53.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "a846a03733ebd41566dcb76c9dd0c4838cd92406",
-      "fingerprint": {
-        "id": "ff7b213b2",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-02T22:35:53.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/46986518715",
-        "ranAt": "2026-12-02T22:35:53.000Z",
-        "sha": "a846a03733ebd41566dcb76c9dd0c4838cd92406"
-      },
-      "originalAssertion": {
-        "sha256": "0c5093ff850d1b337a7cb18de7b32ffe5fa8f9ec5703918474cd3670db5892d4",
-        "ranAt": "2026-12-02T22:35:53.000Z",
-        "passed": true
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-1071-t-oak-pinned-dataset-builder",
@@ -1705,17 +1650,17 @@
       "id": "rp-1071-t-percent-count-rows",
       "artifact": "percent-count-rows",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "test_inline_string_samples (__main__.PercentCountRowsTest.test_inline_string_samples) ... FAIL",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-30T18:41:51.000Z",
-      "lastObservedAt": "2026-12-30T18:41:51.000Z",
+      "lastObservedAt": "2026-12-30T19:16:50.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1726,16 +1671,35 @@
         "at": "2026-12-30T19:15:09.086Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52821479402)",
       "escalation": null,
-      "lastTryAt": "2026-12-30T19:15:09.086Z",
+      "lastTryAt": "2026-12-30T19:16:50.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "691aa311fb93c6c329d54edcfa74705e42f2c69c",
       "fingerprint": {
         "id": "fc2e81d78",
         "check": "test_inline_string_samples (__main__.percentcountrowstest.test_inline_string_sam",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2026-12-30T19:16:50.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52821479402",
+        "ranAt": "2026-12-30T19:16:50.000Z",
+        "sha": "691aa311fb93c6c329d54edcfa74705e42f2c69c"
+      },
+      "originalAssertion": {
+        "sha256": "e4d1f81a9cf81fda503f69183aeb908624fee9760c5fb5269de6e701e6b66692",
+        "ranAt": "2026-12-30T19:16:50.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2026-12-30T19:16:50.000Z",
+        "input": "691aa311fb93c6c329d54edcfa74705e42f2c69c",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52821479402",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1893,15 +1857,19 @@
       "comma-count-rows",
       "equals-count-rows",
       "hash-count-rows",
-      "markdown-heading-count",
+      "percent-count-rows",
       "pipe-count-rows",
       "plus-count-rows",
       "semicolon-count-rows"
     ],
     "held": [
       {
-        "tool": "percent-count-rows",
+        "tool": "question-count-rows",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "percent-count-rows",
+        "reason": "no rows"
       },
       {
         "tool": "at-count-rows",
@@ -1942,13 +1910,10 @@
       {
         "tool": "pipe-count-rows",
         "reason": "no rows"
-      },
-      {
-        "tool": "markdown-heading-count",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "percent-count-rows",
       "at-count-rows",
       "ampersand-count-rows",
       "semicolon-count-rows",
@@ -1958,8 +1923,7 @@
       "equals-count-rows",
       "hash-count-rows",
       "asterisk-count-rows",
-      "pipe-count-rows",
-      "markdown-heading-count"
+      "pipe-count-rows"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1971,7 +1935,7 @@
         "comma-count-rows",
         "equals-count-rows",
         "hash-count-rows",
-        "markdown-heading-count",
+        "percent-count-rows",
         "pipe-count-rows",
         "plus-count-rows",
         "semicolon-count-rows"
@@ -2019,7 +1983,7 @@
         "tool": "spark-ace-harness-checklist",
         "reason": null,
         "commit": null,
-        "at": 1798658093954
+        "at": 1798659101063
       }
     ]
   },
@@ -2087,11 +2051,6 @@
         "id": "rp-1071-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-t-percent-count-rows",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
