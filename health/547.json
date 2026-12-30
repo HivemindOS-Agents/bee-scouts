@@ -1,12 +1,13 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-29T22:43:21.819Z",
+  "at": "2026-12-30T01:21:07.529Z",
   "step": null,
   "reasons": [
-    "rp-547-s-publish-dataset"
+    "rp-547-s-publish-dataset",
+    "failing: final-newline-lint x7"
   ],
-  "failures": 2,
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -302,11 +303,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-27T00:05:27.851Z",
+      "lastObservedAt": "2026-12-30T00:30:10.906Z",
       "counters": {
-        "observations": 1506,
-        "failedAttempts": 19,
-        "consecutive": 19,
+        "observations": 1516,
+        "failedAttempts": 20,
+        "consecutive": 20,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -319,7 +320,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-27T00:05:27.851Z",
+      "lastTryAt": "2026-12-30T00:30:10.906Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1315,19 +1316,19 @@
       "id": "rp-547-t-final-newline-lint",
       "artifact": "final-newline-lint",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module os (final_newline.py:19); the module importlib.util (self_test.py:3); the module os (self_test.py:3); and 8 more.",
+      "cause": "FAIL: its changed self-test was reviewed and turned down: The earlier self-test ran the tool as a program via subprocess and checked real stdout and exit codes; the new one calls tool.main in-process and checks the sam.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
-      "lastObservedAt": "2026-12-26T21:00:29.000Z",
+      "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 876,
-        "failedAttempts": 5,
-        "consecutive": 3,
+        "observations": 877,
+        "failedAttempts": 6,
+        "consecutive": 4,
         "sameCause": 1,
-        "acknowledgedFailed": 4,
+        "acknowledgedFailed": 5,
         "recurrences": 0,
         "sameCauseRun": 1
       },
@@ -1338,19 +1339,14 @@
       "proof": "the earlier failing check passes on the new code, or a check by a different owner passes",
       "closedBy": null,
       "escalation": "Parked after 2 failed attempts in a row with the same cause (4 in all, 3 after it was delivered) on the self-test of tools/final-newline-lint/. It stays parked until its files change. Latest cause: FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed.\n- 2026-12-14T02:26:12.000Z failed (not yet delivered): FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49198342084]\n- 2026-12-14T03:21:12.000Z failed: FAIL: fixture-finding-count [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49204672611]\n- 2026-12-26T02:03:56.000Z failed: FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51881284927]\n- 2026-12-26T08:51:17.000Z failed: FAIL: its self-test was changed, and it is held until another agent has reviewed that change: \"import importlib.util, json, os, shutil, socket, subprocess, sys, tempfile\" (self_test.py:3) was changed. [https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/51924185478]",
-      "lastTryAt": "2026-12-26T21:00:29.000Z",
+      "lastTryAt": "2026-12-29T16:10:48.000Z",
       "receiver": null,
-      "suspended": {
-        "state": "peer_review",
-        "reason": "Its changed self-test waits for another agent's review.",
-        "since": "2026-12-29T17:26:47.138Z",
-        "held": "REPAIR_ATTEMPTED"
-      },
+      "suspended": null,
       "fingerprint": {
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 284
+        "seen": 285
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1364,9 +1360,9 @@
         "peerAskedAt": null
       },
       "reopenOn": null,
-      "cause_code": "selftest-awaits-review",
-      "cause_class": "external",
-      "cause_line": "Its changed self-test waits for another agent's review."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     },
     {
       "id": "rp-547-s-publish-dataset",
@@ -1420,10 +1416,10 @@
   ],
   "notices": [],
   "watchdog": {
-    "at": "2026-12-29T00:00:15.624Z",
+    "at": "2026-12-30T00:10:04.724Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 4,
+    "findingsOpen": 5,
     "top": {
       "check": "D23",
       "subject": "its steps",
@@ -1431,7 +1427,7 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3986,
+    "elapsedMs": 3650,
     "intake": {
       "mode": "observe",
       "noRepair": [
@@ -1474,7 +1470,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-29T17:26:47.976Z",
+  "computersAt": "2026-12-29T23:35:36.970Z",
   "repo": {
     "at": "2026-12-29T06:00:25.086Z",
     "files": 3833,
@@ -1719,6 +1715,11 @@
       },
       {
         "id": "rp-547-t-artifact-link-lint",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       },
