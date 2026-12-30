@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-29T21:59:04.053Z",
+  "at": "2026-12-30T00:50:53.503Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -11,7 +11,8 @@
     "openedAt": "2026-12-29T20:36:05.056Z"
   },
   "reasons": [
-    "rp-310-t-x402-status"
+    "rp-310-t-x402-status",
+    "rp-310-l-x402-status"
   ],
   "failures": 1,
   "ignored": 0,
@@ -1113,16 +1114,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "INVALID_FORMAT",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-22T03:35:15.317Z",
-      "lastObservedAt": "2026-12-29T00:03:34.335Z",
+      "lastObservedAt": "2026-12-30T00:16:23.193Z",
       "counters": {
-        "observations": 669,
-        "failedAttempts": 7,
-        "consecutive": 7,
+        "observations": 670,
+        "failedAttempts": 8,
+        "consecutive": 8,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1135,7 +1136,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-29T00:03:34.335Z",
+      "lastTryAt": "2026-12-30T00:16:23.193Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1201,7 +1202,7 @@
       "firstFailureAt": "2026-12-29T20:03:23.000Z",
       "lastObservedAt": "2026-12-29T20:03:23.000Z",
       "counters": {
-        "observations": 6,
+        "observations": 16,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1223,30 +1224,68 @@
         "id": "f6c009f0e",
         "check": "assertionerror",
         "field": null,
-        "seen": 6
+        "seen": 16
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-310-l-x402-status",
+      "artifact": "x402-status",
+      "kind": "lab",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "HiveOS Evidence Lab: the tool x402-status is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#632), today · fresh until 2027-01-05 · checked once another operator re-runs it.",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-30T00:33:35.608Z",
+      "lastObservedAt": "2026-12-30T00:33:35.608Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-30T00:33:35.608Z",
+      "receiver": null,
+      "suspended": null,
+      "reopenOn": null,
+      "cause_code": "lab-mismatch",
+      "cause_class": "defect",
+      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     }
   ],
   "watchdog": {
-    "at": "2026-12-29T00:02:38.067Z",
+    "at": "2026-12-30T00:14:53.772Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 12,
     "top": {
       "check": "D2",
       "subject": "hf-spaces-mcp-inventory",
       "detail": "Its repair of hf-spaces-mcp-inventory has 2 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 24,
-    "elapsedMs": 3497,
+    "requests": 25,
+    "elapsedMs": 3207,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-310-D22-tools/utf8-check/utf8_check.py",
+        "wd-310-D22-tools/crlf-check/crlf_check.py"
+      ],
       "contradictions": []
     }
   },
@@ -1284,20 +1323,14 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-29T18:17:45.806Z",
+  "computersAt": "2026-12-30T00:33:34.684Z",
   "rateLimits": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "hosts": [
       {
         "host": "huggingface.co",
         "today": 0,
         "week": 2,
-        "rising": false
-      },
-      {
-        "host": "discuss.huggingface.co",
-        "today": 0,
-        "week": 1,
         "rising": false
       }
     ]
@@ -1525,6 +1558,11 @@
       {
         "id": "rp-310-t-x402-status",
         "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      },
+      {
+        "id": "rp-310-l-x402-status",
+        "cause_code": "lab-mismatch",
         "cause_class": "defect"
       }
     ],
