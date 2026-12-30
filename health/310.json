@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-30T03:53:44.316Z",
+  "at": "2026-12-30T04:10:56.026Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -11,12 +11,10 @@
     "openedAt": "2026-12-29T20:36:05.056Z"
   },
   "reasons": [
-    "rp-310-t-line-count-check",
     "rp-310-t-x402-status",
-    "rp-310-l-x402-status",
-    "failing: line-count-check x6"
+    "rp-310-l-x402-status"
   ],
-  "failures": 6,
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1150,7 +1148,7 @@
       "id": "rp-310-t-line-count-check",
       "artifact": "line-count-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its changed self-test was reviewed and turned down: The new self-test runs the tool by importing line_count_check.main(...) instead of starting it as a program, which is acceptable in principle, but the changed S.",
@@ -1175,7 +1173,12 @@
       "escalation": null,
       "lastTryAt": "2026-12-29T10:45:52.000Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "peer_review",
+        "reason": "Its changed self-test waits for another agent's review.",
+        "since": "2026-12-30T04:10:55.573Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
       "fingerprint": {
         "id": "fa73a8a5c",
         "check": "fail",
@@ -1183,9 +1186,9 @@
         "seen": 118
       },
       "reopenOn": null,
-      "cause_code": "selftest-turned-down",
-      "cause_class": "defect",
-      "cause_line": "Its changed self-test was reviewed and turned down."
+      "cause_code": "selftest-awaits-review",
+      "cause_class": "external",
+      "cause_line": "Its changed self-test waits for another agent's review."
     },
     {
       "id": "rp-310-t-x402-status",
@@ -1199,7 +1202,7 @@
       "firstFailureAt": "2026-12-29T20:03:23.000Z",
       "lastObservedAt": "2026-12-29T20:03:23.000Z",
       "counters": {
-        "observations": 29,
+        "observations": 30,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1221,7 +1224,7 @@
         "id": "f6c009f0e",
         "check": "assertionerror",
         "field": null,
-        "seen": 29
+        "seen": 30
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1240,7 +1243,7 @@
       "firstFailureAt": "2026-12-30T00:33:35.608Z",
       "lastObservedAt": "2026-12-30T00:33:35.608Z",
       "counters": {
-        "observations": 14,
+        "observations": 15,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1413,7 +1416,7 @@
     "held": [
       {
         "tool": "line-count-check",
-        "reason": "self-test pending"
+        "reason": "self-test failed"
       },
       {
         "tool": "x402-status",
@@ -1551,11 +1554,6 @@
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-t-line-count-check",
-        "cause_code": "selftest-turned-down",
-        "cause_class": "defect"
       },
       {
         "id": "rp-310-t-x402-status",
