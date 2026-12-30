@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-30T06:00:19.792Z",
+  "at": "2026-12-30T06:44:19.425Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -1202,7 +1202,7 @@
       "firstFailureAt": "2026-12-29T20:03:23.000Z",
       "lastObservedAt": "2026-12-29T20:03:23.000Z",
       "counters": {
-        "observations": 36,
+        "observations": 39,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1224,7 +1224,7 @@
         "id": "f6c009f0e",
         "check": "assertionerror",
         "field": null,
-        "seen": 36
+        "seen": 39
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1243,7 +1243,7 @@
       "firstFailureAt": "2026-12-30T00:33:35.608Z",
       "lastObservedAt": "2026-12-30T00:33:35.608Z",
       "counters": {
-        "observations": 21,
+        "observations": 24,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1322,8 +1322,18 @@
       "state": "offered"
     }
   },
-  "computers": [],
-  "computersAt": "2026-12-30T00:33:34.684Z",
+  "computers": [
+    {
+      "name": "jasper-daily-videos",
+      "status": "running",
+      "size": "standard-4",
+      "region": "hel1",
+      "since": "2026-12-30T02:51:39.423Z",
+      "errorSince": null,
+      "reason": null
+    }
+  ],
+  "computersAt": "2026-12-30T06:44:17.933Z",
   "rateLimits": {
     "day": "2026-12-30",
     "hosts": [
@@ -1333,6 +1343,25 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-30T06:00:24.099Z",
+    "files": 1238,
+    "bytes": 3952677,
+    "code_files": 95,
+    "code_test_files": 37,
+    "code_bytes": 629061,
+    "docs_files": 478,
+    "logs_data_files": 658,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0767,
+    "code_nonmedia_byte_share": 0.1591,
+    "tools": 35,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "focus": {
@@ -1381,27 +1410,6 @@
         "commits": 94,
         "buildShip": 0.3191489361702128
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.80 known, 43 with no cost read.",
-    "noop": "No-op steps 17, 16665 tokens."
-  },
-  "repo": {
-    "at": "2026-12-30T06:00:24.099Z",
-    "files": 1238,
-    "bytes": 3952677,
-    "code_files": 95,
-    "code_test_files": 37,
-    "code_bytes": 629061,
-    "docs_files": 478,
-    "logs_data_files": 658,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0767,
-    "code_nonmedia_byte_share": 0.1591,
-    "tools": 35,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
