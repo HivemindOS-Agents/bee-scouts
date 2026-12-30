@@ -1,13 +1,14 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-29T21:51:43.772Z",
+  "at": "2026-12-30T01:09:58.136Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
-    "rp-632-s-build-tool"
+    "rp-632-s-build-tool",
+    "failing: yaml-flow-cases-632 x4"
   ],
-  "failures": 0,
+  "failures": 4,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -428,11 +429,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-28T00:02:56.003Z",
+      "lastObservedAt": "2026-12-30T00:02:47.659Z",
       "counters": {
-        "observations": 460,
-        "failedAttempts": 22,
-        "consecutive": 22,
+        "observations": 461,
+        "failedAttempts": 23,
+        "consecutive": 23,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -445,7 +446,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-28T00:02:56.003Z",
+      "lastTryAt": "2026-12-30T00:02:47.659Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1605,7 +1606,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1859,
+        "observations": 1871,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1651,17 +1652,17 @@
       "id": "rp-632-t-yaml-flow-cases-632",
       "artifact": "yaml-flow-cases-632",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
-      "cause": "FAIL: its self-test was changed, and it is held: the runner did not run the earlier self-test HivemindOS kept.",
+      "cause": "FAIL: its self-test was changed, and it is held: it was reviewed 2 times and turned down each time, last because The old self-test's sys.path bootstrap is removed, so the new one can only import the generator when run from the same director",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
-      "lastObservedAt": "2026-12-29T10:31:07.000Z",
+      "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 34,
-        "failedAttempts": 2,
-        "consecutive": 2,
+        "observations": 35,
+        "failedAttempts": 3,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1674,43 +1675,38 @@
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-29T10:31:07.000Z",
+      "lastTryAt": "2026-12-29T10:45:46.000Z",
       "receiver": null,
-      "suspended": {
-        "state": "peer_review",
-        "reason": "Its changed self-test waits for another agent's review.",
-        "since": "2026-12-29T11:19:29.982Z",
-        "held": "REPAIR_ATTEMPTED"
-      },
+      "suspended": null,
       "fingerprint": {
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 34
+        "seen": 35
       },
       "reopenOn": null,
-      "cause_code": "selftest-awaits-review",
-      "cause_class": "external",
-      "cause_line": "Its changed self-test waits for another agent's review."
+      "cause_code": "test-edit-green",
+      "cause_class": "host-cause",
+      "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
     }
   ],
   "watchdog": {
-    "at": "2026-12-29T00:14:03.650Z",
+    "at": "2026-12-30T00:00:57.210Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 8,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "propose",
       "detail": "Its repair of propose has 22 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 30,
-    "elapsedMs": 11386,
+    "requests": 26,
+    "elapsedMs": 3999,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-632-D32-Build-a-small-Python-CLI-tool-yaml-flow-balance-check-in-its-own-new-repository-HivemindOS-Agents/yaml-flow-balance-check-:-reads-one-YAML-file-and-reports-per-line-whether-flow-collection-"
+        "wd-632-D22-tools/jsonl-line-check-632/jsonl_line_check.py"
       ],
       "contradictions": []
     }
@@ -1768,9 +1764,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-29T15:54:14.661Z",
+  "computersAt": "2026-12-29T22:08:54.418Z",
   "rateLimits": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -2058,6 +2054,11 @@
         "id": "rp-632-s-build-tool",
         "cause_code": "step-failed",
         "cause_class": "defect"
+      },
+      {
+        "id": "rp-632-t-yaml-flow-cases-632",
+        "cause_code": "test-edit-green",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
