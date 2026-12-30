@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "repairing",
-  "at": "2026-12-30T01:25:18.542Z",
+  "at": "2026-12-30T03:53:44.316Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -1158,7 +1158,7 @@
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
       "lastObservedAt": "2026-12-29T10:45:52.000Z",
       "counters": {
-        "observations": 108,
+        "observations": 118,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1180,7 +1180,7 @@
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 108
+        "seen": 118
       },
       "reopenOn": null,
       "cause_code": "selftest-turned-down",
@@ -1199,7 +1199,7 @@
       "firstFailureAt": "2026-12-29T20:03:23.000Z",
       "lastObservedAt": "2026-12-29T20:03:23.000Z",
       "counters": {
-        "observations": 18,
+        "observations": 29,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1221,7 +1221,7 @@
         "id": "f6c009f0e",
         "check": "assertionerror",
         "field": null,
-        "seen": 18
+        "seen": 29
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1240,7 +1240,7 @@
       "firstFailureAt": "2026-12-30T00:33:35.608Z",
       "lastObservedAt": "2026-12-30T00:33:35.608Z",
       "counters": {
-        "observations": 3,
+        "observations": 14,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1412,11 +1412,11 @@
     ],
     "held": [
       {
-        "tool": "x402-status",
-        "reason": "self-test failed"
+        "tool": "line-count-check",
+        "reason": "self-test pending"
       },
       {
-        "tool": "line-count-check",
+        "tool": "x402-status",
         "reason": "self-test failed"
       },
       {
@@ -1496,16 +1496,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-27",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "the app it started in tools/input-presence-check/ in the last 7 days has its files (one new app a week)",
-        "commit": null,
-        "at": 1798406791708
-      },
-      {
         "day": "2026-12-28",
         "eligible": true,
         "why": null,
@@ -1524,6 +1514,16 @@
         "reason": null,
         "commit": null,
         "at": 1798575628115
+      },
+      {
+        "day": "2026-12-30",
+        "eligible": true,
+        "why": null,
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/line-count-check/",
+        "commit": null,
+        "at": 1798601812764
       }
     ]
   },
