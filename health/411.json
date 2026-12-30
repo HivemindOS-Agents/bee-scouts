@@ -1,7 +1,7 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-30T19:11:32.450Z",
+  "at": "2026-12-30T19:23:24.566Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
@@ -1097,7 +1097,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2026-12-30T00:07:15.838Z",
       "counters": {
-        "observations": 15727,
+        "observations": 15730,
         "failedAttempts": 40,
         "consecutive": 40,
         "sameCause": 1,
@@ -1322,7 +1322,7 @@
       "firstFailureAt": "2026-12-04T02:08:57.502Z",
       "lastObservedAt": "2026-12-29T21:33:17.987Z",
       "counters": {
-        "observations": 691,
+        "observations": 693,
         "failedAttempts": 8,
         "consecutive": 2,
         "sameCause": 1,
@@ -1369,7 +1369,7 @@
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
       "lastObservedAt": "2026-12-30T06:20:08.351Z",
       "counters": {
-        "observations": 331,
+        "observations": 334,
         "failedAttempts": 3,
         "consecutive": 1,
         "sameCause": 1,
@@ -1545,17 +1545,21 @@
       "heading-skip-check",
       "html-anchor-href-check",
       "html-img-alt-check",
+      "html-lang-check",
       "jsonl-field-presence-check",
       "markdown-crlf-check",
-      "markdown-duplicate-heading-check",
       "markdown-tab-indent-check",
       "markdown-trailing-newline-check",
       "opp-411-151"
     ],
     "held": [
       {
-        "tool": "html-lang-check",
+        "tool": "html-title-check",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "html-lang-check",
+        "reason": "no rows"
       },
       {
         "tool": "html-anchor-href-check",
@@ -1588,13 +1592,10 @@
       {
         "tool": "markdown-trailing-newline-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "markdown-duplicate-heading-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "html-lang-check",
       "html-anchor-href-check",
       "html-img-alt-check",
       "jsonl-field-presence-check",
@@ -1602,8 +1603,7 @@
       "heading-skip-check",
       "markdown-tab-indent-check",
       "markdown-crlf-check",
-      "markdown-trailing-newline-check",
-      "markdown-duplicate-heading-check"
+      "markdown-trailing-newline-check"
     ],
     "states": {
       "selfTestPassed": [
@@ -1614,9 +1614,9 @@
         "heading-skip-check",
         "html-anchor-href-check",
         "html-img-alt-check",
+        "html-lang-check",
         "jsonl-field-presence-check",
         "markdown-crlf-check",
-        "markdown-duplicate-heading-check",
         "markdown-tab-indent-check",
         "markdown-trailing-newline-check"
       ],
@@ -1665,7 +1665,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798657220590
+        "at": 1798657937330
       }
     ]
   },
