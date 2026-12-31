@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "paused",
-  "at": "2026-12-31T06:00:19.806Z",
+  "at": "2026-12-31T20:41:44.317Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -11,7 +11,7 @@
     "openedAt": "2026-12-29T20:36:05.056Z"
   },
   "reasons": [
-    "its step on x402-status has been open 33 h"
+    "its step on x402-status has been open 48 h"
   ],
   "failures": 1,
   "ignored": 0,
@@ -1201,7 +1201,7 @@
       "firstFailureAt": "2026-12-29T20:03:23.000Z",
       "lastObservedAt": "2026-12-29T20:03:23.000Z",
       "counters": {
-        "observations": 122,
+        "observations": 175,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1223,7 +1223,7 @@
         "id": "f6c009f0e",
         "check": "assertionerror",
         "field": null,
-        "seen": 122
+        "seen": 175
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1240,9 +1240,9 @@
       "cause": "HiveOS Evidence Lab: the tool x402-status is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#632), 1 day ago · fresh until 2027-01-05 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-30T00:33:35.608Z",
-      "lastObservedAt": "2026-12-31T01:25:40.449Z",
+      "lastObservedAt": "2026-12-31T19:51:38.333Z",
       "counters": {
-        "observations": 107,
+        "observations": 160,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 1,
@@ -1251,13 +1251,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "delivered",
+        "at": "2026-12-31T20:25:18.355Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-31T01:25:40.449Z",
+      "lastTryAt": "2026-12-31T20:25:18.355Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1331,7 +1331,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-31T01:25:39.714Z",
+  "computersAt": "2026-12-31T19:51:37.362Z",
   "rateLimits": {
     "day": "2026-12-31",
     "hosts": [
@@ -1341,6 +1341,25 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-31T06:00:22.316Z",
+    "files": 1247,
+    "bytes": 3987106,
+    "code_files": 95,
+    "code_test_files": 37,
+    "code_bytes": 629061,
+    "docs_files": 481,
+    "logs_data_files": 664,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0762,
+    "code_nonmedia_byte_share": 0.1578,
+    "tools": 35,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "focus": {
@@ -1389,27 +1408,6 @@
         "commits": 46,
         "buildShip": 0.08695652173913043
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $2.80 known, 43 with no cost read.",
-    "noop": "No-op steps 15, 16665 tokens."
-  },
-  "repo": {
-    "at": "2026-12-31T06:00:22.316Z",
-    "files": 1247,
-    "bytes": 3987106,
-    "code_files": 95,
-    "code_test_files": 37,
-    "code_bytes": 629061,
-    "docs_files": 481,
-    "logs_data_files": 664,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0762,
-    "code_nonmedia_byte_share": 0.1578,
-    "tools": 35,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
