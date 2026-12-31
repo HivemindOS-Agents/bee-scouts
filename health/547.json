@@ -1,15 +1,8 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2026-12-31T20:41:36.239Z",
-  "step": {
-    "id": "hl-547-t-660b77f8",
-    "kind": "selfTest",
-    "tool": "jsonl-trailing-comma-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/jsonl-trailing-comma-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-31T20:41:35.922Z"
-  },
+  "at": "2026-12-31T20:58:43.683Z",
+  "step": null,
   "reasons": [
     "rp-547-t-jsonl-trailing-comma-lint",
     "failing: final-newline-lint x7"
@@ -1331,7 +1324,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 1052,
+        "observations": 1053,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1353,7 +1346,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 460
+        "seen": 461
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1392,13 +1385,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2026-12-31T20:42:55.672Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-31T20:06:59.000Z",
+      "lastTryAt": "2026-12-31T20:42:55.672Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1553,17 +1546,18 @@
       "empty-line-run-lint",
       "env-duplicate-key-lint",
       "heading-space-lint",
+      "markdown-table-lint",
       "mon-petit-placement-connector-check",
       "opp-547-1351"
     ],
     "held": [
       {
-        "tool": "markdown-table-lint",
+        "tool": "jsonl-trailing-comma-lint",
         "reason": "self-test pending"
       },
       {
-        "tool": "jsonl-trailing-comma-lint",
-        "reason": "self-test failed"
+        "tool": "markdown-table-lint",
+        "reason": "no rows"
       },
       {
         "tool": "empty-line-run-lint",
@@ -1603,6 +1597,7 @@
       }
     ],
     "noRows": [
+      "markdown-table-lint",
       "empty-line-run-lint",
       "csv-header-duplicate-lint",
       "env-duplicate-key-lint",
@@ -1620,6 +1615,7 @@
         "empty-line-run-lint",
         "env-duplicate-key-lint",
         "heading-space-lint",
+        "markdown-table-lint",
         "mon-petit-placement-connector-check"
       ],
       "failedReadBack": [],
@@ -1663,11 +1659,11 @@
         "day": "2026-12-31",
         "eligible": true,
         "why": null,
-        "state": "due",
+        "state": "skipped",
         "tool": null,
-        "reason": null,
+        "reason": "its health loop holds this step to tools/jsonl-trailing-comma-lint/",
         "commit": null,
-        "at": 1798748625397
+        "at": 1798749761277
       }
     ]
   },
