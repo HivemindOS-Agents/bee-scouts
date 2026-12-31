@@ -1,9 +1,17 @@
 {
   "agent": "547",
-  "status": "ok",
-  "at": "2026-12-31T20:22:53.172Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2026-12-31T20:41:36.239Z",
+  "step": {
+    "id": "hl-547-t-660b77f8",
+    "kind": "selfTest",
+    "tool": "jsonl-trailing-comma-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/jsonl-trailing-comma-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-31T20:41:35.922Z"
+  },
   "reasons": [
+    "rp-547-t-jsonl-trailing-comma-lint",
     "failing: final-newline-lint x7"
   ],
   "failures": 7,
@@ -1323,7 +1331,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 1051,
+        "observations": 1052,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1345,7 +1353,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 459
+        "seen": 460
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1362,6 +1370,47 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-547-t-jsonl-trailing-comma-lint",
+      "artifact": "jsonl-trailing-comma-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "KeyError: 'file'",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-31T20:06:59.000Z",
+      "lastObservedAt": "2026-12-31T20:06:59.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-31T20:06:59.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fc90a74f3",
+        "check": "keyerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1505,13 +1554,16 @@
       "env-duplicate-key-lint",
       "heading-space-lint",
       "mon-petit-placement-connector-check",
-      "no-tab-lint",
       "opp-547-1351"
     ],
     "held": [
       {
-        "tool": "jsonl-trailing-comma-lint",
+        "tool": "markdown-table-lint",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "jsonl-trailing-comma-lint",
+        "reason": "self-test failed"
       },
       {
         "tool": "empty-line-run-lint",
@@ -1548,10 +1600,6 @@
       {
         "tool": "bullet-style-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "no-tab-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1561,8 +1609,7 @@
       "mon-petit-placement-connector-check",
       "code-fence-language-lint",
       "heading-space-lint",
-      "bullet-style-lint",
-      "no-tab-lint"
+      "bullet-style-lint"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1573,8 +1620,7 @@
         "empty-line-run-lint",
         "env-duplicate-key-lint",
         "heading-space-lint",
-        "mon-petit-placement-connector-check",
-        "no-tab-lint"
+        "mon-petit-placement-connector-check"
       ],
       "failedReadBack": [],
       "verifiedPublished": [
@@ -1621,7 +1667,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798747571923
+        "at": 1798748625397
       }
     ]
   },
@@ -1669,6 +1715,11 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-jsonl-trailing-comma-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
