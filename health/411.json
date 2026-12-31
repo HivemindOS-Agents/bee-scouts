@@ -1,14 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-30T22:57:29.710Z",
+  "at": "2026-12-31T06:00:19.806Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
     "rp-411-s-publish-dataset",
-    "7 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 7,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1092,14 +1092,14 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "the thinking call failed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-30T00:07:15.838Z",
+      "lastObservedAt": "2026-12-31T00:05:01.149Z",
       "counters": {
-        "observations": 15794,
-        "failedAttempts": 40,
-        "consecutive": 40,
+        "observations": 15913,
+        "failedAttempts": 41,
+        "consecutive": 41,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1112,13 +1112,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-30T00:07:15.838Z",
+      "lastTryAt": "2026-12-31T00:05:01.149Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
     },
     {
       "id": "rp-411-t-terminal-bench-adapter",
@@ -1378,7 +1378,7 @@
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
       "lastObservedAt": "2026-12-30T20:32:01.385Z",
       "counters": {
-        "observations": 422,
+        "observations": 590,
         "failedAttempts": 4,
         "consecutive": 2,
         "sameCause": 1,
@@ -1409,10 +1409,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-30T00:06:15.732Z",
+    "at": "2026-12-31T00:03:58.896Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 10,
+    "findingsOpen": 11,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1420,11 +1420,11 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3954,
+    "elapsedMs": 4044,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D2-undelivered:research",
+        "wd-411-D22-tools/x402-listings/x402_listings.py",
         "wd-411-D32-planning"
       ],
       "contradictions": []
@@ -1476,36 +1476,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-30T18:48:11.165Z",
-  "repo": {
-    "at": "2026-12-30T06:00:22.636Z",
-    "files": 1404,
-    "bytes": 4322693,
-    "code_files": 112,
-    "code_test_files": 44,
-    "code_bytes": 620454,
-    "docs_files": 562,
-    "logs_data_files": 724,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 6,
-    "code_file_share": 0.0798,
-    "code_nonmedia_byte_share": 0.1435,
-    "tools": 44,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
+  "computersAt": "2026-12-31T00:48:24.504Z",
   "focus": {
-    "line": "Focus 2026-12-29: red · build + live ship 46%, under 50% · 114 commits · run-mix: 1 paid run changed only bookkeeping",
+    "line": "Focus 2026-12-30: red · build + live ship 34%, under 50% · 189 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-23",
-        "verdict": "RED",
-        "commits": 72,
-        "buildShip": 0.06944444444444445
-      },
       {
         "day": "2026-12-24",
         "verdict": "RED",
@@ -1541,7 +1516,34 @@
         "verdict": "RED",
         "commits": 114,
         "buildShip": 0.45614035087719296
+      },
+      {
+        "day": "2026-12-30",
+        "verdict": "RED",
+        "commits": 189,
+        "buildShip": 0.3386243386243386
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $2.82 known, 40 with no cost read.",
+    "noop": "No-op steps 12, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-31T06:00:22.643Z",
+    "files": 1485,
+    "bytes": 4501153,
+    "code_files": 126,
+    "code_test_files": 51,
+    "code_bytes": 651452,
+    "docs_files": 600,
+    "logs_data_files": 753,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 6,
+    "code_file_share": 0.0848,
+    "code_nonmedia_byte_share": 0.1447,
+    "tools": 51,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1714,7 +1716,7 @@
       },
       {
         "id": "rp-411-s-propose",
-        "cause_code": "host-record-gap",
+        "cause_code": "model-output",
         "cause_class": "host-cause"
       },
       {
