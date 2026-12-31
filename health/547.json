@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-30T06:00:19.792Z",
+  "at": "2026-12-31T06:00:19.806Z",
   "step": null,
   "reasons": [
     "failing: final-newline-lint x7"
@@ -302,11 +302,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-30T00:30:10.906Z",
+      "lastObservedAt": "2026-12-31T00:02:04.535Z",
       "counters": {
-        "observations": 1531,
-        "failedAttempts": 20,
-        "consecutive": 20,
+        "observations": 1532,
+        "failedAttempts": 21,
+        "consecutive": 21,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -319,7 +319,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-30T00:30:10.906Z",
+      "lastTryAt": "2026-12-31T00:02:04.535Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1323,7 +1323,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 895,
+        "observations": 992,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1345,7 +1345,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 303
+        "seen": 400
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1365,22 +1365,22 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-30T00:10:04.724Z",
+    "at": "2026-12-31T00:00:41.407Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 5,
+    "findingsOpen": 6,
     "top": {
-      "check": "D23",
-      "subject": "its steps",
-      "detail": "7 steps in the last 48 hours handed the rest of the work to the owner, 7 with no host play in the hour after. The newest: \"Left for the owner: place the real deliverables\"."
+      "check": "D2",
+      "subject": "propose",
+      "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3650,
+    "elapsedMs": 4726,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-547-D23-owner"
+        "wd-547-D22-tools/md-checkbox-lint/md_checkbox.py"
       ],
       "contradictions": []
     }
@@ -1419,17 +1419,11 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-30T05:41:50.601Z",
+  "computersAt": "2026-12-31T00:00:52.173Z",
   "focus": {
-    "line": "Focus 2026-12-29: red · build + live ship 49%, under 50% · 93 commits",
+    "line": "Focus 2026-12-30: red · build + live ship 17%, under 50% · 93 commits · run-mix: 4 paid runs changed only bookkeeping",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-23",
-        "verdict": "RED",
-        "commits": 85,
-        "buildShip": 0.21176470588235294
-      },
       {
         "day": "2026-12-24",
         "verdict": "RED",
@@ -1465,25 +1459,31 @@
         "verdict": "RED",
         "commits": 93,
         "buildShip": 0.4946236559139785
+      },
+      {
+        "day": "2026-12-30",
+        "verdict": "RED",
+        "commits": 93,
+        "buildShip": 0.17204301075268819
       }
     ],
-    "cost": "Last 7 days: 60 steps, $0.80 known, 30 with no cost read.",
-    "noop": "No-op steps 7, 0 tokens."
+    "cost": "Last 7 days: 60 steps, $0.62 known, 39 with no cost read.",
+    "noop": "No-op steps 20, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-30T06:00:23.974Z",
-    "files": 3898,
-    "bytes": 18588841,
+    "at": "2026-12-31T06:00:23.806Z",
+    "files": 3930,
+    "bytes": 18664856,
     "code_files": 316,
     "code_test_files": 136,
     "code_bytes": 1482320,
-    "docs_files": 2009,
-    "logs_data_files": 1526,
+    "docs_files": 2013,
+    "logs_data_files": 1554,
     "media_files": 38,
     "media_bytes": 5769687,
     "other_files": 9,
-    "code_file_share": 0.0811,
-    "code_nonmedia_byte_share": 0.1156,
+    "code_file_share": 0.0804,
+    "code_nonmedia_byte_share": 0.115,
     "tools": 141,
     "problems": [
       "missions/ is a top-level folder outside the allow list and is not marked",
