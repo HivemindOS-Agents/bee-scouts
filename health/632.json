@@ -1,11 +1,19 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-31T12:21:04.659Z",
-  "step": null,
+  "at": "2026-12-31T12:38:17.618Z",
+  "step": {
+    "id": "hl-632-t-f8be350d",
+    "kind": "selfTest",
+    "tool": "agent-manifest-samples-632",
+    "play": "build",
+    "action": "Make the self-test of tools/agent-manifest-samples-632/ pass with the smallest change to that folder.",
+    "openedAt": "2026-12-31T12:38:17.618Z"
+  },
   "reasons": [
     "rp-632-t-opp-632-501",
     "rp-632-s-build-tool",
+    "rp-632-t-agent-manifest-samples-632",
     "failing: yaml-flow-cases-632 x4"
   ],
   "failures": 4,
@@ -1606,7 +1614,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 2001,
+        "observations": 2002,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1660,7 +1668,7 @@
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
       "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 165,
+        "observations": 166,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1682,12 +1690,53 @@
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 165
+        "seen": 166
       },
       "reopenOn": null,
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
+    },
+    {
+      "id": "rp-632-t-agent-manifest-samples-632",
+      "artifact": "agent-manifest-samples-632",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "test_data_jsonl (__main__.TestManifestExtract.test_data_jsonl) ... FAIL",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-31T12:04:38.000Z",
+      "lastObservedAt": "2026-12-31T12:04:38.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2026-12-31T12:04:38.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "fd92844c4",
+        "check": "test_data_jsonl (__main__.testmanifestextract.test_data_jsonl) ... fail",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1861,7 +1910,7 @@
     "held": [
       {
         "tool": "agent-manifest-samples-632",
-        "reason": "self-test pending"
+        "reason": "self-test failed"
       },
       {
         "tool": "jsonl-flow-cases-632",
@@ -2056,6 +2105,11 @@
         "id": "rp-632-t-yaml-flow-cases-632",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-632-t-agent-manifest-samples-632",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
