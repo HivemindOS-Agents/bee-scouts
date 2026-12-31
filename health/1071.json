@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-30T21:50:29.494Z",
+  "at": "2026-12-31T01:34:24.136Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -132,55 +132,6 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-1071-t-x402-robinhood-claims-register",
-      "artifact": "x402-robinhood-claims-register",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "MISSING_INPUT",
-      "runner": "no_test",
-      "cause": "The publish pre-check refused it: it names tools/x402-robinhood-claims-register/, which is missing from its branch. Build it there with a passing self-test first; nothing was uploaded.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-04T18:20:27.141Z",
-      "lastObservedAt": "2026-12-05T00:39:41.000Z",
-      "counters": {
-        "observations": 1,
-        "failedAttempts": 0,
-        "consecutive": 0,
-        "sameCause": 0,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 0
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-05T00:39:14.429Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47455945786)",
-      "escalation": null,
-      "lastTryAt": "2026-12-05T00:39:41.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "62ab1bade613f3161ed926aa22b4b9bf90082d6d",
-      "closedAt": "2026-12-05T00:39:41.000Z",
-      "closedRecord": {
-        "kind": "runner",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47455945786",
-        "ranAt": "2026-12-05T00:39:41.000Z",
-        "sha": "62ab1bade613f3161ed926aa22b4b9bf90082d6d"
-      },
-      "rejudged": {
-        "at": "2026-12-05T00:39:41.000Z",
-        "input": "62ab1bade613f3161ed926aa22b4b9bf90082d6d",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/47455945786",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "named-folder-missing",
-      "cause_class": "defect",
-      "cause_line": "The publish pre-check names a tools folder that is not on the branch."
     },
     {
       "id": "rp-1071-t-skill-pin-checker",
@@ -1710,17 +1661,17 @@
       "id": "rp-1071-s-research",
       "artifact": "research",
       "kind": "step:research",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "Judge gave none for this failed research step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "provider",
       "firstFailureAt": "2026-12-30T20:25:24.413Z",
-      "lastObservedAt": "2026-12-30T20:25:24.413Z",
+      "lastObservedAt": "2026-12-31T01:18:10.221Z",
       "counters": {
-        "observations": 7,
+        "observations": 25,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1731,11 +1682,20 @@
         "at": null
       },
       "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": null,
+      "closedBy": "step: a research step ended done (research-20818:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1233:1798679808458:8ead413e-3a18-4df7-a056-88a79d94c6c7); its judge passed (https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/work/research-20818-249d8303-5ff6-48c6-b83f-19bf1802ab5d-1233-1798679808458-8",
       "escalation": null,
-      "lastTryAt": "2026-12-30T20:25:24.413Z",
+      "lastTryAt": "2026-12-31T01:18:10.221Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "research-20818:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1233:1798679808458:8ead413e-3a18-4df7-a056-88a79d94c6c7@steps-2026-11-30",
+      "closedAt": "2026-12-31T01:18:10.221Z",
+      "closedRecord": {
+        "kind": "judge",
+        "ref": "https://github.com/HivemindOS-Agents/hivepunk-1071/blob/main/work/research-20818-249d8303-5ff6-48c6-b83f-19bf1802ab5d-1233-1798679808458-8",
+        "ranAt": "2026-12-31T01:18:10.221Z",
+        "judgeId": "research-20818:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1233:1798679808458:8ead413e-3a18-4df7-a056-88a79d94c6c7"
+      },
+      "closedNote": "The original failure named no tool for an artifact-specific check.",
       "reopenOn": null,
       "cause_code": "service-unavailable",
       "cause_class": "external",
@@ -1743,10 +1703,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-30T00:02:47.053Z",
+    "at": "2026-12-31T00:09:36.944Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 5,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "oak-release-check",
@@ -1754,10 +1714,12 @@
     },
     "notChecked": [],
     "requests": 25,
-    "elapsedMs": 3415,
+    "elapsedMs": 3956,
     "intake": {
       "mode": "observe",
-      "noRepair": [],
+      "noRepair": [
+        "wd-1071-D22-tools/release-feeds/release_feeds.py"
+      ],
       "contradictions": []
     }
   },
@@ -1816,13 +1778,13 @@
   ],
   "computersAt": "2026-12-30T20:58:58.120Z",
   "rateLimits": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "hosts": [
       {
         "host": "huggingface.co",
-        "today": 6,
-        "week": 6,
-        "rising": true
+        "today": 1,
+        "week": 7,
+        "rising": false
       }
     ]
   },
@@ -2098,11 +2060,6 @@
       },
       {
         "id": "rp-1071-s-propose",
-        "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-1071-s-research",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
       }
