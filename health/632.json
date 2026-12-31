@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-31T06:00:19.806Z",
+  "at": "2026-12-31T12:21:04.659Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -1606,7 +1606,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1978,
+        "observations": 2001,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1660,7 +1660,7 @@
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
       "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 142,
+        "observations": 165,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1682,7 +1682,7 @@
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 142
+        "seen": 165
       },
       "reopenOn": null,
       "cause_code": "test-edit-green",
@@ -1764,7 +1764,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-31T04:57:02.890Z",
+  "computersAt": "2026-12-31T11:11:40.175Z",
   "rateLimits": {
     "day": "2026-12-31",
     "hosts": [
@@ -1774,6 +1774,28 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-31T06:00:22.813Z",
+    "files": 3662,
+    "bytes": 18151420,
+    "code_files": 241,
+    "code_test_files": 100,
+    "code_bytes": 1320220,
+    "docs_files": 1863,
+    "logs_data_files": 1488,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 16,
+    "code_file_share": 0.0658,
+    "code_nonmedia_byte_share": 0.1122,
+    "tools": 96,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "focus": {
@@ -1822,30 +1844,6 @@
         "commits": 45,
         "buildShip": 0.2
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.97 known, 24 with no cost read.",
-    "noop": "No-op steps 6, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-31T06:00:22.813Z",
-    "files": 3662,
-    "bytes": 18151420,
-    "code_files": 241,
-    "code_test_files": 100,
-    "code_bytes": 1320220,
-    "docs_files": 1863,
-    "logs_data_files": 1488,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 16,
-    "code_file_share": 0.0658,
-    "code_nonmedia_byte_share": 0.1122,
-    "tools": 96,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked",
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
@@ -1858,10 +1856,13 @@
       "hive-agent-manifest-check",
       "jsonl-flow-cases-632",
       "mt-frontmatter-lint",
-      "todo-scan-632",
       "tsv-flow-cases-632"
     ],
     "held": [
+      {
+        "tool": "agent-manifest-samples-632",
+        "reason": "self-test pending"
+      },
       {
         "tool": "jsonl-flow-cases-632",
         "reason": "no rows"
@@ -1905,10 +1906,6 @@
       {
         "tool": "trailing-ws-632",
         "reason": "repair or review open"
-      },
-      {
-        "tool": "todo-scan-632",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1919,8 +1916,7 @@
       "frontmatter-flow-guard",
       "flow-seq-lint",
       "frontmatter-lint",
-      "mt-frontmatter-lint",
-      "todo-scan-632"
+      "mt-frontmatter-lint"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1932,7 +1928,6 @@
         "hive-agent-manifest-check",
         "jsonl-flow-cases-632",
         "mt-frontmatter-lint",
-        "todo-scan-632",
         "tsv-flow-cases-632"
       ],
       "failedReadBack": [],
@@ -1950,16 +1945,6 @@
   },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-28",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "yaml-flow-cases-632",
-        "reason": null,
-        "commit": null,
-        "at": 1798466977893
-      },
       {
         "day": "2026-12-29",
         "eligible": true,
@@ -1979,6 +1964,16 @@
         "reason": null,
         "commit": null,
         "at": 1798632187555
+      },
+      {
+        "day": "2026-12-31",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798718621857
       }
     ]
   },
