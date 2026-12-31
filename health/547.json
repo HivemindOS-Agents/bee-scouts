@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-31T21:52:59.877Z",
+  "at": "2026-12-31T22:27:46.152Z",
   "step": null,
   "reasons": [
     "failing: final-newline-lint x7"
@@ -1282,7 +1282,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 1056,
+        "observations": 1058,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1304,7 +1304,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 464
+        "seen": 466
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1522,13 +1522,16 @@
       "empty-line-run-lint",
       "env-duplicate-key-lint",
       "front-matter-lint",
-      "heading-space-lint",
       "jsonl-trailing-comma-lint",
       "markdown-table-lint",
       "mon-petit-placement-connector-check",
       "opp-547-1351"
     ],
     "held": [
+      {
+        "tool": "mixed-line-endings-lint",
+        "reason": "self-test pending"
+      },
       {
         "tool": "front-matter-lint",
         "reason": "no rows"
@@ -1568,10 +1571,6 @@
       {
         "tool": "code-fence-language-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "heading-space-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1582,8 +1581,7 @@
       "csv-header-duplicate-lint",
       "env-duplicate-key-lint",
       "mon-petit-placement-connector-check",
-      "code-fence-language-lint",
-      "heading-space-lint"
+      "code-fence-language-lint"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1593,7 +1591,6 @@
         "empty-line-run-lint",
         "env-duplicate-key-lint",
         "front-matter-lint",
-        "heading-space-lint",
         "jsonl-trailing-comma-lint",
         "markdown-table-lint",
         "mon-petit-placement-connector-check"
@@ -1643,7 +1640,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/jsonl-trailing-comma-lint/",
         "commit": null,
-        "at": 1798751880279
+        "at": 1798755067711
       }
     ]
   },
