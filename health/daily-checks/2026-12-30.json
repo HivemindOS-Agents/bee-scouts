@@ -1,0 +1,41 @@
+{
+  "day": "2026-12-30",
+  "at": "2026-12-31T00:30:19.802Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#310: pass, skipped: its health loop holds this step to tools/x402-status/",
+        "#411: FAIL, neither an app-wrap commit nor a recorded skip reason",
+        "#1071: FAIL, the wrap of tools/spark-ace-harness-checklist/ led a step and nothing was committed"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "pass: 2026-12-29 60 alarms, 2026-12-30 55"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#310: pass, paused since 2026-12-30T20:39:56.036Z; 1 commits since, all on the written list"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
