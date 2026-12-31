@@ -1,13 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2026-12-31T06:00:19.806Z",
+  "at": "2026-12-31T14:38:34.582Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "5 of its steps failed in the last 24 hours (LESSONS.md)"
+    "8 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 5,
+  "failures": 8,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1776,7 +1776,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-31T03:15:34.850Z",
+  "computersAt": "2026-12-31T09:23:33.583Z",
   "rateLimits": {
     "day": "2026-12-31",
     "hosts": [
@@ -1786,6 +1786,25 @@
         "week": 7,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2026-12-31T06:00:22.197Z",
+    "files": 3948,
+    "bytes": 14682127,
+    "code_files": 389,
+    "code_test_files": 182,
+    "code_bytes": 1825810,
+    "docs_files": 2000,
+    "logs_data_files": 1520,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0985,
+    "code_nonmedia_byte_share": 0.1558,
+    "tools": 175,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "focus": {
@@ -1834,27 +1853,6 @@
         "commits": 208,
         "buildShip": 0.3557692307692308
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.59 known, 40 with no cost read.",
-    "noop": "No-op steps 7, 0 tokens."
-  },
-  "repo": {
-    "at": "2026-12-31T06:00:22.197Z",
-    "files": 3948,
-    "bytes": 14682127,
-    "code_files": 389,
-    "code_test_files": 182,
-    "code_bytes": 1825810,
-    "docs_files": 2000,
-    "logs_data_files": 1520,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0985,
-    "code_nonmedia_byte_share": 0.1558,
-    "tools": 175,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1866,7 +1864,6 @@
       "comma-count-rows",
       "equals-count-rows",
       "exclamation-count-rows",
-      "hash-count-rows",
       "percent-count-rows",
       "plus-count-rows",
       "question-count-rows",
@@ -1874,6 +1871,10 @@
       "slash-count-rows"
     ],
     "held": [
+      {
+        "tool": "amp-count-rows",
+        "reason": "self-test pending"
+      },
       {
         "tool": "slash-count-rows",
         "reason": "no rows"
@@ -1917,10 +1918,6 @@
       {
         "tool": "equals-count-rows",
         "reason": "no rows"
-      },
-      {
-        "tool": "hash-count-rows",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1934,8 +1931,7 @@
       "caret-count-rows",
       "comma-count-rows",
       "plus-count-rows",
-      "equals-count-rows",
-      "hash-count-rows"
+      "equals-count-rows"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1946,7 +1942,6 @@
         "comma-count-rows",
         "equals-count-rows",
         "exclamation-count-rows",
-        "hash-count-rows",
         "percent-count-rows",
         "plus-count-rows",
         "question-count-rows",
@@ -1969,16 +1964,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-27",
-        "eligible": true,
-        "why": null,
-        "state": "due",
-        "tool": null,
-        "reason": null,
-        "commit": null,
-        "at": 1798367267471
-      },
-      {
         "day": "2026-12-29",
         "eligible": true,
         "why": null,
@@ -1997,6 +1982,16 @@
         "reason": null,
         "commit": null,
         "at": 1798666339840
+      },
+      {
+        "day": "2026-12-31",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798726943201
       }
     ]
   },
