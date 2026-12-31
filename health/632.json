@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2026-12-30T12:37:28.556Z",
+  "at": "2026-12-31T06:00:19.806Z",
   "step": null,
   "reasons": [
     "rp-632-t-opp-632-501",
@@ -429,11 +429,11 @@
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-03T02:49:34.270Z",
-      "lastObservedAt": "2026-12-30T00:02:47.659Z",
+      "lastObservedAt": "2026-12-31T00:05:39.368Z",
       "counters": {
-        "observations": 461,
-        "failedAttempts": 23,
-        "consecutive": 23,
+        "observations": 462,
+        "failedAttempts": 24,
+        "consecutive": 24,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -446,7 +446,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-30T00:02:47.659Z",
+      "lastTryAt": "2026-12-31T00:05:39.368Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1606,7 +1606,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2026-12-28T11:51:34.886Z",
       "counters": {
-        "observations": 1913,
+        "observations": 1978,
         "failedAttempts": 23,
         "consecutive": 1,
         "sameCause": 1,
@@ -1660,7 +1660,7 @@
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
       "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 77,
+        "observations": 142,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1682,7 +1682,7 @@
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 77
+        "seen": 142
       },
       "reopenOn": null,
       "cause_code": "test-edit-green",
@@ -1691,22 +1691,22 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-30T00:00:57.210Z",
+    "at": "2026-12-31T00:02:24.694Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 8,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 22 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 23 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 26,
-    "elapsedMs": 3999,
+    "elapsedMs": 3673,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-632-D22-tools/jsonl-line-check-632/jsonl_line_check.py"
+        "wd-632-D22-tools/opp-632-647/duplicate_lines.py"
       ],
       "contradictions": []
     }
@@ -1764,9 +1764,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-30T10:36:50.483Z",
+  "computersAt": "2026-12-31T04:57:02.890Z",
   "rateLimits": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -1776,38 +1776,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-30T06:00:22.912Z",
-    "files": 3641,
-    "bytes": 18118934,
-    "code_files": 239,
-    "code_test_files": 99,
-    "code_bytes": 1317721,
-    "docs_files": 1855,
-    "logs_data_files": 1477,
-    "media_files": 54,
-    "media_bytes": 6384208,
-    "other_files": 16,
-    "code_file_share": 0.0656,
-    "code_nonmedia_byte_share": 0.1123,
-    "tools": 95,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked",
-      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
-      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
-      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-29: red · build + live ship 45%, under 50% · 86 commits",
+    "line": "Focus 2026-12-30: red · build + live ship 20%, under 50% · 45 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-23",
-        "verdict": "RED",
-        "commits": 56,
-        "buildShip": 0.07142857142857142
-      },
       {
         "day": "2026-12-24",
         "verdict": "AMBER",
@@ -1843,7 +1815,37 @@
         "verdict": "RED",
         "commits": 86,
         "buildShip": 0.45348837209302323
+      },
+      {
+        "day": "2026-12-30",
+        "verdict": "RED",
+        "commits": 45,
+        "buildShip": 0.2
       }
+    ],
+    "cost": "Last 7 days: 60 steps, $1.97 known, 24 with no cost read.",
+    "noop": "No-op steps 6, 0 tokens."
+  },
+  "repo": {
+    "at": "2026-12-31T06:00:22.813Z",
+    "files": 3662,
+    "bytes": 18151420,
+    "code_files": 241,
+    "code_test_files": 100,
+    "code_bytes": 1320220,
+    "docs_files": 1863,
+    "logs_data_files": 1488,
+    "media_files": 54,
+    "media_bytes": 6384208,
+    "other_files": 16,
+    "code_file_share": 0.0658,
+    "code_nonmedia_byte_share": 0.1122,
+    "tools": 96,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked",
+      "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
+      "tools/claim-ledger-checker/ has no self_test.py and no recorded waiver",
+      "tools/hf-hub-dataset-publishing-documented-steps-and-s/ has no self_test.py and no recorded waiver"
     ]
   },
   "publishable": {
