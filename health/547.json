@@ -1,10 +1,9 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2027-01-01T02:30:23.139Z",
+  "status": "ok",
+  "at": "2027-01-01T02:48:37.675Z",
   "step": null,
   "reasons": [
-    "rp-547-t-json-string-escape-lint",
     "failing: final-newline-lint x7"
   ],
   "failures": 7,
@@ -432,66 +431,6 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-547-t-blockquote-space-lint",
-      "artifact": "blockquote-space-lint",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "SyntaxError: unterminated string literal (detected at line 49)",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-12T08:47:06.000Z",
-      "lastObservedAt": "2026-12-12T09:06:45.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-12T09:06:17.569Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48955849792)",
-      "escalation": null,
-      "lastTryAt": "2026-12-12T09:06:45.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "b2de18b27fc2b5131abaaaf18d29800d486eb394",
-      "fingerprint": {
-        "id": "f007b6f7e",
-        "check": "syntaxerror",
-        "field": null,
-        "seen": 2
-      },
-      "closedAt": "2026-12-12T09:06:45.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48955849792",
-        "ranAt": "2026-12-12T09:06:45.000Z",
-        "sha": "b2de18b27fc2b5131abaaaf18d29800d486eb394"
-      },
-      "originalAssertion": {
-        "sha256": "37096a5b2c04f2f29050de3b0eda1b5c1558aec5a67ea4b2fedab697bcadab96",
-        "ranAt": "2026-12-12T09:06:45.000Z",
-        "passed": false
-      },
-      "rejudged": {
-        "at": "2026-12-12T09:06:45.000Z",
-        "input": "b2de18b27fc2b5131abaaaf18d29800d486eb394",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48955849792",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-547-t-heading-space-lint",
@@ -1283,7 +1222,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 1074,
+        "observations": 1075,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1305,7 +1244,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 482
+        "seen": 483
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1387,17 +1326,17 @@
       "id": "rp-547-t-json-string-escape-lint",
       "artifact": "json-string-escape-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 110-111: truncated \\uXXXX escape",
       "causeOf": "agent",
       "firstFailureAt": "2027-01-01T01:38:09.000Z",
-      "lastObservedAt": "2027-01-01T01:38:09.000Z",
+      "lastObservedAt": "2027-01-01T02:14:30.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1408,16 +1347,35 @@
         "at": "2027-01-01T02:13:32.162Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53074376761)",
       "escalation": null,
-      "lastTryAt": "2027-01-01T02:13:32.162Z",
+      "lastTryAt": "2027-01-01T02:14:30.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "fa5e4d90acbb301a70bf22981f7b4eaf5435b7d6",
       "fingerprint": {
         "id": "ff0aac49a",
         "check": "syntaxerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2027-01-01T02:14:30.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53074376761",
+        "ranAt": "2027-01-01T02:14:30.000Z",
+        "sha": "fa5e4d90acbb301a70bf22981f7b4eaf5435b7d6"
+      },
+      "originalAssertion": {
+        "sha256": "81cd5d53c1a5d9912ea7b32428df5744cdd2db480038134677cfb2588ea9c018",
+        "ranAt": "2027-01-01T02:14:30.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2027-01-01T02:14:30.000Z",
+        "input": "fa5e4d90acbb301a70bf22981f7b4eaf5435b7d6",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53074376761",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1562,6 +1520,7 @@
       "env-duplicate-key-lint",
       "front-matter-lint",
       "indentation-lint",
+      "json-string-escape-lint",
       "jsonl-trailing-comma-lint",
       "markdown-table-lint",
       "mixed-line-endings-lint",
@@ -1571,7 +1530,7 @@
     "held": [
       {
         "tool": "json-string-escape-lint",
-        "reason": "self-test pending"
+        "reason": "no rows"
       },
       {
         "tool": "shebang-lint",
@@ -1615,6 +1574,7 @@
       }
     ],
     "noRows": [
+      "json-string-escape-lint",
       "shebang-lint",
       "indentation-lint",
       "mixed-line-endings-lint",
@@ -1633,6 +1593,7 @@
         "env-duplicate-key-lint",
         "front-matter-lint",
         "indentation-lint",
+        "json-string-escape-lint",
         "jsonl-trailing-comma-lint",
         "markdown-table-lint",
         "mixed-line-endings-lint",
@@ -1731,11 +1692,6 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-t-json-string-escape-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
