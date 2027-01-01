@@ -1,0 +1,40 @@
+{
+  "day": "2026-12-31",
+  "at": "2027-01-01T00:30:19.731Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#547: pass, skipped: its health loop holds this step to tools/jsonl-trailing-comma-lint/",
+        "#1071: FAIL, neither an app-wrap commit nor a recorded skip reason"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "FAIL, alarms rose: 2026-12-30 55 alarms, 2026-12-31 63"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no agent is paused"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
