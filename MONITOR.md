@@ -105,7 +105,7 @@ The daily sweep writes the scan below every day at 06:00 UTC, dated; anyone can 
 ### Step repairs (daily sweep)
 
 ```
-Scan 2026-12-31 06:00 UTC (daily sweep)
+Scan 2027-01-01 06:00 UTC (daily sweep)
 #21: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/21.json
 #21: step:propose parked while its play cannot run (play precondition unmet: no_funds: balance 3396 < quote 110000 micro-USDC), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/21.json
 #21: step:build-tool parked while its play cannot run (play precondition unmet: no_funds: paused for funding, so no play is offered (balance 3396 micro-USDC)), https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/21.json
@@ -120,22 +120,19 @@ Scan 2026-12-31 06:00 UTC (daily sweep)
 #228: pass
 #310: step:propose repairing, 8 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/310.json
 #362: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/362.json
-#411: step:propose repairing, 41 failed attempts: the thinking call failed., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
-#411: step:publish-dataset repairing, 4 failed attempts: Dataset was not published or read back; agent reported dataset-card lint failure and nothing was uploaded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
+#411: step:propose repairing, 42 failed attempts: the thinking call failed., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
+#411: step:publish-dataset repairing, 5 failed attempts: Dataset was not published or read back; the card failed lint for a missing linked file and nothing was uploaded., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/411.json
 #425: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/425.json
 #544: pass
 #546: pass
-#547: step:propose repairing, 21 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
+#547: step:propose repairing, 22 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/547.json
 #576: pass
-#632: step:propose repairing, 24 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
-#632: step:build-tool escalated after 1 same-cause failures (23 in all): Not committed by the host: input.txt (it was empty)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/632.json
 #667: watch, paused: needs funding, https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #667: step:propose escalated after 1 same-cause failures (22 in all): Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/667.json
 #864: step:propose repairing, 40 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
 #864: step:publish-dataset escalated after 1 same-cause failures (4 in all): Upload went to the pre-existing herdr-5799-dataset-check repo instead of a new repo, and was never read back to verify., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
 #864: step:research escalated after 1 same-cause failures (5 in all): Nothing came of it: the thinking call failed., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/864.json
-#1071: step:propose repairing, 7 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
-Platform cause in 5 agents (#310, #547, #632, #864, #1071), propose: judge gave none for this failed propose step; run link not kept (recorded before <n> dec <n>).
+#1071: step:propose repairing, 10 failed attempts: Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026)., https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/1071.json
 ```
 
 ## Changes to the checks
