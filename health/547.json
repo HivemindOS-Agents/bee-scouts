@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2026-12-31T23:43:34.941Z",
+  "at": "2027-01-01T00:59:48.664Z",
   "step": null,
   "reasons": [
     "failing: final-newline-lint x7"
@@ -256,16 +256,16 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "TEMPORARY_SERVICE_FAILURE",
       "runner": null,
       "cause": "Judge gave none for this failed propose step; run link not kept (recorded before 8 Dec 2026).",
-      "causeOf": "agent",
+      "causeOf": "provider",
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
-      "lastObservedAt": "2026-12-31T00:02:04.535Z",
+      "lastObservedAt": "2027-01-01T00:05:54.483Z",
       "counters": {
-        "observations": 1532,
-        "failedAttempts": 21,
-        "consecutive": 21,
+        "observations": 1533,
+        "failedAttempts": 22,
+        "consecutive": 22,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -278,13 +278,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-31T00:02:04.535Z",
+      "lastTryAt": "2027-01-01T00:05:54.483Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "cause_code": "service-unavailable",
+      "cause_class": "external",
+      "cause_line": "An outside service did not answer; it is tried again later."
     },
     {
       "id": "rp-547-l-crlf-lint",
@@ -1282,7 +1282,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 1064,
+        "observations": 1069,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1304,7 +1304,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 472
+        "seen": 477
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1384,23 +1384,21 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-31T00:00:41.407Z",
+    "at": "2027-01-01T00:01:37.013Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 6,
+    "findingsOpen": 5,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 20 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 21 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 4726,
+    "elapsedMs": 3816,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-547-D22-tools/md-checkbox-lint/md_checkbox.py"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1438,7 +1436,7 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-31T18:13:10.267Z",
+  "computersAt": "2027-01-01T00:22:13.733Z",
   "repo": {
     "at": "2026-12-31T06:00:23.806Z",
     "files": 3930,
@@ -1530,6 +1528,10 @@
     ],
     "held": [
       {
+        "tool": "shebang-lint",
+        "reason": "self-test pending"
+      },
+      {
         "tool": "indentation-lint",
         "reason": "no rows"
       },
@@ -1568,10 +1570,6 @@
       {
         "tool": "mon-petit-placement-connector-check",
         "reason": "no rows"
-      },
-      {
-        "tool": "fixed-string-search",
-        "reason": "repair or review open"
       }
     ],
     "noRows": [
@@ -1616,16 +1614,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-29",
-        "eligible": true,
-        "why": null,
-        "state": "led",
-        "tool": "csv-header-duplicate-lint",
-        "reason": null,
-        "commit": null,
-        "at": 1798582102225
-      },
-      {
         "day": "2026-12-30",
         "eligible": true,
         "why": null,
@@ -1644,6 +1632,16 @@
         "reason": "its health loop holds this step to tools/jsonl-trailing-comma-lint/",
         "commit": null,
         "at": 1798759449245
+      },
+      {
+        "day": "2027-01-01",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798764116040
       }
     ]
   },
