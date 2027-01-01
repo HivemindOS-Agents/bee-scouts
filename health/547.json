@@ -1,15 +1,8 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2027-01-01T02:12:27.615Z",
-  "step": {
-    "id": "hl-547-t-51d7cbb0",
-    "kind": "selfTest",
-    "tool": "json-string-escape-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/json-string-escape-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2027-01-01T02:12:27.615Z"
-  },
+  "at": "2027-01-01T02:30:23.139Z",
+  "step": null,
   "reasons": [
     "rp-547-t-json-string-escape-lint",
     "failing: final-newline-lint x7"
@@ -1290,7 +1283,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 1073,
+        "observations": 1074,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1312,7 +1305,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 481
+        "seen": 482
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1411,13 +1404,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2027-01-01T02:13:32.162Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2027-01-01T01:38:09.000Z",
+      "lastTryAt": "2027-01-01T02:13:32.162Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1578,7 +1571,7 @@
     "held": [
       {
         "tool": "json-string-escape-lint",
-        "reason": "self-test failed"
+        "reason": "self-test pending"
       },
       {
         "tool": "shebang-lint",
@@ -1686,11 +1679,11 @@
         "day": "2027-01-01",
         "eligible": true,
         "why": null,
-        "state": "due",
+        "state": "skipped",
         "tool": null,
-        "reason": null,
+        "reason": "its health loop holds this step to tools/json-string-escape-lint/",
         "commit": null,
-        "at": 1798767442707
+        "at": 1798769600982
       }
     ]
   },
