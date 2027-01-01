@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "repairing",
-  "at": "2027-01-01T01:24:18.930Z",
+  "at": "2027-01-01T03:44:30.720Z",
   "step": {
     "id": "hl-632-t-f8be350d",
     "kind": "selfTest",
@@ -1614,7 +1614,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2027-01-01T01:08:06.160Z",
       "counters": {
-        "observations": 2048,
+        "observations": 2058,
         "failedAttempts": 24,
         "consecutive": 2,
         "sameCause": 1,
@@ -1668,7 +1668,7 @@
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
       "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 211,
+        "observations": 221,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1690,7 +1690,7 @@
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 211
+        "seen": 221
       },
       "reopenOn": null,
       "cause_code": "test-edit-green",
@@ -1709,7 +1709,7 @@
       "firstFailureAt": "2026-12-31T12:04:38.000Z",
       "lastObservedAt": "2026-12-31T12:04:38.000Z",
       "counters": {
-        "observations": 46,
+        "observations": 56,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1731,7 +1731,7 @@
         "id": "fd92844c4",
         "check": "test_data_jsonl (__main__.testmanifestextract.test_data_jsonl) ... fail",
         "field": null,
-        "seen": 46
+        "seen": 56
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1750,7 +1750,7 @@
       "firstFailureAt": "2026-12-31T16:37:47.992Z",
       "lastObservedAt": "2026-12-31T22:49:53.478Z",
       "counters": {
-        "observations": 31,
+        "observations": 41,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1942,6 +1942,10 @@
     ],
     "held": [
       {
+        "tool": "manifest-field-presence-632",
+        "reason": "self-test pending"
+      },
+      {
         "tool": "agent-manifest-samples-632",
         "reason": "self-test failed"
       },
@@ -1984,10 +1988,6 @@
       {
         "tool": "hardcoded-secret-scan",
         "reason": "repair or review open"
-      },
-      {
-        "tool": "trailing-ws-632",
-        "reason": "repair or review open"
       }
     ],
     "noRows": [
@@ -2028,16 +2028,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-29",
-        "eligible": true,
-        "why": null,
-        "state": "due",
-        "tool": null,
-        "reason": null,
-        "commit": null,
-        "at": 1798556657578
-      },
-      {
         "day": "2026-12-30",
         "eligible": true,
         "why": null,
@@ -2056,6 +2046,16 @@
         "reason": "its health loop holds this step to tools/agent-manifest-samples-632/",
         "commit": null,
         "at": 1798720756945
+      },
+      {
+        "day": "2027-01-01",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798774074311
       }
     ]
   },
