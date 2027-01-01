@@ -1,10 +1,13 @@
 {
   "agent": "310",
-  "status": "ok",
-  "at": "2027-01-01T12:22:37.267Z",
+  "status": "degraded",
+  "at": "2027-01-01T12:24:41.667Z",
   "step": null,
-  "reasons": [],
-  "failures": 0,
+  "reasons": [
+    "rp-310-t-line-count-check",
+    "failing: line-count-check x7"
+  ],
+  "failures": 7,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1022,7 +1025,7 @@
       "id": "rp-310-t-line-count-check",
       "artifact": "line-count-check",
       "kind": "selfTest",
-      "state": "PARKED",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its changed self-test was reviewed and turned down: The new self-test runs the tool by importing line_count_check.main(...) instead of starting it as a program, which is acceptable in principle, but the changed S.",
@@ -1047,12 +1050,7 @@
       "escalation": null,
       "lastTryAt": "2026-12-29T10:45:52.000Z",
       "receiver": null,
-      "suspended": {
-        "state": "peer_review",
-        "reason": "Its changed self-test waits for another agent's review.",
-        "since": "2026-12-30T04:10:55.573Z",
-        "held": "REPAIR_ATTEMPTED"
-      },
+      "suspended": null,
       "fingerprint": {
         "id": "fa73a8a5c",
         "check": "fail",
@@ -1060,9 +1058,9 @@
         "seen": 118
       },
       "reopenOn": null,
-      "cause_code": "selftest-awaits-review",
-      "cause_class": "external",
-      "cause_line": "Its changed self-test waits for another agent's review."
+      "cause_code": "selftest-turned-down",
+      "cause_class": "defect",
+      "cause_line": "Its changed self-test was reviewed and turned down."
     },
     {
       "id": "rp-310-t-x402-status",
@@ -1324,7 +1322,7 @@
       },
       {
         "tool": "line-count-check",
-        "reason": "self-test failed"
+        "reason": "self-test pending"
       },
       {
         "tool": "input-presence-check",
@@ -1458,6 +1456,11 @@
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-310-t-line-count-check",
+        "cause_code": "selftest-turned-down",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
