@@ -1,14 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2026-12-31T06:00:19.806Z",
+  "at": "2027-01-01T06:00:20.308Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
     "rp-411-s-publish-dataset",
-    "8 of its steps failed in the last 24 hours (LESSONS.md)"
+    "3 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 8,
+  "failures": 3,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1090,20 +1090,20 @@
       "artifact": "propose",
       "kind": "step:propose",
       "state": "REPAIR_ATTEMPTED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "REPEATED_UNCHANGED_FAILURE",
       "runner": null,
       "cause": "the thinking call failed.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
-      "lastObservedAt": "2026-12-31T00:05:01.149Z",
+      "lastObservedAt": "2027-01-01T00:07:35.598Z",
       "counters": {
-        "observations": 15913,
-        "failedAttempts": 41,
-        "consecutive": 41,
-        "sameCause": 1,
+        "observations": 16300,
+        "failedAttempts": 42,
+        "consecutive": 42,
+        "sameCause": 2,
         "acknowledgedFailed": 0,
         "recurrences": 0,
-        "sameCauseRun": 1
+        "sameCauseRun": 2
       },
       "delivery": {
         "state": "unknown",
@@ -1112,7 +1112,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-31T00:05:01.149Z",
+      "lastTryAt": "2027-01-01T00:07:35.598Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1371,16 +1371,16 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "REGRESSED",
-      "failureClass": "TEST_FAILED",
+      "failureClass": "MISSING_INPUT",
       "runner": null,
-      "cause": "Dataset was not published or read back; agent reported dataset-card lint failure and nothing was uploaded.",
+      "cause": "Dataset was not published or read back; the card failed lint for a missing linked file and nothing was uploaded.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
-      "lastObservedAt": "2026-12-30T20:32:01.385Z",
+      "lastObservedAt": "2026-12-31T20:38:33.014Z",
       "counters": {
-        "observations": 590,
-        "failedAttempts": 4,
-        "consecutive": 2,
+        "observations": 1156,
+        "failedAttempts": 5,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -1393,7 +1393,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-30T20:32:01.385Z",
+      "lastTryAt": "2026-12-31T20:38:33.014Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
@@ -1409,10 +1409,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-31T00:03:58.896Z",
+    "at": "2027-01-01T00:05:54.816Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 11,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1420,11 +1420,10 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 4044,
+    "elapsedMs": 3430,
     "intake": {
       "mode": "observe",
       "noRepair": [
-        "wd-411-D22-tools/x402-listings/x402_listings.py",
         "wd-411-D32-planning"
       ],
       "contradictions": []
@@ -1476,17 +1475,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2026-12-31T00:48:24.504Z",
+  "computersAt": "2027-01-01T01:13:19.732Z",
   "focus": {
-    "line": "Focus 2026-12-30: red · build + live ship 34%, under 50% · 189 commits",
+    "line": "Focus 2026-12-31: red · build + live ship 20%, under 50% · 46 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-24",
-        "verdict": "RED",
-        "commits": 51,
-        "buildShip": 0.13725490196078433
-      },
       {
         "day": "2026-12-25",
         "verdict": "RED",
@@ -1522,25 +1515,31 @@
         "verdict": "RED",
         "commits": 189,
         "buildShip": 0.3386243386243386
+      },
+      {
+        "day": "2026-12-31",
+        "verdict": "RED",
+        "commits": 46,
+        "buildShip": 0.1956521739130435
       }
     ],
-    "cost": "Last 7 days: 60 steps, $2.82 known, 40 with no cost read.",
-    "noop": "No-op steps 12, 0 tokens."
+    "cost": "Last 7 days: 60 steps, $1.70 known, 46 with no cost read.",
+    "noop": "No-op steps 18, 0 tokens."
   },
   "repo": {
-    "at": "2026-12-31T06:00:22.643Z",
-    "files": 1485,
-    "bytes": 4501153,
+    "at": "2027-01-01T06:00:26.364Z",
+    "files": 1504,
+    "bytes": 4533190,
     "code_files": 126,
     "code_test_files": 51,
     "code_bytes": 651452,
-    "docs_files": 600,
-    "logs_data_files": 753,
+    "docs_files": 601,
+    "logs_data_files": 771,
     "media_files": 0,
     "media_bytes": 0,
     "other_files": 6,
-    "code_file_share": 0.0848,
-    "code_nonmedia_byte_share": 0.1447,
+    "code_file_share": 0.0838,
+    "code_nonmedia_byte_share": 0.1437,
     "tools": 51,
     "problems": [
       "missions/ is a top-level folder outside the allow list and is not marked"
