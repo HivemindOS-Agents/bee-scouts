@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "paused",
-  "at": "2027-01-01T02:30:48.435Z",
+  "at": "2027-01-01T06:00:20.308Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -11,10 +11,10 @@
     "openedAt": "2026-12-29T20:36:05.056Z"
   },
   "reasons": [
-    "its step on x402-status has been open 54 h"
+    "its step on x402-status has been open 57 h"
   ],
   "failures": 1,
-  "ignored": 0,
+  "ignored": 1,
   "pausedAt": "2026-12-30T20:39:56.036Z",
   "ticket": null,
   "repairs": [
@@ -1292,35 +1292,10 @@
       }
     ]
   },
-  "repo": {
-    "at": "2026-12-31T06:00:22.316Z",
-    "files": 1247,
-    "bytes": 3987106,
-    "code_files": 95,
-    "code_test_files": 37,
-    "code_bytes": 629061,
-    "docs_files": 481,
-    "logs_data_files": 664,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0762,
-    "code_nonmedia_byte_share": 0.1578,
-    "tools": 35,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-30: red · build + live ship 9%, under 50% · 46 commits",
+    "line": "Focus 2026-12-31: amber · build + live ship 0%, under 50% · 7 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-24",
-        "verdict": "RED",
-        "commits": 48,
-        "buildShip": 0.08333333333333333
-      },
       {
         "day": "2026-12-25",
         "verdict": "RED",
@@ -1356,7 +1331,34 @@
         "verdict": "RED",
         "commits": 46,
         "buildShip": 0.08695652173913043
+      },
+      {
+        "day": "2026-12-31",
+        "verdict": "AMBER",
+        "commits": 7,
+        "buildShip": 0
       }
+    ],
+    "cost": "Last 7 days: 55 steps, $2.50 known, 40 with no cost read.",
+    "noop": "No-op steps 12, 16665 tokens."
+  },
+  "repo": {
+    "at": "2027-01-01T06:00:23.209Z",
+    "files": 1253,
+    "bytes": 3997819,
+    "code_files": 95,
+    "code_test_files": 37,
+    "code_bytes": 629946,
+    "docs_files": 481,
+    "logs_data_files": 670,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0758,
+    "code_nonmedia_byte_share": 0.1576,
+    "tools": 35,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
