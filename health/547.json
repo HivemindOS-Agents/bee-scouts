@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2027-01-01T06:53:03.785Z",
+  "at": "2027-01-01T06:55:58.067Z",
   "step": null,
   "reasons": [
     "3 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -1525,12 +1525,13 @@
       "markdown-table-lint",
       "mixed-line-endings-lint",
       "opp-547-1351",
+      "ruff-pylint-compare",
       "shebang-lint"
     ],
     "held": [
       {
         "tool": "ruff-pylint-compare",
-        "reason": "self-test pending"
+        "reason": "no rows"
       },
       {
         "tool": "json-string-escape-lint",
@@ -1574,6 +1575,7 @@
       }
     ],
     "noRows": [
+      "ruff-pylint-compare",
       "json-string-escape-lint",
       "shebang-lint",
       "indentation-lint",
@@ -1597,6 +1599,7 @@
         "jsonl-trailing-comma-lint",
         "markdown-table-lint",
         "mixed-line-endings-lint",
+        "ruff-pylint-compare",
         "shebang-lint"
       ],
       "failedReadBack": [],
