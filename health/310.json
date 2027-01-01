@@ -1,21 +1,12 @@
 {
   "agent": "310",
-  "status": "paused",
-  "at": "2027-01-01T08:25:54.961Z",
-  "step": {
-    "id": "hl-310-t-67501a72",
-    "kind": "selfTest",
-    "tool": "x402-status",
-    "play": "build",
-    "action": "Make the self-test of tools/x402-status/ pass with the smallest change to that folder.",
-    "openedAt": "2026-12-29T20:36:05.056Z"
-  },
-  "reasons": [
-    "its step on x402-status has been open 60 h"
-  ],
-  "failures": 1,
-  "ignored": 1,
-  "pausedAt": "2026-12-30T20:39:56.036Z",
+  "status": "ok",
+  "at": "2027-01-01T12:22:37.267Z",
+  "step": null,
+  "reasons": [],
+  "failures": 0,
+  "ignored": 0,
+  "pausedAt": null,
   "ticket": null,
   "repairs": [
     {
@@ -574,56 +565,6 @@
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
-      "id": "rp-310-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "INVALID_FORMAT",
-      "runner": null,
-      "cause": "Not committed by the host: self_test.py (one step's files are at most 30,000 characters in all).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-05T02:42:18.890Z",
-      "lastObservedAt": "2026-12-14T20:00:46.793Z",
-      "counters": {
-        "observations": 894,
-        "failedAttempts": 12,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 12,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:cd901660-8c49-49be-a27d-a8f49a8f4751:174); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49379531696)",
-      "escalation": null,
-      "lastTryAt": "2026-12-14T20:00:46.793Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:fa48d52f0e4674e0aa354931777c30999a37d48ecb6d1b3a39e894c6721d6ab6",
-      "regressed": {
-        "at": "2026-12-14T11:00:18.416Z",
-        "input": "sha:efeb25068a047bf79b85c2462d7a536ceaa945c7a3cc218617931145c9abf673",
-        "was": "sha:f6470402e3e52fa1eca27f3a080e4d4e0b15d436f8d42aa6087f7d282fb49170"
-      },
-      "closedAt": "2026-12-14T20:00:46.793Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49379531696",
-        "ranAt": "2026-12-14T20:00:46.793Z",
-        "judgeId": "build:cd901660-8c49-49be-a27d-a8f49a8f4751:174"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-14T11:00:18.416Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-310-t-pre-edit-test-replay",
       "artifact": "pre-edit-test-replay",
       "kind": "selfTest",
@@ -1127,7 +1068,7 @@
       "id": "rp-310-t-x402-status",
       "artifact": "x402-status",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "AssertionError: host data.jsonl >=10 distinct",
@@ -1137,7 +1078,7 @@
       "counters": {
         "observations": 187,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1148,7 +1089,7 @@
         "at": "2026-12-30T20:22:56.382Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "host: mission core-x402-status closed without a finished build",
       "escalation": null,
       "lastTryAt": "2026-12-30T20:22:56.382Z",
       "receiver": null,
@@ -1158,6 +1099,12 @@
         "check": "assertionerror",
         "field": null,
         "seen": 187
+      },
+      "closedAt": "2027-01-01T12:22:28.903Z",
+      "closedRecord": {
+        "kind": "release",
+        "ref": null,
+        "ranAt": "2027-01-01T12:22:28.903Z"
       },
       "originalAssertion": {
         "sha256": "84f14cafa901bd19f8db6a444b86abd668c362ddbe3870766e96f576daa46989",
@@ -1453,55 +1400,6 @@
       "search": 1
     }
   },
-  "pause": {
-    "pausedAt": "2026-12-30T20:39:56.036Z",
-    "held": {
-      "tool": "x402-status",
-      "play": "build"
-    },
-    "continues": [
-      {
-        "what": "its held step: build on tools/x402-status/",
-        "paths": [
-          "tools/x402-status/",
-          "progress/x402-status.md",
-          "LESSONS.md",
-          "notes/"
-        ],
-        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
-      },
-      {
-        "what": "an ask to another agent or a post about the held step",
-        "paths": [],
-        "why": "asking and posting change no file in its repository"
-      },
-      {
-        "what": "the host's DexScreener listing record",
-        "paths": [
-          "launch/dexscreener-decision.json"
-        ],
-        "why": "a tool repair leaves a separately approved listing open. Only the host can write this record"
-      },
-      {
-        "what": "host writes",
-        "paths": [
-          "SELFTEST_OUTPUT.md",
-          "launch/LAUNCH-READINESS.json",
-          "repairs/",
-          "watchdog/",
-          "proofs/",
-          "logs/memory-reads/",
-          "logs/work/",
-          "logs/preflight/",
-          "health/",
-          "IDENTITY.md",
-          "IDENTITY.md.sig"
-        ],
-        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
-      }
-    ],
-    "repo": "https://github.com/HivemindOS-Agents/hivepunk-310"
-  },
   "appWrap": {
     "days": [
       {
@@ -1538,13 +1436,8 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "paused",
-        "why": "it is paused"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-310-t-qwen-backlog-check",
@@ -1564,11 +1457,6 @@
       {
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
-        "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-t-x402-status",
-        "cause_code": "test-edit-green",
         "cause_class": "host-cause"
       }
     ],
