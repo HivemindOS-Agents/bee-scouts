@@ -1,7 +1,7 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2027-01-01T06:00:20.308Z",
+  "at": "2027-01-01T09:37:21.219Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
@@ -1789,6 +1789,25 @@
       }
     ]
   },
+  "repo": {
+    "at": "2027-01-01T06:00:22.155Z",
+    "files": 3978,
+    "bytes": 14741303,
+    "code_files": 393,
+    "code_test_files": 184,
+    "code_bytes": 1832456,
+    "docs_files": 2012,
+    "logs_data_files": 1534,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0988,
+    "code_nonmedia_byte_share": 0.1556,
+    "tools": 177,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-31: red · build + live ship 23%, under 50% · 64 commits",
     "flagged": true,
@@ -1835,27 +1854,6 @@
         "commits": 64,
         "buildShip": 0.234375
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $1.24 known, 42 with no cost read.",
-    "noop": "No-op steps 6, 0 tokens."
-  },
-  "repo": {
-    "at": "2027-01-01T06:00:22.155Z",
-    "files": 3978,
-    "bytes": 14741303,
-    "code_files": 393,
-    "code_test_files": 184,
-    "code_bytes": 1832456,
-    "docs_files": 2012,
-    "logs_data_files": 1534,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0988,
-    "code_nonmedia_byte_share": 0.1556,
-    "tools": 177,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1868,13 +1866,16 @@
       "comma-count-rows",
       "exclamation-count-rows",
       "percent-count-rows",
-      "plus-count-rows",
       "question-count-rows",
       "semicolon-count-rows",
       "slash-count-rows",
       "tilde-count-rows"
     ],
     "held": [
+      {
+        "tool": "underscore-count-rows",
+        "reason": "self-test pending"
+      },
       {
         "tool": "tilde-count-rows",
         "reason": "no rows"
@@ -1918,10 +1919,6 @@
       {
         "tool": "comma-count-rows",
         "reason": "no rows"
-      },
-      {
-        "tool": "plus-count-rows",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1935,8 +1932,7 @@
       "ampersand-count-rows",
       "semicolon-count-rows",
       "caret-count-rows",
-      "comma-count-rows",
-      "plus-count-rows"
+      "comma-count-rows"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1948,7 +1944,6 @@
         "comma-count-rows",
         "exclamation-count-rows",
         "percent-count-rows",
-        "plus-count-rows",
         "question-count-rows",
         "semicolon-count-rows",
         "slash-count-rows",
@@ -1970,16 +1965,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-29",
-        "eligible": true,
-        "why": null,
-        "state": "led",
-        "tool": "markdown-heading-count",
-        "reason": null,
-        "commit": null,
-        "at": 1798571408722
-      },
-      {
         "day": "2026-12-30",
         "eligible": true,
         "why": null,
@@ -1998,6 +1983,16 @@
         "reason": null,
         "commit": null,
         "at": 1798757968254
+      },
+      {
+        "day": "2027-01-01",
+        "eligible": true,
+        "why": null,
+        "state": "due",
+        "tool": null,
+        "reason": null,
+        "commit": null,
+        "at": 1798795265932
       }
     ]
   },
