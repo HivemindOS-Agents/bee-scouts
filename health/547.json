@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "ok",
-  "at": "2027-01-01T01:17:58.677Z",
+  "at": "2027-01-01T01:54:02.597Z",
   "step": null,
   "reasons": [
     "failing: final-newline-lint x7"
@@ -1282,7 +1282,7 @@
       "firstFailureAt": "2026-12-14T02:26:12.000Z",
       "lastObservedAt": "2026-12-29T16:10:48.000Z",
       "counters": {
-        "observations": 1070,
+        "observations": 1072,
         "failedAttempts": 6,
         "consecutive": 4,
         "sameCause": 1,
@@ -1304,7 +1304,7 @@
         "id": "f9af0c220",
         "check": "fail",
         "field": null,
-        "seen": 478
+        "seen": 480
       },
       "originalAssertion": {
         "sha256": "f46fba12f0f23b3c55361c25c08ccb73202e59c39a51599667e4bc88a63c7bf8",
@@ -1523,11 +1523,14 @@
       "jsonl-trailing-comma-lint",
       "markdown-table-lint",
       "mixed-line-endings-lint",
-      "mon-petit-placement-connector-check",
       "opp-547-1351",
       "shebang-lint"
     ],
     "held": [
+      {
+        "tool": "json-string-escape-lint",
+        "reason": "self-test pending"
+      },
       {
         "tool": "shebang-lint",
         "reason": "no rows"
@@ -1567,10 +1570,6 @@
       {
         "tool": "final-newline-lint",
         "reason": "self-test failed"
-      },
-      {
-        "tool": "mon-petit-placement-connector-check",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1582,8 +1581,7 @@
       "markdown-table-lint",
       "empty-line-run-lint",
       "csv-header-duplicate-lint",
-      "env-duplicate-key-lint",
-      "mon-petit-placement-connector-check"
+      "env-duplicate-key-lint"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1596,7 +1594,6 @@
         "jsonl-trailing-comma-lint",
         "markdown-table-lint",
         "mixed-line-endings-lint",
-        "mon-petit-placement-connector-check",
         "shebang-lint"
       ],
       "failedReadBack": [],
@@ -1644,7 +1641,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798764116040
+        "at": 1798767442707
       }
     ]
   },
