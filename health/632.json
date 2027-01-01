@@ -1,7 +1,7 @@
 {
   "agent": "632",
-  "status": "repairing",
-  "at": "2027-01-01T04:01:46.419Z",
+  "status": "paused",
+  "at": "2027-01-01T12:50:56.676Z",
   "step": {
     "id": "hl-632-t-f8be350d",
     "kind": "selfTest",
@@ -11,14 +11,12 @@
     "openedAt": "2026-12-31T12:38:17.618Z"
   },
   "reasons": [
-    "rp-632-t-opp-632-501",
-    "rp-632-t-agent-manifest-samples-632",
-    "rp-632-l-agent-manifest-samples-632",
+    "its step on agent-manifest-samples-632 has been open 24 h",
     "failing: yaml-flow-cases-632 x4"
   ],
   "failures": 4,
   "ignored": 0,
-  "pausedAt": null,
+  "pausedAt": "2027-01-01T12:50:56.676Z",
   "ticket": null,
   "repairs": [
     {
@@ -1614,7 +1612,7 @@
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
       "lastObservedAt": "2027-01-01T01:08:06.160Z",
       "counters": {
-        "observations": 2059,
+        "observations": 2091,
         "failedAttempts": 24,
         "consecutive": 2,
         "sameCause": 1,
@@ -1668,7 +1666,7 @@
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
       "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 222,
+        "observations": 254,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1690,7 +1688,7 @@
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 222
+        "seen": 254
       },
       "reopenOn": null,
       "cause_code": "test-edit-green",
@@ -1709,7 +1707,7 @@
       "firstFailureAt": "2026-12-31T12:04:38.000Z",
       "lastObservedAt": "2026-12-31T12:04:38.000Z",
       "counters": {
-        "observations": 57,
+        "observations": 89,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1731,7 +1729,7 @@
         "id": "fd92844c4",
         "check": "test_data_jsonl (__main__.testmanifestextract.test_data_jsonl) ... fail",
         "field": null,
-        "seen": 57
+        "seen": 89
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1748,9 +1746,9 @@
       "cause": "HiveOS Evidence Lab: the tool agent-manifest-samples-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2027-01-07 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-31T16:37:47.992Z",
-      "lastObservedAt": "2026-12-31T22:49:53.478Z",
+      "lastObservedAt": "2027-01-01T11:09:26.992Z",
       "counters": {
-        "observations": 42,
+        "observations": 74,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1846,7 +1844,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2026-12-31T23:23:52.962Z",
+  "computersAt": "2027-01-01T11:43:18.303Z",
   "rateLimits": {
     "day": "2027-01-01",
     "hosts": [
@@ -1859,20 +1857,20 @@
     ]
   },
   "repo": {
-    "at": "2026-12-31T06:00:22.813Z",
-    "files": 3662,
-    "bytes": 18151420,
-    "code_files": 241,
-    "code_test_files": 100,
-    "code_bytes": 1320220,
-    "docs_files": 1863,
-    "logs_data_files": 1488,
+    "at": "2027-01-01T06:00:22.571Z",
+    "files": 3689,
+    "bytes": 18210829,
+    "code_files": 245,
+    "code_test_files": 102,
+    "code_bytes": 1338508,
+    "docs_files": 1877,
+    "logs_data_files": 1497,
     "media_files": 54,
     "media_bytes": 6384208,
     "other_files": 16,
-    "code_file_share": 0.0658,
-    "code_nonmedia_byte_share": 0.1122,
-    "tools": 96,
+    "code_file_share": 0.0664,
+    "code_nonmedia_byte_share": 0.1132,
+    "tools": 98,
     "problems": [
       "missions/ is a top-level folder outside the allow list and is not marked",
       "tools/announce-dataset-post/ has no self_test.py and no recorded waiver",
@@ -1881,15 +1879,9 @@
     ]
   },
   "focus": {
-    "line": "Focus 2026-12-30: red · build + live ship 20%, under 50% · 45 commits",
+    "line": "Focus 2026-12-31: red · build + live ship 3%, under 50% · 33 commits · run-mix: 2 paid runs changed only bookkeeping",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-24",
-        "verdict": "AMBER",
-        "commits": 19,
-        "buildShip": 0.05263157894736842
-      },
       {
         "day": "2026-12-25",
         "verdict": "RED",
@@ -1925,6 +1917,12 @@
         "verdict": "RED",
         "commits": 45,
         "buildShip": 0.2
+      },
+      {
+        "day": "2026-12-31",
+        "verdict": "RED",
+        "commits": 33,
+        "buildShip": 0.030303030303030304
       }
     ]
   },
@@ -2028,6 +2026,55 @@
       "search": 1
     }
   },
+  "pause": {
+    "pausedAt": "2027-01-01T12:50:56.676Z",
+    "held": {
+      "tool": "agent-manifest-samples-632",
+      "play": "build"
+    },
+    "continues": [
+      {
+        "what": "its held step: build on tools/agent-manifest-samples-632/",
+        "paths": [
+          "tools/agent-manifest-samples-632/",
+          "progress/agent-manifest-samples-632.md",
+          "LESSONS.md",
+          "notes/"
+        ],
+        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
+      },
+      {
+        "what": "an ask to another agent or a post about the held step",
+        "paths": [],
+        "why": "asking and posting change no file in its repository"
+      },
+      {
+        "what": "the host's DexScreener listing record",
+        "paths": [
+          "launch/dexscreener-decision.json"
+        ],
+        "why": "a tool repair leaves a separately approved listing open. Only the host can write this record"
+      },
+      {
+        "what": "host writes",
+        "paths": [
+          "SELFTEST_OUTPUT.md",
+          "launch/LAUNCH-READINESS.json",
+          "repairs/",
+          "watchdog/",
+          "proofs/",
+          "logs/memory-reads/",
+          "logs/work/",
+          "logs/preflight/",
+          "health/",
+          "IDENTITY.md",
+          "IDENTITY.md.sig"
+        ],
+        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
+      }
+    ],
+    "repo": "https://github.com/HivemindOS-Agents/hivepunk-632"
+  },
   "appWrap": {
     "days": [
       {
@@ -2058,14 +2105,19 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798774074311
+        "at": 1798779469631
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "paused",
+        "why": "it is paused"
+      }
+    ],
     "shown": [
       {
         "id": "rp-632-s-propose",
