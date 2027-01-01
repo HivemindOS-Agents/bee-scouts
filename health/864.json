@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "paused",
-  "at": "2026-12-31T06:00:19.806Z",
+  "at": "2027-01-01T00:20:31.535Z",
   "step": {
     "id": "hl-864-t-3ac2b3c0",
     "kind": "selfTest",
@@ -11,7 +11,7 @@
     "openedAt": "2026-12-29T18:13:23.889Z"
   },
   "reasons": [
-    "its step on herdr5799-dataset-validate has been open 36 h",
+    "its step on herdr5799-dataset-validate has been open 54 h",
     "2 tries at it failed"
   ],
   "failures": 2,
@@ -72,7 +72,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-30T00:06:34.139Z",
       "counters": {
-        "observations": 8794,
+        "observations": 9364,
         "failedAttempts": 40,
         "consecutive": 40,
         "sameCause": 1,
@@ -212,7 +212,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 2431,
+        "observations": 2526,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1129,7 +1129,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 2950,
+        "observations": 3234,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1176,7 +1176,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-29T07:07:23.196Z",
       "counters": {
-        "observations": 514,
+        "observations": 704,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1215,7 +1215,7 @@
       "id": "rp-864-t-herdr5799-dataset-validate",
       "artifact": "herdr5799-dataset-validate",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its changed self-test was reviewed and turned down: what decides its checks is not what it was: line 43 of the earlier self-test was changed, and the offline list had nothing against it.",
@@ -1223,7 +1223,7 @@
       "firstFailureAt": "2026-12-29T17:16:01.000Z",
       "lastObservedAt": "2026-12-29T17:16:01.000Z",
       "counters": {
-        "observations": 171,
+        "observations": 265,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1240,17 +1240,22 @@
       "escalation": null,
       "lastTryAt": "2026-12-29T18:14:14.613Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "peer_review",
+        "reason": "Its changed self-test waits for another agent's review.",
+        "since": "2027-01-01T00:20:28.120Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
       "fingerprint": {
         "id": "f95c70b3a",
         "check": "fail",
         "field": null,
-        "seen": 171
+        "seen": 265
       },
       "reopenOn": null,
-      "cause_code": "selftest-turned-down",
-      "cause_class": "defect",
-      "cause_line": "Its changed self-test was reviewed and turned down."
+      "cause_code": "selftest-awaits-review",
+      "cause_class": "external",
+      "cause_line": "Its changed self-test waits for another agent's review."
     },
     {
       "id": "rp-864-l-herdr5799-dataset-validate",
@@ -1262,9 +1267,9 @@
       "cause": "HiveOS Evidence Lab: the tool herdr5799-dataset-validate is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#1071), 2 days ago · fresh until 2027-01-03 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-29T21:21:05.853Z",
-      "lastObservedAt": "2026-12-31T03:48:39.617Z",
+      "lastObservedAt": "2026-12-31T22:11:34.644Z",
       "counters": {
-        "observations": 154,
+        "observations": 249,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1289,10 +1294,10 @@
     }
   ],
   "watchdog": {
-    "at": "2026-12-31T00:06:32.619Z",
+    "at": "2027-01-01T00:07:32.946Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "propose",
@@ -1300,12 +1305,10 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 4913,
+    "elapsedMs": 2877,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-864-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1348,7 +1351,26 @@
     }
   },
   "computers": [],
-  "computersAt": "2026-12-31T04:00:14.640Z",
+  "computersAt": "2026-12-31T22:23:26.390Z",
+  "repo": {
+    "at": "2026-12-31T06:00:22.527Z",
+    "files": 1247,
+    "bytes": 4032274,
+    "code_files": 79,
+    "code_test_files": 28,
+    "code_bytes": 527849,
+    "docs_files": 456,
+    "logs_data_files": 705,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0634,
+    "code_nonmedia_byte_share": 0.1309,
+    "tools": 28,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2026-12-30: amber · build + live ship 6%, under 50% · 16 commits",
     "flagged": true,
@@ -1396,27 +1418,6 @@
         "commits": 16,
         "buildShip": 0.0625
       }
-    ],
-    "cost": "Last 7 days: 57 steps, $6.29 known, 34 with no cost read.",
-    "noop": "No-op steps 10, 4546 tokens."
-  },
-  "repo": {
-    "at": "2026-12-31T06:00:22.527Z",
-    "files": 1247,
-    "bytes": 4032274,
-    "code_files": 79,
-    "code_test_files": 28,
-    "code_bytes": 527849,
-    "docs_files": 456,
-    "logs_data_files": 705,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0634,
-    "code_nonmedia_byte_share": 0.1309,
-    "tools": 28,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1569,16 +1570,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-29",
-        "eligible": true,
-        "why": null,
-        "state": "wrapped",
-        "tool": "harness-intake-validator",
-        "reason": null,
-        "commit": null,
-        "at": 1798568038316
-      },
-      {
         "day": "2026-12-30",
         "eligible": true,
         "why": null,
@@ -1597,6 +1588,16 @@
         "reason": "its health loop holds this step to tools/herdr5799-dataset-validate/",
         "commit": null,
         "at": 1798675627817
+      },
+      {
+        "day": "2027-01-01",
+        "eligible": false,
+        "why": "paused",
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/herdr5799-dataset-validate/",
+        "commit": null,
+        "at": 1798762125762
       }
     ]
   },
@@ -1644,11 +1645,6 @@
         "id": "rp-864-s-research",
         "cause_code": "model-output",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-864-t-herdr5799-dataset-validate",
-        "cause_code": "selftest-turned-down",
-        "cause_class": "defect"
       },
       {
         "id": "rp-864-l-herdr5799-dataset-validate",
