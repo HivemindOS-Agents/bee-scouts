@@ -1,7 +1,7 @@
 {
   "agent": "310",
   "status": "paused",
-  "at": "2027-01-01T02:13:40.747Z",
+  "at": "2027-01-01T02:30:48.435Z",
   "step": {
     "id": "hl-310-t-67501a72",
     "kind": "selfTest",
@@ -531,72 +531,6 @@
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
       "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
-    },
-    {
-      "id": "rp-310-t-fixture-parity",
-      "artifact": "fixture-parity",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: sample cli.out exists",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-13T14:13:04.000Z",
-      "lastObservedAt": "2026-12-13T19:53:27.000Z",
-      "counters": {
-        "observations": 3,
-        "failedAttempts": 2,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 1,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49156021545)",
-      "escalation": null,
-      "lastTryAt": "2026-12-13T19:53:27.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "4955873a0bec9033cbe00751fa5abf5a11c5330d",
-      "regressed": {
-        "at": "2026-12-13T19:20:50.000Z",
-        "input": "a60fd53d1ec48b20dda76cfad1b7fe38baebb178",
-        "was": "90008cb71d0621391691d36d02c3d7c752b6f02c"
-      },
-      "fingerprint": {
-        "id": "fa117ccf0",
-        "check": "fail",
-        "field": null,
-        "seen": 1
-      },
-      "closedAt": "2026-12-13T19:53:27.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49156021545",
-        "ranAt": "2026-12-13T19:53:27.000Z",
-        "sha": "4955873a0bec9033cbe00751fa5abf5a11c5330d"
-      },
-      "originalAssertion": {
-        "sha256": "1e919e85d763ec244de762786f9c4687003892dc28eea4f116ca3d1eb0d11f69",
-        "ranAt": "2026-12-13T19:53:27.000Z",
-        "passed": true
-      },
-      "recurredAt": "2026-12-13T19:20:50.000Z",
-      "rejudged": {
-        "at": "2026-12-13T19:53:27.000Z",
-        "input": "4955873a0bec9033cbe00751fa5abf5a11c5330d",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/49156021545",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
     },
     {
       "id": "rp-310-l-backlog-csv-lint",
@@ -1245,17 +1179,17 @@
       "id": "rp-310-l-x402-status",
       "artifact": "x402-status",
       "kind": "lab",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": null,
       "cause": "HiveOS Evidence Lab: the tool x402-status is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#632), 1 day ago · fresh until 2027-01-05 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-30T00:33:35.608Z",
-      "lastObservedAt": "2026-12-31T19:51:38.333Z",
+      "lastObservedAt": "2027-01-01T02:13:40.120Z",
       "counters": {
         "observations": 177,
         "failedAttempts": 2,
-        "consecutive": 2,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1266,11 +1200,17 @@
         "at": "2027-01-01T00:05:49.910Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": null,
+      "closedBy": "rerun: re-run by #632 came back REPRODUCED at 6ec3a46 (https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-x402-status-6ec3a46.json)",
       "escalation": null,
-      "lastTryAt": "2027-01-01T00:05:49.910Z",
+      "lastTryAt": "2027-01-01T02:13:40.120Z",
       "receiver": null,
       "suspended": null,
+      "closedAt": "2027-01-01T02:13:40.120Z",
+      "closedRecord": {
+        "kind": "other",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/blob/main/rescores/hivepunk-310/prf-310-x402-status-6ec3a46.json",
+        "ranAt": "2027-01-01T02:13:40.120Z"
+      },
       "reopenOn": null,
       "cause_code": "lab-mismatch",
       "cause_class": "defect",
@@ -1294,6 +1234,39 @@
       "mode": "observe",
       "noRepair": [],
       "contradictions": []
+    }
+  },
+  "plays": {
+    "publish-dataset": {
+      "state": "offered"
+    },
+    "propose": {
+      "state": "offered"
+    },
+    "research": {
+      "state": "offered"
+    },
+    "tell-agents": {
+      "state": "offered"
+    },
+    "build-tool": {
+      "state": "offered"
+    },
+    "media": {
+      "state": "paused",
+      "reason": "B-51: no picture before launch",
+      "reopenOn": [
+        "MEDIA_PLAY set to proven at launch, after B-67 and B-68"
+      ]
+    },
+    "pay-outside": {
+      "state": "offered"
+    },
+    "routine": {
+      "state": "offered"
+    },
+    "agents": {
+      "state": "offered"
     }
   },
   "computers": [
@@ -1559,7 +1532,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/x402-status/",
         "commit": null,
-        "at": 1798765956815
+        "at": 1798769626248
       }
     ]
   },
@@ -1597,11 +1570,6 @@
         "id": "rp-310-t-x402-status",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-l-x402-status",
-        "cause_code": "lab-mismatch",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
