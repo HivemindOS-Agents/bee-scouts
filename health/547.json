@@ -1,9 +1,17 @@
 {
   "agent": "547",
-  "status": "degraded",
-  "at": "2027-01-02T10:45:00.280Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2027-01-02T11:02:24.227Z",
+  "step": {
+    "id": "hl-547-t-16558a88",
+    "kind": "selfTest",
+    "tool": "markdown-indentation-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/markdown-indentation-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2027-01-02T11:02:24.227Z"
+  },
   "reasons": [
+    "rp-547-t-markdown-indentation-lint",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -263,7 +271,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1570,
+        "observations": 1571,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -1381,6 +1389,47 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-547-t-markdown-indentation-lint",
+      "artifact": "markdown-indentation-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError: mixed: expected [(1, 1, 'tab-character'), (1, 1, 'mixed-indentation')] got [(1, 2, 'tab-character'), (1, 1, 'mixed-indentation')]",
+      "causeOf": "agent",
+      "firstFailureAt": "2027-01-02T10:29:02.000Z",
+      "lastObservedAt": "2027-01-02T10:29:02.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2027-01-02T10:29:02.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f2e392d5a",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1528,7 +1577,7 @@
     "held": [
       {
         "tool": "markdown-indentation-lint",
-        "reason": "self-test pending"
+        "reason": "self-test failed"
       },
       {
         "tool": "markdown-thematic-break-lint",
@@ -1694,6 +1743,11 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-markdown-indentation-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
