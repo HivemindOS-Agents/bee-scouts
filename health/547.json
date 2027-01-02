@@ -1,12 +1,12 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2027-01-02T10:27:47.432Z",
+  "at": "2027-01-02T10:45:00.280Z",
   "step": null,
   "reasons": [
-    "6 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 6,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -263,7 +263,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1569,
+        "observations": 1570,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -1522,11 +1522,14 @@
       "markdown-image-alt-lint",
       "markdown-list-numbering-lint",
       "markdown-thematic-break-lint",
-      "mixed-line-endings-lint",
       "ruff-pylint-compare",
       "shebang-lint"
     ],
     "held": [
+      {
+        "tool": "markdown-indentation-lint",
+        "reason": "self-test pending"
+      },
       {
         "tool": "markdown-thematic-break-lint",
         "reason": "no rows"
@@ -1570,10 +1573,6 @@
       {
         "tool": "indentation-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "mixed-line-endings-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1587,8 +1586,7 @@
       "ruff-pylint-compare",
       "json-string-escape-lint",
       "shebang-lint",
-      "indentation-lint",
-      "mixed-line-endings-lint"
+      "indentation-lint"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1602,7 +1600,6 @@
         "markdown-image-alt-lint",
         "markdown-list-numbering-lint",
         "markdown-thematic-break-lint",
-        "mixed-line-endings-lint",
         "ruff-pylint-compare",
         "shebang-lint"
       ],
@@ -1649,7 +1646,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/markdown-blockquote-lint/",
         "commit": null,
-        "at": 1798884501445
+        "at": 1798885696427
       }
     ]
   },
