@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2027-01-02T10:07:31.412Z",
+  "at": "2027-01-02T10:25:33.560Z",
   "step": null,
   "reasons": [
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -263,7 +263,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1567,
+        "observations": 1568,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -1514,9 +1514,9 @@
     "tools": [],
     "passed": [
       "bullet-list-marker-lint",
-      "front-matter-lint",
       "indentation-lint",
       "json-string-escape-lint",
+      "markdown-blank-lines-lint",
       "markdown-blockquote-lint",
       "markdown-code-fence-lint",
       "markdown-image-alt-lint",
@@ -1527,8 +1527,12 @@
     ],
     "held": [
       {
-        "tool": "markdown-blank-lines-lint",
+        "tool": "markdown-thematic-break-lint",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "markdown-blank-lines-lint",
+        "reason": "no rows"
       },
       {
         "tool": "markdown-blockquote-lint",
@@ -1569,13 +1573,10 @@
       {
         "tool": "mixed-line-endings-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "front-matter-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "markdown-blank-lines-lint",
       "markdown-blockquote-lint",
       "markdown-list-numbering-lint",
       "markdown-image-alt-lint",
@@ -1585,16 +1586,15 @@
       "json-string-escape-lint",
       "shebang-lint",
       "indentation-lint",
-      "mixed-line-endings-lint",
-      "front-matter-lint"
+      "mixed-line-endings-lint"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
         "bullet-list-marker-lint",
-        "front-matter-lint",
         "indentation-lint",
         "json-string-escape-lint",
+        "markdown-blank-lines-lint",
         "markdown-blockquote-lint",
         "markdown-code-fence-lint",
         "markdown-image-alt-lint",
@@ -1646,7 +1646,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/markdown-blockquote-lint/",
         "commit": null,
-        "at": 1798883390619
+        "at": 1798884501445
       }
     ]
   },
