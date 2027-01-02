@@ -1,9 +1,17 @@
 {
   "agent": "547",
-  "status": "degraded",
-  "at": "2027-01-02T08:57:20.071Z",
-  "step": null,
+  "status": "repairing",
+  "at": "2027-01-02T09:14:53.259Z",
+  "step": {
+    "id": "hl-547-t-99979a68",
+    "kind": "selfTest",
+    "tool": "markdown-blockquote-lint",
+    "play": "build",
+    "action": "Make the self-test of tools/markdown-blockquote-lint/ pass with the smallest change to that folder.",
+    "openedAt": "2027-01-02T09:14:53.259Z"
+  },
   "reasons": [
+    "rp-547-t-markdown-blockquote-lint",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -263,7 +271,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1563,
+        "observations": 1564,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -1381,6 +1389,47 @@
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
+    },
+    {
+      "id": "rp-547-t-markdown-blockquote-lint",
+      "artifact": "markdown-blockquote-lint",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "failureClass": "TEST_FAILED",
+      "runner": "assertion_failure",
+      "cause": "AssertionError",
+      "causeOf": "agent",
+      "firstFailureAt": "2027-01-02T08:41:27.000Z",
+      "lastObservedAt": "2027-01-02T08:41:27.000Z",
+      "counters": {
+        "observations": 1,
+        "failedAttempts": 1,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 0,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
+      "closedBy": null,
+      "escalation": null,
+      "lastTryAt": "2027-01-02T08:41:27.000Z",
+      "receiver": null,
+      "suspended": null,
+      "fingerprint": {
+        "id": "f001e5f84",
+        "check": "assertionerror",
+        "field": null,
+        "seen": 1
+      },
+      "reopenOn": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
     }
   ],
   "watchdog": {
@@ -1528,7 +1577,7 @@
     "held": [
       {
         "tool": "markdown-blockquote-lint",
-        "reason": "self-test pending"
+        "reason": "self-test failed"
       },
       {
         "tool": "markdown-list-numbering-lint",
@@ -1694,6 +1743,11 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-547-t-markdown-blockquote-lint",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
