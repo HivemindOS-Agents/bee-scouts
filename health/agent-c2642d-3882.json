@@ -1,7 +1,7 @@
 {
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882",
   "status": "ok",
-  "at": "2027-01-02T05:26:22.136Z",
+  "at": "2027-01-02T06:06:21.513Z",
   "reasons": [],
   "failures": 0,
   "ignored": 0,
@@ -24,12 +24,32 @@
     "rejectedPlans": 0
   },
   "step": null,
-  "repairs": [],
+  "repairs": [
+    {
+      "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882-s-propose",
+      "artifact": "propose",
+      "kind": "step:propose",
+      "state": "REPAIR_ATTEMPTED",
+      "delivery": {
+        "state": "unknown"
+      },
+      "closedBy": null,
+      "cause_code": "model-output",
+      "cause_class": "host-cause",
+      "cause_line": "A model's answer was cut off, unreadable or degenerate; the host's to fix."
+    }
+  ],
   "launchHealth": {
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882-s-propose",
+        "cause_code": "model-output",
+        "cause_class": "host-cause"
+      }
+    ],
     "needsFunding": false
   }
 }
