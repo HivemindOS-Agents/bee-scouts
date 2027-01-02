@@ -1,7 +1,7 @@
 {
   "agent": "310",
-  "status": "repairing",
-  "at": "2027-01-02T06:00:19.864Z",
+  "status": "degraded",
+  "at": "2027-01-02T12:24:50.662Z",
   "step": {
     "id": "hl-310-t-0aeb6713",
     "kind": "selfTest",
@@ -1040,7 +1040,7 @@
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
       "lastObservedAt": "2027-01-01T12:23:17.000Z",
       "counters": {
-        "observations": 181,
+        "observations": 204,
         "failedAttempts": 7,
         "consecutive": 5,
         "sameCause": 1,
@@ -1062,7 +1062,7 @@
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 181
+        "seen": 204
       },
       "reopenOn": null,
       "cause_code": "selftest-offline-list",
@@ -1232,7 +1232,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2027-01-02T02:52:53.590Z",
+  "computersAt": "2027-01-02T09:05:56.531Z",
   "rateLimits": {
     "day": "2027-01-02",
     "hosts": [
@@ -1242,6 +1242,25 @@
         "week": 2,
         "rising": false
       }
+    ]
+  },
+  "repo": {
+    "at": "2027-01-02T06:00:23.151Z",
+    "files": 1266,
+    "bytes": 4034893,
+    "code_files": 95,
+    "code_test_files": 37,
+    "code_bytes": 630109,
+    "docs_files": 485,
+    "logs_data_files": 679,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.075,
+    "code_nonmedia_byte_share": 0.1562,
+    "tools": 35,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "focus": {
@@ -1290,27 +1309,6 @@
         "commits": 39,
         "buildShip": 0.23076923076923078
       }
-    ],
-    "cost": "Last 7 days: 52 steps, $1.72 known, 40 with no cost read.",
-    "noop": "No-op steps 12, 16665 tokens."
-  },
-  "repo": {
-    "at": "2027-01-02T06:00:23.151Z",
-    "files": 1266,
-    "bytes": 4034893,
-    "code_files": 95,
-    "code_test_files": 37,
-    "code_bytes": 630109,
-    "docs_files": 485,
-    "logs_data_files": 679,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.075,
-    "code_nonmedia_byte_share": 0.1562,
-    "tools": 35,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
