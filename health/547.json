@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2027-01-02T08:39:51.386Z",
+  "at": "2027-01-02T08:57:20.071Z",
   "step": null,
   "reasons": [
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -263,7 +263,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1562,
+        "observations": 1563,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -1520,15 +1520,19 @@
       "jsonl-trailing-comma-lint",
       "markdown-code-fence-lint",
       "markdown-image-alt-lint",
-      "markdown-table-lint",
+      "markdown-list-numbering-lint",
       "mixed-line-endings-lint",
       "ruff-pylint-compare",
       "shebang-lint"
     ],
     "held": [
       {
-        "tool": "markdown-list-numbering-lint",
+        "tool": "markdown-blockquote-lint",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "markdown-list-numbering-lint",
+        "reason": "no rows"
       },
       {
         "tool": "markdown-image-alt-lint",
@@ -1569,13 +1573,10 @@
       {
         "tool": "jsonl-trailing-comma-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "markdown-table-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "markdown-list-numbering-lint",
       "markdown-image-alt-lint",
       "markdown-code-fence-lint",
       "bullet-list-marker-lint",
@@ -1585,8 +1586,7 @@
       "indentation-lint",
       "mixed-line-endings-lint",
       "front-matter-lint",
-      "jsonl-trailing-comma-lint",
-      "markdown-table-lint"
+      "jsonl-trailing-comma-lint"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1598,7 +1598,7 @@
         "jsonl-trailing-comma-lint",
         "markdown-code-fence-lint",
         "markdown-image-alt-lint",
-        "markdown-table-lint",
+        "markdown-list-numbering-lint",
         "mixed-line-endings-lint",
         "ruff-pylint-compare",
         "shebang-lint"
@@ -1646,7 +1646,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798878127443
+        "at": 1798879236232
       }
     ]
   },
