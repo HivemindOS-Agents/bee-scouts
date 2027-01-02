@@ -1,10 +1,9 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2027-01-02T09:32:06.170Z",
+  "status": "degraded",
+  "at": "2027-01-02T09:49:17.115Z",
   "step": null,
   "reasons": [
-    "rp-547-t-markdown-blockquote-lint",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 6,
@@ -264,7 +263,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1565,
+        "observations": 1566,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -486,66 +485,6 @@
         "at": "2026-12-12T13:05:29.000Z",
         "input": "441c5574030598ca7fa5352496160a19d96540dd",
         "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48977659737",
-        "verdict": "closed"
-      },
-      "reopenOn": null,
-      "cause_code": "selftest-assert-failed",
-      "cause_class": "defect",
-      "cause_line": "A self-test assertion failed."
-    },
-    {
-      "id": "rp-547-t-hr-space-lint",
-      "artifact": "hr-space-lint",
-      "kind": "selfTest",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": "assertion_failure",
-      "cause": "FAIL: blank-and-bare",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-12T10:18:48.000Z",
-      "lastObservedAt": "2026-12-12T11:07:44.000Z",
-      "counters": {
-        "observations": 2,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-12T11:07:20.704Z"
-      },
-      "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48966846325)",
-      "escalation": null,
-      "lastTryAt": "2026-12-12T11:07:44.000Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "5ee88cb80eb37ed056a3b49fca65ec9eda7305ec",
-      "fingerprint": {
-        "id": "fadc323c6",
-        "check": "fail",
-        "field": null,
-        "seen": 2
-      },
-      "closedAt": "2026-12-12T11:07:44.000Z",
-      "closedRecord": {
-        "kind": "base-check",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48966846325",
-        "ranAt": "2026-12-12T11:07:44.000Z",
-        "sha": "5ee88cb80eb37ed056a3b49fca65ec9eda7305ec"
-      },
-      "originalAssertion": {
-        "sha256": "ee5116da5d240d7e21881f3e6d6b538b58ece9c2401539c1a820a0ca00bbb525",
-        "ranAt": "2026-12-12T11:07:44.000Z",
-        "passed": true
-      },
-      "rejudged": {
-        "at": "2026-12-12T11:07:44.000Z",
-        "input": "5ee88cb80eb37ed056a3b49fca65ec9eda7305ec",
-        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/48966846325",
         "verdict": "closed"
       },
       "reopenOn": null,
@@ -1387,17 +1326,17 @@
       "id": "rp-547-t-markdown-blockquote-lint",
       "artifact": "markdown-blockquote-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "AssertionError",
       "causeOf": "agent",
       "firstFailureAt": "2027-01-02T08:41:27.000Z",
-      "lastObservedAt": "2027-01-02T08:41:27.000Z",
+      "lastObservedAt": "2027-01-02T09:16:52.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1408,16 +1347,35 @@
         "at": "2027-01-02T09:15:32.241Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53277199484)",
       "escalation": null,
-      "lastTryAt": "2027-01-02T09:15:32.241Z",
+      "lastTryAt": "2027-01-02T09:16:52.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "657676ed9736527a9f62a9a8443cd3b7844441fa",
       "fingerprint": {
         "id": "f001e5f84",
         "check": "assertionerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2027-01-02T09:16:52.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53277199484",
+        "ranAt": "2027-01-02T09:16:52.000Z",
+        "sha": "657676ed9736527a9f62a9a8443cd3b7844441fa"
+      },
+      "originalAssertion": {
+        "sha256": "b0271efe06a9815d3de371768284f5a58ffacae649eecad2193ecffec350c639",
+        "ranAt": "2027-01-02T09:16:52.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2027-01-02T09:16:52.000Z",
+        "input": "657676ed9736527a9f62a9a8443cd3b7844441fa",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53277199484",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1560,6 +1518,7 @@
       "indentation-lint",
       "json-string-escape-lint",
       "jsonl-trailing-comma-lint",
+      "markdown-blockquote-lint",
       "markdown-code-fence-lint",
       "markdown-image-alt-lint",
       "markdown-list-numbering-lint",
@@ -1570,7 +1529,7 @@
     "held": [
       {
         "tool": "markdown-blockquote-lint",
-        "reason": "self-test pending"
+        "reason": "no rows"
       },
       {
         "tool": "markdown-list-numbering-lint",
@@ -1618,6 +1577,7 @@
       }
     ],
     "noRows": [
+      "markdown-blockquote-lint",
       "markdown-list-numbering-lint",
       "markdown-image-alt-lint",
       "markdown-code-fence-lint",
@@ -1638,6 +1598,7 @@
         "indentation-lint",
         "json-string-escape-lint",
         "jsonl-trailing-comma-lint",
+        "markdown-blockquote-lint",
         "markdown-code-fence-lint",
         "markdown-image-alt-lint",
         "markdown-list-numbering-lint",
@@ -1736,11 +1697,6 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-t-markdown-blockquote-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
