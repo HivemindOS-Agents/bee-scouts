@@ -1,22 +1,12 @@
 {
   "agent": "310",
-  "status": "paused",
-  "at": "2027-01-02T12:41:56.810Z",
-  "step": {
-    "id": "hl-310-t-0aeb6713",
-    "kind": "selfTest",
-    "tool": "line-count-check",
-    "play": "build",
-    "action": "In tools/line-count-check/: FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:4); subprocess (self_test.py:14); sys.executable (self_test.py:15). Take out what the offline list does not allow, and change nothing else. Where that is in self_test.py, edit self_test.py too, only to take those lines out, and keep every check word for word: a step that drops or changes one is not saved, and the earlier self-test must still pass on the tool. Only a check that started the tool as a program is written anew, calling the tool's functions, and that change is held for another agent's review. Remove the imports of os, subprocess, socket and importlib from self_test.py, and any line that only used them: that is this repair, not an edit made to pass the test, so every check stays word for word.",
-    "openedAt": "2027-01-01T12:27:09.851Z"
-  },
-  "reasons": [
-    "its step on line-count-check has been open 24 h",
-    "failing: line-count-check x8"
-  ],
-  "failures": 8,
+  "status": "ok",
+  "at": "2027-01-02T15:49:06.583Z",
+  "step": null,
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
-  "pausedAt": "2027-01-02T12:41:56.810Z",
+  "pausedAt": null,
   "ticket": null,
   "repairs": [
     {
@@ -1032,7 +1022,7 @@
       "id": "rp-310-t-line-count-check",
       "artifact": "line-count-check",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "PARKED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "FAIL: its self-test passed, but it uses what a tool that starts by itself may not: the module subprocess (self_test.py:4); subprocess (self_test.py:14); sys.executable (self_test.py:15).",
@@ -1040,7 +1030,7 @@
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
       "lastObservedAt": "2027-01-01T12:23:17.000Z",
       "counters": {
-        "observations": 205,
+        "observations": 215,
         "failedAttempts": 7,
         "consecutive": 5,
         "sameCause": 1,
@@ -1057,17 +1047,22 @@
       "escalation": null,
       "lastTryAt": "2027-01-01T12:23:17.000Z",
       "receiver": null,
-      "suspended": null,
+      "suspended": {
+        "state": "peer_review",
+        "reason": "Its changed self-test waits for another agent's review.",
+        "since": "2027-01-02T15:49:06.132Z",
+        "held": "REPAIR_ATTEMPTED"
+      },
       "fingerprint": {
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 205
+        "seen": 215
       },
       "reopenOn": null,
-      "cause_code": "selftest-offline-list",
-      "cause_class": "defect",
-      "cause_line": "The tool uses something outside the offline list."
+      "cause_code": "selftest-awaits-review",
+      "cause_class": "external",
+      "cause_line": "Its changed self-test waits for another agent's review."
     },
     {
       "id": "rp-310-t-x402-status",
@@ -1232,7 +1227,7 @@
       "reason": null
     }
   ],
-  "computersAt": "2027-01-02T09:05:56.531Z",
+  "computersAt": "2027-01-02T15:14:42.547Z",
   "rateLimits": {
     "day": "2027-01-02",
     "hosts": [
@@ -1324,12 +1319,12 @@
     ],
     "held": [
       {
-        "tool": "x402-status",
-        "reason": "repair or review open"
-      },
-      {
         "tool": "line-count-check",
         "reason": "self-test failed"
+      },
+      {
+        "tool": "x402-status",
+        "reason": "repair or review open"
       },
       {
         "tool": "input-presence-check",
@@ -1405,67 +1400,8 @@
       "search": 1
     }
   },
-  "pause": {
-    "pausedAt": "2027-01-02T12:41:56.810Z",
-    "held": {
-      "tool": "line-count-check",
-      "play": "build"
-    },
-    "continues": [
-      {
-        "what": "its held step: build on tools/line-count-check/",
-        "paths": [
-          "tools/line-count-check/",
-          "progress/line-count-check.md",
-          "LESSONS.md",
-          "notes/"
-        ],
-        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
-      },
-      {
-        "what": "an ask to another agent or a post about the held step",
-        "paths": [],
-        "why": "asking and posting change no file in its repository"
-      },
-      {
-        "what": "the host's DexScreener listing record",
-        "paths": [
-          "launch/dexscreener-decision.json"
-        ],
-        "why": "a tool repair leaves a separately approved listing open. Only the host can write this record"
-      },
-      {
-        "what": "host writes",
-        "paths": [
-          "SELFTEST_OUTPUT.md",
-          "launch/LAUNCH-READINESS.json",
-          "repairs/",
-          "watchdog/",
-          "proofs/",
-          "logs/memory-reads/",
-          "logs/work/",
-          "logs/preflight/",
-          "health/",
-          "IDENTITY.md",
-          "IDENTITY.md.sig"
-        ],
-        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
-      }
-    ],
-    "repo": "https://github.com/HivemindOS-Agents/hivepunk-310"
-  },
   "appWrap": {
     "days": [
-      {
-        "day": "2026-12-29",
-        "eligible": true,
-        "why": null,
-        "state": "led",
-        "tool": "backlog-inventory-export",
-        "reason": null,
-        "commit": null,
-        "at": 1798575628115
-      },
       {
         "day": "2026-12-30",
         "eligible": true,
@@ -1485,18 +1421,23 @@
         "reason": "its health loop holds this step to tools/x402-status/",
         "commit": null,
         "at": 1798769626248
+      },
+      {
+        "day": "2027-01-02",
+        "eligible": false,
+        "why": "paused",
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/line-count-check/",
+        "commit": null,
+        "at": 1798903918712
       }
     ]
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": false,
-    "blocking": [
-      {
-        "id": "paused",
-        "why": "it is paused"
-      }
-    ],
+    "clear": true,
+    "blocking": [],
     "shown": [
       {
         "id": "rp-310-t-qwen-backlog-check",
@@ -1517,11 +1458,6 @@
         "id": "rp-310-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-310-t-line-count-check",
-        "cause_code": "selftest-offline-list",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
