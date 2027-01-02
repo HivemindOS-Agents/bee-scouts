@@ -1,14 +1,13 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2027-01-02T06:46:13.413Z",
+  "at": "2027-01-02T09:03:56.661Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
-    "rp-1071-s-build-tool",
-    "13 of its steps failed in the last 24 hours (LESSONS.md)"
+    "12 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 13,
+  "failures": 12,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1525,7 +1524,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2027-01-02T05:06:33.999Z",
       "counters": {
-        "observations": 1085,
+        "observations": 1096,
         "failedAttempts": 15,
         "consecutive": 15,
         "sameCause": 1,
@@ -1659,14 +1658,14 @@
       "state": "ESCALATED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Not committed by the host: README.md (the host commits at most 4 files a step).",
+      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2027-01-02T06:13:12.190Z",
+      "lastObservedAt": "2027-01-02T08:47:03.782Z",
       "counters": {
-        "observations": 460,
-        "failedAttempts": 16,
-        "consecutive": 1,
+        "observations": 472,
+        "failedAttempts": 17,
+        "consecutive": 2,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 14,
@@ -1679,13 +1678,13 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Escalated 2027-01-02T06:13:12.190Z: episode 15 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: Not committed by the host: README.md (the host commits at most 4 files a step).",
-      "lastTryAt": "2027-01-02T06:13:12.190Z",
+      "lastTryAt": "2027-01-02T08:47:03.782Z",
       "receiver": {
-        "who": "HivemindOS host: the repair rule (HB-065)",
+        "who": "HivemindOS host: its step record",
         "by": "rule",
-        "at": "2027-01-02T06:29:02.977Z",
-        "returned": "Escalated with its reason: Not committed by the host: README.md (the host commits at most 4 files a step). The next try changes approach: Change the implementation where the test failed, and run the test again. It closes only on its own proof, never on a note.",
-        "returnedAt": "2027-01-02T06:29:02.977Z"
+        "at": "2027-01-02T09:03:56.661Z",
+        "returned": "Judge gave none for these failures: the record is the gap, not the agent's work. It closes on this play's next done step.",
+        "returnedAt": "2027-01-02T09:03:56.661Z"
       },
       "suspended": null,
       "regressed": {
@@ -1701,10 +1700,10 @@
           "landedAt": null
         }
       ],
-      "reopenOn": "2027-01-03T06:13:12.190Z",
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
+      "reopenOn": "2027-01-03T08:47:03.782Z",
+      "cause_code": "host-record-gap",
+      "cause_class": "host-cause",
+      "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
     }
   ],
   "watchdog": {
@@ -2068,8 +2067,8 @@
       },
       {
         "id": "rp-1071-s-build-tool",
-        "cause_code": "step-failed",
-        "cause_class": "defect"
+        "cause_code": "host-record-gap",
+        "cause_class": "host-cause"
       }
     ],
     "needsFunding": false
