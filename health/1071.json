@@ -1,10 +1,11 @@
 {
   "agent": "1071",
   "status": "repairing",
-  "at": "2027-01-02T06:00:19.864Z",
+  "at": "2027-01-02T06:29:02.977Z",
   "step": null,
   "reasons": [
     "rp-1071-t-mass-rows",
+    "rp-1071-s-build-tool",
     "13 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 13,
@@ -1410,56 +1411,6 @@
       "cause_line": "A self-test assertion failed."
     },
     {
-      "id": "rp-1071-s-build-tool",
-      "artifact": "build-tool",
-      "kind": "step:build-tool",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "Not committed by the host: input.txt (it was empty).",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-07T22:34:55.382Z",
-      "lastObservedAt": "2026-12-18T06:06:10.214Z",
-      "counters": {
-        "observations": 457,
-        "failedAttempts": 15,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 13,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "unknown",
-        "at": null
-      },
-      "proof": "A later step of the same play that ended done, from the host's step record.",
-      "closedBy": "step: a build-tool step ended done (build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1141); its judge passed (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50237272276)",
-      "escalation": null,
-      "lastTryAt": "2026-12-18T06:06:10.214Z",
-      "receiver": null,
-      "suspended": null,
-      "resolvedIn": "sha:776e61bbc648273c67eca6cb4e22d41a47e087f21c3e56230aa84d19bb5590b0",
-      "regressed": {
-        "at": "2026-12-18T00:26:12.017Z",
-        "input": "sha:34322c22deb55bffa0b033e7fe9de2a1ee6b44356f5e83629a090d3723f3f128",
-        "was": "sha:ceb3df6349cf1bd10a0c7d2d382d96c6b57a54301778ff9b81b7e593bdf1575a"
-      },
-      "closedAt": "2026-12-18T06:06:10.214Z",
-      "closedRecord": {
-        "kind": "judge",
-        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/50237272276",
-        "ranAt": "2026-12-18T06:06:10.214Z",
-        "judgeId": "build:249d8303-5ff6-48c6-b83f-19bf1802ab5d:1141"
-      },
-      "closedNote": "The original failure named no tool for an artifact-specific check.",
-      "recurredAt": "2026-12-18T00:26:12.017Z",
-      "reopenOn": null,
-      "cause_code": "step-failed",
-      "cause_class": "defect",
-      "cause_line": "A step of this play failed."
-    },
-    {
       "id": "rp-1071-t-percent-count-check",
       "artifact": "percent-count-check",
       "kind": "selfTest",
@@ -1574,7 +1525,7 @@
       "firstFailureAt": "2026-12-23T11:54:00.387Z",
       "lastObservedAt": "2027-01-02T05:06:33.999Z",
       "counters": {
-        "observations": 1082,
+        "observations": 1084,
         "failedAttempts": 15,
         "consecutive": 15,
         "sameCause": 1,
@@ -1700,6 +1651,60 @@
       "cause_code": "service-unavailable",
       "cause_class": "external",
       "cause_line": "An outside service did not answer; it is tried again later."
+    },
+    {
+      "id": "rp-1071-s-build-tool",
+      "artifact": "build-tool",
+      "kind": "step:build-tool",
+      "state": "ESCALATED",
+      "failureClass": "TEST_FAILED",
+      "runner": null,
+      "cause": "Not committed by the host: README.md (the host commits at most 4 files a step).",
+      "causeOf": "agent",
+      "firstFailureAt": "2026-12-07T22:34:55.382Z",
+      "lastObservedAt": "2027-01-02T06:13:12.190Z",
+      "counters": {
+        "observations": 459,
+        "failedAttempts": 16,
+        "consecutive": 1,
+        "sameCause": 1,
+        "acknowledgedFailed": 0,
+        "recurrences": 14,
+        "sameCauseRun": 1
+      },
+      "delivery": {
+        "state": "unknown",
+        "at": null
+      },
+      "proof": "A later step of the same play that ended done, from the host's step record.",
+      "closedBy": null,
+      "escalation": "Escalated 2027-01-02T06:13:12.190Z: episode 15 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: Not committed by the host: README.md (the host commits at most 4 files a step).",
+      "lastTryAt": "2027-01-02T06:13:12.190Z",
+      "receiver": {
+        "who": "HivemindOS host: the repair rule (HB-065)",
+        "by": "rule",
+        "at": "2027-01-02T06:29:02.977Z",
+        "returned": "Escalated with its reason: Not committed by the host: README.md (the host commits at most 4 files a step). The next try changes approach: Change the implementation where the test failed, and run the test again. It closes only on its own proof, never on a note.",
+        "returnedAt": "2027-01-02T06:29:02.977Z"
+      },
+      "suspended": null,
+      "regressed": {
+        "at": "2027-01-02T06:13:12.190Z",
+        "input": "sha:b69d4b2ed9c8ef88f199e03a2d9ec89532f4e7fbe0bde7e3d41ff3e076acc68c",
+        "was": "sha:776e61bbc648273c67eca6cb4e22d41a47e087f21c3e56230aa84d19bb5590b0"
+      },
+      "recurredAt": "2027-01-02T06:13:12.190Z",
+      "leftOut": [
+        {
+          "file": "tools/dollar-count-rows/app/README.md",
+          "leftOutAt": "2027-01-02T06:13:12.190Z",
+          "landedAt": null
+        }
+      ],
+      "reopenOn": "2027-01-03T06:13:12.190Z",
+      "cause_code": "step-failed",
+      "cause_class": "defect",
+      "cause_line": "A step of this play failed."
     }
   ],
   "watchdog": {
@@ -1786,6 +1791,25 @@
       }
     ]
   },
+  "repo": {
+    "at": "2027-01-02T06:00:22.911Z",
+    "files": 4018,
+    "bytes": 14831035,
+    "code_files": 397,
+    "code_test_files": 186,
+    "code_bytes": 1839004,
+    "docs_files": 2029,
+    "logs_data_files": 1553,
+    "media_files": 25,
+    "media_bytes": 2963847,
+    "other_files": 14,
+    "code_file_share": 0.0988,
+    "code_nonmedia_byte_share": 0.155,
+    "tools": 179,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
+    ]
+  },
   "focus": {
     "line": "Focus 2027-01-01: red · build + live ship 17%, under 50% · 63 commits",
     "flagged": true,
@@ -1832,27 +1856,6 @@
         "commits": 63,
         "buildShip": 0.1746031746031746
       }
-    ],
-    "cost": "Last 7 days: 60 steps, $0.36 known, 49 with no cost read.",
-    "noop": "No-op steps 5, 0 tokens."
-  },
-  "repo": {
-    "at": "2027-01-02T06:00:22.911Z",
-    "files": 4018,
-    "bytes": 14831035,
-    "code_files": 397,
-    "code_test_files": 186,
-    "code_bytes": 1839004,
-    "docs_files": 2029,
-    "logs_data_files": 1553,
-    "media_files": 25,
-    "media_bytes": 2963847,
-    "other_files": 14,
-    "code_file_share": 0.0988,
-    "code_nonmedia_byte_share": 0.155,
-    "tools": 179,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1861,7 +1864,6 @@
       "amp-count-rows",
       "ampersand-count-rows",
       "at-count-rows",
-      "caret-count-rows",
       "exclamation-count-rows",
       "percent-count-rows",
       "question-count-rows",
@@ -1872,6 +1874,10 @@
       "underscore-count-rows"
     ],
     "held": [
+      {
+        "tool": "dollar-count-rows",
+        "reason": "self-test pending"
+      },
       {
         "tool": "star-count-rows",
         "reason": "no rows"
@@ -1915,10 +1921,6 @@
       {
         "tool": "semicolon-count-rows",
         "reason": "no rows"
-      },
-      {
-        "tool": "caret-count-rows",
-        "reason": "no rows"
       }
     ],
     "noRows": [
@@ -1932,8 +1934,7 @@
       "percent-count-rows",
       "at-count-rows",
       "ampersand-count-rows",
-      "semicolon-count-rows",
-      "caret-count-rows"
+      "semicolon-count-rows"
     ],
     "states": {
       "selfTestPassed": [],
@@ -1941,7 +1942,6 @@
         "amp-count-rows",
         "ampersand-count-rows",
         "at-count-rows",
-        "caret-count-rows",
         "exclamation-count-rows",
         "percent-count-rows",
         "question-count-rows",
@@ -1967,16 +1967,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-30",
-        "eligible": true,
-        "why": null,
-        "state": "led",
-        "tool": "spark-ace-harness-checklist",
-        "reason": null,
-        "commit": null,
-        "at": 1798666339840
-      },
-      {
         "day": "2026-12-31",
         "eligible": true,
         "why": null,
@@ -1995,6 +1985,16 @@
         "reason": null,
         "commit": null,
         "at": 1798804496163
+      },
+      {
+        "day": "2027-01-02",
+        "eligible": true,
+        "why": null,
+        "state": "wrapped",
+        "tool": "dollar-count-rows",
+        "reason": null,
+        "commit": null,
+        "at": 1798870392190
       }
     ]
   },
@@ -2062,6 +2062,11 @@
         "id": "rp-1071-s-propose",
         "cause_code": "host-record-gap",
         "cause_class": "host-cause"
+      },
+      {
+        "id": "rp-1071-s-build-tool",
+        "cause_code": "step-failed",
+        "cause_class": "defect"
       }
     ],
     "needsFunding": false
