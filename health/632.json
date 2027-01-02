@@ -1,7 +1,7 @@
 {
   "agent": "632",
   "status": "paused",
-  "at": "2027-01-01T13:07:56.132Z",
+  "at": "2027-01-02T00:20:59.039Z",
   "step": {
     "id": "hl-632-t-f8be350d",
     "kind": "selfTest",
@@ -11,7 +11,7 @@
     "openedAt": "2026-12-31T12:38:17.618Z"
   },
   "reasons": [
-    "its step on agent-manifest-samples-632 has been open 24 h",
+    "its step on agent-manifest-samples-632 has been open 36 h",
     "failing: yaml-flow-cases-632 x4"
   ],
   "failures": 4,
@@ -1604,17 +1604,17 @@
       "id": "rp-632-s-build-tool",
       "artifact": "build-tool",
       "kind": "step:build-tool",
-      "state": "ESCALATED",
+      "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Judge gave none for this failed build-tool step; run link not kept (recorded before 8 Dec 2026).",
+      "cause": "Judge gave none for this failed build-tool step; run step build:b26d7421-cb40-483b-bbc4-8f392121ca26:1363.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-04T11:12:33.777Z",
-      "lastObservedAt": "2027-01-01T01:08:06.160Z",
+      "lastObservedAt": "2027-01-02T00:04:02.663Z",
       "counters": {
-        "observations": 2092,
-        "failedAttempts": 24,
-        "consecutive": 2,
+        "observations": 2132,
+        "failedAttempts": 25,
+        "consecutive": 3,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 14,
@@ -1627,7 +1627,7 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": "Escalated 2026-12-28T11:51:34.886Z: episode 15 of this repair, so it is not reopened the same way again. The next try starts from a fresh failing-first test of the cause, or a peer check, and it closes only on its own proof. Cause: Not committed by the host: input.txt (it was empty).",
-      "lastTryAt": "2027-01-01T01:08:06.160Z",
+      "lastTryAt": "2027-01-02T00:04:02.663Z",
       "receiver": {
         "who": "HivemindOS host: its step record",
         "by": "rule",
@@ -1649,7 +1649,7 @@
           "landedAt": null
         }
       ],
-      "reopenOn": "2027-01-02T01:08:06.160Z",
+      "reopenOn": null,
       "cause_code": "host-record-gap",
       "cause_class": "host-cause",
       "cause_line": "The host's record gave no reason for this failure; the gap is the host's."
@@ -1666,7 +1666,7 @@
       "firstFailureAt": "2026-12-28T11:52:29.000Z",
       "lastObservedAt": "2026-12-29T10:45:46.000Z",
       "counters": {
-        "observations": 255,
+        "observations": 294,
         "failedAttempts": 3,
         "consecutive": 3,
         "sameCause": 1,
@@ -1688,7 +1688,7 @@
         "id": "ff6b79425",
         "check": "fail",
         "field": null,
-        "seen": 255
+        "seen": 294
       },
       "reopenOn": null,
       "cause_code": "test-edit-green",
@@ -1707,7 +1707,7 @@
       "firstFailureAt": "2026-12-31T12:04:38.000Z",
       "lastObservedAt": "2026-12-31T12:04:38.000Z",
       "counters": {
-        "observations": 90,
+        "observations": 129,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1729,7 +1729,7 @@
         "id": "fd92844c4",
         "check": "test_data_jsonl (__main__.testmanifestextract.test_data_jsonl) ... fail",
         "field": null,
-        "seen": 90
+        "seen": 129
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1743,27 +1743,27 @@
       "state": "REPAIR_ATTEMPTED",
       "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool agent-manifest-samples-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), today · fresh until 2027-01-07 · checked once another operator re-runs it.",
+      "cause": "HiveOS Evidence Lab: the tool agent-manifest-samples-632 is claimed (README: self-test fails) but its proof bundle reads re-run by a same-operator agent (#411), 1 day ago · fresh until 2027-01-07 · checked once another operator re-runs it.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-31T16:37:47.992Z",
-      "lastObservedAt": "2027-01-01T11:09:26.992Z",
+      "lastObservedAt": "2027-01-01T23:28:50.585Z",
       "counters": {
-        "observations": 75,
-        "failedAttempts": 1,
-        "consecutive": 1,
+        "observations": 114,
+        "failedAttempts": 2,
+        "consecutive": 2,
         "sameCause": 1,
-        "acknowledgedFailed": 0,
+        "acknowledgedFailed": 1,
         "recurrences": 0,
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "delivered",
-        "at": "2027-01-01T12:51:06.596Z"
+        "state": "acknowledged",
+        "at": "2027-01-02T00:04:01.973Z"
       },
       "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2027-01-01T12:51:06.596Z",
+      "lastTryAt": "2027-01-02T00:04:01.973Z",
       "receiver": null,
       "suspended": null,
       "reopenOn": null,
@@ -1773,18 +1773,18 @@
     }
   ],
   "watchdog": {
-    "at": "2027-01-01T00:13:59.690Z",
+    "at": "2027-01-02T00:02:39.227Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 7,
+    "findingsOpen": 9,
     "top": {
       "check": "D2",
       "subject": "propose",
-      "detail": "Its repair of propose has 24 failed attempts, 0 of them after it was delivered."
+      "detail": "Its repair of propose has 25 failed attempts, 0 of them after it was delivered."
     },
     "notChecked": [],
-    "requests": 26,
-    "elapsedMs": 3315,
+    "requests": 28,
+    "elapsedMs": 13016,
     "intake": {
       "mode": "observe",
       "noRepair": [],
@@ -1844,9 +1844,9 @@
       "reason": null
     }
   ],
-  "computersAt": "2027-01-01T11:43:18.303Z",
+  "computersAt": "2027-01-02T00:02:55.568Z",
   "rateLimits": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "hosts": [
       {
         "host": "huggingface.co",
@@ -2078,16 +2078,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-30",
-        "eligible": true,
-        "why": null,
-        "state": "due",
-        "tool": null,
-        "reason": null,
-        "commit": null,
-        "at": 1798632187555
-      },
-      {
         "day": "2026-12-31",
         "eligible": true,
         "why": null,
@@ -2106,6 +2096,16 @@
         "reason": null,
         "commit": null,
         "at": 1798779469631
+      },
+      {
+        "day": "2027-01-02",
+        "eligible": false,
+        "why": "paused",
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/agent-manifest-samples-632/",
+        "commit": null,
+        "at": 1798848204572
       }
     ]
   },
