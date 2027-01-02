@@ -1,7 +1,7 @@
 {
   "agent": "864",
   "status": "paused",
-  "at": "2027-01-02T00:19:46.609Z",
+  "at": "2027-01-02T06:00:19.864Z",
   "step": {
     "id": "hl-864-t-3ac2b3c0",
     "kind": "selfTest",
@@ -11,12 +11,12 @@
     "openedAt": "2026-12-29T18:13:23.889Z"
   },
   "reasons": [
-    "its step on herdr5799-dataset-validate has been open 78 h",
+    "its step on herdr5799-dataset-validate has been open 84 h",
     "2 tries at it failed",
-    "it stood 2 daily scans in a row with no try"
+    "it stood 3 daily scans in a row with no try"
   ],
   "failures": 2,
-  "ignored": 2,
+  "ignored": 3,
   "pausedAt": "2026-12-30T00:34:20.465Z",
   "ticket": "https://github.com/HivemindOS-Agents/bee-scouts/issues/320",
   "repairs": [
@@ -73,7 +73,7 @@
       "firstFailureAt": "2026-12-02T14:30:46.166Z",
       "lastObservedAt": "2026-12-30T00:06:34.139Z",
       "counters": {
-        "observations": 10108,
+        "observations": 10138,
         "failedAttempts": 40,
         "consecutive": 40,
         "sameCause": 1,
@@ -213,7 +213,7 @@
       "firstFailureAt": "2026-12-07T12:53:12.000Z",
       "lastObservedAt": "2026-12-15T15:35:44.000Z",
       "counters": {
-        "observations": 2650,
+        "observations": 2655,
         "failedAttempts": 6,
         "consecutive": 5,
         "sameCause": 1,
@@ -1130,7 +1130,7 @@
       "firstFailureAt": "2026-12-23T15:09:56.465Z",
       "lastObservedAt": "2026-12-24T20:46:45.665Z",
       "counters": {
-        "observations": 3482,
+        "observations": 3492,
         "failedAttempts": 4,
         "consecutive": 1,
         "sameCause": 1,
@@ -1177,7 +1177,7 @@
       "firstFailureAt": "2026-12-02T06:42:50.571Z",
       "lastObservedAt": "2026-12-29T07:07:23.196Z",
       "counters": {
-        "observations": 952,
+        "observations": 962,
         "failedAttempts": 5,
         "consecutive": 1,
         "sameCause": 1,
@@ -1224,7 +1224,7 @@
       "firstFailureAt": "2026-12-29T17:16:01.000Z",
       "lastObservedAt": "2027-01-01T00:10:06.000Z",
       "counters": {
-        "observations": 386,
+        "observations": 391,
         "failedAttempts": 2,
         "consecutive": 2,
         "sameCause": 2,
@@ -1252,7 +1252,7 @@
         "id": "f95c70b3a",
         "check": "fail",
         "field": null,
-        "seen": 386
+        "seen": 391
       },
       "reopenOn": "2027-01-02T00:10:06.000Z",
       "cause_code": "selftest-turned-down",
@@ -1271,7 +1271,7 @@
       "firstFailureAt": "2026-12-29T21:21:05.853Z",
       "lastObservedAt": "2027-01-01T22:35:52.855Z",
       "counters": {
-        "observations": 373,
+        "observations": 378,
         "failedAttempts": 1,
         "consecutive": 1,
         "sameCause": 1,
@@ -1354,35 +1354,10 @@
   },
   "computers": [],
   "computersAt": "2027-01-01T22:47:28.059Z",
-  "repo": {
-    "at": "2027-01-01T06:00:22.396Z",
-    "files": 1252,
-    "bytes": 4037239,
-    "code_files": 79,
-    "code_test_files": 28,
-    "code_bytes": 527986,
-    "docs_files": 456,
-    "logs_data_files": 710,
-    "media_files": 0,
-    "media_bytes": 0,
-    "other_files": 7,
-    "code_file_share": 0.0631,
-    "code_nonmedia_byte_share": 0.1308,
-    "tools": 28,
-    "problems": [
-      "missions/ is a top-level folder outside the allow list and is not marked"
-    ]
-  },
   "focus": {
-    "line": "Focus 2026-12-31: amber · build + live ship 0%, under 50% · 11 commits",
+    "line": "Focus 2027-01-01: amber · build + live ship 0%, under 50% · 8 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-25",
-        "verdict": "RED",
-        "commits": 37,
-        "buildShip": 0.02702702702702703
-      },
       {
         "day": "2026-12-26",
         "verdict": "RED",
@@ -1419,7 +1394,34 @@
         "verdict": "AMBER",
         "commits": 11,
         "buildShip": 0
+      },
+      {
+        "day": "2027-01-01",
+        "verdict": "AMBER",
+        "commits": 8,
+        "buildShip": 0
       }
+    ],
+    "cost": "Last 7 days: 30 steps, $3.61 known, 18 with no cost read.",
+    "noop": "No-op steps 5, 4546 tokens."
+  },
+  "repo": {
+    "at": "2027-01-02T06:00:22.763Z",
+    "files": 1256,
+    "bytes": 4041452,
+    "code_files": 79,
+    "code_test_files": 28,
+    "code_bytes": 527986,
+    "docs_files": 456,
+    "logs_data_files": 714,
+    "media_files": 0,
+    "media_bytes": 0,
+    "other_files": 7,
+    "code_file_share": 0.0629,
+    "code_nonmedia_byte_share": 0.1306,
+    "tools": 28,
+    "problems": [
+      "missions/ is a top-level folder outside the allow list and is not marked"
     ]
   },
   "publishable": {
@@ -1572,16 +1574,6 @@
   "appWrap": {
     "days": [
       {
-        "day": "2026-12-30",
-        "eligible": true,
-        "why": null,
-        "state": "skipped",
-        "tool": null,
-        "reason": "its health loop holds this step to tools/herdr5799-dataset-validate/",
-        "commit": null,
-        "at": 1798590128410
-      },
-      {
         "day": "2026-12-31",
         "eligible": false,
         "why": "paused",
@@ -1600,6 +1592,16 @@
         "reason": "its health loop holds this step to tools/herdr5799-dataset-validate/",
         "commit": null,
         "at": 1798762125762
+      },
+      {
+        "day": "2027-01-02",
+        "eligible": false,
+        "why": "paused",
+        "state": "skipped",
+        "tool": null,
+        "reason": "its health loop holds this step to tools/herdr5799-dataset-validate/",
+        "commit": null,
+        "at": 1798852680778
       }
     ]
   },
