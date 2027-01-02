@@ -1,15 +1,8 @@
 {
   "agent": "547",
   "status": "repairing",
-  "at": "2027-01-02T09:14:53.259Z",
-  "step": {
-    "id": "hl-547-t-99979a68",
-    "kind": "selfTest",
-    "tool": "markdown-blockquote-lint",
-    "play": "build",
-    "action": "Make the self-test of tools/markdown-blockquote-lint/ pass with the smallest change to that folder.",
-    "openedAt": "2027-01-02T09:14:53.259Z"
-  },
+  "at": "2027-01-02T09:32:06.170Z",
+  "step": null,
   "reasons": [
     "rp-547-t-markdown-blockquote-lint",
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -271,7 +264,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1564,
+        "observations": 1565,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -1411,13 +1404,13 @@
         "sameCauseRun": 1
       },
       "delivery": {
-        "state": "unknown",
-        "at": null
+        "state": "acknowledged",
+        "at": "2027-01-02T09:15:32.241Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2027-01-02T08:41:27.000Z",
+      "lastTryAt": "2027-01-02T09:15:32.241Z",
       "receiver": null,
       "suspended": null,
       "fingerprint": {
@@ -1577,7 +1570,7 @@
     "held": [
       {
         "tool": "markdown-blockquote-lint",
-        "reason": "self-test failed"
+        "reason": "self-test pending"
       },
       {
         "tool": "markdown-list-numbering-lint",
@@ -1691,11 +1684,11 @@
         "day": "2027-01-02",
         "eligible": true,
         "why": null,
-        "state": "due",
+        "state": "skipped",
         "tool": null,
-        "reason": null,
+        "reason": "its health loop holds this step to tools/markdown-blockquote-lint/",
         "commit": null,
-        "at": 1798879236232
+        "at": 1798881322338
       }
     ]
   },
