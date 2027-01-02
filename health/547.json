@@ -1,7 +1,7 @@
 {
   "agent": "547",
   "status": "degraded",
-  "at": "2027-01-02T08:02:02.483Z",
+  "at": "2027-01-02T08:39:51.386Z",
   "step": null,
   "reasons": [
     "6 of its steps failed in the last 24 hours (LESSONS.md)"
@@ -263,7 +263,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1559,
+        "observations": 1562,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -1511,9 +1511,7 @@
     ]
   },
   "publishable": {
-    "tools": [
-      "opp-547-1351"
-    ],
+    "tools": [],
     "passed": [
       "bullet-list-marker-lint",
       "front-matter-lint",
@@ -1524,11 +1522,14 @@
       "markdown-image-alt-lint",
       "markdown-table-lint",
       "mixed-line-endings-lint",
-      "opp-547-1351",
       "ruff-pylint-compare",
       "shebang-lint"
     ],
     "held": [
+      {
+        "tool": "markdown-list-numbering-lint",
+        "reason": "self-test pending"
+      },
       {
         "tool": "markdown-image-alt-lint",
         "reason": "no rows"
@@ -1603,9 +1604,7 @@
         "shebang-lint"
       ],
       "failedReadBack": [],
-      "verifiedPublished": [
-        "opp-547-1351"
-      ]
+      "verifiedPublished": []
     },
     "rejectedPlans": 0
   },
@@ -1647,7 +1646,7 @@
         "tool": null,
         "reason": null,
         "commit": null,
-        "at": 1798875732994
+        "at": 1798878127443
       }
     ]
   },
