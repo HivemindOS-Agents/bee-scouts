@@ -1,11 +1,9 @@
 {
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541",
-  "status": "repairing",
-  "at": "2027-01-02T04:38:25.854Z",
-  "reasons": [
-    "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-aerodrome-dataset-builder"
-  ],
-  "failures": 1,
+  "status": "ok",
+  "at": "2027-01-02T04:54:28.736Z",
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -15,12 +13,13 @@
   "publishable": {
     "tools": [],
     "passed": [
+      "aerodrome-dataset-builder",
       "opstack-dataset-builder"
     ],
     "held": [
       {
         "tool": "aerodrome-dataset-builder",
-        "reason": "self-test pending"
+        "reason": "no rows"
       },
       {
         "tool": "opstack-dataset-builder",
@@ -28,11 +27,13 @@
       }
     ],
     "noRows": [
+      "aerodrome-dataset-builder",
       "opstack-dataset-builder"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
+        "aerodrome-dataset-builder",
         "opstack-dataset-builder"
       ],
       "failedReadBack": [],
@@ -59,11 +60,11 @@
       "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-aerodrome-dataset-builder",
       "artifact": "aerodrome-dataset-builder",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "delivery": {
         "state": "acknowledged"
       },
-      "closedBy": null,
+      "closedBy": "base-check",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -73,13 +74,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-aerodrome-dataset-builder",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
