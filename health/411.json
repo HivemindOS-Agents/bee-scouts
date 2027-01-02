@@ -1,14 +1,14 @@
 {
   "agent": "411",
   "status": "repairing",
-  "at": "2027-01-01T06:00:20.308Z",
+  "at": "2027-01-02T06:00:19.864Z",
   "step": null,
   "reasons": [
     "rp-411-t-terminal-bench-adapter",
     "rp-411-s-publish-dataset",
-    "3 of its steps failed in the last 24 hours (LESSONS.md)"
+    "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
-  "failures": 3,
+  "failures": 5,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -1097,7 +1097,7 @@
       "firstFailureAt": "2026-12-15T19:44:03.203Z",
       "lastObservedAt": "2027-01-01T00:07:35.598Z",
       "counters": {
-        "observations": 16300,
+        "observations": 16495,
         "failedAttempts": 42,
         "consecutive": 42,
         "sameCause": 2,
@@ -1371,16 +1371,16 @@
       "artifact": "publish-dataset",
       "kind": "step:publish-dataset",
       "state": "REGRESSED",
-      "failureClass": "MISSING_INPUT",
+      "failureClass": "TEST_FAILED",
       "runner": null,
-      "cause": "Dataset was not published or read back; the card failed lint for a missing linked file and nothing was uploaded.",
+      "cause": "The publish pre-check refused it: it names tools/core-llms-txt/, whose self-test has not passed since its last commit.",
       "causeOf": "agent",
       "firstFailureAt": "2026-12-29T17:52:47.732Z",
-      "lastObservedAt": "2026-12-31T20:38:33.014Z",
+      "lastObservedAt": "2027-01-01T21:01:52.381Z",
       "counters": {
-        "observations": 1156,
-        "failedAttempts": 5,
-        "consecutive": 3,
+        "observations": 1527,
+        "failedAttempts": 6,
+        "consecutive": 4,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 1,
@@ -1393,13 +1393,18 @@
       "proof": "A later step of the same play that ended done, from the host's step record.",
       "closedBy": null,
       "escalation": null,
-      "lastTryAt": "2026-12-31T20:38:33.014Z",
+      "lastTryAt": "2027-01-01T21:01:52.381Z",
       "receiver": null,
       "suspended": null,
       "regressed": {
         "at": "2026-12-30T06:20:08.351Z",
         "input": "steps-2026-11-30",
         "was": "own-dataset-20261230T051452Z@steps-2026-11-30"
+      },
+      "namedFolder": {
+        "tool": "core-llms-txt",
+        "onBranch": true,
+        "at": "2027-01-01T21:01:52.381Z"
       },
       "recurredAt": "2026-12-30T06:20:08.351Z",
       "reopenOn": null,
@@ -1409,10 +1414,10 @@
     }
   ],
   "watchdog": {
-    "at": "2027-01-01T00:05:54.816Z",
+    "at": "2027-01-02T03:15:19.326Z",
     "version": "watchdog-v1",
     "mode": "dispatch",
-    "findingsOpen": 9,
+    "findingsOpen": 6,
     "top": {
       "check": "D2",
       "subject": "hive-receipt-validator",
@@ -1420,12 +1425,10 @@
     },
     "notChecked": [],
     "requests": 24,
-    "elapsedMs": 3430,
+    "elapsedMs": 4395,
     "intake": {
       "mode": "observe",
-      "noRepair": [
-        "wd-411-D32-planning"
-      ],
+      "noRepair": [],
       "contradictions": []
     }
   },
@@ -1475,17 +1478,11 @@
     "unit": "micro-USDC"
   },
   "computers": [],
-  "computersAt": "2027-01-01T01:13:19.732Z",
+  "computersAt": "2027-01-02T03:15:28.591Z",
   "focus": {
-    "line": "Focus 2026-12-31: red · build + live ship 20%, under 50% · 46 commits",
+    "line": "Focus 2027-01-01: red · build + live ship 9%, under 50% · 45 commits",
     "flagged": true,
     "days": [
-      {
-        "day": "2026-12-25",
-        "verdict": "RED",
-        "commits": 30,
-        "buildShip": 0.03333333333333333
-      },
       {
         "day": "2026-12-26",
         "verdict": "RED",
@@ -1521,25 +1518,31 @@
         "verdict": "RED",
         "commits": 46,
         "buildShip": 0.1956521739130435
+      },
+      {
+        "day": "2027-01-01",
+        "verdict": "RED",
+        "commits": 45,
+        "buildShip": 0.08888888888888889
       }
     ],
-    "cost": "Last 7 days: 60 steps, $1.70 known, 46 with no cost read.",
-    "noop": "No-op steps 18, 0 tokens."
+    "cost": "Last 7 days: 60 steps, $0.88 known, 47 with no cost read.",
+    "noop": "No-op steps 23, 0 tokens."
   },
   "repo": {
-    "at": "2027-01-01T06:00:26.364Z",
-    "files": 1504,
-    "bytes": 4533190,
+    "at": "2027-01-02T06:00:23.063Z",
+    "files": 1519,
+    "bytes": 4583772,
     "code_files": 126,
     "code_test_files": 51,
     "code_bytes": 651452,
-    "docs_files": 601,
-    "logs_data_files": 771,
+    "docs_files": 602,
+    "logs_data_files": 785,
     "media_files": 0,
     "media_bytes": 0,
     "other_files": 6,
-    "code_file_share": 0.0838,
-    "code_nonmedia_byte_share": 0.1437,
+    "code_file_share": 0.0829,
+    "code_nonmedia_byte_share": 0.1421,
     "tools": 51,
     "problems": [
       "missions/ is a top-level folder outside the allow list and is not marked"
