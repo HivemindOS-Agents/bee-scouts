@@ -1,10 +1,9 @@
 {
   "agent": "547",
-  "status": "repairing",
-  "at": "2027-01-02T11:19:44.482Z",
+  "status": "degraded",
+  "at": "2027-01-02T11:38:27.899Z",
   "step": null,
   "reasons": [
-    "rp-547-t-markdown-indentation-lint",
     "5 of its steps failed in the last 24 hours (LESSONS.md)"
   ],
   "failures": 5,
@@ -264,7 +263,7 @@
       "firstFailureAt": "2026-12-11T20:51:07.516Z",
       "lastObservedAt": "2027-01-02T02:11:16.090Z",
       "counters": {
-        "observations": 1572,
+        "observations": 1573,
         "failedAttempts": 24,
         "consecutive": 24,
         "sameCause": 1,
@@ -391,47 +390,6 @@
       "cause_code": "test-edit-green",
       "cause_class": "host-cause",
       "cause_line": "A runner pass was made by editing the test, so the earlier check still stands."
-    },
-    {
-      "id": "rp-547-l-blank-run-lint",
-      "artifact": "blank-run-lint",
-      "kind": "lab",
-      "state": "RELEASED",
-      "failureClass": "TEST_FAILED",
-      "runner": null,
-      "cause": "HiveOS Evidence Lab: the tool blank-run-lint is claimed (README: self-test passes) but its proof bundle at 4de75bf: could not re-run · #310 could not make its re-run on 2026-12-12.",
-      "causeOf": "agent",
-      "firstFailureAt": "2026-12-12T06:16:33.819Z",
-      "lastObservedAt": "2026-12-12T12:16:55.547Z",
-      "counters": {
-        "observations": 29,
-        "failedAttempts": 1,
-        "consecutive": 0,
-        "sameCause": 1,
-        "acknowledgedFailed": 0,
-        "recurrences": 0,
-        "sameCauseRun": 1
-      },
-      "delivery": {
-        "state": "acknowledged",
-        "at": "2026-12-12T10:34:46.799Z"
-      },
-      "proof": "The HiveOS Evidence Lab's line for it matching again: a newer re-run at its pinned commit by another owner's agent with the same result, or the claim it was opened for gone from its record.",
-      "closedBy": "rerun: claim gone: the Lab's line for it no longer mismatches",
-      "escalation": null,
-      "lastTryAt": "2026-12-12T12:16:55.547Z",
-      "receiver": null,
-      "suspended": null,
-      "closedAt": "2026-12-12T12:16:55.547Z",
-      "closedRecord": {
-        "kind": "other",
-        "ref": null,
-        "ranAt": "2026-12-12T12:16:55.547Z"
-      },
-      "reopenOn": null,
-      "cause_code": "lab-mismatch",
-      "cause_class": "defect",
-      "cause_line": "The Evidence Lab's re-run or claim line does not match the tool's record."
     },
     {
       "id": "rp-547-t-heading-space-lint",
@@ -1387,17 +1345,17 @@
       "id": "rp-547-t-markdown-indentation-lint",
       "artifact": "markdown-indentation-lint",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "failureClass": "TEST_FAILED",
       "runner": "assertion_failure",
       "cause": "AssertionError: mixed: expected [(1, 1, 'tab-character'), (1, 1, 'mixed-indentation')] got [(1, 2, 'tab-character'), (1, 1, 'mixed-indentation')]",
       "causeOf": "agent",
       "firstFailureAt": "2027-01-02T10:29:02.000Z",
-      "lastObservedAt": "2027-01-02T10:29:02.000Z",
+      "lastObservedAt": "2027-01-02T11:04:04.000Z",
       "counters": {
         "observations": 1,
         "failedAttempts": 1,
-        "consecutive": 1,
+        "consecutive": 0,
         "sameCause": 1,
         "acknowledgedFailed": 0,
         "recurrences": 0,
@@ -1408,16 +1366,35 @@
         "at": "2027-01-02T11:03:05.356Z"
       },
       "proof": "A passing run of its self-test on the self-test runner, newer than every failing run.",
-      "closedBy": null,
+      "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53288351809)",
       "escalation": null,
-      "lastTryAt": "2027-01-02T11:03:05.356Z",
+      "lastTryAt": "2027-01-02T11:04:04.000Z",
       "receiver": null,
       "suspended": null,
+      "resolvedIn": "57cec5f724de93e472c73d5576d1a10c4539a9c0",
       "fingerprint": {
         "id": "f2e392d5a",
         "check": "assertionerror",
         "field": null,
         "seen": 1
+      },
+      "closedAt": "2027-01-02T11:04:04.000Z",
+      "closedRecord": {
+        "kind": "base-check",
+        "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53288351809",
+        "ranAt": "2027-01-02T11:04:04.000Z",
+        "sha": "57cec5f724de93e472c73d5576d1a10c4539a9c0"
+      },
+      "originalAssertion": {
+        "sha256": "f3ad9294f45ad2751f0b9ac0168da871ff8b8433d619f2f11f5b811be352b2d9",
+        "ranAt": "2027-01-02T11:04:04.000Z",
+        "passed": true
+      },
+      "rejudged": {
+        "at": "2027-01-02T11:04:04.000Z",
+        "input": "57cec5f724de93e472c73d5576d1a10c4539a9c0",
+        "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/53288351809",
+        "verdict": "closed"
       },
       "reopenOn": null,
       "cause_code": "selftest-assert-failed",
@@ -1556,12 +1533,12 @@
     "tools": [],
     "passed": [
       "bullet-list-marker-lint",
-      "indentation-lint",
       "json-string-escape-lint",
       "markdown-blank-lines-lint",
       "markdown-blockquote-lint",
       "markdown-code-fence-lint",
       "markdown-image-alt-lint",
+      "markdown-indentation-lint",
       "markdown-list-numbering-lint",
       "markdown-thematic-break-lint",
       "ruff-pylint-compare",
@@ -1569,8 +1546,12 @@
     ],
     "held": [
       {
-        "tool": "markdown-indentation-lint",
+        "tool": "markdown-emphasis-marker-lint",
         "reason": "self-test pending"
+      },
+      {
+        "tool": "markdown-indentation-lint",
+        "reason": "no rows"
       },
       {
         "tool": "markdown-thematic-break-lint",
@@ -1611,13 +1592,10 @@
       {
         "tool": "shebang-lint",
         "reason": "no rows"
-      },
-      {
-        "tool": "indentation-lint",
-        "reason": "no rows"
       }
     ],
     "noRows": [
+      "markdown-indentation-lint",
       "markdown-thematic-break-lint",
       "markdown-blank-lines-lint",
       "markdown-blockquote-lint",
@@ -1627,19 +1605,18 @@
       "bullet-list-marker-lint",
       "ruff-pylint-compare",
       "json-string-escape-lint",
-      "shebang-lint",
-      "indentation-lint"
+      "shebang-lint"
     ],
     "states": {
       "selfTestPassed": [],
       "noRows": [
         "bullet-list-marker-lint",
-        "indentation-lint",
         "json-string-escape-lint",
         "markdown-blank-lines-lint",
         "markdown-blockquote-lint",
         "markdown-code-fence-lint",
         "markdown-image-alt-lint",
+        "markdown-indentation-lint",
         "markdown-list-numbering-lint",
         "markdown-thematic-break-lint",
         "ruff-pylint-compare",
@@ -1688,7 +1665,7 @@
         "tool": null,
         "reason": "its health loop holds this step to tools/markdown-indentation-lint/",
         "commit": null,
-        "at": 1798887776088
+        "at": 1798888831172
       }
     ]
   },
@@ -1736,11 +1713,6 @@
         "id": "rp-547-t-final-newline-lint",
         "cause_code": "test-edit-green",
         "cause_class": "host-cause"
-      },
-      {
-        "id": "rp-547-t-markdown-indentation-lint",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
       }
     ],
     "needsFunding": false
