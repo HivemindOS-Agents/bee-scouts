@@ -1,11 +1,9 @@
 {
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541",
-  "status": "repairing",
-  "at": "2027-01-02T01:40:33.606Z",
-  "reasons": [
-    "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-opstack-dataset-builder"
-  ],
-  "failures": 1,
+  "status": "ok",
+  "at": "2027-01-02T01:56:44.843Z",
+  "reasons": [],
+  "failures": 0,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -14,17 +12,23 @@
   "repository": "https://github.com/HivemindOS-Agents/agent-c2642d-541",
   "publishable": {
     "tools": [],
-    "passed": [],
+    "passed": [
+      "opstack-dataset-builder"
+    ],
     "held": [
       {
         "tool": "opstack-dataset-builder",
-        "reason": "self-test pending"
+        "reason": "no rows"
       }
     ],
-    "noRows": [],
+    "noRows": [
+      "opstack-dataset-builder"
+    ],
     "states": {
       "selfTestPassed": [],
-      "noRows": [],
+      "noRows": [
+        "opstack-dataset-builder"
+      ],
       "failedReadBack": [],
       "verifiedPublished": []
     },
@@ -36,11 +40,11 @@
       "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-opstack-dataset-builder",
       "artifact": "opstack-dataset-builder",
       "kind": "selfTest",
-      "state": "REPAIR_ATTEMPTED",
+      "state": "RELEASED",
       "delivery": {
         "state": "acknowledged"
       },
-      "closedBy": null,
+      "closedBy": "base-check",
       "cause_code": "selftest-assert-failed",
       "cause_class": "defect",
       "cause_line": "A self-test assertion failed."
@@ -50,13 +54,7 @@
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [
-      {
-        "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-opstack-dataset-builder",
-        "cause_code": "selftest-assert-failed",
-        "cause_class": "defect"
-      }
-    ],
+    "shown": [],
     "needsFunding": false
   }
 }
