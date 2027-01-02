@@ -1,0 +1,42 @@
+{
+  "day": "2027-01-01",
+  "at": "2027-01-02T00:30:19.780Z",
+  "exit": 1,
+  "checks": [
+    {
+      "check": "app-wrap",
+      "verdict": "fail",
+      "exit": 1,
+      "lines": [
+        "#310: not eligible on 2027-01-01 (paused)",
+        "#547: pass, skipped: its health loop holds this step to tools/json-string-escape-lint/",
+        "#632: FAIL, neither an app-wrap commit nor a recorded skip reason",
+        "#1071: FAIL, neither an app-wrap commit nor a recorded skip reason"
+      ]
+    },
+    {
+      "check": "repair-alarms",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "pass: 2026-12-31 63 alarms, 2027-01-01 41"
+      ]
+    },
+    {
+      "check": "pause-commits",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "#632: pass, paused since 2027-01-01T12:50:56.676Z; 1 commits since, all on the written list"
+      ]
+    },
+    {
+      "check": "fee-share-floor",
+      "verdict": "pass",
+      "exit": 0,
+      "lines": [
+        "no payout cut thinking"
+      ]
+    }
+  ]
+}
