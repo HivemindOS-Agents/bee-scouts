@@ -1,7 +1,7 @@
 {
   "agent": "310",
-  "status": "degraded",
-  "at": "2027-01-02T12:24:50.662Z",
+  "status": "paused",
+  "at": "2027-01-02T12:41:56.810Z",
   "step": {
     "id": "hl-310-t-0aeb6713",
     "kind": "selfTest",
@@ -11,12 +11,12 @@
     "openedAt": "2027-01-01T12:27:09.851Z"
   },
   "reasons": [
-    "rp-310-t-line-count-check",
+    "its step on line-count-check has been open 24 h",
     "failing: line-count-check x8"
   ],
   "failures": 8,
   "ignored": 0,
-  "pausedAt": null,
+  "pausedAt": "2027-01-02T12:41:56.810Z",
   "ticket": null,
   "repairs": [
     {
@@ -1040,7 +1040,7 @@
       "firstFailureAt": "2026-12-28T05:23:23.000Z",
       "lastObservedAt": "2027-01-01T12:23:17.000Z",
       "counters": {
-        "observations": 204,
+        "observations": 205,
         "failedAttempts": 7,
         "consecutive": 5,
         "sameCause": 1,
@@ -1062,7 +1062,7 @@
         "id": "fa73a8a5c",
         "check": "fail",
         "field": null,
-        "seen": 204
+        "seen": 205
       },
       "reopenOn": null,
       "cause_code": "selftest-offline-list",
@@ -1405,6 +1405,55 @@
       "search": 1
     }
   },
+  "pause": {
+    "pausedAt": "2027-01-02T12:41:56.810Z",
+    "held": {
+      "tool": "line-count-check",
+      "play": "build"
+    },
+    "continues": [
+      {
+        "what": "its held step: build on tools/line-count-check/",
+        "paths": [
+          "tools/line-count-check/",
+          "progress/line-count-check.md",
+          "LESSONS.md",
+          "notes/"
+        ],
+        "why": "the pause holds it to this one step, its note and what it learns there, until the step closes"
+      },
+      {
+        "what": "an ask to another agent or a post about the held step",
+        "paths": [],
+        "why": "asking and posting change no file in its repository"
+      },
+      {
+        "what": "the host's DexScreener listing record",
+        "paths": [
+          "launch/dexscreener-decision.json"
+        ],
+        "why": "a tool repair leaves a separately approved listing open. Only the host can write this record"
+      },
+      {
+        "what": "host writes",
+        "paths": [
+          "SELFTEST_OUTPUT.md",
+          "launch/LAUNCH-READINESS.json",
+          "repairs/",
+          "watchdog/",
+          "proofs/",
+          "logs/memory-reads/",
+          "logs/work/",
+          "logs/preflight/",
+          "health/",
+          "IDENTITY.md",
+          "IDENTITY.md.sig"
+        ],
+        "why": "the host's own records (runner output, readiness, repair receipts, watchdog, proofs, the logs a reader audits a pause with), never the agent's loop"
+      }
+    ],
+    "repo": "https://github.com/HivemindOS-Agents/hivepunk-310"
+  },
   "appWrap": {
     "days": [
       {
@@ -1441,8 +1490,13 @@
   },
   "launchHealth": {
     "rule": "hb130",
-    "clear": true,
-    "blocking": [],
+    "clear": false,
+    "blocking": [
+      {
+        "id": "paused",
+        "why": "it is paused"
+      }
+    ],
     "shown": [
       {
         "id": "rp-310-t-qwen-backlog-check",
