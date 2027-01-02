@@ -1,9 +1,11 @@
 {
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541",
-  "status": "ok",
-  "at": "2027-01-02T01:08:16.979Z",
-  "reasons": [],
-  "failures": 0,
+  "status": "repairing",
+  "at": "2027-01-02T01:24:15.051Z",
+  "reasons": [
+    "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-opstack-dataset-builder"
+  ],
+  "failures": 1,
   "ignored": 0,
   "pausedAt": null,
   "ticket": null,
@@ -16,7 +18,7 @@
     "held": [
       {
         "tool": "opstack-dataset-builder",
-        "reason": "self-test pending"
+        "reason": "self-test failed"
       }
     ],
     "noRows": [],
@@ -28,13 +30,39 @@
     },
     "rejectedPlans": 0
   },
-  "step": null,
-  "repairs": [],
+  "step": {
+    "id": "hl-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-49ef7cda",
+    "kind": "selfTest",
+    "tool": "opstack-dataset-builder",
+    "play": "build",
+    "openedAt": "2027-01-02T01:24:15.051Z"
+  },
+  "repairs": [
+    {
+      "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-opstack-dataset-builder",
+      "artifact": "opstack-dataset-builder",
+      "kind": "selfTest",
+      "state": "REPAIR_ATTEMPTED",
+      "delivery": {
+        "state": "unknown"
+      },
+      "closedBy": null,
+      "cause_code": "selftest-assert-failed",
+      "cause_class": "defect",
+      "cause_line": "A self-test assertion failed."
+    }
+  ],
   "launchHealth": {
     "rule": "hb130",
     "clear": true,
     "blocking": [],
-    "shown": [],
+    "shown": [
+      {
+        "id": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-541-t-opstack-dataset-builder",
+        "cause_code": "selftest-assert-failed",
+        "cause_class": "defect"
+      }
+    ],
     "needsFunding": false
   }
 }
